@@ -1,0 +1,50 @@
+# Daily routine — The World Dispatch
+
+This is the checklist the scheduled run follows each morning. Contact details (email address, WhatsApp number) are **never** stored in this repository; they are given to the scheduled task itself.
+
+## 0. Set up
+1. Clone this repo (`VineetJhabak/vineetjhabak.github.io`), work in `world-dispatch/`.
+2. Read `edition.json` (yesterday's edition) for the structure, the id list and the edition number.
+
+## 1. Gather (fresh, not from memory)
+- **World / India / science / health:** WebSearch for each running story and for the day's top stories. WebFetch the best sources. Put today's date in queries.
+- **Markets:** InvestSights `get_market_overview` and `get_market_digest` → fill `ticker`, `markets.indices`, `psychology`, `movers`, `commodities`.
+- **Sports:** `fetch_sports_data` for scores of the leagues in `scoreboard.leagues` → fill `scoreboard` and the sports stories.
+- **US election counts:** call `us_election_info` again for the House and the Senate (`shows_results_card: false`). Never reuse yesterday's AP numbers.
+
+## 2. Write the edition (`edition.json`, schema 2)
+Per story: `id, section, front, rank, kicker, headline, body, keyPoints[3-5], numbers[3-4 {v,l}], full[], visuals[], art, alt, why, geo{place,lat,lon}, special, developing, when, sources[{name,url}], seats[], note`.
+
+- `body` is the **brief: 150 words at most**, paragraphs split by a blank line.
+- `full` is the full story: an array of blocks. A block starting with `## ` is a heading, one starting with `- ` is a bullet, anything else is a paragraph. Aim for 200–650 words.
+- `art` is one of: ballot, dome, strait, olive, capitol, radar, skyline, bank, chip, bell, barrel, spacecraft, globe, ribbon, football, hoop, oval, cricket, chart. `alt` describes the picture in words.
+- `visuals` types: `timeline`, `bars`, `stack`, `stances`, `scores`, `ranges`, `movers`. Give a text version of anything a chart shows.
+- `geo` pins the story on the map (lat/lon of the place). Omit it for stories with no place.
+- Keep the front page to about 8 stories (`front: true`, unique `rank`), plus the desks. Retire stories that are no longer news; keep running stories only if there is something new.
+- Update `editionLabel` (**increment the number, new date**), `stampLabel` (time compiled, IST, and AP credit-line time), `generatedAt` (ISO time), and `config.siteUrl` (leave as is).
+
+### Rules that are not optional
+- **Copyright:** write everything in your own words. Quote at most one short phrase (under 15 words) per source. No lyrics, no article paragraphs.
+- **AP election numbers:** write "As of <AP credit-line time>, AP's count shows…" and say the figures may have changed since. Never say a party holds or controls a chamber. "Majority reached" is a label worked out from AP's counts, not an AP call. Do not calculate from the numbers. If seats are counted as won for no party, say AP's results do not say why or which way.
+- **Unconfirmed claims** (especially from warring parties) are attributed and labelled as such. If a fact could not be verified, the story says so.
+- **No photos of real people**, no remote images. Pictures are the generated illustrations.
+- **Privacy:** no phone number or email address anywhere in this repo.
+
+## 3. Check
+```bash
+node tools/validate_edition.js edition.json   # must print OK
+```
+Fix every failure before going on. Then open `index.html` through a local server and check the front page, one full story and the listen/caption bar at phone width.
+
+## 4. Publish
+1. Copy `edition.json` to `archive/edition-YYYY-MM-DD.json`.
+2. `git add world-dispatch && git commit` (message: `Edition No. N — <date>`) and push to `main`. GitHub Pages then serves https://vineetjhabak.github.io/world-dispatch/ within a minute or two.
+3. Republish the private claude.ai page with the new `edition.json` (`edition.json` there also carries the owner's WhatsApp number in `config.waNumber`; that copy is never committed).
+
+## 5. Deliver
+1. `node tools/make_digest.js edition.json /tmp/digest` → `digest.html`, `digest.txt`, `whatsapp.txt`.
+2. **Email:** send `digest.html` (with `digest.txt` as the plain-text alternative) through the Gmail connector. Subject: `The World Dispatch — <editionLabel>`.
+3. **WhatsApp:** no connector can send WhatsApp automatically on the free tier. Put the `https://wa.me/<number>?text=<url-encoded whatsapp.txt>` link in the email's top line and in the run summary so it is one tap to send. (A paid WhatsApp connector, such as Bird or Sent, would make this fully automatic.)
+
+## 6. Report
+End the run with 3 lines: edition number, how many stories, and anything unconfirmed or skipped (for example a feed that failed).

@@ -318,6 +318,10 @@ html[data-theme=contrast] .era,html[data-theme=contrast] .eraBtn{--ec:#FFE14D}
 .pc{border:1px solid var(--line);border-left:8px solid var(--sc);border-radius:14px;background:var(--card);margin:10px 0;overflow:hidden}
 .pc>summary{display:flex;align-items:center;gap:10px}.pc>summary b{font-family:var(--disp);font-size:1.12rem}.pc>summary span:last-child{margin-left:auto;margin-right:6px;font-family:var(--mono);font-size:.7rem;color:var(--muted);text-transform:uppercase}
 .pgrid.one{grid-template-columns:minmax(0,780px)!important}.pcg{align-items:start}.pcg .pc{margin:0}
+.cov{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:10px}.cov li{border:1px solid var(--line);border-left:6px solid var(--sc);border-radius:12px;background:var(--card);padding:10px 12px}
+.cov .outs,.rep .outs{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.cov .o,.rep .o{font-size:.82rem;border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.rep{margin:18px 0;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}.rep h2{font-family:var(--disp);font-size:1.15rem;margin:0 0 4px}.rep h3{font-size:.8rem;font-family:var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:10px 0 0}
+.pc>.pgrid{padding:0 14px 14px}
 .ext{display:inline-flex;min-width:36px;min-height:36px;align-items:center;justify-content:center;font-weight:700}
 @media print{#bnav,#sheet,.archbar{display:none!important}}
 
@@ -613,7 +617,7 @@ function viewAbout(){const v=h('div',{class:'abt prose','data-sec':'front'});
  sec('Keyboard shortcuts',h('ul',null,h('li',null,h('span',{class:'kbd'},'j'),' / ',h('span',{class:'kbd'},'k'),' next / previous story card'),h('li',null,h('span',{class:'kbd'},'l'),' play or pause listening'),h('li',null,h('span',{class:'kbd'},'←'),' / ',h('span',{class:'kbd'},'→'),' previous / next story while reading'),h('li',null,h('span',{class:'kbd'},'a'),' accessibility settings'),h('li',null,h('span',{class:'kbd'},'/'),' search'),h('li',null,h('span',{class:'kbd'},'Esc'),' close a panel')),h('p',null,'Shortcuts can be switched off in Access.'));
  sec('News by date','Open By date to pick any day and see the items the Dispatch recorded for it, with links to the full story and the original source. The record is built from each edition’s research, so it grows by one day with every edition. It is not a complete archive of each day’s news, and days with nothing recorded say so. Where a full edition exists for a day, you can open it.');
  sec('Ten thousand years of history','History opens on today’s date and shows what happened on this day across the centuries, from about 8000 BCE to this week. You can change the date, jump to a random one, or switch to the timeline and browse by era, theme or region. Every entry can be read aloud. Dates before 1582 follow the calendar used at the time, “c.” means circa, and “traditional” marks dates that come from tradition rather than a contemporary record. About 250 hand-picked events are included, not every event in history.');
- sec('World press desk','The press desk lists news outlets from about 60 countries, tagged as state-run, publicly funded, news agency or independent. Outlets are there for you to open. The Dispatch can only quote what it was able to read, so the desk also shows which outlets and official sources this edition actually cited and fresh headlines only from feeds it could read that day. Reading widely across countries and ownership types is the best protection against any single point of view.');
+ sec('World press desk','The press desk lists news outlets from about 60 countries, tagged as state-run, publicly funded, news agency or independent. Outlets are there for you to open. The Dispatch can only quote what it was able to read, so the desk also shows which outlets and official sources this edition actually cited, the day’s headlines from about two dozen outlets it could see (from a site feed or web-search results, which show headlines rather than whole articles), and which stories were reported in several countries. Reading widely across countries and ownership types is the best protection against any single point of view.');
  sec('Where the news comes from','Each story is rewritten in our own words from the sources linked beneath it. Market and sports numbers come from data feeds and show the time they were read. US election counts are AP’s, shown with AP’s own time; labels such as “Majority reached” are worked out from AP’s counts and are not AP calls.');
  sec('Limits and corrections','This edition is compiled by an AI (Claude) from public sources and data feeds. Battlefield and other claims from warring parties are hard to verify and are labelled as such. Where a fact could not be confirmed, the story says so. Market data is descriptive, not investment advice.');
  sec('Open source',h('p',null,'The page, the data and the daily routine live on GitHub: ',h('a',{href:'https://github.com/vineetjhabak/vineetjhabak.github.io/tree/main/world-dispatch',target:'_blank',rel:'noopener'},'vineetjhabak/vineetjhabak.github.io → world-dispatch'),'.'));
@@ -655,7 +659,7 @@ function longDate(s){return pd(s).toLocaleDateString('en-GB',{weekday:'long',day
 function shortDate(s){const d=pd(s);return d.getUTCDate()+' '+MONS[d.getUTCMonth()];}
 function todayLocal(){const n=new Date();return n.getFullYear()+'-'+pad2(n.getMonth()+1)+'-'+pad2(n.getDate());}
 function latestDate(){if(DATA.arch&&DATA.arch.length)return DATA.arch[0].date;const t=new Date(new Date((S.edLatest||S.ed).generatedAt).getTime()+19800000);return ds(t);}
-function fmtAt(iso){try{return new Date(iso).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC';}catch(e){return '';}}
+function fmtAt(iso){if(!iso)return '';try{return new Date(iso).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC';}catch(e){return '';}}
 function flag(iso){return /^[A-Z]{2}$/.test(iso||'')?String.fromCodePoint(0x1F1E6+iso.charCodeAt(0)-65,0x1F1E6+iso.charCodeAt(1)-65):'🌐';}
 function a11yIcon(){return sv('svg',{viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':'2.2','stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true'},sv('circle',{cx:12,cy:4.5,r:2}),sv('path',{d:'M4 8.5l8 1.5 8-1.5M12 10v5m0 0l-3.5 6M12 15l3.5 6'}));}
 
@@ -815,12 +819,21 @@ const PS={region:'all',q:''};
 const KS={state:'State',public:'Public',agency:'Agency',indep:'Independent'};
 function viewPress(){return lazy([dPress],buildPress);}
 function buildPress(R){
- const v=h('div',{'data-sec':'press'});const isoBy={};R.countries.forEach(c=>{isoBy[c.c]=c.iso;});
+ const v=h('div',{'data-sec':'press'});const isoBy={},regBy={};R.countries.forEach(c=>{isoBy[c.c]=c.iso;regBy[c.c]=c.region;});
  const nOut=R.countries.reduce((a,c)=>a+c.outlets.length,0);
  v.append(sechead('press','World press desk',R.countries.length+' countries · '+nOut+' outlets'),h('p',{class:'note'},R.note));
- if(R.leads&&R.leads.length){v.append(sechead('press','Fresh from the source','read '+shortDate(R.read)),
-  h('div',{class:'pgrid'+(R.leads.length===1?' one':'')},R.leads.map(L=>h('section',{class:'pcard'},h('h3',null,h('span',{'aria-hidden':'true'},flag(isoBy[L.c])),L.n),h('p',{class:'words'},L.c+' · '+L.how),
-   h('ul',{class:'plist'},L.items.map(it=>{const u=safeUrl(it.u);return h('li',null,u?h('a',{href:u,target:'_blank',rel:'noopener'},it.t,' ↗'):it.t,h('span',{class:'words',style:'display:block'},fmtAt(it.at)));}))))));}
+ if(R.coverage&&R.coverage.length){v.append(sechead('press','What the world’s press reported','read '+shortDate(R.read)),h('p',null,'Stories that outlets in more than one country carried on the day. Tap a headline to read our version where we have one.'),
+  h('ul',{class:'cov'},R.coverage.map(cv=>{const st=cv.sid&&S.ed&&byId(cv.sid),nc=new Set(cv.o.map(x=>x.c)).size;return h('li',null,
+   h('b',null,st?h('a',{href:'#s-'+cv.sid},cv.t):cv.t),h('span',{class:'words'},' · '+cv.o.length+' outlets in '+nc+(nc===1?' country':' countries')),
+   h('div',{class:'outs'},cv.o.map(x=>h('span',{class:'o'},h('span',{'aria-hidden':'true'},flag(isoBy[x.c])),' '+x.n,h('span',{class:'sr'},' ('+x.c+')')))));})));}
+ if(R.leads&&R.leads.length){const nIt=R.leads.reduce((a,L)=>a+L.items.length,0),byReg={};
+  R.leads.forEach(L=>{const g=regBy[L.c]||'Other';(byReg[g]=byReg[g]||[]).push(L);});
+  const regs=R.regions.filter(r=>byReg[r]).concat(Object.keys(byReg).filter(r=>R.regions.indexOf(r)<0));
+  v.append(sechead('press','Fresh from the source',R.leads.length+' outlets · '+nIt+' headlines · read '+shortDate(R.read)),h('p',{class:'words'},'Grouped by region; tap a region to open it. Headlines are paraphrased; links open the outlet’s own page.'));
+  regs.forEach((r,i)=>{const ls=byReg[r];
+   v.append(h('details',{class:'pc',open:i===0},h('summary',null,h('b',null,r),h('span',null,ls.length+(ls.length===1?' outlet':' outlets'))),
+    h('div',{class:'pgrid'+(ls.length===1?' one':'')},ls.map(L=>h('section',{class:'pcard'},h('h3',null,h('span',{'aria-hidden':'true'},flag(isoBy[L.c])),L.n),h('p',{class:'words'},L.c+' · '+L.how),
+     h('ul',{class:'plist'},L.items.map(it=>{const u=safeUrl(it.u),at=fmtAt(it.at);return h('li',null,u?h('a',{href:u,target:'_blank',rel:'noopener'},it.t,' ↗'):it.t,at?h('span',{class:'words',style:'display:block'},at):null);})))))));});}
  if(R.seen&&R.seen.length){const nSrc=R.seen.reduce((a,c)=>a+c.outlets.length,0);
   v.append(sechead('press','Read for this edition',nSrc+' sources · '+R.seen.length+' countries'),h('p',null,'Every outlet and official source cited in this edition’s stories, grouped by country, with the story each one supported.'));
   R.seen.slice().sort((a,b)=>b.outlets.length-a.outlets.length).forEach((c,i)=>{
@@ -867,6 +880,7 @@ function renderReader(){const st=S.story,r=$('#reader');if(!st)return;clear(r);
  else body.append(renderUnits(units,S.unitEls));
  const hs=[].slice.call(body.querySelectorAll('h2'));hs.forEach((e,i)=>{e.id='rsec'+i;});
  const toc=hs.length>=2?h('nav',{class:'toc','aria-label':'Jump to a part of this story'},hs.map((e,i)=>h('button',{class:'chip',type:'button',onclick:()=>{const t=document.getElementById('rsec'+i);if(t){try{t.scrollIntoView({behavior:reduced()?'auto':'smooth',block:'start'});}catch(x){}t.setAttribute('tabindex','-1');t.focus({preventScroll:true});}}},e.textContent))):null;
+ const rep=h('div',{class:'rep',hidden:''});fillReported(rep,st);
  const srcs=h('div',{class:'srcs'},h('h2',{style:'font-family:var(--disp);font-size:1.15rem'},'Sources'),h('ul',null,st.sources.map(s=>{const u=s.url&&safeUrl(s.url);return h('li',null,u?h('a',{href:u,target:'_blank',rel:'noopener'},s.name):s.name);})),h('p',{class:'words'},'Rewritten in our own words from the sources above.'));
  r.append(h('div',{class:'rbar'},h('div',{class:'wrap'},h('button',{class:'btn sm',type:'button',onclick:leaveReader,'aria-label':'Close story and go back'},'← Back'),
    h('div',{class:'tools'},sizeBtn(-1,'A−'),sizeBtn(1,'A+'),h('button',{class:'btn primary sm',type:'button',id:'rListen','aria-label':'Listen with captions',onclick:()=>Player.start([{id:st.id,scope:S.rtab}])},'▶ Listen'),h('button',{class:'btn sm',type:'button','aria-label':'Access settings',onclick:openA11y},a11yIcon())))),h('div',{class:'rprog'},h('i',{id:'rprog'})),
@@ -874,11 +888,22 @@ function renderReader(){const st=S.story,r=$('#reader');if(!st)return;clear(r);
    h('div',{class:'meta',style:'margin-top:14px'},h('span',{class:'kick'},st.kicker),st.developing&&h('span',{class:'pill dev'},'Developing'),h('span',{class:'when'},st.when)),
    h('h1',{id:'rTitle'},st.headline),h('p',{class:'words'},mins(wFull,220)+' min read · '+mins(wFull,160)+' min listen · '+wBrief+'-word brief · story '+(idx+1)+' of '+list.length),
    h('div',{class:'rtabs',role:'tablist','aria-label':'Choose a version'},tabBtn('full','Full story'),tabBtn('brief','150-word brief'),tabBtn('key','Key points')),
-   st.why&&h('div',{class:'why'},h('b',null,'Why it matters'),h('span',null,st.why)),numsRow(st),visualsOf(st),toc,body,st.note&&h('p',{class:'note'},st.note),srcs,
+   st.why&&h('div',{class:'why'},h('b',null,'Why it matters'),h('span',null,st.why)),numsRow(st),visualsOf(st),toc,body,st.note&&h('p',{class:'note'},st.note),srcs,rep,
    h('div',{class:'actions',style:'margin-top:16px'},h('a',{class:'btn sm',href:waLink(waText(st)),target:'_blank',rel:'noopener'},'Share on WhatsApp'),h('button',{class:'btn sm',type:'button',id:'rCopy',onclick:copyLink},'Copy link')),h('p',{id:'copyMsg',class:'words','aria-live':'polite'}),
    ('ontouchstart' in window)?h('p',{class:'words',style:'margin-top:18px'},'Tip: swipe left or right to move between stories.'):null,
    h('div',{class:'rnav'},prev?h('a',{class:'btn sm',href:'#s-'+prev.id},'← '+prev.kicker):h('span'),next?h('a',{class:'btn sm',href:'#s-'+next.id},next.kicker+' →'):h('span'))))));
  r.onscroll=()=>{const p=$('#rprog');if(p)p.style.width=Math.min(100,r.scrollTop/Math.max(1,r.scrollHeight-r.clientHeight)*100)+'%';};}
+function fillReported(box,st){if(!S.ed||S.ed!==S.edLatest)return;
+ dPress().then(R=>{if(!R||R.editionAt!==S.ed.generatedAt||!document.body.contains(box))return;const isoBy={};R.countries.forEach(c=>{isoBy[c.c]=c.iso;});
+  const cited=(R.seen||[]).map(g=>({c:g.c,o:g.outlets.filter(o=>o.items.some(i=>i.id===st.id))})).filter(g=>g.o.length&&!/^(Data feeds|Primary sources|Aggregators)/.test(g.c));
+  const cov=(R.coverage||[]).filter(x=>x.sid===st.id);
+  if(!cited.length&&!cov.length)return;
+  const chip=(c,n)=>h('span',{class:'o'},h('span',{'aria-hidden':'true'},flag(isoBy[c])),' '+n,h('span',{class:'sr'},' ('+c+')'));
+  box.append(h('h2',null,'Who reported this'));
+  if(cited.length)box.append(h('h3',null,'Cited in this story'),h('div',{class:'outs'},cited.reduce((a,g)=>a.concat(g.o.map(o=>chip(g.c,o.n))),[])));
+  if(cov.length){const seenN={};const outs=[];cov.forEach(x=>x.o.forEach(o=>{const k=o.n+'|'+o.c;if(!seenN[k]){seenN[k]=1;outs.push(chip(o.c,o.n));}}));
+   box.append(h('h3',null,'Also in the news on 2 December'),h('div',{class:'outs'},outs),h('p',{class:'words'},'From the Dispatch’s sweep of the day’s headlines in '+new Set(cov.reduce((a,x)=>a.concat(x.o.map(o=>o.c)),[])).size+' countries. See the World press desk for the headlines.'),h('a',{class:'btn sm',href:'#press'},'Open the World press desk'));}
+  box.hidden=false;}).catch(()=>{});}
 function bumpScale(d){const L=[0.9,1,1.15,1.3,1.5];let i=0,best=9;L.forEach((x,k)=>{const dd=Math.abs(x-P.scale);if(dd<best){best=dd;i=k;}});i=Math.max(0,Math.min(L.length-1,i+d));P.scale=L[i];savePrefs();applyPrefs();say('Text size '+Math.round(P.scale*100)+' percent');}
 function stepStory(n){if(!S.story||!S.ed)return;const list=S.ed.stories,i=list.indexOf(S.story),t=list[i+n];if(t)location.hash='#s-'+t.id;}
 function copyLink(){const url=siteUrl()+'#s-'+S.story.id,m=$('#copyMsg');const fail=()=>{clear(m);m.append('Copy this link: ',h('input',{readonly:'',value:url,size:'34','aria-label':'Story link',onfocus:e=>e.target.select()}));};

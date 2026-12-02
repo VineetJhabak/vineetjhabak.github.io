@@ -24,6 +24,10 @@ const RULES = [
   [/^UN News/, 'UN News', 'Primary sources and official data'], [/^UN press/, 'UN press office', 'Primary sources and official data'], [/^UNAIDS/, 'UNAIDS', 'Primary sources and official data'],
   [/^OPEC/, 'OPEC', 'Primary sources and official data'], [/^SEC Form/, 'US SEC filing', 'Primary sources and official data'], [/^NASA SVS/, 'NASA', 'Primary sources and official data'],
   [/^RBI/, 'Reserve Bank of India', 'Primary sources and official data'], [/^Nvidia newsroom/, 'Nvidia newsroom', 'Primary sources and official data'],
+  [/^France 24/, 'France 24', 'France'], [/^Euronews/, 'Euronews', 'France'], [/^News24/, 'News24', 'South Africa'], [/^Dawn/, 'Dawn', 'Pakistan'],
+  [/^Arab News/, 'Arab News', 'Saudi Arabia'], [/^SCMP/, 'South China Morning Post', 'Hong Kong'], [/^Korea Herald/, 'The Korea Herald', 'South Korea'],
+  [/^Times of Israel/, 'The Times of Israel', 'Israel'], [/^Haaretz/, 'Haaretz', 'Israel'], [/^Irish Times/, 'The Irish Times', 'Ireland'],
+  [/^TRT World/, 'TRT World', 'Türkiye', 'state-run broadcaster'], [/^CBC News/, 'CBC News', 'Canada'], [/^Global News/, 'Global News', 'Canada'], [/^Daily Star/, 'The Daily Star', 'Bangladesh'],
   [/^Sports data feed/, 'Sports data feed', 'Data feeds'], [/^InvestSights/, 'InvestSights market data', 'Data feeds'], [/^The Associated Press/, 'AP election results feed', 'Data feeds']
 ];
 const seen = {};
@@ -47,8 +51,8 @@ const countries = DIR.countries.map(([c, iso, region, outlets]) => ({ c, iso, re
 let nOut = 0; countries.forEach(c => nOut += c.outlets.length);
 const out = {
   read: L.read, editionAt: E.generatedAt,
-  note: 'Outlets are listed for you to open; the Dispatch can only quote what it was able to read. “Read for this edition” shows which outlets and official sources this edition actually cited, with the story each supported. Fresh front-page leads appear only where the Dispatch could read an outlet’s own feed on the day.',
-  kinds: DIR.kinds, regions: DIR.regions, countries, seen: seenArr, leads: L.leads
+  note: 'Outlets are listed for you to open; the Dispatch can only quote what it was able to read. “Read for this edition” shows which outlets and official sources this edition actually cited, with the story each supported. “Fresh from the source” lists headlines seen on the day: Al Jazeera’s from its site feed, the rest from web-search results, which show headlines and snippets rather than whole articles. Outlets the Dispatch could not read (for example BBC, The Hindu and Deutsche Welle, which block automated readers) are in the directory but not in the headline lists.',
+  kinds: DIR.kinds, regions: DIR.regions, countries, seen: seenArr, leads: L.leads, coverage: L.coverage || []
 };
 fs.writeFileSync(outp, JSON.stringify(out));
 const nSeen = seenArr.reduce((n, g) => n + g.outlets.length, 0);

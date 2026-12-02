@@ -56,7 +56,10 @@ need(isDate(R.read), 'press: read date missing');
 need(Array.isArray(R.countries) && R.countries.length >= 40, 'press: directory too small');
 for (const c of R.countries || []) for (const o of c.outlets) { need(o.n && https(o.u), `press ${c.c}/${o.n}: name and https url required`); if (o.k) need(R.kinds[o.k], `press ${o.n}: unknown kind ${o.k}`); }
 for (const c of R.seen || []) for (const o of c.outlets) for (const it of o.items) { need(ids.has(it.id), `press seen ${o.n}: unknown story id ${it.id}`); if (it.u) need(https(it.u), `press seen ${o.n}: url must be https`); }
-for (const l of R.leads || []) { need(l.n && l.c && l.how && https(l.u), 'press lead ' + l.n + ': n/c/how/u required'); for (const it of l.items) { need(it.t && https(it.u) && !isNaN(new Date(it.at).getTime()), 'press lead ' + l.n + ': item needs t, https u, ISO at'); } }
+const ctry = new Set(R.countries.map((c) => c.c));
+for (const cv of R.coverage || []) { need(cv.t && Array.isArray(cv.o) && cv.o.length >= 2, 'press coverage ' + cv.t + ': needs t and at least 2 outlets'); for (const o of cv.o || []) need(o.n && ctry.has(o.c), 'press coverage ' + cv.t + ': unknown country ' + (o && o.c)); }
+for (const l of R.leads || []) need(ctry.has(l.c), 'press lead ' + l.n + ': country ' + l.c + ' is not in the directory');
+for (const l of R.leads || []) { need(l.n && l.c && l.how && https(l.u), 'press lead ' + l.n + ': n/c/how/u required'); for (const it of l.items) { need(it.t && https(it.u) && (it.at === undefined || !isNaN(new Date(it.at).getTime())), 'press lead ' + l.n + ': item needs t and an https u; at is optional but must be ISO if given'); } }
 
 // ── archive
 const A = rd('archive/index.json');
@@ -72,4 +75,4 @@ for (const f of ['history.json', 'daybook.json', 'press.json', 'archive/index.js
 }
 
 if (errs.length) { console.error('DATA VALIDATION FAILED:\n- ' + errs.join('\n- ')); process.exit(1); }
-console.log(`OK  history ${H.events.length} events · daybook ${D.days.length} days (${lastDay.date}) · press ${R.countries.length} countries, ${R.seen.length} with sources, ${R.leads.length} fresh feeds · archive ${A.length} edition(s)`);
+console.log(`OK  history ${H.events.length} events · daybook ${D.days.length} days (${lastDay.date}) · press ${R.countries.length} countries, ${R.seen.length} with sources, ${R.leads.length} fresh feeds · ${(R.coverage||[]).length} coverage topics · archive ${A.length} edition(s)`);

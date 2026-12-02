@@ -25,7 +25,8 @@ module.exports = {
     ]],
     ['Canada', 'CA', 'Americas', [
       ['CBC News', 'https://www.cbc.ca/news', 'en', 'public'],
-      ['The Globe and Mail', 'https://www.theglobeandmail.com', 'en']
+      ['The Globe and Mail', 'https://www.theglobeandmail.com', 'en'],
+      ['Global News', 'https://globalnews.ca', 'en']
     ]],
     ['Mexico', 'MX', 'Americas', [
       ['El Universal', 'https://www.eluniversal.com.mx', 'es'],
@@ -55,6 +56,7 @@ module.exports = {
     ['France', 'FR', 'Europe', [
       ['Le Monde', 'https://www.lemonde.fr', 'fr'],
       ['Le Figaro', 'https://www.lefigaro.fr', 'fr'],
+      ['Euronews', 'https://www.euronews.com', 'en'],
       ['France 24', 'https://www.france24.com/en', 'en', 'public']
     ]],
     ['Germany', 'DE', 'Europe', [
@@ -95,7 +97,8 @@ module.exports = {
     ['Türkiye', 'TR', 'Europe', [
       ['Hürriyet Daily News', 'https://www.hurriyetdailynews.com', 'en'],
       ['Daily Sabah', 'https://www.dailysabah.com', 'en'],
-      ['Anadolu Agency', 'https://www.aa.com.tr/en', 'en', 'state']
+      ['Anadolu Agency', 'https://www.aa.com.tr/en', 'en', 'state'],
+      ['TRT World', 'https://www.trtworld.com', 'en', 'state']
     ]],
 
     ['Qatar', 'QA', 'Middle East', [['Al Jazeera', 'https://www.aljazeera.com', 'en', 'state']]],

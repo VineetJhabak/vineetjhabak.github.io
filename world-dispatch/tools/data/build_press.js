@@ -1,0 +1,55 @@
+// Usage: node build_press.js <edition.json> <press_directory.js> <press_leads.json> <out press.json>
+const fs = require('fs'), path = require('path');
+const [ed, dirp, leadp, outp] = process.argv.slice(2);
+const E = JSON.parse(fs.readFileSync(ed, 'utf8'));
+const DIR = require(path.resolve(dirp));
+const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
+
+// outlet-name rules for what this edition cited: [regex, display name, country, note]
+const RULES = [
+  [/^Política Electoral/, 'Política Electoral', 'Spain'], [/^El Constitucional/, 'El Constitucional', 'Spain'],
+  [/^Health Policy Watch/, 'Health Policy Watch', 'Switzerland'], [/^Particle/, 'Particle', 'Aggregators & others'], [/^YAC News/, 'YAC News', 'Aggregators & others'], [/^Credence Research/, 'Credence Research', 'Aggregators & others'],
+  [/^The Mary Sue/, 'The Mary Sue', 'United States'], [/^Latin Times/, 'Latin Times', 'United States'], [/^CityBiz/, 'CityBiz', 'United States'],
+  [/^Constellation Research/, 'Constellation Research', 'United States'], [/^Fierce Network/, 'Fierce Network', 'United States'], [/^CFO Dive/, 'CFO Dive', 'United States'],
+  [/^StockAnalysis/, 'StockAnalysis', 'United States'], [/^Fox Business/, 'Fox Business', 'United States'], [/^TechRepublic/, 'TechRepublic', 'United States'],
+  [/^CNN via ABC7/, 'ABC7 New York', 'United States', 'carrying CNN'], [/^AP via ABC11/, 'ABC11', 'United States', 'carrying AP'],
+  [/^Reuters via Star Advertiser/, 'Star Advertiser', 'United States', 'carrying Reuters'], [/^The Hill/, 'The Hill', 'United States'], [/^NPR/, 'NPR', 'United States'],
+  [/^Long War Journal/, 'Long War Journal', 'United States'], [/^EarthSky/, 'EarthSky', 'United States'],
+  [/^Reuters via GMA/, 'GMA Network', 'Philippines', 'carrying Reuters'],
+  [/^Kyiv Independent/, 'The Kyiv Independent', 'Ukraine'], [/^Ukrinform/, 'Ukrinform', 'Ukraine'],
+  [/^Jerusalem Post/, 'The Jerusalem Post', 'Israel'], [/^Al Jazeera/, 'Al Jazeera', 'Qatar'], [/^Gulf News/, 'Gulf News', 'United Arab Emirates'],
+  [/^DD News/, 'DD News', 'India'], [/^LawBeat/, 'LawBeat', 'India'], [/^NewsDrum/, 'NewsDrum', 'India'], [/^ANI/, 'ANI', 'India'], [/^India TV/, 'India TV', 'India'],
+  [/^The Wire/, 'The Wire', 'India'], [/^SCC Online/, 'SCC Online', 'India'], [/^Drishti IAS/, 'Drishti IAS', 'India'], [/^CorpLawUpdates/, 'CorpLawUpdates', 'India'], [/^Moneylife/, 'Moneylife', 'India'],
+  [/^Xinhua/, 'Xinhua', 'China'], [/^Reuters via China Daily HK/, 'China Daily (Hong Kong)', 'China', 'carrying Reuters'],
+  [/^UN News/, 'UN News', 'Primary sources and official data'], [/^UN press/, 'UN press office', 'Primary sources and official data'], [/^UNAIDS/, 'UNAIDS', 'Primary sources and official data'],
+  [/^OPEC/, 'OPEC', 'Primary sources and official data'], [/^SEC Form/, 'US SEC filing', 'Primary sources and official data'], [/^NASA SVS/, 'NASA', 'Primary sources and official data'],
+  [/^RBI/, 'Reserve Bank of India', 'Primary sources and official data'], [/^Nvidia newsroom/, 'Nvidia newsroom', 'Primary sources and official data'],
+  [/^Sports data feed/, 'Sports data feed', 'Data feeds'], [/^InvestSights/, 'InvestSights market data', 'Data feeds'], [/^The Associated Press/, 'AP election results feed', 'Data feeds']
+];
+const seen = {};
+let unmatched = [];
+for (const s of E.stories) {
+  for (const x of (s.sources || [])) {
+    const r = RULES.find(r => r[0].test(x.name));
+    if (!r) { unmatched.push(x.name); continue; }
+    const c = r[2];
+    seen[c] = seen[c] || {};
+    const o = seen[c][r[1]] = seen[c][r[1]] || { n: r[1], note: r[3] || undefined, items: [] };
+    if (!o.items.some(i => i.id === s.id && i.u === x.url)) o.items.push({ id: s.id, u: x.url || undefined });
+  }
+}
+if (unmatched.length) { console.error('UNMATCHED outlet names:', unmatched); process.exit(1); }
+const order = c => (c === 'Data feeds' ? 3 : c === 'Primary sources and official data' ? 2 : c === 'Aggregators & others' ? 1 : 0);
+const seenArr = Object.keys(seen).map(c => ({ c, outlets: Object.values(seen[c]).sort((a, b) => b.items.length - a.items.length || a.n.localeCompare(b.n)) }))
+  .sort((a, b) => order(a.c) - order(b.c) || b.outlets.reduce((n, o) => n + o.items.length, 0) - a.outlets.reduce((n, o) => n + o.items.length, 0));
+
+const countries = DIR.countries.map(([c, iso, region, outlets]) => ({ c, iso, region, outlets: outlets.map(([n, u, l, k]) => { const o = { n, u, l }; if (k) o.k = k; return o; }) }));
+let nOut = 0; countries.forEach(c => nOut += c.outlets.length);
+const out = {
+  read: L.read, editionAt: E.generatedAt,
+  note: 'Outlets are listed for you to open; the Dispatch can only quote what it was able to read. “Read for this edition” shows which outlets and official sources this edition actually cited, with the story each supported. Fresh front-page leads appear only where the Dispatch could read an outlet’s own feed on the day.',
+  kinds: DIR.kinds, regions: DIR.regions, countries, seen: seenArr, leads: L.leads
+};
+fs.writeFileSync(outp, JSON.stringify(out));
+const nSeen = seenArr.reduce((n, g) => n + g.outlets.length, 0);
+console.log('countries', countries.length, 'outlets', nOut, '| cited this edition:', nSeen, 'in', seenArr.length, 'groups | leads', L.leads.length, '| bytes', JSON.stringify(out).length);

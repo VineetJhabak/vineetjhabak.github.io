@@ -3,7 +3,7 @@
 This is the checklist the scheduled run follows each morning. Contact details (email address, WhatsApp number) are **never** stored in this repository; they are given to the scheduled task itself.
 
 ## 0. Set up
-1. Clone this repo (`VineetJhabak/vineetjhabak.github.io`), work in `world-dispatch/`.
+1. Clone this repo (`vineetjhabak/vineetjhabak.github.io`), work in `world-dispatch/`.
 2. Read `edition.json` (yesterday's edition) for the structure, the id list and the edition number.
 
 ## 1. Gather (fresh, not from memory)
@@ -30,16 +30,32 @@ Per story: `id, section, front, rank, kicker, headline, body, keyPoints[3-5], nu
 - **No photos of real people**, no remote images. Pictures are the generated illustrations.
 - **Privacy:** no phone number or email address anywhere in this repo.
 
+## 2b. Refresh the date, history and press data (new in v3)
+The page has three more data files next to `edition.json`. Update them every run; the page reads them as they are.
+
+1. **`daybook.json` (By date).** Append one entry to `days` for today: `{date: "YYYY-MM-DD", items: [{sec, t, x, id?, s?: {n, u}}]}` with 4–10 items, one per notable story of the day (`t` ≤ 110 characters, `x` ≤ 320, `id` = the story id in today's edition when there is one, `s` = the best original source with an https URL). Use only things you actually read today. Remove entries from `upcoming` whose date has passed and add newly known scheduled events (`{date, t, x, sec, id?}`). Keep `days` sorted by date. Do not rewrite old days.
+2. **`archive/`.** Copy `edition.json` to `archive/edition-YYYY-MM-DD.json` and add `{date, label, file, lead}` (lead = the lead story's headline) at the top of `archive/index.json`. The newest date must equal the newest `daybook` day.
+3. **`history.json` (10,000 years).** Mostly static. Add an event only if something this week will matter in 10 years: `{y, m, d, p: "d", cat, reg, t, x}` (see `cats` and `regs` in the file; `p`: `d` exact day, `y` year only, `c` circa, `t` traditional). If an old entry is wrong, fix it. Never invent a date: if you are not sure of an ancient date, mark it `c` or `t`.
+4. **`press.json` (World press desk).** Two inputs live in `tools/data/`: `press_directory.js` (outlets by country; edit it only to add or fix outlets, with https homepage URLs) and `press_leads.json` (fresh headlines). For `press_leads.json`, WebFetch an outlet's own public feed or front page **only if it is reachable**, and record up to 8 of its newest items with the time you read them (`at`, ISO time) and a `how` line saying what was read. Never list headlines you did not read. If no feed can be read, set `leads` to `[]` and say so in the run report. Then rebuild:
+   ```bash
+   node tools/data/build_press.js edition.json tools/data/press_directory.js tools/data/press_leads.json press.json
+   ```
+   `build_press.js` stops with `UNMATCHED outlet …` if today's edition cites an outlet it has no rule for: add a line to `RULES` in `tools/data/build_press.js` (regex, display name, country) and run it again.
+5. **Check:** `node tools/validate_data.js` must print `OK`.
+
+`tools/data/history_src.js` and `daybook_src.js` are the hand-written sources the first versions of `history.json` and `daybook.json` were generated from. After v3 the JSON files are the source of truth; edit them directly.
+
 ## 3. Check
 ```bash
 node tools/validate_edition.js edition.json   # must print OK
+node tools/validate_data.js                   # must print OK (history, daybook, press, archive)
 ```
-Fix every failure before going on. Then open `index.html` through a local server and check the front page, one full story and the listen/caption bar at phone width.
+Fix every failure before going on. Then open `index.html` through a local server and check, at phone width: the front page, one full story, the listen/caption bar, By date (today and yesterday), History (today's date) and World press.
 
 ## 4. Publish
-1. Copy `edition.json` to `archive/edition-YYYY-MM-DD.json`.
+1. Make sure `archive/edition-YYYY-MM-DD.json` and `archive/index.json` are updated (step 2b).
 2. `git add world-dispatch && git commit` (message: `Edition No. N — <date>`) and push to `main`. GitHub Pages then serves https://vineetjhabak.github.io/world-dispatch/ within a minute or two.
-3. Republish the private claude.ai page with the new `edition.json` (`edition.json` there also carries the owner's WhatsApp number in `config.waNumber`; that copy is never committed).
+3. Republish the private claude.ai page with the new `edition.json`, `daybook.json`, `press.json`, `history.json` and `archive/` (the `edition.json` there also carries the owner's WhatsApp number in `config.waNumber`; that copy is never committed).
 
 ## 5. Deliver
 1. `WA_NUMBER=<number from the task prompt> node tools/make_digest.js edition.json /tmp/digest` → `email_inline.html`, `digest.html`, `digest.txt`, `whatsapp.txt`.

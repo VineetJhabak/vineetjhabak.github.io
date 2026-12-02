@@ -16,6 +16,7 @@ need(Array.isArray(ed.ticker) && ed.ticker.length >= 4, 'ticker needs >= 4 items
 need(ed.markets && ed.markets.indices && ed.markets.psychology && ed.markets.movers && ed.markets.commodities, 'markets block incomplete');
 need(ed.scoreboard && Array.isArray(ed.scoreboard.leagues), 'scoreboard.leagues missing');
 need(Array.isArray(ed.stories) && ed.stories.length >= 12, 'need at least 12 stories');
+need((ed.stories || []).filter((s) => s.front).length >= 7, 'need at least 7 front stories (the 60-second briefing lists seven)');
 if (ed.config && ed.config.waNumber) errs.push('config.waNumber must NOT be in the public edition.json');
 
 const ids = new Set(), ranks = new Set();
@@ -36,6 +37,7 @@ for (const s of ed.stories || []) {
   if (!['sports', 'markets'].includes(s.section)) need(s.sources.some((r) => r.url), t + ': needs at least one linked source');
   for (const r of s.sources || []) if (r.url) need(/^https:\/\//.test(r.url), t + ': non-https source');
   for (const sb of s.seats || []) need(sb.parts.reduce((a, p) => a + p.n, 0) === sb.total, `${t}: seats ${sb.label} do not sum to ${sb.total}`);
+  for (const sb of s.seats || []) for (const p of sb.parts) need(['d','r','g','y','z','x'].includes(p.c), `${t}: seats colour ${p.c} must be one of d, r, g, y, z, x`);
   if (s.geo) need(typeof s.geo.lat === 'number' && typeof s.geo.lon === 'number' && s.geo.place, t + ': geo needs place/lat/lon');
 }
 const ap = (ed.stories || []).find((s) => /us-ap/.test(s.id));

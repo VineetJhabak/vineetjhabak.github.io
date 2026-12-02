@@ -325,6 +325,121 @@ html[data-theme=contrast] .era,html[data-theme=contrast] .eraBtn{--ec:#FFE14D}
 .ext{display:inline-flex;min-width:36px;min-height:36px;align-items:center;justify-content:center;font-weight:700}
 @media print{#bnav,#sheet,.archbar{display:none!important}}
 
+/* ───── v5: briefing, rows, rails, charts, live, swipe ───── */
+:root{--cy:#D99A00;--cz:#7C4DDB}
+html[data-theme=dark]{--cy:#FFC94D;--cz:#B79BFF}
+html[data-theme=contrast]{--cy:#FFE14D;--cz:#FF9BFF}
+.hemi .sy{fill:var(--cy)}.hemi .sz{fill:var(--cz)}.leg .y{background:var(--cy)}.leg .z{background:var(--cz)}
+.b60{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#101A4D 0%,#3A1A72 58%,#A31B56 100%);border-radius:22px;padding:18px 16px 16px;margin:12px 0 20px}
+.b60:before{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.26),transparent 70%);pointer-events:none}
+.b60h{position:relative;display:flex;justify-content:space-between;gap:6px 12px;align-items:flex-start;flex-wrap:wrap}
+.b60k{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.b60 h2{margin:.15rem 0 0;font-family:var(--disp);font-weight:900;font-size:clamp(1.55rem,6.4vw,2.3rem);line-height:1.05;letter-spacing:-.015em}
+.b60t{font-family:var(--mono);font-size:.64rem;letter-spacing:.05em;text-transform:uppercase;opacity:.78;max-width:30ch}
+.b60l{position:relative;list-style:none;margin:12px 0 14px;padding:0}
+.b60l li{border-top:1px solid rgba(255,255,255,.2)}
+.b60l a{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;padding:11px 2px;color:#fff;text-decoration:none;min-height:48px}
+.b60l a:hover .bx,.b60l a:focus-visible .bx{text-decoration:underline;text-underline-offset:.2em}
+.b60 :focus-visible{outline-color:#FFE14D}
+.bn{display:flex;align-items:center;justify-content:center;width:28px;height:28px;margin-top:2px;border-radius:50%;background:var(--bc,#fff);color:#0B0B12;font-family:var(--disp);font-weight:900;font-size:.95rem}
+.bx{font-family:var(--disp);font-weight:700;font-size:1.04rem;line-height:1.22}
+.bx small{display:block;font-family:var(--mono);font-weight:500;font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;color:var(--bc,#fff);margin-bottom:2px}
+.b60a{position:relative;display:flex;gap:8px;flex-wrap:wrap}
+.b60 .btn{border-color:#fff;color:#fff}.b60 .btn:hover{background:#fff;color:#1B2A6B}.b60 .btn.primary{background:#fff;color:#1B2A6B;font-weight:700}.b60 .btn.primary:hover{background:#FFE14D}
+html[data-theme=contrast] .b60{background:#000;border:2px solid #fff}
+.card.lead.lite .sum{margin:0;font-size:1.06rem;line-height:1.45}
+@media(max-width:999px){.card.lead.lite .art{aspect-ratio:16/9}}
+.modebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.nrows{display:grid;gap:0;border-top:1px solid var(--line)}
+@media(min-width:760px){.nrows{grid-template-columns:1fr 1fr;column-gap:28px}}
+.nrow{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);min-height:96px}
+.nrow .th{margin:0;width:96px;height:96px;border-radius:14px;overflow:hidden;background:#111;border-bottom:4px solid var(--sc);position:relative}
+.nrow .th .artsvg,.mini .art .artsvg{position:absolute;inset:0;width:100%;height:100%}
+.rt{display:flex;flex-direction:column;gap:4px;min-width:0}
+.rh{font-family:var(--disp);font-weight:800;font-size:1.04rem;line-height:1.17;letter-spacing:-.005em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.nrow:hover .rh,.mini:hover .rh{text-decoration:underline;text-decoration-color:var(--sc);text-decoration-thickness:3px;text-underline-offset:.15em}
+.rchip{font-family:var(--mono);font-size:.68rem;letter-spacing:.02em;color:var(--muted)}
+.rchip b{font-family:var(--disp);font-weight:800;font-size:.98rem;color:var(--sc);margin-right:5px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 14px;scrollbar-width:thin;overscroll-behavior-x:contain}
+.rail>*{min-width:0}
+.mini{flex:0 0 min(76vw,290px);scroll-snap-align:start;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.mini .art{margin:0;aspect-ratio:16/8;position:relative;background:#111;border-bottom:4px solid var(--sc)}
+.mini .mb{display:flex;flex-direction:column;gap:6px;padding:10px 12px 13px}
+.mini .rh{-webkit-line-clamp:4}
+.railnav{display:inline-flex;gap:6px;margin-left:auto}
+.railnav .btn{min-width:40px;padding:.2rem .7rem;font-size:1rem}
+@media(hover:none){.railnav{display:none}}
+.sech .seeall{text-decoration:none;color:var(--ink);border-bottom:2px solid var(--sc);padding-bottom:1px}
+.chartcard{flex:0 0 min(86vw,370px);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--sc);border-radius:16px;padding:12px 14px 6px;box-shadow:var(--shadow)}
+.chartcard .cc-h{display:flex;flex-direction:column;gap:3px;text-decoration:none;color:var(--ink)}
+.chartcard .cc-h b{font-family:var(--disp);font-weight:800;font-size:1.02rem;line-height:1.17;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.chartcard .vis{border:0;background:transparent;padding:0;margin:8px 0 0}
+.chartcard .hemi svg{max-width:340px}
+.mtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mt{min-width:0;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--sc);border-radius:14px;padding:9px 10px 10px}
+.mt .mn{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.mt .mv{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(1rem,4.4vw,1.45rem);line-height:1.1;margin:2px 0}
+.mt .rtrack{margin:10px 0 2px;height:10px}.mt .rtrack .dot{width:16px;height:16px;margin-left:-8px;top:-3px}
+.mm .comm{margin-top:10px}.comm.mini5{grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.comm.mini5{grid-template-columns:repeat(4,1fr)}}
+.pteaser{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:22px 0 6px;padding:16px 18px;border-radius:18px;border:2px solid var(--ink);background:var(--soft)}
+.pteaser h2{margin:0;font-family:var(--disp);font-weight:800;font-size:1.3rem;line-height:1.15}
+.pteaser p{margin:.35rem 0 0;font-size:.98rem;max-width:62ch}
+.lclocks{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:760px){.lclocks{grid-template-columns:repeat(4,1fr)}}
+.lc{min-width:0;border-radius:14px;padding:10px 12px;border:1px solid var(--line);color:#1D1606;background:linear-gradient(160deg,#FFF3C9,#FFDD86)}
+.lc[data-day=n]{color:#ECEBFF;border-color:#2B3366;background:linear-gradient(160deg,#1B2250,#0B0F26)}
+.lc .ln{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase}
+.lc .lt{display:block;font-family:var(--disp);font-weight:800;font-size:1.75rem;line-height:1.05;font-variant-numeric:tabular-nums;margin:2px 0}
+.lc .lw{display:block;font-size:.8rem;line-height:1.25}
+.lfeed{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px}
+.lfeed h3{margin:0 0 6px;font-family:var(--disp);font-weight:800;font-size:1.05rem}
+.lfeed .vis{border:0;padding:0;margin:8px 0 0;background:transparent}
+.lbig{margin:0;font-size:1rem}.lbig b{font-family:var(--disp);font-weight:900;font-size:2.4rem;color:var(--sc);margin-right:6px;line-height:1}
+.flags{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.86rem;color:var(--muted)}.flags[hidden]{display:none}.flags .fl{font-size:1.25rem;letter-spacing:.05em}
+#swipe{position:fixed;inset:0;z-index:61;background:var(--soft)}
+#swipe[hidden]{display:none}
+.swtrack{position:absolute;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scroll-behavior:smooth;scrollbar-width:none;outline:none}
+.swtrack::-webkit-scrollbar{display:none}
+html[data-motion=reduce] .swtrack{scroll-behavior:auto}
+.swcard{height:100%;max-width:560px;margin:0 auto;display:flex;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;background:var(--paper);position:relative;overflow:hidden}
+@media(min-width:600px){.swcard{border-left:1px solid var(--line);border-right:1px solid var(--line)}}
+.swart{flex:0 0 clamp(150px,31dvh,330px);position:relative;background:#111;border-bottom:5px solid var(--sc);overflow:hidden}
+.swart .artsvg{position:absolute;inset:0;width:100%;height:100%}
+.swart:after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(transparent,rgba(0,0,0,.55));pointer-events:none}
+.swkick{position:absolute;left:14px;bottom:12px;z-index:2;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;background:var(--sc);color:var(--paper);padding:4px 10px;border-radius:999px;font-weight:500}
+.swbody{flex:1;min-height:0;overflow-y:auto;padding:14px 18px 10px;display:flex;flex-direction:column;gap:10px}
+.swbody h2{margin:0;font-family:var(--disp);font-weight:900;font-size:clamp(1.4rem,6.2vw,1.95rem);line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+.swsum{margin:0;font-size:1.08rem;line-height:1.45}
+.swwhy{margin:0;font-size:.92rem;color:var(--muted);border-left:4px solid var(--sc);padding-left:10px}.swwhy b{color:var(--ink)}
+.swhint{margin:auto 0 0;text-align:center;font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.swact{display:flex;gap:8px;flex-wrap:wrap;padding:10px 18px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--paper)}
+.swbar{position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(100%,560px);z-index:6;display:flex;align-items:center;gap:10px;padding:max(14px,env(safe-area-inset-top)) 12px 8px;pointer-events:none}
+.swbar>*{pointer-events:auto}
+.swp{position:absolute;left:0;right:0;top:0;height:4px;background:rgba(255,255,255,.28);pointer-events:none}
+.swp i{display:block;height:100%;width:0;background:#fff;transition:width .2s}
+.swx{width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.55);color:#fff;font-size:1.1rem;cursor:pointer}
+.swc{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.55);padding:6px 11px;border-radius:999px}
+.swnav{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:7;display:flex;flex-direction:column;gap:8px}
+.swnav .btn{background:var(--paper)}
+@media(hover:none){.swnav{display:none}}
+html.hasplayer .swact{padding-bottom:190px}
+@media print{#swipe{display:none!important}}
+
+.rail.charts{align-items:flex-start}
+.nrow .rh{-webkit-line-clamp:4}
+.rt .kick,.mini .kick,.chartcard .kick{font-family:var(--mono);font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;color:var(--sc);font-weight:500}
+.card.lead.lite .nums,.swbody .nums{grid-template-columns:repeat(3,1fr);gap:6px}
+.card.lead.lite .num,.swbody .num{padding:8px 9px}
+.card.lead.lite .num b,.swbody .num b{font-size:1.2rem}
+.card.lead.lite .num span,.swbody .num span{font-size:.7rem}
+.lfeed .comm{grid-template-columns:repeat(3,1fr)}
+@media(max-width:759px){.railnav{display:none}}
+@media(max-width:699px){.swnav{display:none}}
+
+.rail.charts{align-items:stretch}
+.chartcard{display:flex;flex-direction:column}
+.chartcard .ccv{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:8px}
 </style>
 </head>
 <body>
@@ -358,6 +473,7 @@ html[data-theme=contrast] .era,html[data-theme=contrast] .eraBtn{--ec:#FFE14D}
 <div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetT" hidden></div>
 
 <div id="reader" role="dialog" aria-modal="true" aria-labelledby="rTitle" hidden></div>
+<div id="swipe" role="dialog" aria-modal="true" aria-label="Swipe through the stories" hidden></div>
 
 <aside id="a11y" role="dialog" aria-modal="true" aria-labelledby="a11yTitle" hidden></aside>
 
@@ -472,15 +588,15 @@ oval:(L,A)=>{const a=[];for(let i=0;i<6;i++)a.push(['path',{d:'M150 '+(130+i*34)
 cricket:(L,A)=>[['ellipse',{cx:320,cy:290,rx:160,ry:18,fill:F}],['path',{d:'M296 160V284M320 160V284M344 160V284','stroke-width':9}],['path',{d:'M292 150H322M318 150H348',stroke:A,'stroke-width':6}],['circle',{cx:420,cy:236,r:22,fill:A,stroke:'none'}],['path',{d:'M404 226q16 10 32 0M404 246q16-10 32 0',stroke:'rgba(0,0,0,.45)'}]],
 chart:(L,A)=>{const a=[['path',{d:'M190 292H470M190 292V96',opacity:.6}],['path',{d:'M206 126L250 150 290 140 332 196 374 190 454 258',stroke:A,'stroke-width':6}]];[[216,110,60],[256,134,50],[296,128,64],[338,176,56],[380,170,70]].forEach((r,i)=>a.push(['rect',{x:r[0],y:r[1],width:14,height:r[2],fill:i%2?'rgba(255,255,255,.28)':A,opacity:.7,stroke:'none'}]));return a;}
 };
-function makeArt(st){const hue=(SECS[st.section]||SECS.world).c||224,R=rng(hashStr(st.id));
- const dark='hsl('+hue+' 55% 13%)',mid='hsl('+hue+' 60% 30%)',L='hsl('+hue+' 90% 82%)',A='hsl('+((hue+150)%360)+' 95% 66%)',gid='g'+hashStr(st.id);
+function makeArt(st,lite){const hue=(SECS[st.section]||SECS.world).c||224,R=rng(hashStr(st.id));
+ const dark='hsl('+hue+' 55% 13%)',mid='hsl('+hue+' 60% 30%)',L='hsl('+hue+' 90% 82%)',A='hsl('+((hue+150)%360)+' 95% 66%)',gid='g'+hashStr(st.id)+'_'+(++ARTN);
  const svg=sv('svg',{viewBox:'0 0 640 360',preserveAspectRatio:'xMidYMid slice','class':'artsvg',role:'img','aria-label':st.alt||'Illustration'});
  const flip=R()<.5;
  svg.append(sv('defs',null,sv('linearGradient',{id:gid,x1:flip?0:1,y1:0,x2:flip?1:0,y2:1},sv('stop',{offset:0,'stop-color':mid}),sv('stop',{offset:1,'stop-color':dark}))));
  svg.append(sv('rect',{width:640,height:360,fill:'url(#'+gid+')'}));
  for(let i=0;i<3;i++)svg.append(sv('circle',{cx:R()*640,cy:R()*360,r:60+R()*150,fill:i%2?A:L,opacity:(.07+R()*.12).toFixed(2)}));
  const style=Math.floor(R()*3);
- if(style===0){for(let y=0;y<360;y+=18)for(let x=(y/18%2)*9;x<640;x+=18){const d=Math.hypot(x-520,y-70)/520,r=Math.max(.6,5-d*6.5);svg.append(sv('circle',{cx:x,cy:y,r:r.toFixed(1),fill:L,opacity:.13}));}}
+ if(style===0){const S0=lite?36:18;for(let y=0;y<360;y+=S0)for(let x=(y/S0%2)*(S0/2);x<640;x+=S0){const d=Math.hypot(x-520,y-70)/520,r=Math.max(.6,5-d*6.5)*(lite?1.8:1);svg.append(sv('circle',{cx:x,cy:y,r:r.toFixed(1),fill:L,opacity:.13}));}}
  else if(style===1){for(let i=-4;i<14;i++)svg.append(sv('path',{d:'M'+(i*52)+' 0L'+(i*52+260)+' 360',stroke:L,'stroke-width':14,opacity:.05}));}
  else{const cx=R()*640;for(let i=1;i<8;i++)svg.append(sv('circle',{cx:cx,cy:380,r:i*54,fill:'none',stroke:L,'stroke-width':2,opacity:.12}));}
  const g=sv('g',{fill:'none',stroke:L,'stroke-width':3,'stroke-linecap':'round','stroke-linejoin':'round'});
@@ -495,11 +611,11 @@ function hemicycle(sb){const N=sb.total,rows=N>300?10:N>150?8:5,r0=.36;
  seats.sort((p,q)=>q.a-p.a||p.y-q.y);
  const dr=(1-r0)/Math.max(1,rows-1),arc=Math.PI*radii[0]/Math.max(1,counts[0]-1),rad=Math.min(dr,arc)*.43;
  const svg=sv('svg',{viewBox:'-1.08 -1.08 2.16 1.22','aria-hidden':'true'});let k=0;
- const cl={d:'sd',r:'sr_',g:'sg',x:'sx'};
+ const cl={d:'sd',r:'sr_',g:'sg',x:'sx',y:'sy',z:'sz'};
  sb.parts.forEach(p=>{for(let i=0;i<p.n&&k<seats.length;i++,k++){svg.append(sv('circle',{cx:seats[k].x.toFixed(4),cy:seats[k].y.toFixed(4),r:rad.toFixed(4),'class':cl[p.c]||'sx'}));}});
  svg.append(sv('text',{x:0,y:-.12,'text-anchor':'middle','font-size':.22},String(N)),sv('text',{x:0,y:.03,'text-anchor':'middle','font-size':.075,style:'font-family:IBM Plex Mono,monospace;font-weight:500;letter-spacing:.02em'},'SEATS'));
  const label=sb.label+': '+sb.parts.map(p=>p.k+' '+p.n).join(', ')+', of '+N+' seats.';
- const leg=h('ul',{class:'leg'},sb.parts.map(p=>h('li',null,h('i',{class:p.c==='r'?'r':p.c==='g'?'g':p.c==='d'?'d':'x','aria-hidden':'true'}),p.k+' ',h('b',null,String(p.n)))));
+ const leg=h('ul',{class:'leg'},sb.parts.map(p=>h('li',null,h('i',{class:({r:'r',g:'g',d:'d',y:'y',z:'z'})[p.c]||'x','aria-hidden':'true'}),p.k+' ',h('b',null,String(p.n)))));
  return h('div',{class:'vis hemi',role:'group','aria-label':label},h('h4',null,sb.label),svg,leg);}
 function vBars(v){const div=v.items.some(i=>i.v<0)||v.diverge;const max=v.max||Math.max.apply(null,v.items.map(i=>Math.abs(i.v)))||1;
  const rows=v.items.map(i=>{const pct=Math.min(100,Math.abs(i.v)/max*100);
@@ -587,18 +703,143 @@ function edBar(){const ed=S.ed;const total=ed.stories.reduce((a,s)=>a+words(s.he
   h('div',{class:'row',role:'group','aria-label':'Reading mode'},h('span',{class:'seclabel'},'Read as'),h('span',{class:'seg'},modeBtns)));}
 function editionQueue(){const l=sorted(S.ed.stories.filter(s=>s.front)).concat(sorted(S.ed.stories.filter(s=>!s.front)).sort((a,b)=>secOrder.indexOf(a.section)-secOrder.indexOf(b.section)));
  return [{intro:true}].concat(l.map(s=>({id:s.id,scope:'brief'})));}
-function viewFront(){const ed=S.ed,fr=sorted(ed.stories.filter(s=>s.front)),lead=fr[0],rest=fr.slice(1),v=h('div');
- v.append(edBar());
- v.append(sechead('front','Lead story'),h('div',{class:'grid'},storyCard(lead,{lead:true})));
+let ARTN=0;
+/* ───────── v5: briefing, compact front, rails, charts, live panel, swipe mode ───────── */
+function briefStories(){return sorted(S.ed.stories.filter(s=>s.front)).slice(0,7);}
+function playBrief(){const L=briefStories();Player.start([{custom:{title:'The 60-second briefing',units:L.map((s,i)=>(i+1)+'. '+s.kicker.replace(/·/g,',')+'. '+s.headline)}}]);}
+function summaryOf(st,max){const ss=sentences(paras(st.body)[0]);const out=[];let w=0;for(let i=0;i<ss.length;i++){const n=words(ss[i]);if(out.length&&w+n>max)break;out.push(ss[i]);w+=n;}return out.join(' ');}
+function chipRow(st,n){return h('div',{class:'nums',role:'list'},st.numbers.slice(0,n).map(x=>h('div',{class:'num',role:'listitem'},h('b',null,x.v),h('span',null,x.l))));}
+function modeBar(){const modeBtns=['brief','full','easy'].map(m=>h('button',{class:'btn sm',type:'button','aria-pressed':String(P.mode===m),onclick:()=>{P.mode=m;savePrefs();applyPrefs();say('Reading mode: '+m);renderView();}},{brief:'150-word briefs',full:'Full stories',easy:'Easy read'}[m]));
+ return h('div',{class:'modebar',role:'group','aria-label':'Reading mode'},h('span',{class:'seclabel'},'Read as'),h('span',{class:'seg'},modeBtns));}
+
+/* 60-second briefing */
+function viewBrief(){const ed=S.ed,L=briefStories();const stamp=(ed.stampLabel||'').split(' · ').slice(0,2).join(' · ');
+ const listenMin=mins(L.reduce((a,s)=>a+words(s.headline)+words(s.kicker),0),150);
+ return h('section',{class:'b60','aria-labelledby':'b60H'},
+  h('div',{class:'b60h'},h('div',null,h('span',{class:'b60k'},'Your 60-second briefing'),h('h2',{id:'b60H'},'The day in '+(['no','one','two','three','four','five','six','seven'][L.length]||L.length)+(L.length===1?' line':' lines'))),h('span',{class:'b60t'},stamp)),
+  h('ol',{class:'b60l'},L.map((s,i)=>h('li',{style:'--bc:'+(PINC[s.section]||'#fff')},h('a',{href:'#swipe-'+s.id},h('span',{class:'bn','aria-hidden':'true'},String(i+1)),h('span',{class:'bx'},h('small',null,s.kicker),s.headline))))),
+  h('div',{class:'b60a'},
+   h('a',{class:'btn primary',href:'#swipe'},'⇆ Swipe the stories'),
+   h('button',{class:'btn',type:'button',onclick:playBrief},'▶ Listen · '+listenMin+' min'),
+   h('a',{class:'btn',href:waLink(digestText(),ed.config&&ed.config.waNumber),target:'_blank',rel:'noopener'},'WhatsApp')));}
+
+/* lead story + compact rows + desk rails */
+function leadCard(st){const ttl=h('h3',{id:'h-'+st.id},h('a',{href:'#s-'+st.id},st.headline));
+ return h('article',{class:'card lead lite','data-sec':st.section,id:'c-'+st.id,'aria-labelledby':'h-'+st.id},h('figure',{class:'art'},makeArt(st)),
+  h('div',{class:'cbody'},h('div',{class:'meta'},h('span',{class:'kick'},st.kicker),st.developing&&h('span',{class:'pill dev'},'Developing'),h('span',{class:'when'},st.when)),ttl,
+   h('p',{class:'sum'},summaryOf(st,48)),chipRow(st,3),
+   h('div',{class:'actions'},h('a',{class:'btn primary sm',href:'#s-'+st.id},'Read the full story'),h('button',{class:'btn sm',type:'button','aria-label':'Listen to: '+st.headline,onclick:()=>Player.start([{id:st.id,scope:'brief'}])},'▶ Listen'))));}
+function nrow(st){const n=st.numbers[0];
+ return h('a',{class:'nrow','data-sec':st.section,href:'#s-'+st.id},h('figure',{class:'th','aria-hidden':'true'},makeArt(st,true)),
+  h('div',{class:'rt'},h('span',{class:'kick'},st.kicker+(st.developing?' · developing':'')),h('b',{class:'rh'},st.headline),n&&h('span',{class:'rchip'},h('b',null,n.v),n.l)));}
+function miniCard(st){const n=st.numbers[0];
+ return h('a',{class:'mini',role:'listitem','data-sec':st.section,href:'#s-'+st.id},h('figure',{class:'art','aria-hidden':'true'},makeArt(st,true)),
+  h('div',{class:'mb'},h('span',{class:'kick'},st.kicker),h('b',{class:'rh'},st.headline),n&&h('span',{class:'rchip'},h('b',null,n.v),n.l)));}
+function railNav(rail,label){const go=d=>()=>{try{rail.scrollBy({left:d*Math.max(200,rail.clientWidth*.85),behavior:reduced()?'auto':'smooth'});}catch(e){rail.scrollLeft+=d*rail.clientWidth*.85;}};
+ return h('span',{class:'railnav'},h('button',{class:'btn sm',type:'button','aria-label':'Previous '+label,onclick:go(-1)},'‹'),h('button',{class:'btn sm',type:'button','aria-label':'Next '+label,onclick:go(1)},'›'));}
+function deskRail(sec){const list=sorted(S.ed.stories.filter(s=>s.section===sec));if(!list.length)return null;const nm=SECS[sec].n;
+ const rail=h('div',{class:'rail',role:'list',tabindex:'0','aria-label':nm+' stories, scroll sideways'},list.map(miniCard));
+ return h('section',{class:'deskrail','data-sec':sec,'aria-label':nm+' desk'},h('div',{class:'sech','data-sec':sec},h('h2',null,nm),h('a',{class:'sub seeall',href:'#'+sec},'See all '+list.length+' →'),railNav(rail,nm+' stories')),rail);}
+
+/* data graphics */
+function chartVisOf(st){if((st.seats||[]).length)return hemicycle(st.seats[0]);const v=(st.visuals||[]).find(x=>x.type==='bars'||x.type==='stack');if(!v)return null;return v.type==='bars'?vBars(v):vStack(v);}
+function chartsRail(){const m=S.ed.markets,cards=[];
+ const mk=(sec,kick,title,vis,href)=>h('article',{class:'chartcard','data-sec':sec,role:'listitem'},h('a',{class:'cc-h',href:href},h('span',{class:'kick'},kick),h('b',null,title)),h('div',{class:'ccv'},vis));
+ cards.push(mk('markets','Markets','Indian indices and commodities today',[vBars({title:'Indian indices, change today %',diverge:true,max:2,items:m.indices.map(ix=>({l:ix.name,v:ix.change_percent,t:(ix.change_percent<0?'−':'+')+Math.abs(ix.change_percent).toFixed(2)+'%'}))}),vBars({title:'Gold, silver, oil, gas, change today %',diverge:true,max:2,items:m.commodities.slice(0,4).map(c=>({l:c.name,v:c.change,t:(c.change<0?'−':'+')+Math.abs(c.change).toFixed(2)+'%'}))})],'#markets'));
+ S.ed.stories.forEach(s=>{const v=chartVisOf(s);if(v)cards.push(mk(s.section,s.kicker,s.headline,v,'#s-'+s.id));});
+ const rail=h('div',{class:'rail charts',role:'list',tabindex:'0','aria-label':'Charts, scroll sideways'},cards);
+ return h('section',{class:'chartsrail','aria-label':'Charts'},h('div',{class:'sech','data-sec':'front'},h('h2',null,'The day in charts'),h('span',{class:'sub'},cards.length+' charts'),railNav(rail,'charts')),rail);}
+function marketsMini(){const m=S.ed.markets;
+ const tiles=m.indices.map(ix=>{const lo=Math.min(ix.day_low,ix.previous_close,ix.value),hi=Math.max(ix.day_high,ix.previous_close,ix.value),pad=(hi-lo)*.06,a=lo-pad,b=hi+pad,pos=x=>((x-a)/(b-a)*100).toFixed(1);
+  return h('div',{class:'mt',role:'group','aria-label':ix.name+' '+nf(ix.value,2)+', '+(ix.change_percent<0?'down ':'up ')+Math.abs(ix.change_percent)+' percent'},h('span',{class:'mn'},ix.name),h('b',{class:'mv'},nf(ix.value,0)),h('span',{class:ix.change_percent<0?'dn':'up'},arrow(ix.change_percent)+' '+Math.abs(ix.change_percent).toFixed(2)+'%'),
+   h('div',{class:'rtrack','aria-hidden':'true'},h('i',{class:'fill',style:'left:'+pos(ix.day_low)+'%;width:'+(pos(ix.day_high)-pos(ix.day_low))+'%'}),h('u',{class:'prev',style:'left:'+pos(ix.previous_close)+'%'}),h('b',{class:'dot',style:'left:'+pos(ix.value)+'%'})));});
+ return h('section',{class:'mm','data-sec':'markets','aria-labelledby':'mmH'},h('div',{class:'sech','data-sec':'markets'},h('h2',{id:'mmH'},'Markets'),h('span',{class:'sub'},(pd((S.ed.generatedAt||'').slice(0,10))?'Feed read '+shortDate(S.ed.generatedAt.slice(0,10)):'Feed read')),h('a',{class:'sub seeall',href:'#markets'},'Open the desk →')),
+  h('div',{class:'mtiles'},tiles),
+  h('div',{class:'comm mini5'},m.commodities.slice(0,4).map(c=>h('div',null,h('span',null,c.name),h('b',null,c.prefix+nf(c.price,2)),h('span',{class:c.change<0?'dn':'up'},arrow(c.change)+' '+Math.abs(c.change).toFixed(2)+'%')))),
+  h('p',{class:'words'},'Bars show the day’s low to high; the dashed line is yesterday’s close. Descriptive data, not investment advice.'));}
+
+/* press teaser */
+function pressTeaser(){return lazy([dPress],R=>{if(!R||R.editionAt!==S.ed.generatedAt)return h('span');const outs=new Set(),cs=new Set();R.leads.forEach(l=>{outs.add(l.n);cs.add(l.c);});
+  const multi={};(R.coverage||[]).forEach(x=>{(multi[x.sid]=multi[x.sid]||new Set());x.o.forEach(o=>multi[x.sid].add(o.c));});const top=Object.keys(multi).map(k=>[k,multi[k].size]).sort((a,b)=>b[1]-a[1])[0];const tst=top&&byId(top[0]);
+  return h('section',{class:'pteaser','data-sec':'press','aria-labelledby':'ptH'},h('div',null,h('h2',{id:'ptH'},'What the world’s press ran'),h('p',null,'Headlines from '+outs.size+' outlets in '+cs.size+' countries were read for this edition'+(tst?'. The most widely carried story was “'+tst.headline+'”, in the news in '+top[1]+' countries.':'.'))),h('a',{class:'btn primary',href:'#press'},'Open the World press desk'));},true);}
+
+/* live panel: world clock always works; feeds load only where the page may fetch */
+const LIVE_CITIES=[{n:'New Delhi',tz:'Asia/Kolkata',lat:28.61,lon:77.21,iso:'IN'},{n:'London',tz:'Europe/London',lat:51.51,lon:-0.13,iso:'GB'},{n:'New York',tz:'America/New_York',lat:40.71,lon:-74.01,iso:'US'},{n:'Dubai',tz:'Asia/Dubai',lat:25.2,lon:55.27,iso:'AE'},{n:'Lagos',tz:'Africa/Lagos',lat:6.52,lon:3.38,iso:'NG'},{n:'Beijing',tz:'Asia/Shanghai',lat:39.9,lon:116.41,iso:'CN'},{n:'Tokyo',tz:'Asia/Tokyo',lat:35.68,lon:139.69,iso:'JP'},{n:'Sydney',tz:'Australia/Sydney',lat:-33.87,lon:151.21,iso:'AU'}];
+const WMO={0:'Clear',1:'Mostly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Fog',51:'Light drizzle',53:'Drizzle',55:'Heavy drizzle',56:'Freezing drizzle',57:'Freezing drizzle',61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',71:'Light snow',73:'Snow',75:'Heavy snow',77:'Snow grains',80:'Showers',81:'Showers',82:'Violent showers',85:'Snow showers',86:'Snow showers',95:'Thunderstorm',96:'Thunderstorm, hail',99:'Thunderstorm, hail'};
+function localTime(tz){try{return new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:tz}).format(new Date());}catch(e){return '';}}
+function fetchJ(url,ms){const c=('AbortController' in window)?new AbortController():null;const to=setTimeout(()=>{if(c)c.abort();},ms||7000);
+ return fetch(url,c?{signal:c.signal}:{}).then(r=>{clearTimeout(to);if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).catch(e=>{clearTimeout(to);throw e;});}
+function webEdition(){const u=S.ed&&S.ed.config&&S.ed.config.siteUrl;return u&&safeUrl(u)&&location.href.indexOf(u)!==0?u:null;}
+function liveBox(){const wx={};const tiles=LIVE_CITIES.map(c=>({c:c,el:h('div',{class:'lc'},h('span',{class:'ln'},h('span',{'aria-hidden':'true'},flag(c.iso)),' '+c.n),h('b',{class:'lt'},''),h('span',{class:'lw'},''))}));
+ const clocks=h('div',{class:'lclocks',role:'list','aria-label':'Local time in eight cities'},tiles.map(t=>{t.el.setAttribute('role','listitem');return t.el;}));
+ const tick=()=>{tiles.forEach(t=>{const tm=localTime(t.c.tz),hr=+(tm.slice(0,2)||12),day=hr>=6&&hr<18;t.el.dataset.day=day?'d':'n';t.el.querySelector('.lt').textContent=tm;const w=wx[t.c.n];t.el.querySelector('.lw').textContent=(day?'Day':'Night')+(w?' · '+w.t+'°C'+(w.w?' · '+w.w:''):'');});};
+ tick();if(S.liveTimer)clearInterval(S.liveTimer);S.liveTimer=setInterval(()=>{if(!document.body.contains(clocks)){clearInterval(S.liveTimer);S.liveTimer=null;return;}tick();},20000);
+ const q=h('div',{class:'lfeed'},h('p',{class:'words'},'Loading earthquakes…')),fx=h('div',{class:'lfeed'},h('p',{class:'words'},'Loading exchange rates…'));
+ const fb=(el,what)=>{clear(el);const u=webEdition();el.append(h('p',{class:'words'},what+' did not load here. This viewer blocks live feeds; the web edition loads them.'),u?h('a',{class:'btn sm',href:u,target:'_blank',rel:'noopener'},'Open the web edition'):null);};
+ const live=!webEdition()||/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+ if(!live){fb(q,'Earthquake data');fb(fx,'Exchange rates');}
+ if(live)fetchJ('https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson').then(g=>{const f=(g.features||[]).filter(x=>x&&x.properties&&typeof x.properties.mag==='number').sort((a,b)=>b.properties.mag-a.properties.mag);clear(q);
+  q.append(h('h3',null,'Earthquakes, last 24 hours'),h('p',{class:'lbig'},h('b',null,String(f.length)),' of magnitude 4.5 or more'));
+  if(f.length)q.append(vBars({title:'Strongest five, magnitude',max:9,items:f.slice(0,5).map(x=>({l:String(x.properties.place||'Unknown'),v:x.properties.mag,t:'M '+x.properties.mag.toFixed(1)}))}));
+  q.append(h('p',{class:'words'},'Source: USGS, read just now.'));}).catch(()=>fb(q,'Earthquake data'));
+ const syms=['INR','EUR','GBP','JPY','CNY'];
+ if(live)fetchJ('https://api.frankfurter.dev/v1/latest?base=USD&symbols='+syms.join(',')).catch(()=>fetchJ('https://open.er-api.com/v6/latest/USD')).then(j=>{const r=j&&j.rates;if(!r)throw new Error('no rates');clear(fx);
+  fx.append(h('h3',null,'One US dollar buys'),h('div',{class:'comm'},syms.filter(s=>typeof r[s]==='number').map(s=>h('div',null,h('span',null,s),h('b',null,nf(r[s],2))))),h('p',{class:'words'},'Reference rates'+(j.date?' for '+j.date:'')+'. Not a trading quote.'));}).catch(()=>fb(fx,'Exchange rates'));
+ if(live)fetchJ('https://api.open-meteo.com/v1/forecast?latitude='+LIVE_CITIES.map(c=>c.lat).join(',')+'&longitude='+LIVE_CITIES.map(c=>c.lon).join(',')+'&current=temperature_2m,weather_code&timezone=auto').then(a=>{(Array.isArray(a)?a:[a]).forEach((r,i)=>{const c=LIVE_CITIES[i];if(c&&r&&r.current&&typeof r.current.temperature_2m==='number')wx[c.n]={t:Math.round(r.current.temperature_2m),w:WMO[r.current.weather_code]||''};});tick();}).catch(()=>{});
+ return h('section',{class:'live5','data-sec':'markets','aria-labelledby':'lvH'},h('div',{class:'sech','data-sec':'markets'},h('h2',{id:'lvH'},'Live now'),h('span',{class:'sub'},'clocks update on their own')),clocks,h('div',{class:'cols two'},q,fx));}
+
+/* the front page */
+function viewFront(){const ed=S.ed,fr=sorted(ed.stories.filter(s=>s.front)),lead=fr[0],v=h('div');
+ v.append(viewBrief());
+ v.append(leadCard(lead));
+ v.append(sechead('front','Front page',(fr.length-1)+' more stories'),h('div',{class:'nrows'},fr.slice(1).map(nrow)));
+ v.append(chartsRail());
+ v.append(sechead('front','Day in numbers','swipe →'),h('div',{class:'strip',role:'list'},fr.map(s=>h('a',{href:'#s-'+s.id,'data-sec':s.section,role:'listitem','aria-label':s.numbers[0].v+' '+s.numbers[0].l},h('b',null,s.numbers[0].v),h('span',null,s.numbers[0].l)))));
+ v.append(liveBox());
  v.append(buildMap(ed.stories));
- v.append(sechead('front','Day in numbers','swipe →'),h('div',{class:'strip',role:'list'},fr.map(s=>h('a',{href:'#s-'+s.id,'data-sec':s.section,role:'listitem','aria-label':s.numbers[0].v+' '+s.numbers[0].l}, h('b',null,s.numbers[0].v),h('span',null,s.numbers[0].l)))));
+ secOrder.filter(s=>['world','india','business','science','health','sports'].includes(s)).forEach(sec=>{const r=deskRail(sec);if(r)v.append(r);});
+ v.append(marketsMini());
+ v.append(pressTeaser());
  v.append(onThisDayBox());
- v.append(sechead('front','Also on the front page'),h('div',{class:'grid two'},rest.map(s=>storyCard(s))));
- v.append(sechead('markets','Markets at a glance','Feed read 2 Dec'),h('div',{class:'cols two'},vRanges(ed.markets),h('div',{class:'vis'},h('h4',null,'Market mood'),gauge(ed.markets.psychology))),h('p',null,h('a',{class:'btn sm',href:'#markets'},'Open the markets desk')));
- const more=ed.stories.filter(s=>!s.front);if(more.length)v.append(sechead('front','More from the desks'),h('div',{class:'grid two'},more.sort((a,b)=>secOrder.indexOf(a.section)-secOrder.indexOf(b.section)||a.rank-b.rank).map(s=>storyCard(s))));
  return v;}
+
+/* ───────── swipe mode ───────── */
+function swipeList(){return editionQueue().filter(x=>x.id).map(x=>byId(x.id)).filter(Boolean);}
+function fillFlags(box,st){if(!S.ed||S.ed!==S.edLatest)return;
+ dPress().then(R=>{if(!R||R.editionAt!==S.ed.generatedAt||!document.body.contains(box))return;const isoBy={};R.countries.forEach(c=>{isoBy[c.c]=c.iso;});const cs=new Set();
+  (R.coverage||[]).filter(x=>x.sid===st.id).forEach(x=>x.o.forEach(o=>cs.add(o.c)));
+  (R.seen||[]).forEach(g=>{if(/^(Data feeds|Primary sources|Aggregators)/.test(g.c))return;if(g.outlets.some(o=>o.items.some(i=>i.id===st.id)))cs.add(g.c);});
+  const L=Array.from(cs).filter(c=>isoBy[c]&&/^[A-Z]{2}$/.test(isoBy[c]));if(!L.length)return;
+  box.append(h('span',{class:'fl','aria-hidden':'true'},L.slice(0,10).map(c=>flag(isoBy[c])).join(' ')),h('span',null,'In the news in '+L.length+(L.length===1?' country':' countries')),h('span',{class:'sr'},': '+L.join(', ')));box.hidden=false;}).catch(()=>{});}
+function swipeCard(st,i,n){const flags=h('div',{class:'flags',hidden:''});
+ const c=h('section',{class:'swcard','data-sec':st.section,'data-i':String(i),'aria-label':'Story '+(i+1)+' of '+n+': '+st.headline},
+  h('div',{class:'swart'},h('span',{class:'swkick'},st.kicker)),
+  h('div',{class:'swbody'},h('h2',null,st.headline),h('div',{class:'meta'},h('span',{class:'when'},st.when),st.developing&&h('span',{class:'pill dev'},'Developing')),h('p',{class:'swsum'},summaryOf(st,55)),chipRow(st,3),st.why&&h('p',{class:'swwhy'},h('b',null,'Why it matters. '),st.why),flags,
+   i===0?h('p',{class:'swhint'},('ontouchstart' in window)?'Swipe up for the next story ↑':'Press ↓ or j for the next story'):null),
+  h('div',{class:'swact'},h('a',{class:'btn primary sm',href:'#s-'+st.id},'Read full story'),h('button',{class:'btn sm',type:'button','aria-label':'Listen to: '+st.headline,onclick:()=>Player.start([{id:st.id,scope:'brief'}])},'▶ Listen'),h('a',{class:'btn sm',href:waLink(waText(st)),target:'_blank',rel:'noopener','aria-label':'Share on WhatsApp: '+st.headline},'Share')));
+ c._flags=flags;return c;}
+function openSwipe(id){const L=swipeList();if(!L.length)return;const sw=$('#swipe');const first=sw.hidden;if(first)S.swipeFocus=document.activeElement;
+ let idx=L.findIndex(s=>s.id===id);if(idx<0)idx=0;
+ if(first||!S.swipeL||S.swipeL.length!==L.length){clear(sw);S.swipeL=L;
+  const cards=L.map((s,i)=>swipeCard(s,i,L.length));const track=h('div',{class:'swtrack',id:'swtrack',tabindex:'-1','aria-label':'Stories, swipe up or down'},cards);S.swipeCards=cards;
+  const bar=h('div',{class:'swbar'},h('span',{class:'swp','aria-hidden':'true'},h('i',{id:'swpi'})),h('button',{class:'swx',type:'button','aria-label':'Close swipe view',onclick:leaveSwipe},'✕'),h('span',{class:'swc',id:'swc','aria-live':'polite'},''));
+  const nav=h('div',{class:'swnav'},h('button',{class:'btn sm',type:'button','aria-label':'Previous story',onclick:()=>swipeTo(S.swipeIdx-1)},'↑'),h('button',{class:'btn sm',type:'button','aria-label':'Next story',onclick:()=>swipeTo(S.swipeIdx+1)},'↓'));
+  sw.append(track,bar,nav);let raf=0;track.addEventListener('scroll',()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;const k=Math.round(track.scrollTop/Math.max(1,track.clientHeight));if(k!==S.swipeIdx)swipeMark(k,true);});});
+  S.swipeResize=()=>{if(!sw.hidden){const t=$('#swtrack');if(t)t.scrollTop=S.swipeIdx*t.clientHeight;}};window.addEventListener('resize',S.swipeResize);}
+ sw.hidden=false;document.documentElement.classList.add('lock');setInert(true);
+ const track=$('#swtrack');track.style.scrollBehavior='auto';swipeMark(idx,false);track.scrollTop=idx*track.clientHeight;setTimeout(()=>{track.style.scrollBehavior='';},60);
+ if(first)setTimeout(()=>{try{track.focus({preventScroll:true});}catch(e){}},30);}
+function swipeMark(k,fromScroll){const L=S.swipeL,sw=$('#swipe');if(!L||sw.hidden)return;k=Math.max(0,Math.min(L.length-1,k));const st=L[k];S.swipeIdx=k;sw.dataset.sec=st.section;
+ [k-1,k,k+1].forEach(j=>{const c=S.swipeCards[j];if(!c||c._art)return;c._art=true;c.querySelector('.swart').prepend(makeArt(L[j],true));fillFlags(c._flags,L[j]);});
+ const swc=$('#swc');if(swc)swc.textContent=(k+1)+' / '+L.length+' · '+(SECS[st.section]||{n:''}).n;const pi=$('#swpi');if(pi)pi.style.width=((k+1)/L.length*100)+'%';
+ document.title=st.headline+' · The World Dispatch';if(fromScroll){try{history.replaceState(null,'','#swipe-'+st.id);}catch(e){}}}
+function swipeTo(k){const t=$('#swtrack'),L=S.swipeL;if(!t||!L)return;k=Math.max(0,Math.min(L.length-1,k));t.scrollTo({top:k*t.clientHeight,behavior:reduced()?'auto':'smooth'});}
+function closeSwipe(noFocus){const sw=$('#swipe');if(sw.hidden)return;sw.hidden=true;clear(sw);S.swipeL=null;S.swipeCards=null;window.removeEventListener('resize',S.swipeResize);document.documentElement.classList.remove('lock');setInert(false);
+ if(noFocus!==true&&S.swipeFocus&&document.contains(S.swipeFocus))try{S.swipeFocus.focus({preventScroll:true});}catch(e){}document.title=(TABN[S.tab]||'Front')+' · The World Dispatch';}
+function leaveSwipe(){if(S.nav>0)history.back();else location.hash='#'+S.tab;}
+
 function viewSection(sec){const list=sorted(S.ed.stories.filter(s=>s.section===sec)),v=h('div');
- v.append(h('div',{'data-sec':sec},sechead(sec,SECS[sec].n,list.length+(list.length===1?' story':' stories'))),h('div',{class:'grid two'},list.map((s,i)=>storyCard(s,{lead:i===0&&list.length>1}))));
+ v.append(h('div',{'data-sec':sec},sechead(sec,SECS[sec].n,list.length+(list.length===1?' story':' stories'))),modeBar(),h('div',{class:'grid two'},list.map((s,i)=>storyCard(s,{lead:i===0&&list.length>1}))));
  if(sec==='sports')v.append(sportsBoard());return v;}
 function sportsBoard(){const sb=S.ed.scoreboard,v=h('div',{'data-sec':'sports'},sechead('sports','Scoreboard',''));
  sb.leagues.forEach(l=>{v.append(h('h3',{style:'font-family:var(--disp);margin:1.2rem 0 .3rem'},l.name));if(l.rows)v.append(vScores({rows:l.rows}));if(l.lines)v.append(h('div',{class:'vis'},h('ul',{class:'prose',style:'margin:0;padding-left:1.1rem'},l.lines.map(x=>h('li',null,h('b',null,x.head),' — ',x.sub)))));if(l.next&&l.next.length)v.append(h('div',{class:'vis'},h('h4',null,'Coming up'),h('ul',{style:'margin:0;padding-left:1.1rem'},l.next.map(n=>h('li',null,n)))));});
@@ -610,11 +851,13 @@ function viewMarkets(){const m=S.ed.markets,v=h('div',{'data-sec':'markets'});co
 function viewAbout(){const v=h('div',{class:'abt prose','data-sec':'front'});
  v.append(sechead('front','About & access'));
  const sec=(t,...c)=>v.append(h('h3',null,t),...c);
+ sec('Quick ways to read','Start with the 60-second briefing at the top of the front page: seven lines on the biggest stories, each one a tap away. Swipe mode shows one story per screen with a picture, a short summary of about 55 words, the key numbers and who else reported it; swipe up for the next, or use the arrow keys, j and k on a keyboard. Charts, desk rows and a live panel with world clocks follow below.'),
+ sec('Live panel','The world clocks always work. Earthquakes (USGS), exchange rates and city weather load from public data feeds when the page is opened on the web; inside some viewers feeds are blocked, and the panel then says so instead of showing old numbers.'),
  sec('Read it, hear it, see it','All '+S.ed.stories.length+' stories come three ways: a 150-word brief, a full story, and an easy-read key-points version. Every story has a picture with a text description, and every chart is also written out in words.');
  sec('For people who cannot see','Press “Play the edition” to hear the whole paper read aloud, or the Listen button on any story. The page also works with screen readers: headings, landmarks, skip link, descriptions for every picture and chart. Use Access → Text size and High contrast for low vision.');
  sec('For people who cannot hear','Everything spoken is shown as live captions, sentence by sentence, in a large panel with a switch for bigger text. Every story is already text, so the transcript is simply the story itself. Nothing is sound-only.');
  sec('Reading and focus','Choose an easy-to-read font or dyslexia-friendly spacing, wider line spacing, a reading ruler that follows your finger or pointer, and reduced motion. “Easy read” shows only the key points.');
- sec('Keyboard shortcuts',h('ul',null,h('li',null,h('span',{class:'kbd'},'j'),' / ',h('span',{class:'kbd'},'k'),' next / previous story card'),h('li',null,h('span',{class:'kbd'},'l'),' play or pause listening'),h('li',null,h('span',{class:'kbd'},'←'),' / ',h('span',{class:'kbd'},'→'),' previous / next story while reading'),h('li',null,h('span',{class:'kbd'},'a'),' accessibility settings'),h('li',null,h('span',{class:'kbd'},'/'),' search'),h('li',null,h('span',{class:'kbd'},'Esc'),' close a panel')),h('p',null,'Shortcuts can be switched off in Access.'));
+ sec('Keyboard shortcuts',h('ul',null,h('li',null,h('span',{class:'kbd'},'j'),' / ',h('span',{class:'kbd'},'k'),' next / previous story card, or story in swipe mode'),h('li',null,h('span',{class:'kbd'},'l'),' play or pause listening'),h('li',null,h('span',{class:'kbd'},'←'),' / ',h('span',{class:'kbd'},'→'),' previous / next story while reading'),h('li',null,h('span',{class:'kbd'},'a'),' accessibility settings'),h('li',null,h('span',{class:'kbd'},'/'),' search'),h('li',null,h('span',{class:'kbd'},'Esc'),' close a panel')),h('p',null,'Shortcuts can be switched off in Access.'));
  sec('News by date','Open By date to pick any day and see the items the Dispatch recorded for it, with links to the full story and the original source. The record is built from each edition’s research, so it grows by one day with every edition. It is not a complete archive of each day’s news, and days with nothing recorded say so. Where a full edition exists for a day, you can open it.');
  sec('Ten thousand years of history','History opens on today’s date and shows what happened on this day across the centuries, from about 8000 BCE to this week. You can change the date, jump to a random one, or switch to the timeline and browse by era, theme or region. Every entry can be read aloud. Dates before 1582 follow the calendar used at the time, “c.” means circa, and “traditional” marks dates that come from tradition rather than a contemporary record. About 250 hand-picked events are included, not every event in history.');
  sec('World press desk','The press desk lists news outlets from about 60 countries, tagged as state-run, publicly funded, news agency or independent. Outlets are there for you to open. The Dispatch can only quote what it was able to read, so the desk also shows which outlets and official sources this edition actually cited, the day’s headlines from about two dozen outlets it could see (from a site feed or web-search results, which show headlines rather than whole articles), and which stories were reported in several countries. Reading widely across countries and ownership types is the best protection against any single point of view.');
@@ -631,7 +874,7 @@ function searchView(q){const toks=q.toLowerCase().split(/\s+/).filter(Boolean);c
   if(dd.length)f.append(sechead('days','In the day-by-day record',dd.length+' found'),h('div',{class:'dgrid'},dd.slice(0,10).map(x=>h('article',{class:'ditem','data-sec':x[1].sec||'world'},h('h4',null,x[1].t),h('p',null,x[1].x),h('div',{class:'actions'},h('a',{class:'btn sm',href:'#days/'+x[0]},'See '+shortDate(x[0])))))));
   if(!hits.length&&!hh.length&&!dd.length)f.append(h('p',null,'Nothing found. Try a place, a name or a number.'));
   return f;},true));return v;}
-function renderView(){if(!S.ed)return;const view=$('#view');clear(view);let v;
+function renderView(){if(!S.ed)return;const view=$('#view');clear(view);let v;if(S.liveTimer){clearInterval(S.liveTimer);S.liveTimer=null;}
  if(S.q.trim())v=searchView(S.q.trim());else if(S.tab==='front')v=viewFront();else if(S.tab==='days')v=viewDays();else if(S.tab==='history')v=viewHistory();else if(S.tab==='press')v=viewPress();else if(S.tab==='markets')v=viewMarkets();else if(S.tab==='about')v=viewAbout();else v=viewSection(S.tab);
  view.append(v);document.title=(TABN[S.tab]||'Front')+' · The World Dispatch';}
 function buildTabs(){const ul=$('#tabList');clear(ul);TABS.forEach(t=>ul.append(h('li',null,h('a',{href:'#'+t,'data-sec':t==='about'?'front':t},TABN[t]))));}
@@ -677,13 +920,13 @@ function loadEdition(entry){if(entry.date===latestDate()){backToLatest();return;
 const DESKS=['world','india','business','science','health','sports','markets','about'];
 function buildBnav(){const nav=$('#bnav');clear(nav);
  const ic=d=>sv('svg',{viewBox:'0 0 24 24','aria-hidden':'true'},sv('path',{d:d}));
- const L=[['front','Front','M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7'],['desks','Desks','M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'],['days','By date','M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM4 10h16M9 3v4M15 3v4'],['press','Press','M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18'],['history','History','M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM12 7v5l3 2']];
+ const L=[['front','Front','M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7'],['swipe','Swipe','M8 7l4-4 4 4M8 17l4 4 4-4M6 12h12'],['desks','Desks','M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'],['press','Press','M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18'],['days','By date','M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM4 10h16M9 3v4M15 3v4']];
  L.forEach(x=>{if(x[0]==='desks')nav.append(h('button',{type:'button',id:'bnDesks','aria-haspopup':'dialog','data-k':'desks','data-sec':'front',onclick:openSheet},ic(x[2]),h('span',null,x[1])));
   else nav.append(h('a',{href:'#'+x[0],'data-k':x[0],'data-sec':x[0]==='front'?'front':x[0]},ic(x[2]),h('span',null,x[1])));});}
-function markBnav(){const cur=DESKS.includes(S.tab)?'desks':S.tab;document.querySelectorAll('#bnav [data-k]').forEach(e=>{if(e.dataset.k===cur&&!S.q.trim())e.setAttribute('aria-current','page');else e.removeAttribute('aria-current');});}
+function markBnav(){const cur=(DESKS.includes(S.tab)||S.tab==='history')?'desks':S.tab;document.querySelectorAll('#bnav [data-k]').forEach(e=>{if(e.dataset.k===cur&&!S.q.trim())e.setAttribute('aria-current','page');else e.removeAttribute('aria-current');});}
 function openSheet(){const s=$('#sheet');S.sheetFocus=document.activeElement;clear(s);
  const p=h('div',{class:'sheetp'},h('div',{style:'display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px'},h('h2',{id:'sheetT'},'All sections'),h('button',{class:'btn sm',type:'button',onclick:closeSheet},'Close')),
-  h('ul',null,DESKS.map(t=>{const n=t==='about'||t==='markets'?null:S.ed.stories.filter(x=>x.section===t).length;return h('li',null,h('a',{href:'#'+t,'data-sec':t==='about'?'front':t,'aria-current':S.tab===t?'page':null,onclick:()=>closeSheet(true)},h('i',{'aria-hidden':'true'}),h('span',null,TABN[t],n!=null?h('small',null,n+(n===1?' story':' stories')):null)));})));
+  h('ul',null,DESKS.concat(['history']).map(t=>{const n=t==='about'||t==='markets'||t==='history'?null:S.ed.stories.filter(x=>x.section===t).length;return h('li',null,h('a',{href:'#'+t,'data-sec':t==='about'?'front':t,'aria-current':S.tab===t?'page':null,onclick:()=>closeSheet(true)},h('i',{'aria-hidden':'true'}),h('span',null,TABN[t],n!=null?h('small',null,n+(n===1?' story':' stories')):null)));})));
  s.append(p);s.hidden=false;setInert(true);setTimeout(()=>{const a=p.querySelector('a');if(a)a.focus();},30);}
 function closeSheet(noFocus){const s=$('#sheet');if(s.hidden)return;s.hidden=true;clear(s);setInert(false);if(noFocus!==true&&S.sheetFocus&&document.contains(S.sheetFocus))try{S.sheetFocus.focus();}catch(e){}}
 
@@ -989,14 +1232,17 @@ function renderViewKeep(){if(!S.story)return;/* keep reader text in sync with pr
 /* ───────── routing & keys ───────── */
 function parseHash(){let raw=location.hash.replace(/^#/,'');try{raw=decodeURIComponent(raw);}catch(e){}const i=raw.indexOf('/');return i<0?{base:raw,arg:''}:{base:raw.slice(0,i),arg:raw.slice(i+1)};}
 function route(){const ph=parseHash(),hsh=ph.base;closeSheet(true);
+ const isSw=hsh==='swipe'||hsh.indexOf('swipe-')===0;if(!isSw)closeSwipe(true);
  if(hsh.indexOf('s-')===0){const id=hsh.slice(2);if(S.ed&&byId(id)){if(!S.story||S.story.id!==id)openReader(id,P.mode==='easy'?'key':'full');return;}}
  closeReader();
+ if(isSw&&S.ed){if(!S.rendered){S.tab='front';S.arg='';renderView();markTabs();S.rendered=true;}openSwipe(hsh==='swipe'?'':hsh.slice(6));return;}
  if(TABS.includes(hsh)){S.tab=hsh;S.arg=ph.arg;S.q='';$('#q').value='';}else if(!S.rendered){S.tab='front';S.arg='';}
  renderView();markTabs();S.rendered=true;if(TABS.includes(hsh)&&S.nav>0)window.scrollTo(0,0);}
 window.addEventListener('hashchange',()=>{S.nav++;route();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#a11y').hidden){closeA11y();return;}if(!$('#sheet').hidden){closeSheet();return;}if(!$('#reader').hidden){leaveReader();return;}}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#a11y').hidden){closeA11y();return;}if(!$('#sheet').hidden){closeSheet();return;}if(!$('#swipe').hidden){leaveSwipe();return;}if(!$('#reader').hidden){leaveReader();return;}}
  if(!P.keys||e.ctrlKey||e.metaKey||e.altKey)return;const t=e.target,tag=(t&&t.tagName)||'';if(/INPUT|TEXTAREA|SELECT/.test(tag)||(t&&t.isContentEditable))return;
  if(!$('#a11y').hidden||!$('#sheet').hidden)return;
+ if(!$('#swipe').hidden){const k=e.key;if(k==='ArrowDown'||k==='j'||k==='PageDown'||k===' '&&!/BUTTON|A/.test(tag)){e.preventDefault();swipeTo(S.swipeIdx+1);}else if(k==='ArrowUp'||k==='k'||k==='PageUp'){e.preventDefault();swipeTo(S.swipeIdx-1);}else if(k==='Home'){e.preventDefault();swipeTo(0);}else if(k==='End'){e.preventDefault();swipeTo(1e6);}else if(k==='l'){e.preventDefault();if(Player.active)Player.toggle();else if(S.swipeL)Player.start([{id:S.swipeL[S.swipeIdx].id,scope:'brief'}]);}return;}
  if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&!$('#reader').hidden){e.preventDefault();stepStory(e.key==='ArrowRight'?1:-1);return;}
  if(e.key==='/'){e.preventDefault();$('#q').focus();}
  else if(e.key==='a'){e.preventDefault();openA11y();}

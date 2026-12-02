@@ -20,7 +20,7 @@ Per story: `id, section, front, rank, kicker, headline, body, keyPoints[3-5], nu
 - `art` is one of: ballot, dome, strait, olive, capitol, radar, skyline, bank, chip, bell, barrel, spacecraft, globe, ribbon, football, hoop, oval, cricket, chart. `alt` describes the picture in words.
 - `visuals` types: `timeline`, `bars`, `stack`, `stances`, `scores`, `ranges`, `movers`. Give a text version of anything a chart shows.
 - `geo` pins the story on the map (lat/lon of the place). Omit it for stories with no place.
-- Keep the front page to about 8 stories (`front: true`, unique `rank`), plus the desks. Retire stories that are no longer news; keep running stories only if there is something new.
+- Keep the front page to about 8–11 stories (`front: true`, unique `rank`), plus the desks. **At least 7 stories must be `front: true`**: the page's 60-second briefing lists the 7 best-ranked front stories (kicker + headline), and the swipe view and desk rails use every story's `kicker`, `headline`, `body` (its first paragraph is the swipe summary), `numbers` (at least 1; the first one is shown on rows and rails) and `why`. Add `seats` (hemicycle) or a `bars`/`stack` visual where the numbers allow; those stories also appear in the front page's “The day in charts” row. `seats` parts use colours `d, r, g, y, z, x`. Retire stories that are no longer news; keep running stories only if there is something new.
 - Update `editionLabel` (**increment the number, new date**), `stampLabel` (time compiled, IST, and AP credit-line time), `generatedAt` (ISO time), and `config.siteUrl` (leave as is).
 
 ### Rules that are not optional

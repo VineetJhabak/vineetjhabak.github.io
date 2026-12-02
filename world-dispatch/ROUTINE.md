@@ -42,9 +42,9 @@ Fix every failure before going on. Then open `index.html` through a local server
 3. Republish the private claude.ai page with the new `edition.json` (`edition.json` there also carries the owner's WhatsApp number in `config.waNumber`; that copy is never committed).
 
 ## 5. Deliver
-1. `node tools/make_digest.js edition.json /tmp/digest` → `digest.html`, `digest.txt`, `whatsapp.txt`.
-2. **Email:** send `digest.html` (with `digest.txt` as the plain-text alternative) through the Gmail connector. Subject: `The World Dispatch — <editionLabel>`.
-3. **WhatsApp:** no connector can send WhatsApp automatically on the free tier. Put the `https://wa.me/<number>?text=<url-encoded whatsapp.txt>` link in the email's top line and in the run summary so it is one tap to send. (A paid WhatsApp connector, such as Bird or Sent, would make this fully automatic.)
+1. `WA_NUMBER=<number from the task prompt> node tools/make_digest.js edition.json /tmp/digest` → `email_inline.html`, `digest.html`, `digest.txt`, `whatsapp.txt`.
+2. **Email:** send `email_inline.html` as the `htmlBody` (and `digest.txt` as `body`) through the Gmail connector. Subject: `The World Dispatch — <editionLabel>`. Attachments by file reference are not reliable; the body already carries every headline, key point and link, and the page holds the full stories.
+3. **WhatsApp:** no connector can send WhatsApp automatically on the free tier. The `email_inline.html` button is the one-tap `https://wa.me/<number>?text=<url-encoded whatsapp.txt>` link; repeat that link in the run summary. (A paid WhatsApp connector, such as Bird or Sent, would make this fully automatic.)
 
 ## 6. Report
 End the run with 3 lines: edition number, how many stories, and anything unconfirmed or skipped (for example a feed that failed).

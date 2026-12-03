@@ -21,6 +21,20 @@ Per story: `id, section, front, rank, kicker, headline, body, keyPoints[3-5], nu
 - `visuals` types: `timeline`, `bars`, `stack`, `stances`, `scores`, `ranges`, `movers`. Give a text version of anything a chart shows.
 - `geo` pins the story on the map (lat/lon of the place). Omit it for stories with no place.
 - Keep the front page to about 8–11 stories (`front: true`, unique `rank`), plus the desks. **At least 7 stories must be `front: true`**: the page's 60-second briefing lists the 7 best-ranked front stories (kicker + headline), and the swipe view and desk rails use every story's `kicker`, `headline`, `body` (its first paragraph is the swipe summary), `numbers` (at least 1; the first one is shown on rows and rails) and `why`. Add `seats` (hemicycle) or a `bars`/`stack` visual where the numbers allow; those stories also appear in the front page's “The day in charts” row. `seats` parts use colours `d, r, g, y, z, x`. Retire stories that are no longer news; keep running stories only if there is something new.
+### Front-page and story-page structure (v6, modelled on the big news sites)
+The page is laid out like a newspaper front: a red **Developing** strip, the **lead package** (headline, standfirst, "What we know", "More on this story" links), the next three front stories beside it, a **Latest** column, **Editors' picks**, **Explained**, desk containers, scores and markets widgets, the **daily quiz**, and a site-map footer. Story pages show a standfirst, byline with update time, "What we know / what we don't know yet", "What's next", topics, "More on this story" and "How the world's press headlined it". Fill these fields every run (all are checked by `validate_edition.js` when present):
+- `dek` (every story): a one-sentence standfirst, 8–40 words, that adds to the headline instead of repeating it.
+- `type`: leave it out for plain news; `explainer`, `results` (sports), `data` (markets), `analysis`, `live` or `obituary` otherwise. Never label our own text "Opinion".
+- `at` (every story): the date of the story's newest development, `YYYY-MM-DD`, or a full ISO time with a zone only when a source gave the time. The Latest column sorts by it.
+- `tags` (every story): 2–4 topics, reused across stories where they really match ("Ukraine war", "RBI", "Climate"). They drive topic pages and "More on this story".
+- `short`: a 3–6-word label for each developing story (shown in the Developing strip).
+- `know` / `unknown`: up to 3 short bullets each for developing and contested stories. `unknown` must name real gaps (unverified claims, missing tolls, undisclosed terms).
+- `next`: dated next steps `{d, t}` where the sources give one (votes, decisions, fixtures, deadlines).
+- `related`: story ids to link explicitly (for example a story and its explainer).
+- **Explainers:** add 1–2 a day on the biggest stories (`type: "explainer"`, kicker "<Desk> · Explained", headline starting "Explained:"). `full` is question-and-answer: at least 3 `## Question?` headings, each answered only from facts in today's sourced stories. Give explainers a non-front rank such as 20.
+- Edition level: `picks` (up to 5 story ids, chosen for depth, never "most read") and `quiz` (5–6 questions `{q, o[2–4], a, why, id}` taken only from today's stories; `a` is the index of the right option).
+- Press desk: in `tools/data/press_leads.json`, give each lead item a `sid` when it is about a story in today's edition. The story page lists those headlines under "How the world's press headlined it".
+
 - Update `editionLabel` (**increment the number, new date**), `stampLabel` (time compiled, IST, and AP credit-line time), `generatedAt` (ISO time), and `config.siteUrl` (leave as is).
 
 ### Rules that are not optional

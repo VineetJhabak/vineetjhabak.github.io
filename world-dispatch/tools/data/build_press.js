@@ -7,6 +7,14 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 4 Dec 2026
+  [/^Outlook India/, 'Outlook India', 'India'], [/^The Week/, 'The Week', 'India'], [/^News Today/, 'News Today', 'India'], [/^Bombay Samachar/, 'Bombay Samachar', 'India'],
+  [/^Kotak Neo/, 'Kotak Neo', 'India'], [/^ChessBase India/, 'ChessBase India', 'India'], [/^BigGo/, 'BigGo Finance', 'Aggregators & others'], [/^Yahoo News/, 'Yahoo News', 'Aggregators & others'],
+  [/^Business Recorder/, 'Business Recorder', 'Pakistan'], [/^The National:/, 'The National', 'United Arab Emirates'],
+  [/^The Block/, 'The Block', 'United States'], [/^CoinDesk/, 'CoinDesk', 'United States'], [/^Nextgov/, 'Nextgov', 'United States'], [/^OPB/, 'OPB', 'United States', 'carrying NPR'],
+  [/^The Motley Fool/, 'The Motley Fool', 'United States'], [/^AP via ABC News/, 'ABC News (US)', 'United States', 'carrying AP'], [/^CBS News/, 'CBS News', 'United States'],
+  [/^Nature World News/, 'Nature World News', 'United States'], [/^PBS NewsHour/, 'PBS NewsHour', 'United States'], [/^Philadelphia Inquirer/, 'The Philadelphia Inquirer', 'United States'],
+  [/^JTA/, 'JTA', 'United States'], [/^ESPN/, 'ESPN', 'United States'], [/^Field Level Media/, 'Field Level Media', 'United States'],
   [/^Política Electoral/, 'Política Electoral', 'Spain'], [/^El Constitucional/, 'El Constitucional', 'Spain'],
   [/^Health Policy Watch/, 'Health Policy Watch', 'Switzerland'], [/^Particle/, 'Particle', 'Aggregators & others'], [/^YAC News/, 'YAC News', 'Aggregators & others'], [/^Credence Research/, 'Credence Research', 'Aggregators & others'],
   [/^The Mary Sue/, 'The Mary Sue', 'United States'], [/^Latin Times/, 'Latin Times', 'United States'], [/^CityBiz/, 'CityBiz', 'United States'],
@@ -54,7 +62,7 @@ const countries = DIR.countries.map(([c, iso, region, outlets]) => ({ c, iso, re
 let nOut = 0; countries.forEach(c => nOut += c.outlets.length);
 const out = {
   read: L.read, editionAt: E.generatedAt,
-  note: 'Outlets are listed for you to open; the Dispatch can only quote what it was able to read. “Read for this edition” shows which outlets and official sources this edition actually cited, with the story each supported. “Fresh from the source” lists headlines seen on the day: Al Jazeera’s from its site feed, the rest from web-search results, which show headlines and snippets rather than whole articles. Outlets the Dispatch could not read (for example BBC, The Hindu and Deutsche Welle, which block automated readers) are in the directory but not in the headline lists.',
+  note: 'Outlets are listed for you to open; the Dispatch can only quote what it was able to read. “Read for this edition” shows which outlets and official sources this edition actually cited, with the story each supported. “Fresh from the source” lists headlines seen on the day; each block says how it was read. Web-search results show headlines and snippets rather than whole articles. Outlets the Dispatch could not read (for example BBC, The Hindu and Deutsche Welle, which block automated readers) are in the directory but not in the headline lists.',
   kinds: DIR.kinds, regions: DIR.regions, countries, seen: seenArr, leads: L.leads, coverage: L.coverage || []
 };
 fs.writeFileSync(outp, JSON.stringify(out));

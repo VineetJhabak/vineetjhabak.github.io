@@ -7,6 +7,15 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 5 Dec 2026
+  [/^Upstox/, 'Upstox', 'India'], [/^ETV Bharat/, 'ETV Bharat', 'India'], [/^Free Press Journal/, 'The Free Press Journal', 'India'], [/^Univest/, 'Univest', 'India'], [/^DSIJ/, 'DSIJ', 'India'],
+  [/^AP via WPTF/, 'WPTF', 'United States', 'carrying AP'], [/^Reuters via WKZO/, 'WKZO', 'United States', 'carrying Reuters'], [/^TechCrunch/, 'TechCrunch', 'United States'],
+  [/^CPA Practice Advisor/, 'CPA Practice Advisor', 'United States'], [/^GV Wire/, 'GV Wire', 'United States'], [/^RaceFans/, 'RaceFans', 'United Kingdom'], [/^Yahoo Sports/, 'Yahoo Sports', 'United States'],
+  [/^Yahoo Finance/, 'Yahoo Finance', 'Aggregators & others'], [/^HNGN/, 'HNGN', 'Aggregators & others'], [/^Beinsure/, 'Beinsure', 'Aggregators & others'], [/^Migflug/, 'Migflug', 'Aggregators & others'],
+  [/^The Aviationist/, 'The Aviationist', 'Italy'], [/^Middle East Eye/, 'Middle East Eye', 'United Kingdom'], [/^Iran International/, 'Iran International', 'United Kingdom'],
+  [/^Nation:/, 'The Nation', 'Pakistan'], [/^Türkiye Today/, 'Türkiye Today', 'Türkiye'], [/^Korea Times/, 'The Korea Times', 'South Korea'], [/^AsiaNews/, 'AsiaNews', 'Italy'],
+  [/^FIDE/, 'FIDE', 'Primary sources and official data'], [/^ICC/, 'International Cricket Council', 'Primary sources and official data'], [/^Formula1\.com/, 'Formula1.com', 'Primary sources and official data'],
+  [/^Sport News Africa/, 'Sport News Africa', 'Aggregators & others'], [/^Le360/, 'Le360', 'Morocco'],
   // added 4 Dec 2026
   [/^Outlook India/, 'Outlook India', 'India'], [/^The Week/, 'The Week', 'India'], [/^News Today/, 'News Today', 'India'], [/^Bombay Samachar/, 'Bombay Samachar', 'India'],
   [/^Kotak Neo/, 'Kotak Neo', 'India'], [/^ChessBase India/, 'ChessBase India', 'India'], [/^BigGo/, 'BigGo Finance', 'Aggregators & others'], [/^Yahoo News/, 'Yahoo News', 'Aggregators & others'],

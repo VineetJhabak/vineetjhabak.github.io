@@ -7,6 +7,18 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 6 Dec 2026
+  [/^Reuters via GV Wire/, 'GV Wire', 'United States', 'carrying Reuters'],
+  [/^AP via WRTV/, 'WRTV', 'United States', 'carrying AP'], [/^AP via Arab News/, 'Arab News', 'Saudi Arabia', 'carrying AP'], [/^The Express Tribune/, 'The Express Tribune', 'Pakistan'],
+  [/^The Jerusalem Post/, 'The Jerusalem Post', 'Israel'], [/^The Times of Israel/, 'The Times of Israel', 'Israel'], [/^World Israel News/, 'World Israel News', 'Israel'],
+  [/^Free Malaysia Today/, 'Free Malaysia Today', 'Malaysia'], [/^Malay Mail/, 'Malay Mail', 'Malaysia'],
+  [/^ThePrint/, 'ThePrint', 'India'], [/^The Pioneer/, 'The Pioneer', 'India'], [/^National Herald/, 'National Herald', 'India'], [/^Outlook:/, 'Outlook India', 'India'],
+  [/^The Hans India/, 'The Hans India', 'India'], [/^The Tribune/, 'The Tribune', 'India'], [/^Chess\.com/, 'Chess.com', 'United States'],
+  [/^See News/, 'See News', 'Egypt'], [/^Citizen Digital/, 'Citizen Digital', 'Kenya'], [/^The Rio Times/, 'The Rio Times', 'Brazil'], [/^LaPresse/, 'LaPresse', 'Italy'],
+  [/^Bloomingbit/, 'Bloomingbit', 'South Korea'], [/^The Washington Times/, 'The Washington Times', 'United States'], [/^Marc to Market/, 'Marc to Market', 'United States'],
+  [/^Breaking Defense/, 'Breaking Defense', 'United States'], [/^ScienceDaily/, 'ScienceDaily', 'United States'], [/^The Sports Encounter/, 'The Sports Encounter', 'Aggregators & others'],
+  [/^WHO:/, 'World Health Organization', 'Primary sources and official data'], [/^Doctors Without Borders/, 'Doctors Without Borders', 'Primary sources and official data'],
+  [/^WAFA/, 'WAFA', 'Primary sources and official data', 'official Palestinian news agency'],
   // added 5 Dec 2026
   [/^Upstox/, 'Upstox', 'India'], [/^ETV Bharat/, 'ETV Bharat', 'India'], [/^Free Press Journal/, 'The Free Press Journal', 'India'], [/^Univest/, 'Univest', 'India'], [/^DSIJ/, 'DSIJ', 'India'],
   [/^AP via WPTF/, 'WPTF', 'United States', 'carrying AP'], [/^Reuters via WKZO/, 'WKZO', 'United States', 'carrying Reuters'], [/^TechCrunch/, 'TechCrunch', 'United States'],

@@ -7,6 +7,13 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 7 Dec 2026
+  [/^UPI/, 'UPI', 'United States'], [/^Bloomberg/, 'Bloomberg', 'United States'], [/^Al-Monitor/, 'Al-Monitor', 'United States'],
+  [/^AP via Local 10/, 'Local 10', 'United States', 'carrying AP'], [/^AP via 1News/, '1News', 'New Zealand', 'carrying AP'],
+  [/^Reuters via The Star/, 'The Star', 'Malaysia', 'carrying Reuters'],
+  [/^The Daily Jagran/, 'The Daily Jagran', 'India'], [/^Deccan Chronicle/, 'Deccan Chronicle', 'India'], [/^The Statesman/, 'The Statesman', 'India'], [/^Forbes India/, 'Forbes India', 'India'],
+  [/^Sky Sports/, 'Sky Sports', 'United Kingdom'], [/^Nigfooty/, 'Nigfooty', 'Australia'], [/^UzDaily/, 'UzDaily', 'Uzbekistan'], [/^ChessBase:/, 'ChessBase', 'Germany'],
+  [/^GSM Global News/, 'GSM Global News', 'Aggregators & others'], [/^NetNewsLedger/, 'NetNewsLedger', 'Canada'],
   // added 6 Dec 2026
   [/^Reuters via GV Wire/, 'GV Wire', 'United States', 'carrying Reuters'],
   [/^AP via WRTV/, 'WRTV', 'United States', 'carrying AP'], [/^AP via Arab News/, 'Arab News', 'Saudi Arabia', 'carrying AP'], [/^The Express Tribune/, 'The Express Tribune', 'Pakistan'],

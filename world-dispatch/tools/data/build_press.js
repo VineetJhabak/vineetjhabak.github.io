@@ -7,6 +7,14 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 8 Dec 2026
+  [/^ABC News \(US\)/, 'ABC News (US)', 'United States'], [/^TIME/, 'TIME', 'United States'], [/^Stars and Stripes/, 'Stars and Stripes', 'United States'],
+  [/^Nation Thailand/, 'Nation Thailand', 'Thailand'], [/^BNN Bloomberg/, 'BNN Bloomberg', 'Canada'], [/^AP via KRMG/, 'KRMG', 'United States', 'carrying AP'],
+  [/^The Spokesman-Review/, 'The Spokesman-Review', 'United States'], [/^OdishaBytes/, 'OdishaBytes', 'India'], [/^Anadolu/, 'Anadolu', 'Türkiye'], [/^LB\.ua/, 'LB.ua', 'Ukraine'],
+  [/^LiveLaw/, 'LiveLaw', 'India'], [/^Greater Kashmir/, 'Greater Kashmir', 'India'], [/^Dainik Jagran English/, 'Dainik Jagran English', 'India'], [/^AsiaOne/, 'AsiaOne', 'Singapore'],
+  [/^Business Standard/, 'Business Standard', 'India'], [/^Freekonomist/, 'Freekonomist', 'Aggregators & others'], [/^BusinessToday/, 'BusinessToday', 'India'],
+  [/^NewsGram/, 'NewsGram', 'Aggregators & others'], [/^Pollar/, 'Pollar', 'Aggregators & others'], [/^Wisevoter/, 'Wisevoter', 'Aggregators & others'],
+  [/^SA Cricket Mag/, 'SA Cricket Mag', 'South Africa'], [/^cricket\.com\.au/, 'cricket.com.au', 'Primary sources and official data'],
   // added 7 Dec 2026
   [/^UPI/, 'UPI', 'United States'], [/^Bloomberg/, 'Bloomberg', 'United States'], [/^Al-Monitor/, 'Al-Monitor', 'United States'],
   [/^AP via Local 10/, 'Local 10', 'United States', 'carrying AP'], [/^AP via 1News/, '1News', 'New Zealand', 'carrying AP'],

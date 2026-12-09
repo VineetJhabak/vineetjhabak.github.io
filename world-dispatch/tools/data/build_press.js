@@ -7,6 +7,15 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 9 Dec 2026
+  [/^Brussels Signal/, 'Brussels Signal', 'Belgium'], [/^RTÉ News/, 'RTÉ News', 'Ireland'], [/^Delimitation\.in/, 'Delimitation.in', 'India'],
+  [/^The Boston Report/, 'The Boston Report', 'Aggregators & others'], [/^House of Saud/, 'House of Saud', 'Aggregators & others'], [/^Eurasia Business News/, 'Eurasia Business News', 'Aggregators & others'],
+  [/^Ynetnews/, 'Ynetnews', 'Israel'], [/^i24NEWS/, 'i24NEWS', 'Israel'], [/^Kiplinger/, 'Kiplinger', 'United States'], [/^FourWeekMBA/, 'FourWeekMBA', 'Aggregators & others'],
+  [/^ChessWorld/, 'ChessWorld', 'Aggregators & others'], [/^Avenue Mail/, 'Avenue Mail', 'India'], [/^Helsinki Times/, 'Helsinki Times', 'Finland'], [/^WHTC/, 'WHTC', 'United States', 'carrying Reuters'],
+  [/^political\.org/, 'political.org', 'Aggregators & others'], [/^The Washington Sun/, 'The Washington Sun', 'United States'], [/^Udayavani/, 'Udayavani', 'India'], [/^Kashmir Observer/, 'Kashmir Observer', 'India'],
+  [/^The Defense Post/, 'The Defense Post', 'United States'], [/^News Tribune/, 'News Tribune', 'United States', 'carrying Bloomberg'], [/^Contagion Live/, 'Contagion Live', 'United States'],
+  [/^Khel Now/, 'Khel Now', 'India'], [/^Fox Sports/, 'Fox Sports', 'United States', 'carrying AP'], [/^Nobel Prize/, 'Nobel Prize', 'Primary sources and official data'],
+  [/^Elsevier/, 'Elsevier', 'Aggregators & others'], [/^Times of Oman/, 'Times of Oman', 'Oman'], [/^Cricket World/, 'Cricket World', 'Aggregators & others'],
   // added 8 Dec 2026
   [/^ABC News \(US\)/, 'ABC News (US)', 'United States'], [/^TIME/, 'TIME', 'United States'], [/^Stars and Stripes/, 'Stars and Stripes', 'United States'],
   [/^Nation Thailand/, 'Nation Thailand', 'Thailand'], [/^BNN Bloomberg/, 'BNN Bloomberg', 'Canada'], [/^AP via KRMG/, 'KRMG', 'United States', 'carrying AP'],

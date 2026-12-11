@@ -1,51 +1,59 @@
 {
- "read": "2026-12-10",
+ "read": "2026-12-11",
  "leads": [
   {
    "n": "Al Jazeera",
    "c": "Qatar",
    "u": "https://www.aljazeera.com",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026 (its public RSS feed would not open in this run)",
+   "how": "Public RSS feed, newest items (stored copy as of 10 Dec 2026, 18:17 UTC), read 11 Dec 2026",
    "items": [
     {
-     "t": "Eisenkot faces a Knesset confidence vote on Thursday",
-     "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+     "t": "Eisenkot addresses the Knesset ahead of the confidence vote to unseat Netanyahu",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu",
+     "at": "2026-12-10T17:09:07Z",
      "sid": "eisenkot-government"
     },
     {
-     "t": "What the new US sanctions on Iran’s oil trade are and who they target",
-     "u": "https://aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target",
+     "t": "Trump says Eisenkot will be excellent, shortly before the Israeli government vote",
+     "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote",
+     "at": "2026-12-10T16:52:20Z",
+     "sid": "eisenkot-government"
+    },
+    {
+     "t": "Trump says the US will extend its trade truce with China",
+     "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+     "at": "2026-12-10T16:39:21Z",
+     "sid": "china-truce"
+    },
+    {
+     "t": "Iran closes some schools to save energy as Rubio defends US pressure",
+     "u": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure",
+     "at": "2026-12-10T16:34:04Z",
      "sid": "iran-hormuz"
     },
     {
-     "t": "Putin pledges to take all of Zaporizhzhia; a Ukrainian strike is reported in Russia",
-     "u": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+     "t": "Navi Pillay receives the 2026 Nobel Peace Prize for human rights work",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize",
+     "at": "2026-12-10T16:24:19Z",
+     "sid": "nobel-week"
+    },
+    {
+     "t": "Deadly Russian air strike hits a shopping centre in northern Ukraine",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre",
+     "at": "2026-12-10T15:41:14Z",
      "sid": "ukraine-front"
     },
     {
-     "t": "Key flashpoints between Hezbollah and the Lebanese state since 2008",
-     "u": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008",
+     "t": "US inflation eases to 3.7 percent in November but stays stubbornly high",
+     "u": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high",
+     "at": "2026-12-10T15:12:50Z",
+     "sid": "us-inflation"
+    },
+    {
+     "t": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut",
+     "at": "2026-12-10T14:04:49Z",
      "sid": "lebanon-unrest"
-    },
-    {
-     "t": "Photos: roads blocked in Beirut as Hezbollah supporters call a shutdown",
-     "u": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown",
-     "sid": "lebanon-unrest"
-    },
-    {
-     "t": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
-     "u": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
-     "sid": "pak-afghan-strikes"
-    },
-    {
-     "t": "Qatar condemns Iran’s attacks on the gas carrier Umm Slal",
-     "u": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
-     "sid": "iran-hormuz"
-    },
-    {
-     "t": "Arsenal v Real Madrid live blog",
-     "u": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league",
-     "sid": "champions-league"
     }
    ]
   },
@@ -53,132 +61,22 @@
    "n": "The Times of Israel",
    "c": "Israel",
    "u": "https://www.timesofisrael.com",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
+   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
    "items": [
     {
-     "t": "Pivotal Knesset vote on the Eisenkot government is set for Thursday",
-     "u": "https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/",
+     "t": "Eisenkot is sworn in as Israel’s 15th prime minister, ending the Netanyahu era",
+     "u": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era",
      "sid": "eisenkot-government"
     },
     {
-     "t": "Vote not expected before Thursday as Eisenkot holds out for a UTJ deal",
-     "u": "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/",
+     "t": "Knesset set to approve Eisenkot’s coalition, opening a new era in Israeli politics",
+     "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/",
      "sid": "eisenkot-government"
     },
     {
-     "t": "Lebanese president warns Hezbollah protests threaten civil peace",
-     "u": "https://www.timesofisrael.com/lebanese-president-warns-hezbollah-protests-threaten-civil-peace-as-standoff-escalates",
-     "sid": "lebanon-unrest"
-    },
-    {
-     "t": "Qatar lashes Iran over the attack on its LNG tanker",
-     "u": "https://www.timesofisrael.com/liveblog_entry/qatar-lashes-iran-for-attack-on-lng-tanker/",
-     "sid": "iran-hormuz"
-    }
-   ]
-  },
-  {
-   "n": "Dawn",
-   "c": "Pakistan",
-   "u": "https://www.dawn.com",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
-   "items": [
-    {
-     "t": "Balochistan dismisses the Afghan Taliban’s claim of airstrikes and says a drone was downed in Noshki",
-     "u": "https://www.dawn.com/news/2050097/balochistan-authorities-dismiss-afghan-talibans-claim-of-cross-border-airstrikes-say-drone-downed-in-noshki",
-     "sid": "pak-afghan-strikes"
-    },
-    {
-     "t": "UN Security Council condemns the Reko Diq attack",
-     "u": "https://dawn.com/news/2049835/un-security-council-condemns-reko-diq-attack-as-heinous-and-cowardly",
-     "sid": "pak-afghan-strikes"
-    },
-    {
-     "t": "Balochistan counter-terrorism police register a case over the Reko Diq attack",
-     "u": "https://www.dawn.com/news/2050065/balochistan-ctd-registers-terrorism-case-over-reko-diq-camp-attack",
-     "sid": "pak-afghan-strikes"
-    },
-    {
-     "t": "Hezbollah calls for a strike and protests across Lebanon",
-     "u": "https://www.dawn.com/news/2050040/hezbollah-calls-for-strike-protests-across-lebanon",
-     "sid": "lebanon-unrest"
-    }
-   ]
-  },
-  {
-   "n": "Arab News",
-   "c": "Saudi Arabia",
-   "u": "https://www.arabnews.com",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
-   "items": [
-    {
-     "t": "13 wounded after a projectile hits a Riyadh tower",
-     "u": "https://arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
-     "sid": "houthi-riyadh"
-    },
-    {
-     "t": "Aoun warns Hezbollah protests threaten civil peace as unrest spreads",
-     "u": "https://www.arabnews.com/middle-east/lebanons-aoun-warns-hezbollah-protests-threaten-civil-peace-as-unrest-spreads-3015821",
-     "sid": "lebanon-unrest"
-    },
-    {
-     "t": "Hezbollah supporters block roads for hours in a show of force",
-     "u": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-govt-3015736",
-     "sid": "lebanon-unrest"
-    }
-   ]
-  },
-  {
-   "n": "France 24",
-   "c": "France",
-   "u": "https://www.france24.com",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
-   "items": [
-    {
-     "t": "Afghanistan launches strikes on Pakistan as the conflict intensifies",
-     "u": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
-     "sid": "pak-afghan-strikes"
-    },
-    {
-     "t": "Pakistan launches deadly strikes on an Afghan border site after the mine attack",
-     "u": "https://www.france24.com/en/asia-pacific/20261208-pakistan-launches-deadly-attack-on-afghanistan-border-site",
-     "sid": "pak-afghan-strikes"
-    }
-   ]
-  },
-  {
-   "n": "CTV News",
-   "c": "Canada",
-   "u": "https://www.ctvnews.ca",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
-   "items": [
-    {
-     "t": "Afghanistan and Pakistan say they struck each other after the Barrick mine attack",
-     "u": "https://www.ctvnews.ca/world/article/afghanistan-and-pakistan-say-they-launched-strikes-on-each-other-after-barrick-mine-attack/",
-     "sid": "pak-afghan-strikes"
-    },
-    {
-     "t": "Russia claims troops are closing in on Zaporizhzhia as Putin vows more advances",
-     "u": "https://www.ctvnews.ca/world/russia-ukraine-war/article/russian-military-claims-troops-are-closing-in-on-a-major-ukrainian-city-as-putin-vows-more-advances/",
-     "sid": "ukraine-front"
-    }
-   ]
-  },
-  {
-   "n": "ABC News",
-   "c": "Australia",
-   "u": "https://www.abc.net.au/news",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
-   "items": [
-    {
-     "t": "Jack Clayton’s unbeaten debut century puts Australia on top against New Zealand",
-     "u": "https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052",
-     "sid": "cricket-perth"
-    },
-    {
-     "t": "Markets live blog, 10 December: the Fed’s rate rise and the US funding fight",
-     "u": "https://abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
-     "sid": "fed-week"
+     "t": "Herzog poses with Eisenkot and his cabinet for a ceremonial photo after the swearing-in (live blog)",
+     "u": "https://www.timesofisrael.com/liveblog-december-10-2026/",
+     "sid": "eisenkot-government"
     }
    ]
   },
@@ -186,17 +84,75 @@
    "n": "The Japan Times",
    "c": "Japan",
    "u": "https://www.japantimes.co.jp",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
+   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
    "items": [
     {
-     "t": "Fed raises rates and sees more rises coming; Warsh says inflation is too high",
-     "u": "https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/",
-     "sid": "fed-week"
+     "t": "Eisenkot unseats Netanyahu as prime minister after a hard-fought vote",
+     "u": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/",
+     "sid": "eisenkot-government"
+    },
+    {
+     "t": "The challenges awaiting Gadi Eisenkot, Israel’s new leader",
+     "u": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-challenges/",
+     "sid": "eisenkot-government"
     },
     {
      "t": "Eisenkot set to oust Netanyahu after sealing a deal with a religious party",
-     "u": "https://japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-netanyahu-religious-party",
+     "u": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-netanyahu-religious-party/",
      "sid": "eisenkot-government"
+    }
+   ]
+  },
+  {
+   "n": "Dawn",
+   "c": "Pakistan",
+   "u": "https://www.dawn.com",
+   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
+   "items": [
+    {
+     "t": "Balochistan authorities dismiss the Afghan Taliban’s claim of cross-border airstrikes and say a drone was downed in Noshki",
+     "u": "https://www.dawn.com/news/2050097/balochistan-authorities-dismiss-afghan-talibans-claim-of-cross-border-airstrikes-say-drone-downed-in-noshki",
+     "sid": "pak-afghan-strikes"
+    }
+   ]
+  },
+  {
+   "n": "ABC News",
+   "c": "Australia",
+   "u": "https://www.abc.net.au/news",
+   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
+   "items": [
+    {
+     "t": "Rocchiccioli gives Australia a late boost as New Zealand fight hard on day two in Perth",
+     "u": "https://www.abc.net.au/news/2026-12-10/live-updates-australia-vs-new-zealand-first-test-day-two-perth/107483884",
+     "sid": "cricket-perth"
+    },
+    {
+     "t": "New Zealand’s graft on a flat Perth pitch gives Australia a preview of a tough summer",
+     "u": "https://www.abc.net.au/news/2026-12-10/australia-new-zealand-first-test-day-two-analysis/107486682",
+     "sid": "cricket-perth"
+    },
+    {
+     "t": "Australia’s Corey Rocchiccioli takes his first Test wicket against New Zealand in Perth",
+     "u": "https://www.abc.net.au/news/2026-12-11/return-tomorrow-rocchiccioli-recalls-meeting-test-star-smith/107487380",
+     "sid": "cricket-perth"
+    }
+   ]
+  },
+  {
+   "n": "The National",
+   "c": "United Arab Emirates",
+   "u": "https://www.thenationalnews.com",
+   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
+   "items": [
+    {
+     "t": "US says sanctions busters used UK companies to run tankers smuggling Iranian oil",
+     "u": "https://www.thenationalnews.com/news/uk/2026/12/10/uk-companies-used-by-sanction-busters-to-run-tankers-smuggling-iranian-oil/",
+     "sid": "iran-hormuz"
+    },
+    {
+     "t": "Gulf nations are more vulnerable to threats if they fail to unite, Gargash warns",
+     "u": "https://www.thenationalnews.com/news/uae/2026/12/09/gulf-nations-more-vulnerable-to-threats-if-they-fail-to-unite-gargash-warns/"
     }
    ]
   },
@@ -204,16 +160,21 @@
    "n": "ThePrint",
    "c": "India",
    "u": "https://theprint.in",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
+   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
    "items": [
     {
-     "t": "Special Gujarat Assembly session on 10 December to ratify the delimitation and quota bill",
-     "u": "https://theprint.in/india/special-gujarat-assembly-session-on-dec-10-to-ratify-delimitation-quota-bill-5000-women-to-attend/3122308/",
+     "t": "The 132nd Amendment Bill reaches the 14-state threshold, paving the way for presidential assent",
+     "u": "https://theprint.in/india/132-constitution-amendment-bill-reaches-14-state-threshold-paves-way-for-presidential-assent/3123307/",
      "sid": "delimitation-states"
     },
     {
-     "t": "Resolution to ratify the 132nd Amendment is tabled in the Chhattisgarh assembly",
-     "u": "https://theprint.in/india/resolution-to-ratify-132nd-constitutional-amendment-tabled-in-chhattisgarh-assembly/3121854",
+     "t": "Odisha Assembly passes a resolution ratifying the bill linked to delimitation and the women’s quota",
+     "u": "https://theprint.in/india/odisha-assembly-passes-resolution-to-ratify-bill-linked-to-delimitation-womens-quota/3123243/",
+     "sid": "delimitation-states"
+    },
+    {
+     "t": "Gujarat Assembly ratifies the bill linked to delimitation and the women’s quota; Congress stages a walkout",
+     "u": "https://theprint.in/india/gujarat-assembly-ratifies-bill-linked-to-delimitation-womens-quota-cong-stages-walkout/3123119/",
      "sid": "delimitation-states"
     }
    ]
@@ -222,85 +183,24 @@
    "n": "NPR",
    "c": "United States",
    "u": "https://www.npr.org",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
+   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
    "items": [
     {
-     "t": "Republicans are on divergent paths as they try to avoid another shutdown",
-     "u": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-     "sid": "us-shutdown"
-    }
-   ]
-  },
-  {
-   "n": "The Washington Times",
-   "c": "United States",
-   "u": "https://www.washingtontimes.com",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
-   "items": [
-    {
-     "t": "Government shutdown looms as the Senate test vote on the year-end megabill fails",
-     "u": "https://www.washingtontimes.com/news/2026/dec/9/government-shutdown-looms-senate-test-vote-year-end-megabill-fails/",
+     "t": "With a deadline looming, lawmakers race to make a deal to avert a government shutdown",
+     "u": "https://www.npr.org/2026/12/10/nx-s1-6069628/with-deadline-looming-lawmakers-race-to-make-deal-to-avert-government-shutdown",
      "sid": "us-shutdown"
     },
     {
-     "t": "House passes a stopgap spending bill, but the Senate is working on an alternative",
-     "u": "https://www.washingtontimes.com/news/2026/dec/9/house-passes-stopgap-spending-bill-avert-government-shutdown-senate/",
+     "t": "Republicans are on divergent paths as they try to avoid another government shutdown",
+     "u": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
      "sid": "us-shutdown"
-    }
-   ]
-  },
-  {
-   "n": "The National",
-   "c": "United Arab Emirates",
-   "u": "https://www.thenationalnews.com",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
-   "items": [
-    {
-     "t": "Hezbollah supporters to stage a nationwide shutdown as Lebanon tensions soar",
-     "u": "https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/",
-     "sid": "lebanon-unrest"
-    }
-   ]
-  },
-  {
-   "n": "L’Orient Today",
-   "c": "Lebanon",
-   "u": "https://today.lorientlejour.com",
-   "how": "Headlines seen in web-search results and article pages, read 10 Dec 2026",
-   "items": [
-    {
-     "t": "Hezbollah denies calling for a general shutdown on Wednesday",
-     "u": "https://today.lorientlejour.com/article/1557081/hezbollah-calls-for-nationwide-strikes-protests-on-wednesday.html",
-     "sid": "lebanon-unrest"
     }
    ]
   }
  ],
  "coverage": [
   {
-   "t": "Pakistan and Afghanistan trade strike claims after the Reko Diq attack",
-   "sid": "pak-afghan-strikes",
-   "o": [
-    {
-     "n": "Dawn",
-     "c": "Pakistan"
-    },
-    {
-     "n": "France 24",
-     "c": "France"
-    },
-    {
-     "n": "Al Jazeera",
-     "c": "Qatar"
-    },
-    {
-     "n": "CTV News",
-     "c": "Canada"
-    }
-   ]
-  },
-  {
-   "t": "Israel’s Knesset vote on Eisenkot’s government",
+   "t": "Eisenkot sworn in as Israel’s prime minister after the Knesset vote",
    "sid": "eisenkot-government",
    "o": [
     {
@@ -314,96 +214,6 @@
     {
      "n": "The Japan Times",
      "c": "Japan"
-    }
-   ]
-  },
-  {
-   "t": "Hezbollah supporters block Beirut roads",
-   "sid": "lebanon-unrest",
-   "o": [
-    {
-     "n": "Arab News",
-     "c": "Saudi Arabia"
-    },
-    {
-     "n": "Al Jazeera",
-     "c": "Qatar"
-    },
-    {
-     "n": "The Times of Israel",
-     "c": "Israel"
-    },
-    {
-     "n": "The National",
-     "c": "United Arab Emirates"
-    },
-    {
-     "n": "Dawn",
-     "c": "Pakistan"
-    },
-    {
-     "n": "L’Orient Today",
-     "c": "Lebanon"
-    }
-   ]
-  },
-  {
-   "t": "The Fed raises rates and signals more",
-   "sid": "fed-week",
-   "o": [
-    {
-     "n": "The Japan Times",
-     "c": "Japan"
-    },
-    {
-     "n": "ABC News",
-     "c": "Australia"
-    }
-   ]
-  },
-  {
-   "t": "Putin vows to take all of Zaporizhzhia",
-   "sid": "ukraine-front",
-   "o": [
-    {
-     "n": "Al Jazeera",
-     "c": "Qatar"
-    },
-    {
-     "n": "CTV News",
-     "c": "Canada"
-    }
-   ]
-  },
-  {
-   "t": "US funding fight before the Friday deadline",
-   "sid": "us-shutdown",
-   "o": [
-    {
-     "n": "NPR",
-     "c": "United States"
-    },
-    {
-     "n": "The Washington Times",
-     "c": "United States"
-    },
-    {
-     "n": "ABC News",
-     "c": "Australia"
-    }
-   ]
-  },
-  {
-   "t": "US sanctions on Iranian oil and Qatar’s gas tanker",
-   "sid": "iran-hormuz",
-   "o": [
-    {
-     "n": "Al Jazeera",
-     "c": "Qatar"
-    },
-    {
-     "n": "The Times of Israel",
-     "c": "Israel"
     }
    ]
   }

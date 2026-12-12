@@ -1,0 +1,2345 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-12T01:46:12Z",
+  "editionLabel": "Vol. I · No. 12 · Saturday, 12 December 2026",
+  "stampLabel": "Morning edition · compiled Sat 12 Dec 2026, 7:16 am IST · markets as of the 11 Dec close; AP election counts not refreshed (no election feed in this run), so this edition carries no AP vote counts",
+  "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
+  "config": {
+    "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
+  },
+  "ticker": [
+    {
+      "l": "NIFTY",
+      "v": "25,921.80",
+      "c": 0.79
+    },
+    {
+      "l": "SENSEX",
+      "v": "84,623.56",
+      "c": 0.93
+    },
+    {
+      "l": "BANK NIFTY",
+      "v": "64,552.90",
+      "c": 1.07
+    },
+    {
+      "l": "GOLD",
+      "v": "$3,743.40",
+      "c": 1.04
+    },
+    {
+      "l": "CRUDE",
+      "v": "$77.69",
+      "c": -4.46
+    },
+    {
+      "l": "USD/INR",
+      "v": "92.42",
+      "c": -0.26
+    }
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "value": 25921.8,
+        "change_percent": 0.79,
+        "points_change": 202.35,
+        "open": 25590.35,
+        "day_high": 25953.9,
+        "day_low": 25549.9,
+        "previous_close": 25719.45
+      },
+      {
+        "name": "SENSEX",
+        "value": 84623.56,
+        "change_percent": 0.93,
+        "points_change": 783.79,
+        "open": 83547.4,
+        "day_high": 84708.39,
+        "day_low": 83317.45,
+        "previous_close": 83839.77
+      },
+      {
+        "name": "BANK NIFTY",
+        "value": 64552.9,
+        "change_percent": 1.07,
+        "points_change": 683.35,
+        "open": 63536.35,
+        "day_high": 64639.85,
+        "day_low": 63439.95,
+        "previous_close": 63869.55
+      }
+    ],
+    "psychology": {
+      "bull_pct": 44.7,
+      "bear_pct": 55.3,
+      "score": 57,
+      "label": "Mild Optimism"
+    },
+    "movers": {
+      "gainers": [
+        {
+          "name": "Swiggy",
+          "price": 217.23,
+          "change": 12.67
+        },
+        {
+          "name": "Craftsman Automation",
+          "price": 13599,
+          "change": 6.75
+        },
+        {
+          "name": "Carborundum Universal",
+          "price": 1092.2,
+          "change": 5.51
+        },
+        {
+          "name": "Apollo Tyres",
+          "price": 457.9,
+          "change": 5.1
+        },
+        {
+          "name": "Crompton Greaves Consumer Electricals",
+          "price": 202.72,
+          "change": 4.97
+        }
+      ],
+      "losers": [
+        {
+          "name": "Patanjali Foods",
+          "price": 333.5,
+          "change": -15.47
+        },
+        {
+          "name": "PI Industries",
+          "price": 1348.1,
+          "change": -15.27
+        },
+        {
+          "name": "Trident",
+          "price": 26.65,
+          "change": -4.48
+        },
+        {
+          "name": "Welspun Corp",
+          "price": 2205,
+          "change": -4.17
+        },
+        {
+          "name": "GE Vernova T&D India",
+          "price": 4156,
+          "change": -4.04
+        }
+      ]
+    },
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "per ounce",
+        "prefix": "$",
+        "price": 3743.4,
+        "change": 1.04
+      },
+      {
+        "name": "Silver",
+        "unit": "per ounce",
+        "prefix": "$",
+        "price": 43.97,
+        "change": 1.85
+      },
+      {
+        "name": "Crude oil",
+        "unit": "per barrel",
+        "prefix": "$",
+        "price": 77.69,
+        "change": -4.46
+      },
+      {
+        "name": "Natural gas",
+        "unit": "per MMBtu",
+        "prefix": "$",
+        "price": 4.03,
+        "change": 0.12
+      },
+      {
+        "name": "Copper",
+        "unit": "per lb",
+        "prefix": "$",
+        "price": 5.52,
+        "change": 0.35
+      },
+      {
+        "name": "USD/INR",
+        "unit": "rupees per dollar",
+        "prefix": "₹",
+        "price": 92.42,
+        "change": -0.26
+      }
+    ],
+    "note": "Source: InvestSights data feed, Friday 11 December close, read Saturday 12 December. The feed’s Thursday close for the Sensex (83,839.77) differs from the 83,968.29 we reported yesterday, and the day’s change uses the feed’s figure. Commodity readings can differ from official settlements; Brent was near $85 in London trading on Friday afternoon, per the Thursday Times. Descriptive data, not investment advice."
+  },
+  "scoreboard": {
+    "leagues": [
+      {
+        "name": "Cricket",
+        "lines": [
+          {
+            "head": "Australia v New Zealand, 1st Test, Perth",
+            "sub": "Day 3: Australia 379 · New Zealand 383-7 at stumps, 4 ahead (Nicholls 13th Test hundred) · day 4 from about 7:50 AM IST today"
+          },
+          {
+            "head": "Next: India v Sri Lanka, 1st ODI",
+            "sub": "Sun 13 Dec · Visakhapatnam · then 16 Dec Bengaluru, 19 Dec Ahmedabad"
+          }
+        ]
+      },
+      {
+        "name": "Chess",
+        "lines": [
+          {
+            "head": "World Championship: Javokhir Sindarov beats D. Gukesh 7½–5½",
+            "sub": "Game 13 drawn in 69 moves in Geneva on Thu 10 Dec · Sindarov, 21, is world champion · last result, carried over"
+          }
+        ]
+      },
+      {
+        "name": "Champions League",
+        "rows": [
+          {
+            "a": "Arsenal",
+            "as": 2,
+            "b": "Real Madrid",
+            "bs": 4,
+            "meta": "Full time · Wed 9 Dec, Europe"
+          },
+          {
+            "a": "Liverpool",
+            "as": 1,
+            "b": "Porto",
+            "bs": 2,
+            "meta": "Full time · Wed 9 Dec, Europe"
+          },
+          {
+            "a": "Borussia Dortmund",
+            "as": 2,
+            "b": "Inter Milan",
+            "bs": 1,
+            "meta": "Full time · Wed 9 Dec, Europe"
+          },
+          {
+            "a": "PSV Eindhoven",
+            "as": 1,
+            "b": "Atlético Madrid",
+            "bs": 1,
+            "meta": "Full time · Wed 9 Dec, Europe"
+          },
+          {
+            "a": "VfB Stuttgart",
+            "as": 0,
+            "b": "Lille",
+            "bs": 1,
+            "meta": "Full time · Wed 9 Dec, Europe"
+          },
+          {
+            "a": "LASK",
+            "as": 2,
+            "b": "Fenerbahçe",
+            "bs": 2,
+            "meta": "Full time · Wed 9 Dec, Europe"
+          },
+          {
+            "a": "Lens",
+            "as": 4,
+            "b": "Bodø/Glimt",
+            "bs": 0,
+            "meta": "Full time · Wed 9 Dec, Europe"
+          },
+          {
+            "a": "Real Betis",
+            "as": 0,
+            "b": "Como",
+            "bs": 0,
+            "meta": "Full time · Wed 9 Dec, Europe"
+          },
+          {
+            "a": "Shakhtar Donetsk",
+            "as": 3,
+            "b": "Slovan Bratislava",
+            "bs": 0,
+            "meta": "Full time · Wed 9 Dec, Europe"
+          },
+          {
+            "a": "Barcelona",
+            "as": 2,
+            "b": "Manchester City",
+            "bs": 1,
+            "meta": "Full time · early Wed 9 Dec IST"
+          },
+          {
+            "a": "Bayern Munich",
+            "as": 3,
+            "b": "Slavia Prague",
+            "bs": 5,
+            "meta": "Full time · early Wed 9 Dec IST"
+          },
+          {
+            "a": "Aston Villa",
+            "as": 1,
+            "b": "Paris Saint-Germain",
+            "bs": 1,
+            "meta": "Full time · early Wed 9 Dec IST"
+          },
+          {
+            "a": "Manchester United",
+            "as": 1,
+            "b": "RB Leipzig",
+            "bs": 1,
+            "meta": "Full time · early Wed 9 Dec IST"
+          },
+          {
+            "a": "Napoli",
+            "as": 2,
+            "b": "Club Brugge",
+            "bs": 1,
+            "meta": "Full time · early Wed 9 Dec IST"
+          },
+          {
+            "a": "Villarreal",
+            "as": 4,
+            "b": "Sabah",
+            "bs": 2,
+            "meta": "Full time · early Wed 9 Dec IST"
+          },
+          {
+            "a": "Viking",
+            "as": 3,
+            "b": "Feyenoord",
+            "bs": 2,
+            "meta": "Full time · early Wed 9 Dec IST"
+          },
+          {
+            "a": "AEK Athens",
+            "as": 3,
+            "b": "Galatasaray",
+            "bs": 3,
+            "meta": "Full time · early Wed 9 Dec IST"
+          },
+          {
+            "a": "Roma",
+            "as": 0,
+            "b": "Sporting CP",
+            "bs": 0,
+            "meta": "Full time · early Wed 9 Dec IST"
+          }
+        ],
+        "note": "All 18 round-six matches are shown; the round finished on 9–10 Dec IST and no newer match was checked. The league table was not available as text."
+      },
+      {
+        "name": "Premier League",
+        "rows": [
+          {
+            "a": "Tottenham Hotspur",
+            "as": 1,
+            "b": "Arsenal",
+            "bs": 1,
+            "meta": "Full time · Sun 6 Dec, 10:00 PM IST kick-off"
+          },
+          {
+            "a": "Everton",
+            "as": 2,
+            "b": "Fulham",
+            "bs": 2,
+            "meta": "Full time · Sun 6 Dec, 7:30 PM IST kick-off"
+          },
+          {
+            "a": "Newcastle United",
+            "as": 0,
+            "b": "Sunderland",
+            "bs": 1,
+            "meta": "Full time · Sun 6 Dec, 7:30 PM IST kick-off"
+          },
+          {
+            "a": "Chelsea",
+            "as": 3,
+            "b": "Liverpool",
+            "bs": 0,
+            "meta": "Full time · Sat 5 Dec, 6:00 PM IST kick-off"
+          },
+          {
+            "a": "Manchester United",
+            "as": 3,
+            "b": "Coventry City",
+            "bs": 1,
+            "meta": "Full time · Sat 5 Dec, 8:30 PM IST kick-off"
+          },
+          {
+            "a": "Aston Villa",
+            "as": 3,
+            "b": "Crystal Palace",
+            "bs": 3,
+            "meta": "Full time · Sat 5 Dec, 8:30 PM IST kick-off"
+          },
+          {
+            "a": "AFC Bournemouth",
+            "as": 0,
+            "b": "Hull City",
+            "bs": 2,
+            "meta": "Full time · Sat 5 Dec, 8:30 PM IST kick-off"
+          },
+          {
+            "a": "Leeds United",
+            "as": 2,
+            "b": "Ipswich Town",
+            "bs": 1,
+            "meta": "Full time · Sat 5 Dec, 8:30 PM IST kick-off"
+          },
+          {
+            "a": "Nottingham Forest",
+            "as": 0,
+            "b": "Brighton & Hove Albion",
+            "bs": 0,
+            "meta": "Full time · Sat 5 Dec, 11:00 PM IST kick-off"
+          },
+          {
+            "a": "Brentford",
+            "as": 1,
+            "b": "Manchester City",
+            "bs": 1,
+            "meta": "Full time · Sun 6 Dec, 1:30 AM IST kick-off"
+          }
+        ],
+        "next": [
+          "Sat 12 Dec (UK times): Fulham v Brentford, Ipswich Town v Newcastle United, Liverpool v Leeds United at 3 pm; Manchester City v Chelsea at 5:30 pm"
+        ]
+      },
+      {
+        "name": "NBA",
+        "rows": [
+          {
+            "a": "San Antonio Spurs",
+            "as": 109,
+            "b": "Memphis Grizzlies",
+            "bs": 91,
+            "meta": "Final · NBA Cup semi-final · Tue 8 Dec (US) · winner listed first"
+          },
+          {
+            "a": "Boston Celtics",
+            "as": 111,
+            "b": "Atlanta Hawks",
+            "bs": 97,
+            "meta": "Final · NBA Cup semi-final · Tue 8 Dec (US) · winner listed first"
+          },
+          {
+            "a": "Boston Celtics",
+            "as": 117,
+            "b": "Detroit Pistons",
+            "bs": 103,
+            "meta": "Final · NBA Cup quarter-final · Sat 5 Dec (US) · winner listed first"
+          },
+          {
+            "a": "Memphis Grizzlies",
+            "as": 102,
+            "b": "Portland Trail Blazers",
+            "bs": 88,
+            "meta": "Final · NBA Cup quarter-final · Sat 5 Dec (US) · winner listed first"
+          },
+          {
+            "a": "Atlanta Hawks",
+            "as": 107,
+            "b": "Philadelphia 76ers",
+            "bs": 98,
+            "meta": "Final · NBA Cup quarter-final · Fri 4 Dec (US)"
+          },
+          {
+            "a": "San Antonio Spurs",
+            "as": 129,
+            "b": "Dallas Mavericks",
+            "bs": 122,
+            "meta": "Final · NBA Cup quarter-final · Fri 4 Dec (US)"
+          }
+        ],
+        "next": [
+          "NBA Cup final: Spurs v Celtics, Indianapolis · Fri 11 Dec, 8 pm ET (6:30 am IST Sat) · tipped off, result not available when compiled"
+        ]
+      },
+      {
+        "name": "NFL",
+        "rows": [
+          {
+            "a": "Seattle Seahawks",
+            "as": 36,
+            "b": "Dallas Cowboys",
+            "bs": 10,
+            "meta": "Final · Mon 7 Dec (US)"
+          },
+          {
+            "a": "Pittsburgh Steelers",
+            "as": 13,
+            "b": "Houston Texans",
+            "bs": 10,
+            "meta": "Final · Sunday Night Football · Sun 6 Dec (US)"
+          },
+          {
+            "a": "Atlanta Falcons",
+            "as": 12,
+            "b": "Detroit Lions",
+            "bs": 20,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "Chicago Bears",
+            "as": 27,
+            "b": "Jacksonville Jaguars",
+            "bs": 9,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "Cleveland Browns",
+            "as": 27,
+            "b": "Cincinnati Bengals",
+            "bs": 10,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "New Orleans Saints",
+            "as": 20,
+            "b": "Green Bay Packers",
+            "bs": 33,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "New York Giants",
+            "as": 23,
+            "b": "San Francisco 49ers",
+            "bs": 33,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "Tampa Bay Buccaneers",
+            "as": 20,
+            "b": "Los Angeles Chargers",
+            "bs": 12,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "Tennessee Titans",
+            "as": 27,
+            "b": "Washington Commanders",
+            "bs": 20,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "Arizona Cardinals",
+            "as": 39,
+            "b": "Philadelphia Eagles",
+            "bs": 38,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "Denver Broncos",
+            "as": 41,
+            "b": "Miami Dolphins",
+            "bs": 10,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "Minnesota Vikings",
+            "as": 30,
+            "b": "Carolina Panthers",
+            "bs": 17,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "New England Patriots",
+            "as": 26,
+            "b": "Buffalo Bills",
+            "bs": 24,
+            "meta": "Final · Sun 6 Dec (US)"
+          },
+          {
+            "a": "Los Angeles Rams",
+            "as": 10,
+            "b": "Kansas City Chiefs",
+            "bs": 17,
+            "meta": "Final · Thu 3 Dec (US)"
+          }
+        ]
+      },
+      {
+        "name": "Figure skating",
+        "lines": [
+          {
+            "head": "Grand Prix Final: Ilia Malinin takes the title",
+            "sub": "From a Japan Times headline on 12 Dec; we did not open the report, so no scores are given"
+          }
+        ]
+      },
+      {
+        "name": "Figure skating",
+        "lines": [
+          {
+            "head": "Grand Prix Final: Ilia Malinin takes the title",
+            "sub": "From a Japan Times headline on 12 Dec; we did not open the report, so no scores are given"
+          }
+        ]
+      }
+    ],
+    "note": "Football and NFL scores list the home side first; NBA results list the winner first (home and away were not given in the sources). Champions League, Premier League, NBA and NFL results are carried over from earlier days, because no live sports feed was available in this run. Only the Perth Test and the weekend fixtures were refreshed. All times IST unless marked. Scores come from web sources and may be revised."
+  },
+  "stories": [
+    {
+      "id": "us-shutdown",
+      "section": "world",
+      "front": true,
+      "rank": 1,
+      "art": "capitol",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Washington, DC",
+        "lat": 38.9,
+        "lon": -77.04
+      },
+      "kicker": "United States · Congress",
+      "headline": "Senate clears a test vote 85–14 on the funding stopgap, but a final vote before the deadline needs every senator’s consent",
+      "dek": "Funding lapses at 12:01 am Saturday, US Eastern time; if one senator withholds consent, the final vote could slip to Saturday evening and cause a short shutdown.",
+      "body": "The Senate voted 85–14 on Friday to move the House-passed stopgap forward, well over the 60 needed on that procedural test, ABC News reported. The bill funds most of the government through 19 March. Current funding lapses at 12:01 am Saturday, US Eastern time, about 10:31 am in India.\n\nThe final vote needs all 100 senators to agree to a time. Without that, ABC said, it could not be held until early Saturday evening, a brief shutdown with almost no effect. ThePrint reported that Sen. Rick Scott was pressing to add permanent daylight saving time, which Majority Leader John Thune said would draw a filibuster.\n\nThune dropped his wider package, including the defence policy bill, the farm bill and a surveillance renewal. Democrat Tammy Duckworth’s Iran-war amendment was blocked. We found no report of the final vote as of 7 am IST.",
+      "when": "Fri 11 Dec",
+      "why": "If the Senate cannot agree a time for the final vote, parts of the federal government shut down briefly on Saturday.",
+      "keyPoints": [
+        "The Senate’s test vote was 85–14 on Friday; 60 were needed, ABC News reported.",
+        "Funding lapses at 12:01 am Saturday US Eastern time, about 10:31 am IST; the bill funds most agencies to 19 March.",
+        "A final vote before then needs every senator’s agreement; otherwise it could not come until early Saturday evening.",
+        "Duckworth’s amendment limiting Iran-war funding failed after Sen. John Barrasso objected."
+      ],
+      "numbers": [
+        {
+          "v": "85–14",
+          "l": "Senate test vote on the stopgap, Fri 11 Dec"
+        },
+        {
+          "v": "60",
+          "l": "votes needed to advance the bill"
+        },
+        {
+          "v": "344–74",
+          "l": "House vote on the stopgap, Wed 9 Dec"
+        },
+        {
+          "v": "19 Mar",
+          "l": "date the stopgap funds most agencies to"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "The week",
+          "items": [
+            {
+              "d": "Wed 9 Dec",
+              "t": "House passes the stopgap 344–74"
+            },
+            {
+              "d": "Wed 9 Dec",
+              "t": "Senate’s wider package fails a procedural vote"
+            },
+            {
+              "d": "Fri 11 Dec",
+              "t": "Senate test vote passes 85–14"
+            },
+            {
+              "d": "Sat 12:01 am ET",
+              "t": "Funding lapses without a signed bill"
+            },
+            {
+              "d": "Sat evening",
+              "t": "Earliest final vote if senators do not agree to speed up"
+            }
+          ]
+        }
+      ],
+      "developing": true,
+      "short": "Final Senate vote pending",
+      "know": [
+        "The Senate advanced the House bill 85–14, with 60 needed.",
+        "The bill funds most agencies to 19 March and leaves out the defence policy bill, farm bill and surveillance renewal."
+      ],
+      "unknown": [
+        "Whether all senators agreed a time for the final vote before the deadline; we found no report of it.",
+        "Whether President Trump has signed the bill, or a brief lapse began."
+      ],
+      "next": [
+        {
+          "d": "12:01 am Sat, US ET",
+          "t": "Funding lapses without a signed bill"
+        },
+        {
+          "d": "Sat 12 Dec",
+          "t": "Final Senate vote, then the President’s signature"
+        },
+        {
+          "d": "3 Jan",
+          "t": "New Congress begins; Schumer says Democrats will then act on the Iran war"
+        }
+      ],
+      "tags": [
+        "US Congress",
+        "Government funding",
+        "Iran war"
+      ],
+      "related": [
+        "explain-senate",
+        "house-war-powers"
+      ],
+      "full": [
+        "The US government is hours from running out of money. The Senate cleared the main hurdle on Friday, but in the reports we read it had not yet finished the job.",
+        "## The test vote",
+        "The Senate voted 85–14 on a procedural test of the stopgap that the House passed 344–74 on Wednesday. It needed 60 votes, ABC News reported, and called the margin a strong sign that the bill will pass and go to President Trump. One live-updates page called the 85–14 vote passage while also saying the bill faced one more vote; Government Executive and ABC News both described it as a procedural vote, and we follow them.",
+        "## Why the final vote is not automatic",
+        "All 100 senators must agree to schedule the final vote before the deadline. If they do not, ABC said, the vote could not be held until early Saturday evening, which would mean a very brief shutdown with almost no effect. ThePrint reported that Sen. Rick Scott, a Trump ally, wanted a permanent daylight saving time provision attached, and that lawmakers said his push was holding things up. Majority Leader John Thune said the idea faces strong opposition and raised the possibility of a “dangerous delay.”",
+        "## What is in and what is out",
+        "The bill funds most federal programmes at current levels through 19 March. It gives full-year money through 30 September to the legislative branch, Capitol Police, veterans’ health care and military base housing, according to Fox News’ live blog and Government Executive. Thune dropped his wider package, which held the defence policy bill, a five-year farm bill and a surveillance-law renewal. He said those, and other items, “have to be handled separately, if at all,” ABC reported. The House passed a five-year farm and nutrition bill 376–43 on Friday, and it now goes to the Senate.",
+        "## The Iran-war fight",
+        "Democrats made a last-minute attempt to attach an amendment from Sens. Tammy Duckworth and Tim Kaine that would have cut funding for offensive operations against Iran, including the naval blockade, while allowing defensive and intelligence activity. Sen. John Barrasso objected and it failed, Al Jazeera reported; Duckworth answered on X with one word, “cowards.” Chuck Schumer called the stopgap the only way to prevent an avoidable shutdown and said Democrats, who take control of both chambers in January, will act on the war after 3 January.",
+        "## What to watch",
+        "The deadline is 12:01 am Saturday in Washington, about 10:31 am in India. When we compiled this edition at about 7 am IST we found no report of the final vote or of a signature."
+      ],
+      "sources": [
+        {
+          "name": "Government Executive: Stopgap funding bill clears early Senate vote",
+          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        },
+        {
+          "name": "ABC News (US): Senate easily advances government funding in key test vote",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+        },
+        {
+          "name": "ThePrint: US Senate tees up vote to avert shutdown, but daylight savings time dispute threatens delay",
+          "url": "https://theprint.in/world/us-senate-tees-up-vote-to-avert-shutdown-but-daylight-savings-time-dispute-threatens-delay/3124405/"
+        },
+        {
+          "name": "Al Jazeera: US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+          "url": "https://aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff"
+        },
+        {
+          "name": "Fox News: Government shutdown clock continues (live)",
+          "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
+        },
+        {
+          "name": "Yahoo News: Live updates, government shutdown stopgap",
+          "url": "https://www.yahoo.com/news/politics/articles/live-updates-government-shutdown-stopgap-173813280.html"
+        }
+      ],
+      "alt": "Illustration of the Capitol dome in warm tones."
+    },
+    {
+      "id": "ukraine-holiday-truce",
+      "section": "world",
+      "front": true,
+      "rank": 2,
+      "art": "olive",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Kyiv",
+        "lat": 50.45,
+        "lon": 30.52
+      },
+      "kicker": "Ukraine war · Diplomacy",
+      "headline": "Trump says Putin has agreed to two holiday pauses in the Ukraine war; Kyiv has not confirmed",
+      "dek": "Moscow confirmed the proposal for 31 December–2 January and 6–8 January, and a prisoner exchange was announced, but Kushner says no final commitments have been made.",
+      "body": "President Trump said on Friday that Vladimir Putin agreed to pause the war from 31 December to 2 January and from 6 to 8 January, covering New Year and Orthodox Christmas. Reuters said Moscow confirmed the proposal; Kremlin aide Yuri Ushakov said Putin proposed it and Trump backed it. A further pause on 24–26 December, which the US asked for, was “being considered by both sides,” Trump said.\n\nTrump also said Russia and Ukraine had finalised an exchange of 1,702 prisoners each, due next week; Witkoff called it the largest of the war. Reuters said Ukraine had not confirmed the ceasefire. US envoy Jared Kushner said “considerable” work remains and “no final commitments have been made.” The same day Ukraine blamed Russia for a car bomb in central Kyiv.",
+      "when": "Fri 11 Dec",
+      "why": "A pause in fighting and a large prisoner exchange would be the first concrete steps in months, but only one side’s account is public so far.",
+      "keyPoints": [
+        "Trump says Putin agreed pauses on 31 Dec–2 Jan and 6–8 Jan; Moscow confirmed the proposal, per Reuters.",
+        "A 24–26 December pause, requested by the US, is only under consideration.",
+        "Trump says 1,702 prisoners from each side will be exchanged next week; the claim rests on his and Putin’s statements.",
+        "Kushner: “No final commitments have been made”; security guarantees are still being worked on."
+      ],
+      "numbers": [
+        {
+          "v": "31 Dec–2 Jan",
+          "l": "first pause, New Year"
+        },
+        {
+          "v": "6–8 Jan",
+          "l": "second pause, Orthodox Christmas"
+        },
+        {
+          "v": "1,702",
+          "l": "prisoners each side, per Trump"
+        },
+        {
+          "v": "3,404",
+          "l": "prisoners in all, per Reuters"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "The dates",
+          "items": [
+            {
+              "d": "Next week",
+              "t": "Prisoner exchange due, per Trump"
+            },
+            {
+              "d": "24–26 Dec",
+              "t": "US-requested pause, under consideration"
+            },
+            {
+              "d": "31 Dec–2 Jan",
+              "t": "Pause one, New Year"
+            },
+            {
+              "d": "6–8 Jan",
+              "t": "Pause two, Orthodox Christmas"
+            }
+          ]
+        }
+      ],
+      "developing": true,
+      "short": "Holiday pauses claimed",
+      "know": [
+        "Trump announced the pauses on Friday and Moscow confirmed the proposal.",
+        "A prisoner exchange of 1,702 each was announced, with the figures coming from Trump."
+      ],
+      "unknown": [
+        "Whether Ukraine accepts the pauses, and what terms or monitoring apply.",
+        "Whether the 24–26 December pause will be agreed.",
+        "The date of the prisoner exchange beyond “next week.”"
+      ],
+      "next": [
+        {
+          "d": "Next week",
+          "t": "Prisoner exchange due, per Trump"
+        },
+        {
+          "d": "24–26 Dec",
+          "t": "Possible further pause, under consideration"
+        },
+        {
+          "d": "31 Dec",
+          "t": "First agreed pause begins, if it holds"
+        }
+      ],
+      "tags": [
+        "Ukraine war",
+        "Russia",
+        "US diplomacy"
+      ],
+      "full": [
+        "Two short holiday pauses in the Ukraine war were announced on Friday. The announcement came from Washington and Moscow; in the reports we read, Kyiv had not said yes.",
+        "## What was announced",
+        "On Truth Social, Trump said Putin agreed to stop fighting from 31 December to 2 January and from 6 to 8 January. Reuters, in a dispatch carried by ThePrint, said Moscow later confirmed it. Kremlin aide Yuri Ushakov described a “constructive and, as always, frank” call and said Putin had proposed the pause with Trump’s backing. The US also asked for a pause from 24 to 26 December, which Trump said both sides were considering.",
+        "## The prisoner exchange",
+        "Trump said the two countries had finalised an exchange in which 1,702 prisoners from each side, 3,404 in all, would go home next week. Witkoff called it the largest exchange of the war so far and said negotiations would continue in the new year. Interfax quoted Putin as saying Trump had agreed to release Mikhail Akinchenko, a detained Channel One correspondent. These details rest on statements by the two leaders and have not been independently confirmed.",
+        "## What Kushner said",
+        "US special envoy Jared Kushner said on X that much of the work to end the war is “complex, technical,” and happens away from the headlines, and that “no final commitments have been made.” He said teams are preparing options for Trump and other leaders, and that European countries should take a leading role and carry a greater share of the financial and military burden. Al Jazeera said security guarantees and a post-war economic recovery plan are still being worked on.",
+        "## What is still open",
+        "Ukraine and its European allies have stressed that security arrangements are essential to prevent another invasion, Al Jazeera reported. On the same day, Ukraine blamed Russia for a car bomb in central Kyiv and reported overnight missile and drone attacks. Nothing we read says how a pause would be monitored or what happens if it is broken."
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (Reuters): Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+          "url": "https://theprint.in/world/russias-putin-agrees-to-a-holiday-ceasefire-in-ukraine/3124437/"
+        },
+        {
+          "name": "Al Jazeera: Kushner says ‘considerable’ work left to end Ukraine war",
+          "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+        }
+      ],
+      "alt": "Illustration of an olive branch on a green field."
+    },
+    {
+      "id": "delimitation-states",
+      "section": "india",
+      "front": true,
+      "rank": 3,
+      "art": "dome",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "New Delhi",
+        "lat": 28.61,
+        "lon": 77.21
+      },
+      "kicker": "India · Parliament and the states",
+      "headline": "Fourteen states have ratified India’s seat-expansion amendment, clearing the threshold; Kerala is the first to reject it",
+      "dek": "Reports say only President Droupadi Murmu’s assent is left, possibly by 13 December, though no official date or tally has been published.",
+      "body": "Fourteen of India’s 28 state assemblies have ratified the Constitution (132nd Amendment) Bill, the number Article 368 requires, Outlook India and The Tribune reported. All fourteen are NDA-governed: Bihar, Manipur, Assam, Madhya Pradesh, Andhra Pradesh, Maharashtra, Meghalaya, Arunachal Pradesh, Mizoram, Chhattisgarh, West Bengal, Odisha, Gujarat and Uttarakhand.\n\nKerala’s assembly rejected the resolution on Thursday, the first to do so; Chief Minister V. D. Satheesan called the vote historic. The amendment now goes to President Droupadi Murmu for assent. The Tribune’s sources expected it by 13 December and said up to 21 states might ratify by 12 December; Outlook said next week. Parliament passed the bill 363–166 in the Lok Sabha and 177–65 in the Rajya Sabha.",
+      "when": "Fri 11 Dec",
+      "why": "The amendment that ties new seats to a one-third quota for women has cleared its last state hurdle, leaving the President’s signature.",
+      "keyPoints": [
+        "Outlook India and The Tribune counted 14 of 28 states as ratified by Thursday night; Article 368 requires at least half.",
+        "Kerala’s assembly rejected the resolution; the Congress-led and Left fronts both voted against, The Tribune said.",
+        "Assent by the President is the last step; reports differ on 13 December or next week.",
+        "Parliament passed the bill on 1 and 3 December, by 363–166 and 177–65."
+      ],
+      "numbers": [
+        {
+          "v": "14 of 28",
+          "l": "states that have ratified, the Article 368 minimum"
+        },
+        {
+          "v": "363–166",
+          "l": "Lok Sabha vote, 1 Dec"
+        },
+        {
+          "v": "177–65",
+          "l": "Rajya Sabha vote, 3 Dec"
+        },
+        {
+          "v": "1",
+          "l": "state reported to reject it: Kerala"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "States ratified, of 14 needed",
+          "max": 16,
+          "items": [
+            {
+              "l": "Reported ratified, Thu 10 Dec",
+              "v": 14,
+              "t": "14"
+            }
+          ],
+          "marker": {
+            "v": 14,
+            "l": "14 needed"
+          }
+        },
+        {
+          "type": "timeline",
+          "title": "How it has moved",
+          "items": [
+            {
+              "d": "1 Dec",
+              "t": "Lok Sabha passes the bill"
+            },
+            {
+              "d": "3 Dec",
+              "t": "Rajya Sabha passes it"
+            },
+            {
+              "d": "7–8 Dec",
+              "t": "Six states ratify"
+            },
+            {
+              "d": "9–10 Dec",
+              "t": "Eight more ratify; Kerala rejects"
+            },
+            {
+              "d": "By 13 Dec",
+              "t": "Presidential assent expected, per The Tribune’s sources"
+            }
+          ]
+        }
+      ],
+      "developing": true,
+      "short": "Awaiting presidential assent",
+      "know": [
+        "14 of 28 assemblies have ratified, according to two outlets.",
+        "Kerala is the only assembly reported to have rejected it."
+      ],
+      "unknown": [
+        "When the President will give assent; reports say 13 December or next week.",
+        "Whether more states, including Delhi and Haryana, ratified on Friday; we did not find results."
+      ],
+      "next": [
+        {
+          "d": "By 13 Dec",
+          "t": "Presidential assent expected, per The Tribune’s sources"
+        }
+      ],
+      "tags": [
+        "Delimitation",
+        "Women’s quota",
+        "Indian Parliament"
+      ],
+      "related": [
+        "explain-ratification"
+      ],
+      "full": [
+        "The constitutional amendment that links new Lok Sabha and assembly seats to a one-third quota for women has cleared the state-ratification step, according to two outlets. That leaves the President’s signature as the last formal stage.",
+        "## The count",
+        "Outlook India said 14 of the 28 states had ratified by Thursday, meeting the requirement in Article 368(2). It listed Bihar, Manipur, Assam, Madhya Pradesh and Andhra Pradesh on 7 December; Maharashtra on 8 December; Meghalaya, Arunachal Pradesh, Mizoram and Chhattisgarh on Wednesday; and West Bengal, Odisha, Gujarat and Uttarakhand on Thursday. The Tribune’s list matched, though it dated Chhattisgarh to Thursday. Both described all 14 as governed by the BJP-led NDA. We did not find an official tally.",
+        "## Kerala says no",
+        "Kerala’s assembly rejected the resolution on Thursday, the first to do so. The Tribune said the ruling Congress-led front and the opposition Left front both voted against it, while three BJP members voted for it. Chief Minister V. D. Satheesan called the decision historic and said it was the first time the assembly had rejected a constitutional amendment passed by Parliament. Outlook said he argued the amendment undermines cooperative federalism, while opposition leader Pinarayi Vijayan alleged MPs had been pressured to vote for the bill. Karnataka had said earlier in the week that it would not ratify. In Gujarat, AAP opposed the motion, which still passed; in Odisha, Congress walked out and the BJD held a sit-in near the assembly gate, The Tribune reported.",
+        "## What happens next",
+        "The amendment goes to President Droupadi Murmu for assent. The Tribune’s sources expected it by 13 December and said the Delhi and Haryana assemblies were set to meet on Friday; Outlook said a notification was expected next week, without a firm date. Two companion measures, the Delimitation (Second) Bill and a Union Territories amendment, need presidential assent but not state ratification, Outlook said earlier in the week.",
+        "## What it does",
+        "Parliament passed the amendment on 1 December in the Lok Sabha, 363–166, and on 3 December in the Rajya Sabha, 177–65. Outlook said it would expand the Lok Sabha and state assemblies and implement a 33% reservation for women."
+      ],
+      "sources": [
+        {
+          "name": "Outlook India: Delimitation Bill clears another hurdle as 14 states complete ratification",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-ratification-state-assembly-14-states-president-droupadi-murmu-assent"
+        },
+        {
+          "name": "The Tribune: Delimitation Bill clears 14-state ratification test",
+          "url": "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"
+        },
+        {
+          "name": "Outlook India: Delimitation Bill, BJP races to secure ratification from 14 states by 15 December",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-bjp-state-ratification-14-states-december-15"
+        }
+      ],
+      "alt": "Illustration of Parliament’s dome in warm tones."
+    },
+    {
+      "id": "iran-hormuz",
+      "section": "world",
+      "front": true,
+      "rank": 4,
+      "art": "strait",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Strait of Hormuz",
+        "lat": 26.57,
+        "lon": 56.25
+      },
+      "kicker": "Middle East · Iran war",
+      "headline": "Iran says it will bar ships that call at Israeli ports from Hormuz for up to 24 months from 1 January",
+      "dek": "The US and Israel had not answered the announcement, which came as the Guards blamed mines for two tanker explosions and Iran shut schools in five provinces to save fuel.",
+      "body": "Iran’s Gulf Strait Authority said on Friday that from 1 January any ship that stops at Israeli ports will be barred from transiting the Strait of Hormuz for up to 24 months, Al Jazeera reported. Vessels linked to Israel by origin, destination, ownership or charter are barred outright. The US and Israel had not responded when the article was published. Analyst Ali Vaez said “the 24-month horizon is the message,” a sign that Tehran expects a long confrontation.\n\nSeparately, the Revolutionary Guard navy said two “rogue” oil tankers exploded after hitting naval mines, one north of Qeshm Island and one in the east of the strait. That is an Iranian claim and we could not verify it. Iran declared a public holiday on Saturday to manage fuel use, and at least five provinces have closed schools and universities until 21 December.",
+      "when": "Fri 11 Dec",
+      "why": "A longer-term shipping ban would add to the risk on a route the world’s oil market still depends on.",
+      "keyPoints": [
+        "Iran’s Gulf Strait Authority says ships calling at Israeli ports from 1 January face a Hormuz ban of up to 24 months.",
+        "The Guards navy says two “rogue” tankers hit mines and exploded; the claim is unverified and the ships were not named.",
+        "Iran declared a public holiday on Saturday to manage fuel use; schools in at least five provinces are shut to 21 December.",
+        "Iran closed the strait in March after the 28 February US-Israeli attack; the US blockaded Iranian ports in April."
+      ],
+      "numbers": [
+        {
+          "v": "24 months",
+          "l": "longest Hormuz ban announced"
+        },
+        {
+          "v": "1 Jan",
+          "l": "date the ban would start"
+        },
+        {
+          "v": "11.8m",
+          "l": "barrels a day still passing Hormuz, per the IEA"
+        },
+        {
+          "v": "2",
+          "l": "tankers the Guards say hit mines"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "How the standoff has run",
+          "items": [
+            {
+              "d": "28 Feb",
+              "t": "US and Israel attack Iran"
+            },
+            {
+              "d": "March",
+              "t": "Iran closes the strait"
+            },
+            {
+              "d": "April",
+              "t": "US blockades Iranian ports"
+            },
+            {
+              "d": "5 Dec",
+              "t": "Tanker attacks reach the Fujairah transfer area, per the IEA"
+            },
+            {
+              "d": "11 Dec",
+              "t": "Iran announces the 24-month ban"
+            },
+            {
+              "d": "21 Dec",
+              "t": "School closures in five provinces end"
+            },
+            {
+              "d": "1 Jan",
+              "t": "Ban on ships calling at Israeli ports would start"
+            }
+          ]
+        }
+      ],
+      "developing": true,
+      "short": "Hormuz ban announced",
+      "know": [
+        "Iran announced the ban in a post on X on Friday.",
+        "The IEA says Hormuz flows held near 11.8 million barrels a day in its latest report."
+      ],
+      "unknown": [
+        "Whether and how Iran would enforce the ban.",
+        "Who is responsible for the tanker explosions; the Guards’ mine claim is unverified.",
+        "How the US and Israel will respond."
+      ],
+      "next": [
+        {
+          "d": "21 Dec",
+          "t": "School and university closures in the five provinces end"
+        },
+        {
+          "d": "1 Jan",
+          "t": "Hormuz ban on ships calling at Israeli ports would begin"
+        }
+      ],
+      "tags": [
+        "Iran war",
+        "Strait of Hormuz",
+        "Oil"
+      ],
+      "related": [
+        "oil-lowest-august",
+        "house-war-powers"
+      ],
+      "full": [
+        "Iran has added a new condition to the Strait of Hormuz, the narrow waterway that the war has turned into the world’s most watched shipping lane.",
+        "## The announced ban",
+        "Iran’s Gulf Strait Authority posted the statement on X on Friday. It says any ship that stops at “the ports of occupied Palestine” from 1 January 2027 will be barred from transiting Hormuz for up to 24 months, and vessels tied to Israel by origin, destination, ownership or charter are fully barred. Observers told Al Jazeera this goes further than Iran’s existing ban on Israel-linked ships. The article described no enforcement mechanism beyond denying passage.",
+        "## Reactions",
+        "Ali Vaez of the International Crisis Group said the 24-month horizon was the message, a signal that Tehran is preparing for a long confrontation. Chris Featherstone of the University of York called it a notable escalation that pressures the US and Israel to restart negotiations. The UK and European states have condemned Iran’s blockade of commercial shipping but have not joined the US naval blockade, and Gulf states are pushing for a ceasefire, Al Jazeera said. India, China and other Asian countries have negotiated safe passage with Tehran.",
+        "## Tankers and mines",
+        "The Revolutionary Guard navy said two “rogue” oil tankers exploded and caught fire after hitting naval mines, one north of Qeshm Island and one in the eastern part of the strait. Al Jazeera’s live blog did not name the ships or confirm the explosions independently, so treat this as an Iranian claim. The IEA’s monthly report, published Friday, said tanker attacks reached the Fujairah ship-to-ship transfer area on 5 December and that flows through Hormuz held near 11.8 million barrels a day.",
+        "## Pressure at home",
+        "Iran declared a public holiday on Saturday to manage fuel use and to curb the spread of flu, and at least five provinces had already closed schools and universities until 21 December to save energy, Al Jazeera’s live blog said. It did not describe the shortages in detail.",
+        "## Background",
+        "Iran closed the strait in March, shortly after the US and Israel attacked on 28 February, and the US imposed a naval blockade on Iranian ports in April, Al Jazeera said."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Iran’s 24-month Hormuz ban on ships visiting Israeli ports, what we know",
+          "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+        },
+        {
+          "name": "Al Jazeera: Iran war live, Tehran closes some schools to save energy as shortages hit",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+        },
+        {
+          "name": "The National: Gulf attacks wipe out oil supply recovery, IEA says",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+        }
+      ],
+      "alt": "Illustration of a narrow strait between two coastlines."
+    },
+    {
+      "id": "oil-lowest-august",
+      "section": "business",
+      "front": true,
+      "rank": 5,
+      "art": "barrel",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "London",
+        "lat": 51.51,
+        "lon": -0.13
+      },
+      "kicker": "Business · Oil",
+      "headline": "Brent drops about 5% to its lowest since August as US and Israeli politics raise hopes of easing the Iran war",
+      "dek": "Oil is heading for a fifth weekly loss in six weeks, but the IEA calls the 2027 surplus fragile and Gulf exports remain far below pre-war levels.",
+      "body": "Brent crude fell 5.4% to $85.29 a barrel by 1:55 pm GMT on Friday, its lowest since August, and US crude fell 5.3% to $77.58, the Thursday Times reported. Both were on course for a fifth weekly loss in six weeks. Traders pointed to two developments on Thursday: the US House voted 213–208 for a war powers resolution on Iran, and Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s prime minister, which analysts see as making a confrontation with Iran less likely.\n\nPrices are still well above the roughly $72 Brent traded at before the war. The International Energy Agency said Gulf attacks wiped out October’s supply recovery, cut its 2027 supply forecast by 1.3 million barrels a day and called the expected 2027 surplus “fragile.”",
+      "when": "Fri 11 Dec",
+      "why": "Fuel and freight costs follow crude, and India imports most of its oil.",
+      "keyPoints": [
+        "Brent fell 5.4% to $85.29 and US crude 5.3% to $77.58 by 1:55 pm GMT Friday, the Thursday Times said.",
+        "Both are heading for a fifth weekly loss in six weeks; Brent was about $72 before the war.",
+        "The IEA says world supply fell 2.3 million barrels a day in November to 103.1 million and cut its 2027 supply forecast by 1.3 million.",
+        "Gulf exports were about 28% below pre-war levels in November, the IEA said."
+      ],
+      "numbers": [
+        {
+          "v": "$85.29",
+          "l": "Brent at 1:55 pm GMT Friday"
+        },
+        {
+          "v": "–5.4%",
+          "l": "Brent’s fall on the day at that time"
+        },
+        {
+          "v": "103.1m",
+          "l": "barrels a day of world supply in November, per the IEA"
+        },
+        {
+          "v": "28%",
+          "l": "Gulf exports below pre-war levels, per the IEA"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Dollars a barrel",
+          "max": 120,
+          "items": [
+            {
+              "l": "Brent before the war (about)",
+              "v": 72,
+              "t": "~72"
+            },
+            {
+              "l": "US crude, Fri 1:55 pm GMT",
+              "v": 77.58,
+              "t": "77.58"
+            },
+            {
+              "l": "Brent, Fri 1:55 pm GMT",
+              "v": 85.29,
+              "t": "85.29"
+            },
+            {
+              "l": "Brent, Thu close",
+              "v": 90.18,
+              "t": "90.18"
+            },
+            {
+              "l": "Brent peak, past three months",
+              "v": 118,
+              "t": "almost 118"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Oil",
+        "Iran war",
+        "IEA"
+      ],
+      "related": [
+        "iran-hormuz"
+      ],
+      "full": [
+        "Oil has had its sharpest drop in weeks, driven less by a change on the water than by politics in Washington and Jerusalem.",
+        "## The move",
+        "Brent fell 5.4% to $85.29 a barrel by 1:55 pm GMT on Friday and was down as much as 6% during the day, the Thursday Times reported. US crude fell 5.3% to $77.58. Both were heading for a fifth weekly loss in six weeks. Earlier in the day, Garowe Online had Brent down about 3% at around $87.50 from Thursday’s $90.18 close, and said it remained well below a peak of almost $118 in the past three months. InvestSights’ feed put US crude at $77.69, down 4.46%, for the day.",
+        "## Why it fell",
+        "Two political developments on Thursday raised hopes that the Iran war could ease. The US House voted 213–208 for a resolution directing President Trump to pull forces out of hostilities with Iran unless Congress authorises them, which the Thursday Times called likely largely symbolic, and Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s prime minister. IG’s Chris Beauchamp said the Trump–Netanyahu coalition that started the war “has been neutered by elections in both countries,” which he argued raises hopes of a lasting deal. No peace deal had been announced.",
+        "## What the IEA says",
+        "The IEA’s monthly report, published Friday, said world supply fell 2.3 million barrels a day in November to 103.1 million, with lower Middle East output behind more than half the drop. It cut its 2027 supply forecast by 1.3 million barrels a day to 106.9 million, citing geopolitical risk and a slower Gulf recovery. Gulf exports fell almost 1 million barrels a day to 17.8 million, 28% below pre-war levels. The agency still expects a 2027 surplus of 2.5 million barrels a day, down from 3.8 million last month, which it called “fragile” and contingent on Gulf flows, The National reported.",
+        "## Shipping costs",
+        "ING strategists said recent attacks had spread beyond the Strait of Hormuz to areas near Fujairah and Sohar, where ship-to-ship transfers happen, causing some tankers to delay or wait offshore. Goldman Sachs estimated November’s average crude shipping cost at about $15 a barrel, five times the 2025 average."
+      ],
+      "sources": [
+        {
+          "name": "The Thursday Times: Oil falls over 5% to lowest since August on Iran hopes",
+          "url": "https://thursdaytimes.com/2026/12/11/news/economy/oil-falls-lowest-since-august-iran-peace-hopes/"
+        },
+        {
+          "name": "Garowe Online: Oil heads for weekly loss as US House vote and Israel’s new government ease Iran war fears",
+          "url": "https://www.garoweonline.com/en/business/markets/oil-heads-for-weekly-loss-as-us-house-vote-and-israels-new-government-ease-iran-war-fears"
+        },
+        {
+          "name": "The National: Gulf attacks wipe out oil supply recovery, IEA says",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+        },
+        {
+          "name": "InvestSights: market overview, 11 December close",
+          "url": "https://investsights.in"
+        }
+      ],
+      "alt": "Illustration of an oil barrel with a falling arrow."
+    },
+    {
+      "id": "eisenkot-government",
+      "section": "world",
+      "front": true,
+      "rank": 6,
+      "art": "olive",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Jerusalem",
+        "lat": 31.77,
+        "lon": 35.21
+      },
+      "kicker": "Middle East · Israel",
+      "headline": "Eisenkot’s first day: an eight-member security cabinet, a call with Trump and no letup in Gaza strikes",
+      "dek": "The new prime minister’s first decisions were about security, while Palestinians and analysts said little had changed on the ground and Netanyahu vowed to bring the government down.",
+      "body": "At its first meeting, Gadi Eisenkot’s government approved an eight-member national security cabinet as its first decision, the Times of Israel reported. Yair Golan is national security minister, Avigdor Liberman defence minister and Yair Lapid foreign minister; Lapid took a call from US Secretary of State Marco Rubio on Thursday night. Eisenkot called it a “very charged period” and said he would work for all citizens.\n\nTrump said he had invited Eisenkot to the White House; the prime minister’s office readout of their call did not mention an invitation. In Gaza and the West Bank, Israeli forces killed at least three people in the government’s first hours, Al Jazeera reported, and its correspondent said “the reality on the ground has not changed.” Netanyahu, now leader of the opposition, has vowed to topple the government.",
+      "when": "Fri 11 Dec",
+      "why": "A new government has taken office, but its first day showed continuity in the war and a minority that must win outside votes.",
+      "keyPoints": [
+        "Its first decision, the Times of Israel said, was an eight-member national security cabinet.",
+        "Golan, Liberman and Lapid lead national security, defence and foreign affairs; Lapid spoke with Rubio on Thursday night.",
+        "Al Jazeera counted at least three Palestinians killed in the first hours; its reporter said the reality on the ground has not changed.",
+        "Trump says he invited Eisenkot to the White House; Eisenkot’s readout of the call does not mention it."
+      ],
+      "numbers": [
+        {
+          "v": "8",
+          "l": "members of the new national security cabinet"
+        },
+        {
+          "v": "58–50",
+          "l": "confidence vote, Thu 10 Dec"
+        },
+        {
+          "v": "3+",
+          "l": "people killed in Gaza and the West Bank in the first hours, per Al Jazeera"
+        },
+        {
+          "v": "15th",
+          "l": "prime minister of Israel"
+        }
+      ],
+      "tags": [
+        "Israel",
+        "Netanyahu",
+        "Gaza"
+      ],
+      "full": [
+        "Israel’s new government spent its first day on security appointments and a first round of foreign calls, while the war and the occupation went on as before.",
+        "## First decisions",
+        "The Times of Israel reported that the government’s first act was to approve an eight-member national security cabinet. Yair Golan is national security minister, Avigdor Liberman is defence minister and Yair Lapid is foreign minister. At the first cabinet meeting Eisenkot called it a “very charged period” and said he would work for all citizens, after outgoing prime minister Benjamin Netanyahu told the incoming government it was controlled by terror supporters. Iran’s security chief Mohsen Rezaei hailed Netanyahu’s ouster as a defeat, the Times of Israel said.",
+        "## Washington",
+        "Lapid took a call from Secretary of State Marco Rubio, who said he looked forward to strengthening US-Israel cooperation. Trump said he had invited Eisenkot to the White House; Eisenkot’s office readout of the call mentioned no invitation, only commitments to strengthen ties, the Times of Israel reported.",
+        "## Gaza and the West Bank",
+        "Al Jazeera reported that Israeli forces killed at least three people in Gaza and the West Bank in the government’s first hours. Palestinian news agency Wafa, which it cited, said Munir Rami Qadah, 22, was shot dead near Ramallah hours after signing his marriage contract, and that settlers from a new outpost attacked Palestinians near Hebron. In Gaza, an air raid on a tent southeast of Gaza City killed two people and a strike in Khan Younis wounded five. The Times of Israel’s live blog carried a report of eight Gazans killed in strikes, with the army saying it targeted operatives; we read the headline only. Al Jazeera’s Nour Khaled said “the reality on the ground has not changed,” and Palestinian politician Mustafa Barghouti said the new programme is about “managing the occupation, not ending it.” Those are their views.",
+        "## The judiciary and the inquiry",
+        "Al Jazeera reported that on Wednesday the Knesset repealed a Netanyahu-era law that gave the government influence over how judges are appointed, and gave a preliminary reading to a bill for a state commission of inquiry into the 7 October 2023 attack. Law professor Netta Barak-Corren told it the Communications Law and the Attorney General’s Law could be next targets; that is her expectation, not a government announcement.",
+        "## The minority problem",
+        "The government won its confidence vote 58–50 and has no majority of its own, so each law will need outside votes. Netanyahu has promised to bring it down."
+      ],
+      "sources": [
+        {
+          "name": "The Times of Israel: live blog, December 11",
+          "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+        },
+        {
+          "name": "Al Jazeera: Israel launches deadly attacks in Gaza and West Bank as Eisenkot takes power",
+          "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
+        },
+        {
+          "name": "Al Jazeera: Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
+          "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy"
+        }
+      ],
+      "alt": "Illustration of an olive branch on a green field."
+    },
+    {
+      "id": "modi-tour",
+      "section": "india",
+      "front": true,
+      "rank": 7,
+      "art": "globe",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Ottawa",
+        "lat": 45.42,
+        "lon": -75.7
+      },
+      "kicker": "India · Foreign policy",
+      "headline": "Modi reaches Canada with a trade deal in sight; leaders are expected to announce talks concluded in Ottawa on Saturday",
+      "dek": "A joint statement is expected to confirm the end of negotiations on a comprehensive economic partnership, with formal signing slated for 2027, while Sikh protesters press for accountability over Nijjar’s killing.",
+      "body": "Prime Minister Narendra Modi landed in Toronto on Friday, on the second leg of his four-nation tour and his first bilateral visit to Canada since 2015. About 30,000 people attended a diaspora rally at the Rogers Centre; Prime Minister Mark Carney and Foreign Minister Anita Anand did not attend, and Carney called it “more of a personal event,” Arab News reported. Pro-Khalistan protesters demonstrated outside.\n\nModi meets Carney in Ottawa on Saturday. A joint statement is expected to say negotiations on a comprehensive economic partnership agreement have concluded, with formal signing planned for 2027, Bytewire reported. Lentils and yellow peas remain a sticking point. The two sides expelled six diplomats each in October 2024 after Canada alleged Indian involvement in the killing of Hardeep Singh Nijjar, which India denies. Modi then flies to Miami for the G20 on 14–15 December and to Brussels on 16–17 December.",
+      "when": "Fri 11 Dec",
+      "why": "A concluded trade deal would mark the end of a two-year freeze in India–Canada relations.",
+      "keyPoints": [
+        "Modi arrived in Toronto on Friday; about 30,000 attended a diaspora rally that Carney did not join.",
+        "A joint statement on Saturday is expected to confirm that trade talks have concluded; signing is slated for 2027.",
+        "India wants Canada to pledge over $100 billion in long-term investment; lentils and yellow peas are a sticking point.",
+        "After Canada: the G20 in Miami on 14–15 December, then Brussels on 16–17 December."
+      ],
+      "numbers": [
+        {
+          "v": "30,000",
+          "l": "people at the Toronto rally, per Bytewire"
+        },
+        {
+          "v": "$7.97bn",
+          "l": "bilateral goods trade in 2025-26, down 8.2%"
+        },
+        {
+          "v": "7",
+          "l": "negotiating rounds held this year"
+        },
+        {
+          "v": "2027",
+          "l": "year formal signing is slated"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "The itinerary",
+          "items": [
+            {
+              "d": "10–11 Dec",
+              "t": "Czech Republic: talks in Prague"
+            },
+            {
+              "d": "11–12 Dec",
+              "t": "Canada: Toronto, then Ottawa on Saturday"
+            },
+            {
+              "d": "14–15 Dec",
+              "t": "G20 summit, Miami"
+            },
+            {
+              "d": "16–17 Dec",
+              "t": "Brussels: meetings with EU leaders"
+            }
+          ]
+        }
+      ],
+      "developing": true,
+      "short": "Canada trade deal expected",
+      "know": [
+        "Modi is in Canada and meets Carney in Ottawa on Saturday.",
+        "Canada’s foreign-policy paper of 9 December calls India a “trusted partner,” Bytewire reported."
+      ],
+      "unknown": [
+        "Whether the joint statement will announce concluded negotiations, as expected.",
+        "How the lentils and yellow peas dispute will be settled."
+      ],
+      "next": [
+        {
+          "d": "Sat 12 Dec",
+          "t": "Modi–Carney talks and joint statement in Ottawa"
+        },
+        {
+          "d": "14–15 Dec",
+          "t": "G20 summit, Miami"
+        },
+        {
+          "d": "16–17 Dec",
+          "t": "Brussels: meetings with EU leaders"
+        }
+      ],
+      "tags": [
+        "Narendra Modi",
+        "India–Canada",
+        "Trade"
+      ],
+      "related": [
+        "g20-miami"
+      ],
+      "full": [
+        "Modi’s visit to Canada is meant to mark the end of a diplomatic freeze that began when the two countries expelled each other’s diplomats in 2024.",
+        "## Toronto",
+        "Modi arrived in Toronto on Friday and posted that it was the start of the first leg of a “special Canada visit,” Arab News reported. About 30,000 people attended a diaspora rally at the Rogers Centre, Bytewire said, while pro-Khalistan protesters gathered across the street demanding accountability for the killing of Hardeep Singh Nijjar. Carney and Foreign Minister Anita Anand did not attend; Carney called the rally “more of a personal event.”",
+        "## The trade talks",
+        "Negotiators have held seven rounds this year, and Canadian officials said on Thursday the talks were in their final stages, Bytewire reported. Commerce Minister Piyush Goyal arrived in Ottawa on Friday to help close the deal. A joint statement is expected on Saturday to confirm that negotiations on the comprehensive economic partnership agreement have ended; formal signing is slated for 2027. Arab News said the deal would cover goods, services, investment, digital trade, labour mobility and artificial intelligence, and that Modi wants closer ties on energy and critical minerals while Carney wants new markets as US tariffs strain trade. India wants Canada to pledge over $100 billion in long-term investment, largely from pension funds; lentils and yellow peas are a sticking point, with a compromise on tariff-rate quotas under discussion. Bilateral goods trade fell 8.23% to $7.97 billion in 2025-26, with India running a $1.38 billion surplus.",
+        "## The background",
+        "Nijjar, a Canadian Sikh separatist, was shot outside a temple in Surrey, British Columbia, in 2023. Canada alleged a link to Indian government agents, which India denied. In October 2024 Canada expelled six Indian officials and India expelled six Canadian diplomats. The World Sikh Organization of Canada has urged Carney to press Modi for full cooperation with the investigations, Arab News reported.",
+        "## What comes next",
+        "Modi flies on to Miami for the G20 summit on 14–15 December, where he is to address three sessions, including one on energy security, and then to Brussels on 16–17 December for a joint meeting with European Council President António Costa and Commission President Ursula von der Leyen to review India–EU ties, the Deccan Herald reported. Earlier reports this week said an India–EU trade agreement would be signed in Brussels; the itinerary we read today speaks only of a review of ties."
+      ],
+      "sources": [
+        {
+          "name": "Arab News: India’s Modi arrives in Canada with a trade deal in sight",
+          "url": "https://www.arabnews.pk/world/indias-modi-arrives-in-canada-with-a-trade-deal-in-sight-2-years-after-diplomatic-expulsions-3009747"
+        },
+        {
+          "name": "Bytewire News: Modi addresses Toronto rally as India and Canada finalize trade talks",
+          "url": "https://bytewire.news/modi-addresses-toronto-rally-as-india-and-canada-finalize-trade-talks/"
+        },
+        {
+          "name": "Deccan Herald: PM Modi to visit Czech Republic, Canada, US and Belgium, 10–17 December",
+          "url": "https://www.deccanherald.com/india/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-december-10-17-4245321"
+        }
+      ],
+      "alt": "Illustration of a globe with a route marked across it."
+    },
+    {
+      "id": "house-war-powers",
+      "section": "world",
+      "front": true,
+      "rank": 8,
+      "art": "capitol",
+      "at": "2026-12-10",
+      "geo": {
+        "place": "Washington, DC",
+        "lat": 38.89,
+        "lon": -77.01
+      },
+      "kicker": "United States · Iran war",
+      "headline": "House votes 213–208 to direct Trump to pull US forces out of hostilities with Iran unless Congress approves",
+      "dek": "Four Republicans joined 209 Democrats on a resolution described as largely symbolic; the Senate rejected a similar House-passed measure in November and a veto would be hard to override.",
+      "body": "The House of Representatives on Thursday passed a war powers resolution 213–208 that would direct President Trump to withdraw US forces from hostilities with Iran unless Congress authorises them. Four Republicans joined 209 Democrats; the White House opposed it. The resolution does not by itself end military operations, and its legal force is disputed. Garowe Online said it now goes to the Senate, which rejected the previous House-passed version in November.\n\nAl Jazeera called it the House’s fourth such passage and said a Trump veto would need a two-thirds majority in both chambers to override, a threshold it called likely insurmountable. Senate Democrats also failed on Friday to attach Iran-war limits to the funding stopgap. Chuck Schumer said Democrats, who take control of both chambers in January, will act after 3 January.",
+      "when": "Thu 10 Dec",
+      "why": "It shows growing congressional pressure over the war, but not a way to end it before January.",
+      "keyPoints": [
+        "The House voted 213–208; four Republicans joined 209 Democrats and the White House opposed it.",
+        "The resolution does not by itself end operations; the Thursday Times called it likely largely symbolic.",
+        "The Senate rejected the previous House-passed version in November; a veto would need a two-thirds override.",
+        "Oil fell more than 5% on Friday as the vote and Israel’s change of government raised hopes of de-escalation."
+      ],
+      "numbers": [
+        {
+          "v": "213–208",
+          "l": "House vote, Thu 10 Dec"
+        },
+        {
+          "v": "4",
+          "l": "Republicans who voted yes"
+        },
+        {
+          "v": "209",
+          "l": "Democrats who voted yes"
+        },
+        {
+          "v": "2/3",
+          "l": "majority in each chamber needed to override a veto"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "House vote",
+          "max": 250,
+          "items": [
+            {
+              "l": "For",
+              "v": 213,
+              "t": "213"
+            },
+            {
+              "l": "Against",
+              "v": 208,
+              "t": "208"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "War powers",
+        "US Congress",
+        "Iran war"
+      ],
+      "related": [
+        "us-shutdown",
+        "iran-hormuz"
+      ],
+      "full": [
+        "The House has again voted to press for an end to the US war with Iran, but the measure is more a statement of intent than a way to stop the fighting.",
+        "## The vote",
+        "The House passed the war powers resolution 213–208 on Thursday. Four Republicans joined 209 Democrats in support, and the White House opposed it, Garowe Online reported. Al Jazeera called it the House’s fourth passage of such a resolution.",
+        "## What it can and cannot do",
+        "The resolution directs the president to remove US forces from hostilities with Iran unless Congress authorises them. It does not by itself end military operations. The Thursday Times said it lacks the force of law and is likely largely symbolic, and the Times of Israel’s live blog said its legal force is disputed. It now goes to the Senate, which rejected the previous House-passed version in November. If it passed both chambers, Trump could veto it, and overriding a veto would need a two-thirds majority in both, which Al Jazeera called likely insurmountable.",
+        "## The wider pressure",
+        "Al Jazeera said a letter from 116 foreign policy experts urged Congress to use its power of the purse to end the war. Senate Democrats tried on Friday to attach limits to the funding stopgap and were blocked. Schumer said Democrats, who take control of both chambers in January, will act after 3 January.",
+        "## Markets",
+        "Oil fell more than 5% on Friday, with traders citing the vote and Israel’s change of government as raising hopes that the war could ease."
+      ],
+      "sources": [
+        {
+          "name": "Garowe Online: Oil heads for weekly loss as US House vote and Israel’s new government ease Iran war fears",
+          "url": "https://www.garoweonline.com/en/business/markets/oil-heads-for-weekly-loss-as-us-house-vote-and-israels-new-government-ease-iran-war-fears"
+        },
+        {
+          "name": "Al Jazeera: US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+          "url": "https://aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff"
+        },
+        {
+          "name": "The Thursday Times: Oil falls over 5% to lowest since August on Iran hopes",
+          "url": "https://thursdaytimes.com/2026/12/11/news/economy/oil-falls-lowest-since-august-iran-peace-hopes/"
+        },
+        {
+          "name": "The Times of Israel: live blog, December 11",
+          "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+        }
+      ],
+      "alt": "Illustration of the Capitol dome in warm tones."
+    },
+    {
+      "id": "ebola-drc",
+      "section": "health",
+      "front": true,
+      "rank": 9,
+      "art": "ribbon",
+      "at": "2026-12-09",
+      "geo": {
+        "place": "Bunia, Ituri, DR Congo",
+        "lat": 1.57,
+        "lon": 30.25
+      },
+      "kicker": "Health · DR Congo",
+      "headline": "WHO warns Ebola cases will surge in Ituri as fighting cuts supply routes, and asks the UN for a six-month truce",
+      "dek": "The outbreak had reached 12,550 cases and 6,209 deaths by 2 December, and clashes blocked medical supplies on the road from Bunia for two weeks, WHO says.",
+      "body": "The World Health Organization expects Ebola cases to rise in Ituri province, where they had been falling for months, because fighting on the road linking Bunia to the rest of the province forced medical officials to flee and blocked supplies for two weeks, WHO incident manager Catherine Smallwood said, according to Reuters. As of 2 December the outbreak stood at 12,550 cases and 6,209 deaths across eight provinces, a crude fatality rate of 49.5%. Ituri and North Kivu produced more than 90% of new cases in the 21 days to that date.\n\nOn Wednesday WHO chief Tedros Adhanom Ghebreyesus asked the UN Security Council to demand a truce of at least six months in eastern Congo, The Associated Press reported. We did not find the Council’s response.",
+      "when": "Wed 9 Dec",
+      "why": "Without safe access, health workers cannot trace contacts or move supplies, so the outbreak can keep growing.",
+      "keyPoints": [
+        "WHO says cases will likely surge in Ituri after clashes blocked supplies on the Bunia road for two weeks.",
+        "As of 2 December: 12,550 cases and 6,209 deaths in eight provinces; Ituri and North Kivu hold over 90% of recent cases.",
+        "Tedros asked the Security Council on Wednesday for a truce of at least six months.",
+        "Two workers for a WHO contractor carrying Ebola supplies were killed on Saturday; the attackers were not identified."
+      ],
+      "numbers": [
+        {
+          "v": "12,550",
+          "l": "cases as of 2 Dec, per WHO"
+        },
+        {
+          "v": "6,209",
+          "l": "deaths as of 2 Dec"
+        },
+        {
+          "v": "49.5%",
+          "l": "crude fatality rate"
+        },
+        {
+          "v": "8",
+          "l": "provinces with cases"
+        }
+      ],
+      "developing": true,
+      "short": "Truce request pending",
+      "know": [
+        "WHO asked the Security Council for a truce of at least six months on Wednesday.",
+        "Violence closed 18 health facilities in the Nizi area and displaced about 80% of its people."
+      ],
+      "unknown": [
+        "Whether the Security Council will act on the truce request; we found no response.",
+        "How fast cases will rise in Ituri now that supply routes are cut."
+      ],
+      "next": [
+        {
+          "d": "Not announced",
+          "t": "Security Council response to the truce request"
+        }
+      ],
+      "tags": [
+        "Ebola",
+        "DR Congo",
+        "WHO"
+      ],
+      "full": [
+        "Congo’s Ebola outbreak is heading into a harder phase, because the response depends on roads and clinics that fighting keeps cutting off.",
+        "## The warning",
+        "Reuters, in a report carried by Al Jazeera on 8 December, quoted WHO incident manager Catherine Smallwood saying fighting in eastern Congo will likely cause a surge of cases in Ituri, where they had been falling for months. Clashes on the road linking Bunia to other parts of Ituri forced medical officials to flee and blocked supplies for two weeks. On Monday Tedros said conflict makes containment “nearly impossible.”",
+        "## The numbers",
+        "As of 2 December, WHO counted 12,550 cases and 6,209 deaths, a crude fatality rate of 49.5%, with cases in eight provinces. Ituri and North Kivu accounted for more than 90% of new cases in the 21 days before 2 December. Reports differ slightly because they count at different dates, so we give each figure with its date.",
+        "## Violence and access",
+        "In the Nizi area, violence fully closed 18 health facilities and displaced about 80% of the population. The Congolese army is fighting the CRP, an armed group led by Thomas Lubanga, whom Al Jazeera described as a convicted war criminal. In late November the CRP halted its advance toward Bunia, citing talks mediated by Uganda’s president, but fighting has since resumed. On Saturday, two workers for a WHO contractor transporting Ebola supplies were killed; the attackers were not identified.",
+        "## The truce request",
+        "On Wednesday Tedros asked the UN Security Council to demand a truce of at least six months in eastern Congo to help control the epidemic, The Associated Press reported. A photo caption on the same report showed an Ebola burial team protesting unpaid wages outside Bunia General Hospital on 7 December. We did not find any response from the Council."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera (Reuters): Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+          "url": "https://aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns"
+        },
+        {
+          "name": "CTV News (AP): UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo",
+          "url": "https://www.ctvnews.ca/health/article/un-health-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo/"
+        }
+      ],
+      "alt": "Illustration of a red awareness ribbon."
+    },
+    {
+      "id": "india-markets",
+      "section": "markets",
+      "front": true,
+      "rank": 10,
+      "art": "chart",
+      "type": "data",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Mumbai",
+        "lat": 18.93,
+        "lon": 72.83
+      },
+      "kicker": "Markets · India",
+      "headline": "Sensex jumps 784 points and Nifty closes at 25,922 as banks, autos and airlines lead; Swiggy rises 12.7%",
+      "dek": "Nifty 50 gained 0.79% and Sensex 0.93% on Friday, reversing Thursday’s fall, while Patanjali Foods and PI Industries each dropped about 15%.",
+      "body": "Indian shares recovered on Friday. The Sensex closed at 84,623.56, up 783.79 points or 0.93%, and the Nifty 50 at 25,921.80, up 202.35 points or 0.79%. Bank Nifty rose 1.07% to 64,552.90. Airlines (+2.8%), auto components (+1.5%) and automobiles (+1.4%) led among sectors, while FMCG (−0.9%) and metals and mining (−0.8%) lagged, InvestSights’ digest said.\n\nSwiggy gained 12.7% and Craftsman Automation 6.8%; Patanjali Foods fell 15.5% and PI Industries 15.3% among Nifty 500 stocks. IT shares swung on headlines about AI demand and higher US H-1B wage benchmarks. BSE announced tighter margin and surveillance measures on specified securities. Crude fell 4.5% to $77.69 and the rupee strengthened 0.26% to 92.42 per dollar. This is descriptive data, not investment advice.",
+      "when": "Fri 11 Dec",
+      "why": "Banks and autos led the rebound, while IT stocks and BSE’s surveillance changes are what traders will watch on Monday.",
+      "keyPoints": [
+        "The Sensex rose 783.79 points (0.93%) to 84,623.56; the Nifty 50 rose 202.35 (0.79%) to 25,921.80; Bank Nifty gained 1.07%.",
+        "Airlines +2.8%, auto components +1.5% and automobiles +1.4% led; FMCG −0.9% and metals and mining −0.8% lagged.",
+        "Breadth was soft: 44.7% of stocks rose, and InvestSights’ sentiment label was “Mild Optimism” at 57.0.",
+        "Crude in the feed fell 4.46% to $77.69 a barrel, and USD/INR eased 0.26% to 92.42."
+      ],
+      "numbers": [
+        {
+          "v": "84,623.56",
+          "l": "Sensex close, Fri 11 Dec"
+        },
+        {
+          "v": "25,921.80",
+          "l": "Nifty 50 close"
+        },
+        {
+          "v": "+0.93%",
+          "l": "Sensex change on the day"
+        },
+        {
+          "v": "92.42",
+          "l": "rupees per dollar"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "ranges"
+        },
+        {
+          "type": "movers"
+        }
+      ],
+      "tags": [
+        "Sensex",
+        "Markets",
+        "BSE"
+      ],
+      "related": [
+        "oil-lowest-august"
+      ],
+      "full": [
+        "Indian benchmarks rebounded on Friday, led by banks, autos and airlines, after a fall on Thursday.",
+        "## The indices",
+        "The Sensex gained 783.79 points to 84,623.56 after a range of 83,317.45 to 84,708.39. The Nifty 50 rose 202.35 points to 25,921.80, between 25,549.90 and 25,953.90. Bank Nifty gained 683.35 points to 64,552.90. The feed’s Thursday close for the Sensex was 83,839.77, which differs from the 83,968.29 we reported yesterday; the day’s change here uses the feed’s figure. InvestSights’ breadth reading showed 44.7% of stocks rising and 55.3% falling, with an overall sentiment score of 57.0, “Mild Optimism.”",
+        "## Sectors and stocks",
+        "Airlines averaged +2.8%, auto components +1.5%, automobiles +1.4%, cement and building +0.9%, oil, gas and energy +0.6% and banking +0.4%. FMCG fell 0.9%, metals and mining 0.8% and chemicals 0.4%. Among Nifty 500 stocks, Swiggy gained 12.67%, Craftsman Automation 6.75%, Carborundum Universal 5.51%, Apollo Tyres 5.1% and Crompton Greaves Consumer Electricals 4.97%. Patanjali Foods fell 15.47%, PI Industries 15.27%, Trident 4.48%, Welspun Corp 4.17% and GE Vernova T&D India 4.04%.",
+        "## IT and exchange rules",
+        "The digest’s headlines for IT stocks pointed both ways: rises as investors rotated into software services and weighed AI and client demand, and falls after the US raised H-1B wage benchmarks. Its sector table put IT and technology at +0.29% on average. BSE announced higher margin requirements for securities with specified share encumbrance, 100% margins and trade-for-trade controls under its surveillance frameworks, and lower GSM stages for eligible securities from 14 December.",
+        "## Commodities and the rupee",
+        "Gold rose 1.04% to $3,743.40 an ounce and silver 1.85% to $43.97. Crude oil fell 4.46% to $77.69 a barrel as oil sold off worldwide. The rupee strengthened 0.26% to 92.42 per dollar. This is descriptive data, not investment advice."
+      ],
+      "sources": [
+        {
+          "name": "InvestSights: market overview, 11 December close",
+          "url": "https://investsights.in"
+        },
+        {
+          "name": "InvestSights: AI market digest, 12 December",
+          "url": "https://investsights.in"
+        }
+      ],
+      "alt": "Illustration of a rising line chart."
+    },
+    {
+      "id": "cricket-perth",
+      "section": "sports",
+      "front": true,
+      "rank": 11,
+      "art": "cricket",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Perth",
+        "lat": -31.95,
+        "lon": 115.89
+      },
+      "kicker": "Cricket · Australia v New Zealand",
+      "headline": "New Zealand reach 383 for 7 to lead by four runs at stumps on day three in Perth, after Nicholls’s hundred",
+      "dek": "Henry Nicholls made his 13th Test century and Tom Blundell and Glenn Phillips added 141, which ABC called a New Zealand record against Australia.",
+      "body": "New Zealand finished day three at 383 for 7, four runs ahead of Australia’s 379, after Henry Nicholls made his 13th Test century, his first against Australia, ABC (Australia) reported. Nicholls resumed on 74 and was caught by Pat Cummins off Corey Rocchiccioli, who also had Daryl Mitchell stumped and Glenn Phillips caught for 79 near stumps. Phillips and Tom Blundell, who made 58, added 141, which ABC called a New Zealand record against Australia.\n\nABC’s analysis said New Zealand’s chances of winning are slightly better than Australia’s, though a draw is also likely, and that Australia’s fielding was a weakness. Day four starts at about 7:50 am IST on Saturday. Matt Henry, who has a back injury, bowled only 12 overs on day one and is unlikely to bowl in the second innings, ABC said.",
+      "when": "Fri 11 Dec",
+      "why": "New Zealand have the first-innings lead with three wickets in hand, so day four decides who is under pressure.",
+      "keyPoints": [
+        "New Zealand were 383 for 7 at stumps, four runs ahead of Australia’s 379.",
+        "Nicholls made his 13th Test hundred, his first against Australia; Rocchiccioli took the wickets of Conway, Nicholls, Mitchell and Phillips.",
+        "Blundell and Phillips added 141, a New Zealand record against Australia, per ABC News.",
+        "Day four starts at about 7:50 am IST on Saturday."
+      ],
+      "numbers": [
+        {
+          "v": "383/7",
+          "l": "New Zealand at stumps, day 3"
+        },
+        {
+          "v": "379",
+          "l": "Australia’s first innings"
+        },
+        {
+          "v": "13th",
+          "l": "Test hundred for Nicholls"
+        },
+        {
+          "v": "141",
+          "l": "Blundell–Phillips stand"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "The Test so far",
+          "items": [
+            {
+              "d": "Wed 9 Dec",
+              "t": "Day one: Jack Clayton unbeaten on 109"
+            },
+            {
+              "d": "Thu 10 Dec",
+              "t": "Day two: Australia 379; New Zealand 148 for 2"
+            },
+            {
+              "d": "Fri 11 Dec",
+              "t": "Day three: New Zealand 383 for 7"
+            },
+            {
+              "d": "Sat 12 Dec",
+              "t": "Day four, about 7:50 am IST"
+            }
+          ]
+        }
+      ],
+      "next": [
+        {
+          "d": "Sat 12 Dec",
+          "t": "Day four, about 7:50 am IST"
+        }
+      ],
+      "tags": [
+        "Cricket",
+        "Test cricket"
+      ],
+      "related": [
+        "sports-weekend"
+      ],
+      "full": [
+        "New Zealand turned a first-innings deficit into a lead on day three of the first Test, and Australia’s fielding let them.",
+        "## Nicholls’s hundred",
+        "Nicholls resumed on 74 not out and reached his 13th Test hundred, his first against Australia, in the 75th over; he was given out caught behind in the 66th over before a review overturned the decision, ABC’s live blog said. He was later caught by Pat Cummins, who took a diving catch off Corey Rocchiccioli.",
+        "## The wickets",
+        "Will O’Rourke, the nightwatchman, was caught by Cam Green off Scott Boland for 3 and Rachin Ravindra was caught by Steve Smith off Mitchell Starc for 12. Rocchiccioli, on debut, later had Daryl Mitchell stumped and Phillips caught for 79 near stumps. Cummins finished the day without a wicket.",
+        "## The stand",
+        "Blundell, who made 58, and Phillips added 141, which ABC’s analysis called a New Zealand record against Australia. That took New Zealand to 383 for 7, four runs ahead.",
+        "## What it means",
+        "ABC said New Zealand’s chances of winning are slightly better than Australia’s, though a draw is also likely, and flagged Australia’s fielding as a weakness. Matt Henry, who has a back injury, bowled only 12 overs on day one, and his chances of bowling in the second innings look slim, ABC said earlier in the match."
+      ],
+      "sources": [
+        {
+          "name": "ABC News: New Zealand ahead in Perth with energy and intent Pat Cummins’s side lacks",
+          "url": "https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-analysis/107491434"
+        },
+        {
+          "name": "ABC News: day-three live updates",
+          "url": "https://www.abc.net.au/news/2026-12-11/live-updates-australia-vs-new-zealand-perth-test-day-three/107488984"
+        },
+        {
+          "name": "ABC News: Rocchiccioli takes his first Test wicket (day two)",
+          "url": "https://www.abc.net.au/news/2026-12-11/return-tomorrow-rocchiccioli-recalls-meeting-test-star-smith/107487380"
+        }
+      ],
+      "alt": "Illustration of a cricket bat and ball on green."
+    },
+    {
+      "id": "pak-afghan-strikes",
+      "section": "world",
+      "rank": 12,
+      "art": "radar",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Chagai, Balochistan",
+        "lat": 29.1,
+        "lon": 63.1
+      },
+      "kicker": "South Asia · Pakistan and Afghanistan",
+      "headline": "Pakistan tells the UN it reserves the right to self-defence against Afghan-based militants; border crossings stay shut",
+      "dek": "An envoy at the Security Council and a minister in the Senate set out a hard line after the Reko Diq attack, with transit trade through the crossings down sharply.",
+      "body": "Pakistan’s UN ambassador, Syed Haider Shah, told the Security Council on Friday that Pakistan “reserves the right to self-defence” against cross-border terrorism from Afghanistan and accused the Taliban of letting militant groups operate from Afghan soil, Dawn reported. He said more than 4,700 Pakistanis had died in three years in terrorism originating there, and cited the recent attack on a camp at the Reko Diq mining project, where he said six Pakistanis, two South Africans and one Australian were killed.\n\nIn the Senate, Minister Tariq Fazal Chaudhry said the border crossings, closed since October 2025, will stay shut until security improves. Transit trade fell to 11,592 containers worth $367 million in FY26, from nearly 89,000 worth $5 billion before the Taliban returned. Dawn’s second report put the Reko Diq toll at eight, so the figures differ.",
+      "when": "Fri 11 Dec",
+      "why": "Two neighbours that have traded strikes this year are now taking their dispute to the UN while trade stays frozen.",
+      "keyPoints": [
+        "Pakistan’s UN envoy said it “reserves the right to self-defence” and demanded “concrete and verifiable actions” from the Taliban.",
+        "He said more than 4,700 Pakistanis have died in three years in terrorism he traced to Afghanistan.",
+        "A minister told the Senate the border crossings, shut since October 2025, will stay closed until security improves.",
+        "Reports differ on the Reko Diq toll: nine killed per the envoy, eight per Dawn’s second report."
+      ],
+      "numbers": [
+        {
+          "v": "4,700+",
+          "l": "Pakistanis killed in three years, per Pakistan’s UN envoy"
+        },
+        {
+          "v": "11,592",
+          "l": "transit containers in FY26, from nearly 89,000 before"
+        },
+        {
+          "v": "$367m",
+          "l": "value of FY26 transit trade"
+        },
+        {
+          "v": "8–9",
+          "l": "killed at Reko Diq; reports differ"
+        }
+      ],
+      "tags": [
+        "Pakistan",
+        "Afghanistan",
+        "Balochistan"
+      ],
+      "full": [
+        "Pakistan used two stages on Friday, the UN Security Council and its own Senate, to restate that it will not reopen its Afghan border or give up the option of acting against militants it says shelter in Afghanistan.",
+        "## At the UN",
+        "Ambassador Syed Haider Shah accused the Taliban of letting terrorist groups operate from Afghan soil and named the TTP, the BLA and its Majeed Brigade, the BLF, ISIL-K, ETIM and al-Qaeda, alleging a “deep nexus” between them and the Taliban and backing from “external actors,” Dawn reported. He urged the Taliban to take “concrete and verifiable actions.” He also raised human rights, restrictions on women and girls, rising opium cultivation and a humanitarian plan only 34% funded, and called for a comprehensive engagement plan with the Taliban. These are Pakistan’s allegations.",
+        "## The Reko Diq attack",
+        "The envoy said six Pakistanis, two South Africans and one Australian were killed in the attack on a camp at the Reko Diq project, about 20 miles from the Afghan border. Dawn’s other report, on the Senate session, put the toll at eight, five Pakistanis, one Australian and two South Africans, with about 23 hostages taken on the night of 4–5 December. The government said nearly 1,700 people were rescued in a day-long operation, all seven attackers were killed and one soldier died. Pakistan said it struck a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists; we could not verify that.",
+        "## The border",
+        "Minister Tariq Fazal Chaudhry told the Senate the crossings will not reopen unless security improves, while saying traders and border communities are suffering and that Islamabad remains in touch with Kabul’s interim administration. He called relations “not ideal.” Transit trade fell to 11,592 containers worth $367 million in FY26, against nearly 89,000 worth $5 billion before the Taliban returned to power, though Dawn noted it was already losing momentum before the closures. Talks facilitated by Qatar and Turkey in 2025, and efforts involving China this year, produced no breakthrough."
+      ],
+      "sources": [
+        {
+          "name": "Dawn: Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, envoy tells UNSC",
+          "url": "https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc"
+        },
+        {
+          "name": "Dawn: Pak-Afghan border crossings to remain closed until security improves, minister tells Senate",
+          "url": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate"
+        }
+      ],
+      "alt": "Illustration of a radar screen with a sweep line."
+    },
+    {
+      "id": "g20-miami",
+      "section": "world",
+      "rank": 13,
+      "art": "globe",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Doral, Florida",
+        "lat": 25.81,
+        "lon": -80.34
+      },
+      "kicker": "World · Diplomacy",
+      "headline": "G20 leaders meet at Trump’s Doral resort on 14–15 December, with a fourth Trump–Xi meeting expected on the sidelines",
+      "dek": "People familiar with the discussions say no breakthrough is expected, while Modi is due to address three sessions, including one on energy security.",
+      "body": "The G20 leaders’ summit is due on 14–15 December at the Trump National Doral resort near Miami, with President Trump as host. The South China Morning Post reported that Trump and Chinese President Xi Jinping will meet on the sidelines for the fourth time this year. It said, citing people familiar with the discussions, that the leaders are unlikely to announce breakthroughs and may focus on keeping up personal rapport, and that talks on extending the Busan trade deal, on AI and on a board of investment have slowed.\n\nPrime Minister Narendra Modi will address three sessions, including one on energy security, and hold meetings on the sidelines, the Deccan Herald reported; it said New Delhi and Washington are in advanced talks on a trade pact.",
+      "when": "14–15 Dec",
+      "why": "The summit is the next set piece for US–China trade and for India’s US trade talks.",
+      "keyPoints": [
+        "The summit is at the Trump National Doral resort in Florida on 14–15 December, with Trump as host.",
+        "The SCMP says Trump and Xi meet for the fourth time this year, with no breakthroughs expected.",
+        "Modi will address three sessions, including one on energy security, and hold sideline meetings.",
+        "India and the US are in advanced talks on a trade pact, the Deccan Herald reported."
+      ],
+      "numbers": [
+        {
+          "v": "14–15 Dec",
+          "l": "summit dates"
+        },
+        {
+          "v": "4th",
+          "l": "Trump–Xi meeting this year, per SCMP"
+        },
+        {
+          "v": "3",
+          "l": "sessions Modi will address"
+        },
+        {
+          "v": "21st",
+          "l": "G20 leaders’ summit"
+        }
+      ],
+      "tags": [
+        "G20",
+        "US–China",
+        "India–US"
+      ],
+      "related": [
+        "modi-tour"
+      ],
+      "full": [
+        "The leaders of the world’s largest economies gather in Florida next week for a summit that Washington has largely built around its own bilateral deals.",
+        "## The setting",
+        "The summit is scheduled for 14–15 December at the Trump National Doral Miami resort in Doral, Florida, with Trump as chair and host, according to the summit’s Wikipedia entry, whose attendance section is flagged as partly unsourced. We therefore report only the dates and venue.",
+        "## Trump and Xi",
+        "The SCMP reported on 8 December that Trump and Xi will meet in Miami “next week” on the sidelines, their fourth meeting of 2026. Citing multiple people familiar with the discussions, it said officials from both sides remain in constant communication, that talks on extending the Busan trade deal, on AI and on launching a board of investment have slowed, and that the leaders are unlikely to announce breakthroughs. It gave no on-record quotes.",
+        "## India at the summit",
+        "The Deccan Herald, citing Reuters, said Modi will address three sessions, including one on energy security, and hold sideline meetings, and that New Delhi and Washington are in advanced negotiations on a trade pact. The summit is the third stop of his tour, between Canada and Brussels."
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: 2026 G20 Miami summit",
+          "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+        },
+        {
+          "name": "South China Morning Post: What to expect when Xi Jinping and Donald Trump meet a 4th time in 2026",
+          "url": "https://scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026"
+        },
+        {
+          "name": "Deccan Herald: PM Modi to visit Czech Republic, Canada, US and Belgium, 10–17 December",
+          "url": "https://www.deccanherald.com/india/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-december-10-17-4245321"
+        }
+      ],
+      "alt": "Illustration of a globe with a route marked across it."
+    },
+    {
+      "id": "farm-bill-house",
+      "section": "business",
+      "rank": 14,
+      "art": "capitol",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Washington, DC",
+        "lat": 38.89,
+        "lon": -77.01
+      },
+      "kicker": "United States · Agriculture",
+      "headline": "House passes a five-year farm and nutrition bill 376–43 after it was dropped from the Senate’s funding package",
+      "dek": "All 43 no votes were Republican; the bill delays food-assistance changes by two years and allows year-round ethanol gasoline, and it now moves to the Senate.",
+      "body": "The House passed a bipartisan five-year bill reauthorising agriculture and nutrition programmes on Friday by 376 votes to 43, according to a live-updates page from Yahoo News. All 43 opponents were Republicans. The bill includes a two-year delay in food-assistance reforms and year-round sales of higher-ethanol gasoline, and it now goes to the Senate.\n\nThe vote came as Senate leaders shed the farm bill from their wider funding package. Government Executive reported that the farm bill, the defence policy bill and a surveillance-law renewal were dropped from the stopgap and must be voted on separately; Majority Leader John Thune said such items “have to be handled separately, if at all,” per ABC News. We found no Senate schedule for the farm bill.",
+      "when": "Fri 11 Dec",
+      "why": "Farm programmes and food assistance depend on this bill, and the Senate has no announced plan to take it up.",
+      "keyPoints": [
+        "The House passed the five-year bill 376–43; every “no” vote was a Republican.",
+        "It delays food-assistance reforms by two years and allows year-round ethanol gasoline, the live-updates page said.",
+        "It now moves to the Senate, where we found no schedule.",
+        "The Senate’s wider package, which held a farm bill, was broken up to pass the funding stopgap."
+      ],
+      "numbers": [
+        {
+          "v": "376–43",
+          "l": "House vote, Fri 11 Dec"
+        },
+        {
+          "v": "5 years",
+          "l": "length of the reauthorisation"
+        },
+        {
+          "v": "2 years",
+          "l": "delay in food-assistance reforms"
+        },
+        {
+          "v": "43",
+          "l": "no votes, all Republican"
+        }
+      ],
+      "tags": [
+        "US Congress",
+        "Farm bill",
+        "Agriculture"
+      ],
+      "related": [
+        "us-shutdown"
+      ],
+      "full": [
+        "The House has sent the Senate a five-year farm and nutrition bill, even as senators drop their own version from the funding fight.",
+        "## The vote",
+        "A Yahoo News live-updates page reported that the House passed the bipartisan nutrition and agriculture reauthorisation 376–43 on Friday, and that all opponents were Republicans. It said the bill reauthorises those programmes for five years, delays food-assistance reforms by two years and allows year-round ethanol gasoline.",
+        "## The Senate side",
+        "Government Executive reported that the Senate’s wider package, which had attached the defence policy bill, a five-year farm bill and a surveillance-law renewal, was dropped from the stopgap, so these must be voted on separately. ABC News reported that Thune said items outside the stopgap “have to be handled separately, if at all,” and seemed pessimistic about passing supplemental military spending before Christmas.",
+        "## What is unknown",
+        "We found only one report of the House vote, so figures should be treated as provisional, and we found no date for Senate action on the House bill."
+      ],
+      "sources": [
+        {
+          "name": "Yahoo News: Live updates, government shutdown stopgap passes first test in Senate; House OKs farm bill",
+          "url": "https://www.yahoo.com/news/politics/articles/live-updates-government-shutdown-stopgap-173813280.html"
+        },
+        {
+          "name": "Government Executive: Stopgap funding bill clears early Senate vote",
+          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        },
+        {
+          "name": "ABC News (US): Senate easily advances government funding in key test vote",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+        }
+      ],
+      "alt": "Illustration of the Capitol dome in warm tones."
+    },
+    {
+      "id": "sports-weekend",
+      "section": "sports",
+      "rank": 15,
+      "art": "oval",
+      "at": "2026-12-12",
+      "geo": {
+        "place": "Visakhapatnam",
+        "lat": 17.69,
+        "lon": 83.22
+      },
+      "kicker": "Sport · The weekend",
+      "headline": "India open the Sri Lanka one-day series on Sunday; Manchester City host Chelsea and the NBA Cup final tips off",
+      "dek": "Four Premier League matches are on Saturday; Shubman Gill’s side begin a three-match series in Visakhapatnam, and we found no result yet from the NBA Cup final.",
+      "body": "The Premier League has four matches on Saturday, with kick-offs as listed in UK time: Fulham v Brentford, Ipswich Town v Newcastle United and Liverpool v Leeds United at 3 pm, then Manchester City v Chelsea at 5:30 pm. Arsenal led the table on 31 points after 14 games, with City on 27 and Liverpool on 25, though that table was last updated on 6 December.\n\nIndia begin a three-match one-day series against Sri Lanka on Sunday 13 December in Visakhapatnam, with the second ODI on 16 December in Bengaluru and the third on 19 December in Ahmedabad, News24 reported. Shubman Gill captains, with KL Rahul as vice-captain. In Indianapolis the San Antonio Spurs and Boston Celtics played the NBA Cup final on Friday night, US time (6:30 am IST Saturday); we found no result when we compiled this edition.",
+      "when": "Sat 12 Dec",
+      "why": "It is the weekend’s main fixtures in cricket, football and basketball.",
+      "keyPoints": [
+        "Saturday’s Premier League games are Fulham v Brentford, Ipswich v Newcastle and Liverpool v Leeds at 3 pm, and Manchester City v Chelsea at 5:30 pm.",
+        "India v Sri Lanka, first ODI, is on Sunday 13 December in Visakhapatnam; the series continues on 16 and 19 December.",
+        "Gill is captain and Rahul vice-captain, per News24’s preview.",
+        "The NBA Cup final, Spurs v Celtics, tipped off on Friday night, US time; no result was available to us."
+      ],
+      "numbers": [
+        {
+          "v": "13 Dec",
+          "l": "first ODI, Visakhapatnam"
+        },
+        {
+          "v": "3",
+          "l": "ODIs in the series"
+        },
+        {
+          "v": "31",
+          "l": "Arsenal’s points after 14 games, as of 6 Dec"
+        },
+        {
+          "v": "4",
+          "l": "Premier League matches on Saturday"
+        }
+      ],
+      "tags": [
+        "Cricket",
+        "Premier League",
+        "NBA"
+      ],
+      "related": [
+        "cricket-perth"
+      ],
+      "full": [
+        "It is a full weekend in sport: the Premier League on Saturday, India’s one-day series from Sunday and a basketball final in Indianapolis.",
+        "## Premier League",
+        "Football Web Pages lists four matches for Saturday 12 December: Fulham v Brentford, Ipswich Town v Newcastle United and Liverpool v Leeds United at 3 pm, and Manchester City v Chelsea at 5:30 pm, shown on Sky. Its table, last updated on Sunday 6 December and so before these games, had Arsenal first on 31 points from 14 games, Manchester City on 27, Liverpool on 25, Brighton on 24 and Leeds on 23.",
+        "## India v Sri Lanka",
+        "News24 said the three-match ODI series starts on 13 December in Visakhapatnam, with the second match on 16 December in Bengaluru and the third on 19 December in Ahmedabad. It named Shubman Gill as captain and KL Rahul as vice-captain, and its probable India XI included Rohit Sharma, Virat Kohli, Ishan Kishan, Ravindra Jadeja, Jasprit Bumrah and Arshdeep Singh. A probable XI is a guess, not a team sheet. The page gave no start time.",
+        "## NBA Cup final",
+        "ESPN’s preview put the final at Hinkle Fieldhouse in Indianapolis on Friday 11 December, 8 pm Eastern, which is 6:30 am IST on Saturday. It listed Victor Wembanyama’s season averages for the Spurs at 31.6 points and 12.3 rebounds, and Jayson Tatum’s for the Celtics at 26.3 points and 7.2 rebounds. We did not find a result."
+      ],
+      "sources": [
+        {
+          "name": "Football Web Pages: Premier League, Saturday 12 December",
+          "url": "https://www.footballwebpages.co.uk/premier-league/20261212"
+        },
+        {
+          "name": "News24: India v Sri Lanka, 1st ODI probable playing XI",
+          "url": "https://news24online.com/sports/india-vs-sri-lanka-1st-odi-probable-playing-xi-ishan-kishan-mohammed-siraj/960606/"
+        },
+        {
+          "name": "ESPN: Spurs v Celtics, NBA Cup final live updates",
+          "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights"
+        }
+      ],
+      "alt": "Illustration of an oval stadium seen from above."
+    },
+    {
+      "id": "explain-ratification",
+      "section": "india",
+      "rank": 30,
+      "art": "dome",
+      "type": "explainer",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "New Delhi",
+        "lat": 28.61,
+        "lon": 77.21
+      },
+      "kicker": "India · Explained",
+      "headline": "Explained: what happens now that 14 states have ratified India’s seat-expansion amendment",
+      "dek": "Fourteen of 28 states is the minimum Article 368 needs, so the next step is the President’s assent, though no official tally or date has been published.",
+      "body": "Under Article 368, the Constitution (132nd Amendment) Bill cannot go to the President until at least half of India’s 28 states approve it, so 14 are needed. Outlook India and The Tribune counted 14 by Thursday, all NDA-governed.\n\nKerala’s assembly rejected it, but a single rejection does not change the count. The President’s assent is the next step; The Tribune’s sources expected it by 13 December, while Outlook said next week. The Constitution sets no deadline for states to ratify.",
+      "when": "Explainer, Sat 12 Dec",
+      "why": "It explains why 14 state votes decide when the amendment can reach the President.",
+      "keyPoints": [
+        "At least 14 of 28 states must ratify under Article 368.",
+        "Outlook India and The Tribune counted 14 by Thursday, all NDA-governed; Kerala rejected it.",
+        "The President’s assent is the last step; reports differ on the date.",
+        "Two companion bills need assent but not state ratification."
+      ],
+      "numbers": [
+        {
+          "v": "14 of 28",
+          "l": "states needed, and reported"
+        },
+        {
+          "v": "363–166",
+          "l": "Lok Sabha vote"
+        },
+        {
+          "v": "177–65",
+          "l": "Rajya Sabha vote"
+        },
+        {
+          "v": "1",
+          "l": "state reported to reject it: Kerala"
+        }
+      ],
+      "related": [
+        "delimitation-states"
+      ],
+      "tags": [
+        "Delimitation",
+        "Parliament",
+        "Explainer"
+      ],
+      "full": [
+        "## Why did the states have to vote?",
+        "Article 368(2) requires, besides a special majority in both Houses of Parliament, that at least half the states ratify this amendment before it goes to the President. Outlook India said the bill cleared the parliamentary majorities, 363–166 in the Lok Sabha on 1 December and 177–65 in the Rajya Sabha on 3 December. With 28 states, at least 14 must approve.",
+        "## Who has ratified, and who has refused?",
+        "Outlook and The Tribune listed Bihar, Manipur, Assam, Madhya Pradesh, Andhra Pradesh, Maharashtra, Meghalaya, Arunachal Pradesh, Mizoram, Chhattisgarh, West Bengal, Odisha, Gujarat and Uttarakhand, all governed by the BJP-led NDA. Kerala’s assembly rejected the resolution on Thursday. Karnataka said earlier in the week that it would not ratify, and Outlook reported on 7 December that Kerala, Telangana, Tamil Nadu, Jharkhand and Himachal Pradesh had announced no timelines.",
+        "## Can the states that refuse stop it?",
+        "Only half the states are needed, so with 14 reported, one state’s rejection does not change the count. We have not seen an official tally, and states can vote on different days.",
+        "## Is there a deadline?",
+        "The Constitution sets no deadline for ratification, Outlook said on 7 December. The BJP had aimed for 14 states by 15 December, a target the reports say has been met.",
+        "## What happens next?",
+        "The amendment goes to President Droupadi Murmu for assent, the last step before it becomes law. The Tribune’s sources expected assent by 13 December; Outlook said a notification was expected next week. The Delimitation (Second) Bill and a Union Territories amendment need assent but not state ratification, Outlook said."
+      ],
+      "sources": [
+        {
+          "name": "Outlook India: Delimitation Bill clears another hurdle as 14 states complete ratification",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-ratification-state-assembly-14-states-president-droupadi-murmu-assent"
+        },
+        {
+          "name": "The Tribune: Delimitation Bill clears 14-state ratification test",
+          "url": "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"
+        },
+        {
+          "name": "Outlook India: BJP races to secure ratification from 14 states by 15 December",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-bjp-state-ratification-14-states-december-15"
+        }
+      ],
+      "alt": "Illustration of Parliament’s dome in warm tones."
+    },
+    {
+      "id": "explain-senate",
+      "section": "world",
+      "rank": 31,
+      "art": "capitol",
+      "type": "explainer",
+      "at": "2026-12-11",
+      "geo": {
+        "place": "Washington, DC",
+        "lat": 38.89,
+        "lon": -77.01
+      },
+      "kicker": "World · Explained",
+      "headline": "Explained: why a Senate funding deadline can slip past midnight, and what a brief lapse would mean",
+      "dek": "A procedural vote needs 60 senators, but scheduling the final vote needs all 100 to agree, so one senator’s objection can push it past the deadline.",
+      "body": "A Senate vote on a funding bill has two steps. The first, a procedural test vote to end debate, needs 60 votes; on Friday it passed 85–14. The second, final passage, then needs a simple majority of 51, Fox News’ live blog said.\n\nThe catch is time. Unless all 100 senators agree to hurry, ABC said, the final vote could not be held until early Saturday evening, hours after funding lapses at 12:01 am. ThePrint reported that one senator’s push for a daylight saving time amendment was holding up that agreement. ABC described a lapse of that kind as brief, with almost no effect.",
+      "when": "Explainer, Sat 12 Dec",
+      "why": "It explains why a bill with 85 votes can still miss a deadline.",
+      "keyPoints": [
+        "A test vote to end debate needs 60 votes; the Senate passed it 85–14.",
+        "Final passage then needs a simple majority, 51 votes, per Fox News.",
+        "All 100 senators must agree to speed the final vote; otherwise it waits until early Saturday evening.",
+        "Sen. Rick Scott’s push for permanent daylight saving time was reported to be holding up agreement."
+      ],
+      "numbers": [
+        {
+          "v": "60",
+          "l": "votes needed to end debate"
+        },
+        {
+          "v": "51",
+          "l": "votes then needed to pass, per Fox"
+        },
+        {
+          "v": "85–14",
+          "l": "Friday’s test vote"
+        },
+        {
+          "v": "100",
+          "l": "senators who must agree to speed up"
+        }
+      ],
+      "related": [
+        "us-shutdown"
+      ],
+      "tags": [
+        "US Congress",
+        "Government funding",
+        "Explainer"
+      ],
+      "full": [
+        "## What is a test vote?",
+        "It is a procedural vote that ends debate on a bill. The Senate’s test vote on the House stopgap needed 60 votes, and it passed 85–14, ABC News reported. After that, Fox News’ live blog said, a simple majority of 51 is needed to pass the bill.",
+        "## Why is passage not automatic?",
+        "Senate rules give time to every senator. ABC said all senators must agree to schedule the final vote before the deadline; without that agreement, the Senate could not hold it until early Saturday evening.",
+        "## What was holding it up?",
+        "ThePrint reported that Sen. Rick Scott, a Trump ally, wanted a provision making daylight saving time permanent added to the bill. Majority Leader John Thune said the idea faces strong opposition and warned of a “dangerous delay.” The article reported no vote counts for it.",
+        "## What would a brief lapse mean?",
+        "Funding expires at 12:01 am Saturday, US Eastern time. ABC said a delay to Saturday evening would force a very brief shutdown with almost no effect.",
+        "## What happens once the bill passes?",
+        "It goes to President Trump for signature, Government Executive said. It funds most agencies through 19 March; the defence policy bill, farm bill and surveillance renewal were dropped and must be handled separately."
+      ],
+      "sources": [
+        {
+          "name": "ABC News (US): Senate easily advances government funding in key test vote",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+        },
+        {
+          "name": "Fox News: Government shutdown clock continues (live)",
+          "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
+        },
+        {
+          "name": "ThePrint: US Senate tees up vote to avert shutdown, but daylight savings time dispute threatens delay",
+          "url": "https://theprint.in/world/us-senate-tees-up-vote-to-avert-shutdown-but-daylight-savings-time-dispute-threatens-delay/3124405/"
+        },
+        {
+          "name": "Government Executive: Stopgap funding bill clears early Senate vote",
+          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        }
+      ],
+      "alt": "Illustration of the Capitol dome in warm tones."
+    }
+  ],
+  "picks": [
+    "explain-senate",
+    "explain-ratification",
+    "iran-hormuz",
+    "oil-lowest-august",
+    "ebola-drc"
+  ],
+  "quiz": [
+    {
+      "q": "What was the Senate’s margin on the test vote for the funding stopgap?",
+      "o": [
+        "85–14",
+        "60–40",
+        "72–28"
+      ],
+      "a": 0,
+      "why": "The vote was 85–14 against a 60-vote requirement.",
+      "id": "us-shutdown"
+    },
+    {
+      "q": "How many prisoners from each side did Trump say would be exchanged?",
+      "o": [
+        "500",
+        "1,702",
+        "3,404"
+      ],
+      "a": 1,
+      "why": "He said 1,702 from each side, 3,404 in all.",
+      "id": "ukraine-holiday-truce"
+    },
+    {
+      "q": "How many of India’s 28 states are reported to have ratified the seat-expansion amendment?",
+      "o": [
+        "10",
+        "14",
+        "21"
+      ],
+      "a": 1,
+      "why": "Outlook India and The Tribune counted 14, the Article 368 minimum.",
+      "id": "delimitation-states"
+    },
+    {
+      "q": "From what date would Iran bar ships that call at Israeli ports from Hormuz?",
+      "o": [
+        "1 January 2027",
+        "21 December",
+        "16 December"
+      ],
+      "a": 0,
+      "why": "The announced ban starts on 1 January and lasts up to 24 months.",
+      "id": "iran-hormuz"
+    },
+    {
+      "q": "Oil’s Friday fall took Brent to its lowest since which month?",
+      "o": [
+        "August",
+        "October",
+        "March"
+      ],
+      "a": 0,
+      "why": "Brent fell about 5% to $85.29, its lowest since August.",
+      "id": "oil-lowest-august"
+    },
+    {
+      "q": "What was New Zealand’s score at stumps on day three in Perth?",
+      "o": [
+        "211 for 4",
+        "383 for 7",
+        "379 all out"
+      ],
+      "a": 1,
+      "why": "They finished on 383 for 7, four runs ahead of Australia’s 379.",
+      "id": "cricket-perth"
+    }
+  ]
+}

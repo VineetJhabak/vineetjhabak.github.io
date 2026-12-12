@@ -1,221 +1,292 @@
 {
- "read": "2026-12-11",
- "leads": [
-  {
-   "n": "Al Jazeera",
-   "c": "Qatar",
-   "u": "https://www.aljazeera.com",
-   "how": "Public RSS feed, newest items (stored copy as of 10 Dec 2026, 18:17 UTC), read 11 Dec 2026",
-   "items": [
+  "read": "2026-12-12",
+  "leads": [
     {
-     "t": "Eisenkot addresses the Knesset ahead of the confidence vote to unseat Netanyahu",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu",
-     "at": "2026-12-10T17:09:07Z",
-     "sid": "eisenkot-government"
+      "n": "Al Jazeera",
+      "c": "Qatar",
+      "u": "https://www.aljazeera.com",
+      "how": "Headlines seen in web-search results limited to this outlet (the public RSS feed would not open in this run), read 12 Dec 2026",
+      "items": [
+        {
+          "t": "Israel strikes Gaza and the West Bank as Eisenkot takes power",
+          "u": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
+          "sid": "eisenkot-government"
+        },
+        {
+          "t": "Kushner says “considerable” work is left to end the Ukraine war",
+          "u": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+          "sid": "ukraine-holiday-truce"
+        },
+        {
+          "t": "Senate Democrats make a last-minute push to curb Iran war funding in the shutdown standoff",
+          "u": "https://aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff",
+          "sid": "us-shutdown"
+        },
+        {
+          "t": "Explainer: Iran’s 24-month Hormuz ban on ships that visit Israeli ports",
+          "u": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+          "sid": "iran-hormuz"
+        },
+        {
+          "t": "A UK defence technology chief warns of AI-driven attacks that could paralyse systems in minutes",
+          "u": "https://aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks"
+        }
+      ]
     },
     {
-     "t": "Trump says Eisenkot will be excellent, shortly before the Israeli government vote",
-     "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote",
-     "at": "2026-12-10T16:52:20Z",
-     "sid": "eisenkot-government"
+      "n": "The Times of Israel",
+      "c": "Israel",
+      "u": "https://www.timesofisrael.com",
+      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "items": [
+        {
+          "t": "The new Eisenkot government approves an eight-member national security cabinet as its first decision",
+          "u": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/",
+          "sid": "eisenkot-government"
+        },
+        {
+          "t": "Police arrest a woman who threatened to assassinate leaders of the Eisenkot government",
+          "u": "https://timesofisrael.com/liveblog_entry/police-arrest-jewish-woman-who-threatened-to-assassinate-leaders-of-eisenkot-government"
+        },
+        {
+          "t": "The IDF General Staff is said to be relieved at Katz’s departure",
+          "u": "https://www.timesofisrael.com/liveblog_entry/idf-general-staff-said-to-breathe-sigh-of-relief-upon-katzs-departure/"
+        },
+        {
+          "t": "Reports of eight Gazans killed in strikes; the army says it targeted operatives",
+          "u": "https://www.timesofisrael.com/liveblog_entry/8-gazans-reportedly-killed-in-idf-strikes-including-girl-and-woman-army-says-it-targeted-terror-operatives/",
+          "sid": "eisenkot-government"
+        },
+        {
+          "t": "Live blog, 11 December: Mamdani welcomes Netanyahu’s ouster",
+          "u": "https://www.timesofisrael.com/liveblog-december-11-2026/",
+          "sid": "eisenkot-government"
+        }
+      ]
     },
     {
-     "t": "Trump says the US will extend its trade truce with China",
-     "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
-     "at": "2026-12-10T16:39:21Z",
-     "sid": "china-truce"
+      "n": "The Japan Times",
+      "c": "Japan",
+      "u": "https://www.japantimes.co.jp",
+      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "items": [
+        {
+          "t": "Nvidia’s Jensen Huang voices regret over “poor judgment” on security",
+          "u": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/jensen-huang-poor-judgment/"
+        },
+        {
+          "t": "DeepSeek weighs an IPO valuation of $250 billion, sources say",
+          "u": "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/"
+        },
+        {
+          "t": "Soai and Kagan receive the 2026 Nobel Prize in chemistry",
+          "u": "https://www.japantimes.co.jp/news/2026/12/11/japan/science-health/soai-nobel-ceremony/"
+        },
+        {
+          "t": "Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar",
+          "u": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/"
+        },
+        {
+          "t": "Ilia Malinin lands the highest-scoring element in history on the way to the Grand Prix Final title",
+          "u": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/ilia-malinin-grand-prix-final/"
+        }
+      ]
     },
     {
-     "t": "Iran closes some schools to save energy as Rubio defends US pressure",
-     "u": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure",
-     "at": "2026-12-10T16:34:04Z",
-     "sid": "iran-hormuz"
+      "n": "Dawn",
+      "c": "Pakistan",
+      "u": "https://www.dawn.com",
+      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "items": [
+        {
+          "t": "Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, its envoy tells the UN Security Council",
+          "u": "https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc",
+          "sid": "pak-afghan-strikes"
+        },
+        {
+          "t": "Border crossings with Afghanistan stay closed until security improves, a minister tells the Senate",
+          "u": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+          "sid": "pak-afghan-strikes"
+        },
+        {
+          "t": "Naqvi tells a US diplomat that militant groups operating from Afghanistan are a global threat",
+          "u": "https://www.dawn.com/news/2050577/in-meeting-with-us-diplomat-naqvi-says-terrorist-outfits-operating-from-afghanistan-pose-global-threat",
+          "sid": "pak-afghan-strikes"
+        },
+        {
+          "t": "Pakistan and the UK agree to strengthen counterterrorism cooperation at their first political dialogue",
+          "u": "https://www.dawn.com/news/2050549/at-inaugural-political-dialogue-pakistan-uk-agree-to-strengthen-counterterrorism-cooperation-fo"
+        }
+      ]
     },
     {
-     "t": "Navi Pillay receives the 2026 Nobel Peace Prize for human rights work",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize",
-     "at": "2026-12-10T16:24:19Z",
-     "sid": "nobel-week"
+      "n": "ABC News",
+      "c": "Australia",
+      "u": "https://www.abc.net.au/news",
+      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "items": [
+        {
+          "t": "Australian markets live: David Jones sets final store closure dates, ASX down 2%",
+          "u": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+        },
+        {
+          "t": "What you need to know about the hacks on Australian businesses",
+          "u": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
+        },
+        {
+          "t": "Rocchiccioli gives Australia a late boost after a sloppy day leaves New Zealand in control in Perth",
+          "u": "https://www.abc.net.au/news/2026-12-11/live-updates-australia-vs-new-zealand-perth-test-day-three/107488984",
+          "sid": "cricket-perth"
+        },
+        {
+          "t": "New Zealand ahead in Perth with an energy and intent Australia lack",
+          "u": "https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-analysis/107491434",
+          "sid": "cricket-perth"
+        }
+      ]
     },
     {
-     "t": "Deadly Russian air strike hits a shopping centre in northern Ukraine",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre",
-     "at": "2026-12-10T15:41:14Z",
-     "sid": "ukraine-front"
+      "n": "The National",
+      "c": "United Arab Emirates",
+      "u": "https://www.thenationalnews.com",
+      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "items": [
+        {
+          "t": "Gulf attacks wipe out October’s oil supply recovery as Saudi and UAE output slumps, the IEA says",
+          "u": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
+          "sid": "oil-lowest-august"
+        },
+        {
+          "t": "HR McMaster says Iran must be “strangled economically” by the US blockade",
+          "u": "https://www.thenationalnews.com/news/mena/2026/12/10/iran-must-be-strangled-economically-by-us-blockade-says-hr-mcmaster/",
+          "sid": "iran-hormuz"
+        },
+        {
+          "t": "US officials brief the shipping industry on security in the Strait of Hormuz",
+          "u": "https://www.thenationalnews.com/news/uk/2026/12/10/us-officials-brief-shipping-industry-on-security-in-strait-of-hormuz/",
+          "sid": "iran-hormuz"
+        }
+      ]
     },
     {
-     "t": "US inflation eases to 3.7 percent in November but stays stubbornly high",
-     "u": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high",
-     "at": "2026-12-10T15:12:50Z",
-     "sid": "us-inflation"
+      "n": "ThePrint",
+      "c": "India",
+      "u": "https://theprint.in",
+      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "items": [
+        {
+          "t": "Putin agrees to a holiday ceasefire in Ukraine",
+          "u": "https://theprint.in/world/russias-putin-agrees-to-a-holiday-ceasefire-in-ukraine/3124437/",
+          "sid": "ukraine-holiday-truce"
+        },
+        {
+          "t": "US Senate tees up a vote to avert shutdown, but a daylight saving time dispute threatens delay",
+          "u": "https://theprint.in/world/us-senate-tees-up-vote-to-avert-shutdown-but-daylight-savings-time-dispute-threatens-delay/3124405/",
+          "sid": "us-shutdown"
+        },
+        {
+          "t": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes",
+          "u": "https://theprint.in/world/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes/3124402/"
+        },
+        {
+          "t": "Thirteen people die in a helicopter crash in Somalia, the defence ministry says",
+          "u": "https://theprint.in/world/thirteen-people-die-in-somalia-after-helicopter-crash-defence-ministry-says/3124399/"
+        }
+      ]
     },
     {
-     "t": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
-     "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut",
-     "at": "2026-12-10T14:04:49Z",
-     "sid": "lebanon-unrest"
+      "n": "NPR",
+      "c": "United States",
+      "u": "https://www.npr.org",
+      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "items": [
+        {
+          "t": "Senate inches closer on a vote to avoid an end-of-day government shutdown",
+          "u": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "sid": "us-shutdown"
+        },
+        {
+          "t": "With a shutdown looming, the Senate races to pass a funding bill",
+          "u": "https://www.npr.org/2026/12/11/nx-s1-6071892/with-potential-government-shutdown-looming-senate-races-to-pass-funding-bill",
+          "sid": "us-shutdown"
+        },
+        {
+          "t": "Eisenkot becomes Israel’s new prime minister (Up First newsletter)",
+          "u": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+          "sid": "eisenkot-government"
+        },
+        {
+          "t": "Trump set to meet Xi for the fourth time this year at the G20 summit",
+          "u": "https://npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
+          "sid": "g20-miami"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "n": "The Times of Israel",
-   "c": "Israel",
-   "u": "https://www.timesofisrael.com",
-   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
-   "items": [
+  ],
+  "coverage": [
     {
-     "t": "Eisenkot is sworn in as Israel’s 15th prime minister, ending the Netanyahu era",
-     "u": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era",
-     "sid": "eisenkot-government"
+      "t": "Eisenkot’s government takes office and gets to work",
+      "sid": "eisenkot-government",
+      "o": [
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        },
+        {
+          "n": "The Times of Israel",
+          "c": "Israel"
+        },
+        {
+          "n": "NPR",
+          "c": "United States"
+        }
+      ]
     },
     {
-     "t": "Knesset set to approve Eisenkot’s coalition, opening a new era in Israeli politics",
-     "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/",
-     "sid": "eisenkot-government"
+      "t": "The US Senate races to pass a funding stopgap before the deadline",
+      "sid": "us-shutdown",
+      "o": [
+        {
+          "n": "NPR",
+          "c": "United States"
+        },
+        {
+          "n": "ThePrint",
+          "c": "India"
+        },
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        }
+      ]
     },
     {
-     "t": "Herzog poses with Eisenkot and his cabinet for a ceremonial photo after the swearing-in (live blog)",
-     "u": "https://www.timesofisrael.com/liveblog-december-10-2026/",
-     "sid": "eisenkot-government"
+      "t": "Putin and Trump holiday pauses in the Ukraine war",
+      "sid": "ukraine-holiday-truce",
+      "o": [
+        {
+          "n": "ThePrint",
+          "c": "India"
+        },
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        }
+      ]
+    },
+    {
+      "t": "The Iran war and shipping in the Strait of Hormuz",
+      "sid": "iran-hormuz",
+      "o": [
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        },
+        {
+          "n": "The National",
+          "c": "United Arab Emirates"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "n": "The Japan Times",
-   "c": "Japan",
-   "u": "https://www.japantimes.co.jp",
-   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
-   "items": [
-    {
-     "t": "Eisenkot unseats Netanyahu as prime minister after a hard-fought vote",
-     "u": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/",
-     "sid": "eisenkot-government"
-    },
-    {
-     "t": "The challenges awaiting Gadi Eisenkot, Israel’s new leader",
-     "u": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-challenges/",
-     "sid": "eisenkot-government"
-    },
-    {
-     "t": "Eisenkot set to oust Netanyahu after sealing a deal with a religious party",
-     "u": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-netanyahu-religious-party/",
-     "sid": "eisenkot-government"
-    }
-   ]
-  },
-  {
-   "n": "Dawn",
-   "c": "Pakistan",
-   "u": "https://www.dawn.com",
-   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
-   "items": [
-    {
-     "t": "Balochistan authorities dismiss the Afghan Taliban’s claim of cross-border airstrikes and say a drone was downed in Noshki",
-     "u": "https://www.dawn.com/news/2050097/balochistan-authorities-dismiss-afghan-talibans-claim-of-cross-border-airstrikes-say-drone-downed-in-noshki",
-     "sid": "pak-afghan-strikes"
-    }
-   ]
-  },
-  {
-   "n": "ABC News",
-   "c": "Australia",
-   "u": "https://www.abc.net.au/news",
-   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
-   "items": [
-    {
-     "t": "Rocchiccioli gives Australia a late boost as New Zealand fight hard on day two in Perth",
-     "u": "https://www.abc.net.au/news/2026-12-10/live-updates-australia-vs-new-zealand-first-test-day-two-perth/107483884",
-     "sid": "cricket-perth"
-    },
-    {
-     "t": "New Zealand’s graft on a flat Perth pitch gives Australia a preview of a tough summer",
-     "u": "https://www.abc.net.au/news/2026-12-10/australia-new-zealand-first-test-day-two-analysis/107486682",
-     "sid": "cricket-perth"
-    },
-    {
-     "t": "Australia’s Corey Rocchiccioli takes his first Test wicket against New Zealand in Perth",
-     "u": "https://www.abc.net.au/news/2026-12-11/return-tomorrow-rocchiccioli-recalls-meeting-test-star-smith/107487380",
-     "sid": "cricket-perth"
-    }
-   ]
-  },
-  {
-   "n": "The National",
-   "c": "United Arab Emirates",
-   "u": "https://www.thenationalnews.com",
-   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
-   "items": [
-    {
-     "t": "US says sanctions busters used UK companies to run tankers smuggling Iranian oil",
-     "u": "https://www.thenationalnews.com/news/uk/2026/12/10/uk-companies-used-by-sanction-busters-to-run-tankers-smuggling-iranian-oil/",
-     "sid": "iran-hormuz"
-    },
-    {
-     "t": "Gulf nations are more vulnerable to threats if they fail to unite, Gargash warns",
-     "u": "https://www.thenationalnews.com/news/uae/2026/12/09/gulf-nations-more-vulnerable-to-threats-if-they-fail-to-unite-gargash-warns/"
-    }
-   ]
-  },
-  {
-   "n": "ThePrint",
-   "c": "India",
-   "u": "https://theprint.in",
-   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
-   "items": [
-    {
-     "t": "The 132nd Amendment Bill reaches the 14-state threshold, paving the way for presidential assent",
-     "u": "https://theprint.in/india/132-constitution-amendment-bill-reaches-14-state-threshold-paves-way-for-presidential-assent/3123307/",
-     "sid": "delimitation-states"
-    },
-    {
-     "t": "Odisha Assembly passes a resolution ratifying the bill linked to delimitation and the women’s quota",
-     "u": "https://theprint.in/india/odisha-assembly-passes-resolution-to-ratify-bill-linked-to-delimitation-womens-quota/3123243/",
-     "sid": "delimitation-states"
-    },
-    {
-     "t": "Gujarat Assembly ratifies the bill linked to delimitation and the women’s quota; Congress stages a walkout",
-     "u": "https://theprint.in/india/gujarat-assembly-ratifies-bill-linked-to-delimitation-womens-quota-cong-stages-walkout/3123119/",
-     "sid": "delimitation-states"
-    }
-   ]
-  },
-  {
-   "n": "NPR",
-   "c": "United States",
-   "u": "https://www.npr.org",
-   "how": "Headlines seen in web-search results limited to this outlet, read 11 Dec 2026",
-   "items": [
-    {
-     "t": "With a deadline looming, lawmakers race to make a deal to avert a government shutdown",
-     "u": "https://www.npr.org/2026/12/10/nx-s1-6069628/with-deadline-looming-lawmakers-race-to-make-deal-to-avert-government-shutdown",
-     "sid": "us-shutdown"
-    },
-    {
-     "t": "Republicans are on divergent paths as they try to avoid another government shutdown",
-     "u": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-     "sid": "us-shutdown"
-    }
-   ]
-  }
- ],
- "coverage": [
-  {
-   "t": "Eisenkot sworn in as Israel’s prime minister after the Knesset vote",
-   "sid": "eisenkot-government",
-   "o": [
-    {
-     "n": "Al Jazeera",
-     "c": "Qatar"
-    },
-    {
-     "n": "The Times of Israel",
-     "c": "Israel"
-    },
-    {
-     "n": "The Japan Times",
-     "c": "Japan"
-    }
-   ]
-  }
- ]
+  ]
 }

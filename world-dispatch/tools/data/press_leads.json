@@ -1,35 +1,58 @@
 {
-  "read": "2026-12-12",
+  "read": "2026-12-13",
   "leads": [
     {
       "n": "Al Jazeera",
       "c": "Qatar",
       "u": "https://www.aljazeera.com",
-      "how": "Headlines seen in web-search results limited to this outlet (the public RSS feed would not open in this run), read 12 Dec 2026",
+      "how": "Public RSS feed, read 13 Dec 2026 (stored copy from 12 Dec)",
       "items": [
         {
-          "t": "Israel strikes Gaza and the West Bank as Eisenkot takes power",
-          "u": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
-          "sid": "eisenkot-government"
+          "t": "Hungry Yemeni families ask why aid has been cut as the war goes on",
+          "u": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war",
+          "at": "2026-12-12T11:57:49Z"
         },
         {
-          "t": "Kushner says “considerable” work is left to end the Ukraine war",
-          "u": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
-          "sid": "ukraine-holiday-truce"
+          "t": "Catalan separatist Puigdemont is back in Spain after nine years away",
+          "u": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+          "sid": "puigdemont-return",
+          "at": "2026-12-12T11:40:51Z"
         },
         {
-          "t": "Senate Democrats make a last-minute push to curb Iran war funding in the shutdown standoff",
-          "u": "https://aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff",
-          "sid": "us-shutdown"
+          "t": "After the Milwaukee mosque shooting, a question about right-wing rhetoric and hate",
+          "u": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate",
+          "sid": "milwaukee-mosque",
+          "at": "2026-12-12T10:40:43Z"
         },
         {
-          "t": "Explainer: Iran’s 24-month Hormuz ban on ships that visit Israeli ports",
-          "u": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-          "sid": "iran-hormuz"
+          "t": "A pregnant woman and her husband are among the dead in Israeli attacks on Gaza",
+          "u": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+          "sid": "gaza-strikes",
+          "at": "2026-12-12T10:02:37Z"
         },
         {
-          "t": "A UK defence technology chief warns of AI-driven attacks that could paralyse systems in minutes",
-          "u": "https://aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks"
+          "t": "US Senate passes the bill to avoid a shutdown and sends it to Trump",
+          "u": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+          "sid": "us-shutdown",
+          "at": "2026-12-12T07:47:21Z"
+        },
+        {
+          "t": "Hezbollah supporters block Beirut roads overnight ahead of a planned march",
+          "u": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march",
+          "sid": "lebanon-protests",
+          "at": "2026-12-12T07:21:53Z"
+        },
+        {
+          "t": "Blasts at a Serbian explosives factory leave several dead and hundreds hurt",
+          "u": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+          "sid": "serbia-blast",
+          "at": "2026-12-12T06:51:55Z"
+        },
+        {
+          "t": "Sikh protesters confront Modi’s rally in Toronto",
+          "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally",
+          "sid": "canada-cepa",
+          "at": "2026-12-12T06:39:01Z"
         }
       ]
     },
@@ -37,111 +60,48 @@
       "n": "The Times of Israel",
       "c": "Israel",
       "u": "https://www.timesofisrael.com",
-      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "how": "Headlines seen in web-search results limited to this outlet and pages read 13 Dec 2026",
       "items": [
         {
-          "t": "The new Eisenkot government approves an eight-member national security cabinet as its first decision",
-          "u": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/",
-          "sid": "eisenkot-government"
+          "t": "Houthis claim hits on key Saudi oil sites after the deadly bombing of a Yemen prison",
+          "u": "https://www.timesofisrael.com/houthis-claim-strikes-on-key-saudi-oil-sites-after-deadly-bombing-of-yemen-prison/",
+          "sid": "yemen-saada"
         },
         {
-          "t": "Police arrest a woman who threatened to assassinate leaders of the Eisenkot government",
-          "u": "https://timesofisrael.com/liveblog_entry/police-arrest-jewish-woman-who-threatened-to-assassinate-leaders-of-eisenkot-government"
+          "t": "Hundreds of Hezbollah supporters rally in Beirut for a 12th straight day",
+          "u": "https://www.timesofisrael.com/liveblog_entry/hundreds-of-hezbollah-supporters-rally-against-lebanese-government-in-beirut-for-12th-day-straight/",
+          "sid": "lebanon-protests"
         },
         {
-          "t": "The IDF General Staff is said to be relieved at Katz’s departure",
-          "u": "https://www.timesofisrael.com/liveblog_entry/idf-general-staff-said-to-breathe-sigh-of-relief-upon-katzs-departure/"
-        },
-        {
-          "t": "Reports of eight Gazans killed in strikes; the army says it targeted operatives",
-          "u": "https://www.timesofisrael.com/liveblog_entry/8-gazans-reportedly-killed-in-idf-strikes-including-girl-and-woman-army-says-it-targeted-terror-operatives/",
-          "sid": "eisenkot-government"
-        },
-        {
-          "t": "Live blog, 11 December: Mamdani welcomes Netanyahu’s ouster",
-          "u": "https://www.timesofisrael.com/liveblog-december-11-2026/",
-          "sid": "eisenkot-government"
+          "t": "Britain’s foreign secretary congratulates Lapid on the new government",
+          "u": "https://www.timesofisrael.com/liveblog-december-12-2026/"
         }
       ]
     },
     {
-      "n": "The Japan Times",
-      "c": "Japan",
-      "u": "https://www.japantimes.co.jp",
-      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "n": "Arab News",
+      "c": "Saudi Arabia",
+      "u": "https://www.arabnews.com",
+      "how": "Headlines seen in web-search results limited to this outlet, read 13 Dec 2026",
       "items": [
         {
-          "t": "Nvidia’s Jensen Huang voices regret over “poor judgment” on security",
-          "u": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/jensen-huang-poor-judgment/"
+          "t": "Eisenkot reportedly lets the military go on with targeted killings in Gaza",
+          "u": "https://www.arabnews.com/middle-east/eisenkot-reportedly-authorizes-israeli-military-to-continue-gaza-assassinations-3016221",
+          "sid": "gaza-strikes",
+          "at": "2026-12-12T17:01:00Z"
         },
         {
-          "t": "DeepSeek weighs an IPO valuation of $250 billion, sources say",
-          "u": "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/"
+          "t": "Israeli strikes kill four in Gaza, emergency workers say",
+          "u": "https://www.arabnews.com/middle-east/israeli-strikes-kill-four-in-gaza-emergency-workers-3016195",
+          "sid": "gaza-strikes"
         },
         {
-          "t": "Soai and Kagan receive the 2026 Nobel Prize in chemistry",
-          "u": "https://www.japantimes.co.jp/news/2026/12/11/japan/science-health/soai-nobel-ceremony/"
+          "t": "Yemen’s army says Houthi drones attacked a coast guard headquarters in Aden",
+          "u": "https://www.arabnews.com/middle-east/yemens-army-says-houthis-attack-coast-guard-headquarters-in-aden-with-3-drones-3016208"
         },
         {
-          "t": "Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar",
-          "u": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/"
-        },
-        {
-          "t": "Ilia Malinin lands the highest-scoring element in history on the way to the Grand Prix Final title",
-          "u": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/ilia-malinin-grand-prix-final/"
-        }
-      ]
-    },
-    {
-      "n": "Dawn",
-      "c": "Pakistan",
-      "u": "https://www.dawn.com",
-      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
-      "items": [
-        {
-          "t": "Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, its envoy tells the UN Security Council",
-          "u": "https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc",
-          "sid": "pak-afghan-strikes"
-        },
-        {
-          "t": "Border crossings with Afghanistan stay closed until security improves, a minister tells the Senate",
-          "u": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
-          "sid": "pak-afghan-strikes"
-        },
-        {
-          "t": "Naqvi tells a US diplomat that militant groups operating from Afghanistan are a global threat",
-          "u": "https://www.dawn.com/news/2050577/in-meeting-with-us-diplomat-naqvi-says-terrorist-outfits-operating-from-afghanistan-pose-global-threat",
-          "sid": "pak-afghan-strikes"
-        },
-        {
-          "t": "Pakistan and the UK agree to strengthen counterterrorism cooperation at their first political dialogue",
-          "u": "https://www.dawn.com/news/2050549/at-inaugural-political-dialogue-pakistan-uk-agree-to-strengthen-counterterrorism-cooperation-fo"
-        }
-      ]
-    },
-    {
-      "n": "ABC News",
-      "c": "Australia",
-      "u": "https://www.abc.net.au/news",
-      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
-      "items": [
-        {
-          "t": "Australian markets live: David Jones sets final store closure dates, ASX down 2%",
-          "u": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
-        },
-        {
-          "t": "What you need to know about the hacks on Australian businesses",
-          "u": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
-        },
-        {
-          "t": "Rocchiccioli gives Australia a late boost after a sloppy day leaves New Zealand in control in Perth",
-          "u": "https://www.abc.net.au/news/2026-12-11/live-updates-australia-vs-new-zealand-perth-test-day-three/107488984",
-          "sid": "cricket-perth"
-        },
-        {
-          "t": "New Zealand ahead in Perth with an energy and intent Australia lack",
-          "u": "https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-analysis/107491434",
-          "sid": "cricket-perth"
+          "t": "Egypt’s Sisi congratulates Eisenkot and restates a commitment to peace",
+          "u": "https://www.arabnews.com/middle-east/egypts-sisi-congratulates-eisenkot-on-election-victory-reaffirms-commitment-to-peace-in-middle-east-3016200"
         }
       ]
     },
@@ -149,84 +109,219 @@
       "n": "The National",
       "c": "United Arab Emirates",
       "u": "https://www.thenationalnews.com",
-      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "how": "Headlines seen in web-search results limited to this outlet, read 13 Dec 2026",
       "items": [
         {
-          "t": "Gulf attacks wipe out October’s oil supply recovery as Saudi and UAE output slumps, the IEA says",
-          "u": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
-          "sid": "oil-lowest-august"
+          "t": "Explosives factory blast near the Serbian capital injures hundreds",
+          "u": "https://www.thenationalnews.com/news/2026/12/12/powerful-blast-at-explosives-factory-injures-hundreds-in-serbia/",
+          "sid": "serbia-blast"
         },
         {
-          "t": "HR McMaster says Iran must be “strangled economically” by the US blockade",
-          "u": "https://www.thenationalnews.com/news/mena/2026/12/10/iran-must-be-strangled-economically-by-us-blockade-says-hr-mcmaster/",
-          "sid": "iran-hormuz"
+          "t": "Israeli strikes kill at least 10 in Gaza on Eisenkot’s first full day",
+          "u": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/",
+          "sid": "gaza-strikes"
         },
         {
-          "t": "US officials brief the shipping industry on security in the Strait of Hormuz",
-          "u": "https://www.thenationalnews.com/news/uk/2026/12/10/us-officials-brief-shipping-industry-on-security-in-strait-of-hormuz/",
-          "sid": "iran-hormuz"
+          "t": "Al Hilal are held, giving Al Nassr a chance to close the gap in the Saudi title race",
+          "u": "https://www.thenationalnews.com/sport/football/2026/12/12/al-hilal-held-as-cristiano-ronaldos-al-nassr-handed-chance-to-close-gap-in-saudi-pro-league-title-race/"
         }
       ]
     },
     {
-      "n": "ThePrint",
-      "c": "India",
-      "u": "https://theprint.in",
-      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "n": "The Kyiv Independent",
+      "c": "Ukraine",
+      "u": "https://kyivindependent.com",
+      "how": "Headlines seen in web-search results limited to this outlet, read 13 Dec 2026",
       "items": [
         {
-          "t": "Putin agrees to a holiday ceasefire in Ukraine",
-          "u": "https://theprint.in/world/russias-putin-agrees-to-a-holiday-ceasefire-in-ukraine/3124437/",
+          "t": "Russian attacks kill 31 and injure 92 across Ukraine in a day",
+          "u": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/",
           "sid": "ukraine-holiday-truce"
         },
         {
-          "t": "US Senate tees up a vote to avert shutdown, but a daylight saving time dispute threatens delay",
-          "u": "https://theprint.in/world/us-senate-tees-up-vote-to-avert-shutdown-but-daylight-savings-time-dispute-threatens-delay/3124405/",
-          "sid": "us-shutdown"
+          "t": "Zelensky and Trump speak after the holiday ceasefire announcement",
+          "u": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/",
+          "sid": "ukraine-holiday-truce"
         },
         {
-          "t": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes",
-          "u": "https://theprint.in/world/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes/3124402/"
-        },
-        {
-          "t": "Thirteen people die in a helicopter crash in Somalia, the defence ministry says",
-          "u": "https://theprint.in/world/thirteen-people-die-in-somalia-after-helicopter-crash-defence-ministry-says/3124399/"
+          "t": "Russian strikes on buses in Zaporizhzhia cause heavy casualties",
+          "u": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+          "sid": "ukraine-holiday-truce"
         }
       ]
     },
     {
-      "n": "NPR",
-      "c": "United States",
-      "u": "https://www.npr.org",
-      "how": "Headlines seen in web-search results limited to this outlet, read 12 Dec 2026",
+      "n": "The Japan Times",
+      "c": "Japan",
+      "u": "https://www.japantimes.co.jp",
+      "how": "Headlines seen in web-search results limited to this outlet, read 13 Dec 2026",
       "items": [
         {
-          "t": "Senate inches closer on a vote to avoid an end-of-day government shutdown",
-          "u": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "t": "Modi looks for big trade deals on his tour as talks with the US drag on",
+          "u": "https://www.japantimes.co.jp/business/2026/12/12/economy/modi-global-trip-trade-deals/",
+          "sid": "canada-cepa"
+        },
+        {
+          "t": "An analysis of the loneliness of power in Xi’s China",
+          "u": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/"
+        },
+        {
+          "t": "US Supreme Court to weigh Trump’s power to name acting US attorneys",
+          "u": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/supreme-court-trump-us-attorneys/"
+        },
+        {
+          "t": "Ilia Malinin lands a record-scoring element on the way to the Grand Prix Final title",
+          "u": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/ilia-malinin-grand-prix-final/"
+        }
+      ]
+    },
+    {
+      "n": "ABC News",
+      "c": "Australia",
+      "u": "https://www.abc.net.au/news",
+      "how": "Headlines seen in web-search results and pages read 13 Dec 2026",
+      "items": [
+        {
+          "t": "At least 11 killed and 1,600 injured in a Serbian explosives factory blast",
+          "u": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070",
+          "sid": "serbia-blast"
+        },
+        {
+          "t": "Live coverage of day four of the Perth Test between Australia and New Zealand",
+          "u": "https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508",
+          "sid": "cricket-perth"
+        },
+        {
+          "t": "How to watch this year’s Geminid meteor shower from around Australia",
+          "u": "https://www.abc.net.au/news/science/2026-12-12/how-to-see-2026-geminid-meteor-shower/107429330",
+          "sid": "geminids"
+        }
+      ]
+    },
+    {
+      "n": "CBS News",
+      "c": "United States",
+      "u": "https://www.cbsnews.com",
+      "how": "Pages read 13 Dec 2026",
+      "items": [
+        {
+          "t": "Shutdown averted as Trump signs the short-term funding bill",
+          "u": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
           "sid": "us-shutdown"
         },
         {
-          "t": "With a shutdown looming, the Senate races to pass a funding bill",
-          "u": "https://www.npr.org/2026/12/11/nx-s1-6071892/with-potential-government-shutdown-looming-senate-races-to-pass-funding-bill",
-          "sid": "us-shutdown"
+          "t": "Explosions wreck buildings around a Serbian explosives factory",
+          "u": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "sid": "serbia-blast"
         },
         {
-          "t": "Eisenkot becomes Israel’s new prime minister (Up First newsletter)",
-          "u": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-          "sid": "eisenkot-government"
+          "t": "Police call the Milwaukee Islamic centre shooting a targeted attack",
+          "u": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+          "sid": "milwaukee-mosque"
+        }
+      ]
+    },
+    {
+      "n": "News On AIR",
+      "c": "India",
+      "u": "https://newsonair.gov.in",
+      "how": "Public broadcaster’s front page and article, read 13 Dec 2026 (stored copy from 12 Dec)",
+      "items": [
+        {
+          "t": "President assents to Madhya Pradesh’s Uniform Civil Code bill",
+          "u": "https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/",
+          "sid": "mp-ucc",
+          "at": "2026-12-12T08:51:00+05:30"
         },
         {
-          "t": "Trump set to meet Xi for the fourth time this year at the G20 summit",
-          "u": "https://npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
-          "sid": "g20-miami"
+          "t": "Modi reaches Toronto on the second leg of a four-nation visit",
+          "u": "https://newsonair.gov.in/pm-modi-reaches-toronto-on-second-leg-of-four-nation-visit/",
+          "sid": "canada-cepa"
+        },
+        {
+          "t": "Modi addresses the Indian community at a Toronto stadium",
+          "u": "https://newsonair.gov.in/pm-modi-to-arrive-in-canada-today-on-a-two-day-official-visit/",
+          "sid": "canada-cepa"
         }
       ]
     }
   ],
   "coverage": [
     {
-      "t": "Eisenkot’s government takes office and gets to work",
-      "sid": "eisenkot-government",
+      "t": "Explosions at an explosives factory near Belgrade",
+      "sid": "serbia-blast",
+      "o": [
+        {
+          "n": "ABC News",
+          "c": "Australia"
+        },
+        {
+          "n": "CBS News",
+          "c": "United States"
+        },
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        },
+        {
+          "n": "The National",
+          "c": "United Arab Emirates"
+        }
+      ]
+    },
+    {
+      "t": "Deadly Israeli strikes in Gaza in the new government’s first days",
+      "sid": "gaza-strikes",
+      "o": [
+        {
+          "n": "Arab News",
+          "c": "Saudi Arabia"
+        },
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        },
+        {
+          "n": "The National",
+          "c": "United Arab Emirates"
+        }
+      ]
+    },
+    {
+      "t": "Russia and Ukraine back holiday pauses as strikes continue",
+      "sid": "ukraine-holiday-truce",
+      "o": [
+        {
+          "n": "The Kyiv Independent",
+          "c": "Ukraine"
+        },
+        {
+          "n": "The Defense Post",
+          "c": "United States"
+        }
+      ]
+    },
+    {
+      "t": "A Saudi strike on a prison in Saada, on the Houthi account",
+      "sid": "yemen-saada",
+      "o": [
+        {
+          "n": "The Times of Israel",
+          "c": "Israel"
+        },
+        {
+          "n": "The New Arab",
+          "c": "United Kingdom"
+        },
+        {
+          "n": "Dhaka Tribune",
+          "c": "Bangladesh"
+        }
+      ]
+    },
+    {
+      "t": "Hezbollah supporters protest in central Beirut",
+      "sid": "lebanon-protests",
       "o": [
         {
           "n": "Al Jazeera",
@@ -237,22 +332,36 @@
           "c": "Israel"
         },
         {
-          "n": "NPR",
-          "c": "United States"
+          "n": "Ahram Online",
+          "c": "Egypt"
         }
       ]
     },
     {
-      "t": "The US Senate races to pass a funding stopgap before the deadline",
+      "t": "The US avoids a government shutdown",
       "sid": "us-shutdown",
       "o": [
         {
-          "n": "NPR",
+          "n": "CBS News",
           "c": "United States"
         },
         {
-          "n": "ThePrint",
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        }
+      ]
+    },
+    {
+      "t": "Modi in Canada and the trade talks",
+      "sid": "canada-cepa",
+      "o": [
+        {
+          "n": "News On AIR",
           "c": "India"
+        },
+        {
+          "n": "The Japan Times",
+          "c": "Japan"
         },
         {
           "n": "Al Jazeera",
@@ -261,30 +370,38 @@
       ]
     },
     {
-      "t": "Putin and Trump holiday pauses in the Ukraine war",
-      "sid": "ukraine-holiday-truce",
+      "t": "Puigdemont returns to Catalonia",
+      "sid": "puigdemont-return",
       "o": [
-        {
-          "n": "ThePrint",
-          "c": "India"
-        },
         {
           "n": "Al Jazeera",
           "c": "Qatar"
+        },
+        {
+          "n": "Catalan News",
+          "c": "Spain"
+        },
+        {
+          "n": "Euronews",
+          "c": "France"
         }
       ]
     },
     {
-      "t": "The Iran war and shipping in the Strait of Hormuz",
-      "sid": "iran-hormuz",
+      "t": "A tanker with Indian crew is hit in the Strait of Hormuz",
+      "sid": "hormuz-tanker",
       "o": [
         {
-          "n": "Al Jazeera",
-          "c": "Qatar"
+          "n": "The Week",
+          "c": "India"
         },
         {
-          "n": "The National",
-          "c": "United Arab Emirates"
+          "n": "Pakistan Today",
+          "c": "Pakistan"
+        },
+        {
+          "n": "The Times of Israel",
+          "c": "Israel"
         }
       ]
     }

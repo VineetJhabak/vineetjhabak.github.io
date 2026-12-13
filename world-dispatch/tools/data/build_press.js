@@ -7,6 +7,11 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 13 Dec 2026
+  [/^Prime Minister of Canada/, 'Prime Minister of Canada', 'Primary sources and official data'], [/^China Foreign Ministry/, 'China Foreign Ministry', 'Primary sources and official data'],
+  [/^ClickOnDetroit/, 'ClickOnDetroit', 'United States'], [/^Pakistan Today/, 'Pakistan Today', 'Pakistan'], [/^Kurdistan24/, 'Kurdistan24', 'Iraq'], [/^WHBL/, 'WHBL', 'United States', 'carrying Reuters'],
+  [/^Little Astronomy/, 'Little Astronomy', 'Aggregators & others'], [/^Homestead Corbett/, 'Homestead Corbett', 'India'], [/^CricTracker/, 'CricTracker', 'India'], [/^101 Great Goals/, '101 Great Goals', 'Aggregators & others'],
+  [/^Catalan News/, 'Catalan News', 'Spain'], [/^Ahram Online/, 'Ahram Online', 'Egypt'], [/^Dhaka Tribune/, 'Dhaka Tribune', 'Bangladesh'], [/^The New Arab/, 'The New Arab', 'United Kingdom'], [/^EnergyNow/, 'EnergyNow', 'Aggregators & others'],
   // added 12 Dec 2026
   [/^ABC News \(US\)/, 'ABC News (US)', 'United States'], [/^Government Executive/, 'Government Executive', 'United States'], [/^Fox News/, 'Fox News', 'United States'],
   [/^The Thursday Times/, 'The Thursday Times', 'Aggregators & others'], [/^Garowe Online/, 'Garowe Online', 'Aggregators & others'], [/^Bytewire/, 'Bytewire News', 'Aggregators & others'],

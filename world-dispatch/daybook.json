@@ -1569,50 +1569,114 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "sec": "india",
+          "t": "President assents to the law enlarging the Lok Sabha and reserving a third of seats for women",
+          "x": "Each state and Union Territory gets 50% more Lok Sabha seats; the maximum rises to 850. The quota follows a new delimitation, using the 2011 Census, that the Centre has yet to set up.",
+          "id": "delimitation-law",
+          "s": {
+            "n": "Outlook India",
+            "u": "https://www.outlookindia.com/national/president-murmu-approves-delimitation-laws-clears-path-for-33-womens-reservation"
+          }
+        },
+        {
+          "sec": "india",
+          "t": "India and Canada conclude talks on a broad trade pact",
+          "x": "Canada expects barriers cut or removed on more than 95% of trade once it is implemented, with a C$70 billion trade target for 2030. Defence and security agreements were announced too.",
+          "id": "canada-cepa",
+          "s": {
+            "n": "Prime Minister of Canada",
+            "u": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Zelensky backs the New Year and Orthodox Christmas pauses in the war",
+          "x": "Ukraine supports ceasefires on 31 Dec–2 Jan and 6–8 Jan. A 24–26 December pause is not agreed. A swap of 1,702 prisoners each is tentatively set for 15–16 December.",
+          "id": "ukraine-holiday-truce",
+          "s": {
+            "n": "ClickOnDetroit",
+            "u": "https://www.clickondetroit.com/news/world/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Tanker with 19 Indian crew is hit in the Strait of Hormuz; all are safe",
+          "x": "India’s shipping minister said nobody was hurt. Who fired the projectile is not known.",
+          "id": "hormuz-tanker",
+          "s": {
+            "n": "The Week",
+            "u": "https://www.theweek.in/news/middle-east/2026/12/12/captain-leon-tanker-attack-strait-of-hormuz.html"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Trump signs a stopgap funding the US government to 19 March",
+          "x": "The Senate passed it 82–14 late on Friday. Farm, defence-policy and war-funding measures were left out.",
+          "id": "us-shutdown",
+          "s": {
+            "n": "CBS News",
+            "u": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Blasts at an explosives factory near Belgrade kill at least 11 and injure more than 1,600",
+          "x": "The town of Baric was evacuated. The cause is unknown and the defence minister said sabotage was not being ruled out.",
+          "id": "serbia-blast",
+          "s": {
+            "n": "ABC News",
+            "u": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Israeli strikes kill at least four in Gaza, among them a pregnant woman",
+          "x": "Doctors delivered her baby. Tolls differ: civil defence said four, medics cited by Al Jazeera five or more. Israel says it struck military operatives.",
+          "id": "gaza-strikes",
+          "s": {
+            "n": "Arab News",
+            "u": "https://www.arabnews.com/middle-east/israeli-strikes-kill-four-in-gaza-emergency-workers-3016195"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Houthis say a Saudi strike on a prison in Saada killed 55",
+          "x": "The toll is not independently verified. The Houthis say they have since attacked Jeddah’s port and an oil pipeline pumping station; Reuters could not verify those claims.",
+          "id": "yemen-saada",
+          "s": {
+            "n": "The Times of Israel",
+            "u": "https://www.timesofisrael.com/houthis-claim-strikes-on-key-saudi-oil-sites-after-deadly-bombing-of-yemen-prison/"
+          }
+        },
+        {
+          "sec": "sports",
+          "t": "Manchester City and Chelsea draw 3–3; Boston win the NBA Cup",
+          "x": "Boston beat San Antonio 94–84. Lakshya Sen lost his badminton World Tour Finals semi-final to Anders Antonsen.",
+          "id": "sports-weekend",
+          "s": {
+            "n": "ESPN",
+            "u": "https://www.espn.co.uk/football/report/_/gameId/401878742"
+          }
+        },
+        {
+          "sec": "sports",
+          "t": "Clayton sets an Australian debut record as Australia lead by 84 in Perth",
+          "x": "Australia reached 185 for 4 by stumps on day four against New Zealand, who made 480. Jack Clayton’s 144 and 65 total 209 runs.",
+          "id": "cricket-perth",
+          "s": {
+            "n": "The Sports Encounter",
+            "u": "https://thesportsencounter.com/2026/12/12/perth-test-day-4-blundell-orourke-clayton-debut-record/"
+          }
+        }
+      ]
     }
   ],
   "upcoming": [
-    {
-      "date": "2026-12-12",
-      "t": "US federal funding deadline and Senate final vote",
-      "x": "Funding lapses at 12:01 am Saturday, US Eastern time (10:31 am IST). The Senate had cleared a test vote 85–14; the final vote needs every senator’s agreement to come sooner than early Saturday evening.",
-      "sec": "world",
-      "id": "us-shutdown"
-    },
-    {
-      "date": "2026-12-12",
-      "t": "Cricket: day four, Australia v New Zealand in Perth",
-      "x": "Play starts at about 7:50 am IST. New Zealand are 383-7, four runs ahead of Australia’s 379.",
-      "sec": "sports",
-      "id": "cricket-perth"
-    },
-    {
-      "date": "2026-12-12",
-      "t": "Modi and Carney hold talks in Ottawa",
-      "x": "A joint statement is expected to confirm that trade talks have concluded; formal signing is slated for 2027. Neither is confirmed.",
-      "sec": "india",
-      "id": "modi-tour"
-    },
-    {
-      "date": "2026-12-12",
-      "t": "Premier League: Manchester City v Chelsea, Liverpool v Leeds",
-      "x": "Fulham v Brentford, Ipswich v Newcastle and Liverpool v Leeds kick off at 3 pm UK time; City v Chelsea at 5:30 pm.",
-      "sec": "sports",
-      "id": "sports-weekend"
-    },
-    {
-      "date": "2026-12-12",
-      "t": "NBA Cup final: San Antonio Spurs v Boston Celtics",
-      "x": "Played in Indianapolis on Friday, 8 pm ET (6:30 am IST Saturday); we found no result when compiling.",
-      "sec": "sports",
-      "id": "sports-weekend"
-    },
-    {
-      "date": "2026-12-12",
-      "t": "Pakistan national polio campaign begins",
-      "x": "Runs 12–18 December in 167 districts, targeting 45 million children.",
-      "sec": "health"
-    },
     {
       "date": "2026-12-13",
       "t": "India v Sri Lanka, first ODI",
@@ -1622,28 +1686,35 @@
     },
     {
       "date": "2026-12-13",
-      "t": "Presidential assent to the delimitation amendment expected",
-      "x": "The Tribune’s sources expected assent by 13 December; Outlook India said a notification was expected next week. No official date has been given.",
-      "sec": "india",
-      "id": "delimitation-states"
-    },
-    {
-      "date": "2026-12-13",
       "t": "US review of the Saudi nuclear deal ends",
       "x": "The window for Congress to block the agreement closes around 13–14 December.",
       "sec": "world"
     },
     {
+      "date": "2026-12-13",
+      "t": "Geminid meteor shower: first peak night",
+      "x": "Watch from about 10 pm IST after the Moon sets; around 2 am should be best.",
+      "sec": "science",
+      "id": "geminids"
+    },
+    {
+      "date": "2026-12-13",
+      "t": "Xi Jinping in the United States, 13–16 December",
+      "x": "China’s foreign ministry announced the visit for the G20 summit.",
+      "sec": "world",
+      "id": "g20-miami"
+    },
+    {
       "date": "2026-12-14",
-      "t": "G20 summit opens at Trump’s Doral resort; Trump–Xi meeting expected",
-      "x": "The summit runs 14–15 December near Miami and Prime Minister Modi attends. The SCMP says no breakthroughs are expected from the Trump–Xi talks.",
+      "t": "G20 summit opens at Trump’s Doral resort",
+      "x": "The summit runs 14–15 December near Miami. Prime Minister Modi is due at all three working sessions.",
       "sec": "world",
       "id": "g20-miami"
     },
     {
       "date": "2026-12-14",
       "t": "India’s November inflation figure",
-      "x": "Consumer price data for November are due.",
+      "x": "Wholesale and consumer price data for November are due. The calendar consensus for consumer inflation is 6.3%.",
       "sec": "business",
       "id": "india-markets"
     },
@@ -1661,6 +1732,27 @@
       "sec": "world"
     },
     {
+      "date": "2026-12-15",
+      "t": "Trump hosts Xi for dinner in Miami",
+      "x": "Tuesday night local time (Wednesday morning IST). A US official expects no announcements.",
+      "sec": "world",
+      "id": "g20-miami"
+    },
+    {
+      "date": "2026-12-15",
+      "t": "Russia–Ukraine prisoner exchange, tentatively 15–16 December",
+      "x": "1,702 prisoners from each side, the Kremlin said.",
+      "sec": "world",
+      "id": "ukraine-holiday-truce"
+    },
+    {
+      "date": "2026-12-15",
+      "t": "India’s November trade figures",
+      "x": "Due a day after the inflation data.",
+      "sec": "business",
+      "id": "india-markets"
+    },
+    {
       "date": "2026-12-16",
       "t": "India v Sri Lanka, second ODI",
       "x": "At Bengaluru.",
@@ -1671,8 +1763,7 @@
       "date": "2026-12-16",
       "t": "Modi in Brussels, 16–17 December",
       "x": "The itinerary lists a joint meeting with Costa and von der Leyen to review India–EU ties. Earlier reports said the India–EU trade agreement would be signed on 16 December; not confirmed today.",
-      "sec": "business",
-      "id": "modi-tour"
+      "sec": "business"
     },
     {
       "date": "2026-12-16",
@@ -1690,8 +1781,28 @@
       "date": "2026-12-17",
       "t": "Eisenkot’s promised start of an inquiry into 7 October",
       "x": "Al Jazeera said he promised the committee would begin in his government’s first week; no date was given.",
+      "sec": "world"
+    },
+    {
+      "date": "2026-12-17",
+      "t": "Puigdemont expected to set out an independence plan",
+      "x": "Days after his return to Catalonia.",
       "sec": "world",
-      "id": "eisenkot-government"
+      "id": "puigdemont-return"
+    },
+    {
+      "date": "2026-12-17",
+      "t": "European Central Bank rate decision",
+      "x": "The next big central-bank decision after the US rate rise.",
+      "sec": "business",
+      "id": "oil-week"
+    },
+    {
+      "date": "2026-12-18",
+      "t": "Minutes of the Reserve Bank’s rate meeting",
+      "x": "Minutes of the meeting that ended on 4 December.",
+      "sec": "business",
+      "id": "india-markets"
     },
     {
       "date": "2026-12-19",
@@ -1710,15 +1821,13 @@
       "date": "2026-12-21",
       "t": "Parliament’s winter session opens",
       "x": "The session is scheduled to run from 21 to 30 December.",
-      "sec": "india",
-      "id": "delimitation-states"
+      "sec": "india"
     },
     {
       "date": "2026-12-21",
       "t": "Iran’s provincial school closures end",
       "x": "Schools and universities in at least five provinces are shut until 21 December to save energy.",
-      "sec": "world",
-      "id": "iran-hormuz"
+      "sec": "world"
     },
     {
       "date": "2026-12-23",
@@ -1729,14 +1838,14 @@
     {
       "date": "2026-12-24",
       "t": "Possible Ukraine pause, 24–26 December",
-      "x": "The US asked for it; Trump said both sides are considering it. It is not agreed.",
+      "x": "Trump asked for it and Zelensky listed it among dates under discussion. The Kremlin’s account leaves it out. It is not agreed.",
       "sec": "world",
       "id": "ukraine-holiday-truce"
     },
     {
       "date": "2026-12-31",
       "t": "First Ukraine holiday pause begins, 31 December–2 January",
-      "x": "Trump says Putin agreed; Moscow confirmed the proposal. Kyiv had not confirmed.",
+      "x": "Zelensky says Ukraine will support it. The Kremlin says Putin proposed the pause and Trump backed it.",
       "sec": "world",
       "id": "ukraine-holiday-truce"
     },
@@ -1750,22 +1859,28 @@
       "date": "2027-01-01",
       "t": "Iran’s Hormuz ban on ships calling at Israeli ports would start",
       "x": "Announced for up to 24 months by Iran’s Gulf Strait Authority; the US and Israel had not responded.",
-      "sec": "world",
-      "id": "iran-hormuz"
+      "sec": "world"
     },
     {
       "date": "2027-01-03",
-      "t": "New US Congress begins",
-      "x": "Democrats take control of both chambers; Senate Democratic leader Schumer says they will act on the Iran war after this date.",
+      "t": "New US Congress convenes",
+      "x": "Senate Democratic leader Schumer has said Democrats will act on the Iran war after this date.",
       "sec": "world",
       "id": "us-shutdown"
     },
     {
       "date": "2027-01-06",
       "t": "Second Ukraine holiday pause begins, 6–8 January",
-      "x": "Orthodox Christmas pause announced by Trump and confirmed by Moscow as a proposal; Kyiv had not confirmed.",
+      "x": "Orthodox Christmas pause announced by Trump; Zelensky says Ukraine will support it.",
       "sec": "world",
       "id": "ukraine-holiday-truce"
+    },
+    {
+      "date": "2027-01-10",
+      "t": "US–China trade truce expires",
+      "x": "Trade is likely to come up when Trump and Xi meet in Miami.",
+      "sec": "world",
+      "id": "g20-miami"
     },
     {
       "date": "2027-01-19",
@@ -1778,6 +1893,13 @@
       "t": "Odisha rights panel hearing on liquor deaths",
       "x": "The state human rights commission is due to hear the case it took up on its own.",
       "sec": "india"
+    },
+    {
+      "date": "2027-03-19",
+      "t": "US government funding runs out",
+      "x": "The deadline set by the stopgap signed on 12 December.",
+      "sec": "world",
+      "id": "us-shutdown"
     }
   ]
 }

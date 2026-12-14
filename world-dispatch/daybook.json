@@ -1674,36 +1674,104 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "sec": "india",
+          "t": "Blast at a colliery near Asansol kills two, with dozens feared trapped",
+          "x": "The explosion hit the Chinakuri No. 3 mine on Sunday evening. A preliminary count had 48 of 82 workers feared trapped.",
+          "id": "asansol-mine",
+          "s": {
+            "n": "The Federal",
+            "u": "https://thefederal.com/category/states/east/west-bengal/bengal-coal-mine-blast-kills-2-48-feared-trapped-as-rescue-intensifies-266085"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Earthquake in China’s Gansu province kills at least 14",
+          "x": "The shallow quake struck Huining County before dawn on Monday; homes collapsed and people were trapped.",
+          "id": "gansu-quake",
+          "s": {
+            "n": "Xinhua",
+            "u": "https://english.news.cn/20261214/f365354de03a44e4aee3187435232093/c.html"
+          }
+        },
+        {
+          "sec": "india",
+          "t": "Modi meets the British and German leaders on the eve of the G20 summit",
+          "x": "In Miami on Sunday, Trump confirmed a meeting with Modi and said the trade deal with India is going fine.",
+          "id": "modi-miami",
+          "s": {
+            "n": "India TV",
+            "u": "https://www.indiatvnews.com/news/world/trade-deal-is-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit-in-miami-2026-12-13-1061709"
+          }
+        },
+        {
+          "sec": "sports",
+          "t": "Sri Lanka chase down 341 to beat India in the first one-day international",
+          "x": "They won by six wickets in Visakhapatnam despite centuries from Virat Kohli and Rohit Sharma.",
+          "id": "sri-lanka-odi",
+          "s": {
+            "n": "ICC",
+            "u": "https://www.icc-cricket.com/news/sri-lanka-seal-record-chase-against-india-in-first-odi"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "US denies Iran’s claim that mines hit five tankers in the Strait of Hormuz",
+          "x": "US Central Command said no ship has hit a sea mine in the recognised lanes. Neither account is independently confirmed.",
+          "id": "hormuz-mines",
+          "s": {
+            "n": "Al Arabiya",
+            "u": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Israel’s prime minister moves to open a state inquiry into the 7 October attacks",
+          "x": "Gadi Eisenkot said on Sunday he would bring the proposal to Monday’s cabinet.",
+          "id": "israel-inquiry",
+          "s": {
+            "n": "Euronews",
+            "u": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Death toll from Serbia’s factory blasts rises to 14",
+          "x": "More than 1,700 people were injured, and three days of national mourning have begun.",
+          "id": "serbia-blast",
+          "s": {
+            "n": "IBTimes UK",
+            "u": "https://www.ibtimes.co.uk/serbia-defence-plant-explosions-baric-death-toll-1838441"
+          }
+        },
+        {
+          "sec": "sports",
+          "t": "Carey and Cummins save the Perth Test for Australia",
+          "x": "An unbroken stand over 47.4 overs denied New Zealand on the final day.",
+          "id": "cricket-perth",
+          "s": {
+            "n": "The Sports Encounter",
+            "u": "https://thesportsencounter.com/2026/12/13/perth-test-carey-cummins-deny-new-zealand-historic-win/"
+          }
+        },
+        {
+          "sec": "world",
+          "t": "Australia marks a year since the Bondi Beach attack",
+          "x": "Flags are at half-mast for the 16 people who died. A royal commission reports on Friday.",
+          "id": "bondi-anniversary",
+          "s": {
+            "n": "Al Jazeera",
+            "u": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy"
+          }
+        }
+      ]
     }
   ],
   "upcoming": [
-    {
-      "date": "2026-12-13",
-      "t": "India v Sri Lanka, first ODI",
-      "x": "At Visakhapatnam; the series continues on 16 December in Bengaluru and 19 December in Ahmedabad.",
-      "sec": "sports",
-      "id": "sports-weekend"
-    },
-    {
-      "date": "2026-12-13",
-      "t": "US review of the Saudi nuclear deal ends",
-      "x": "The window for Congress to block the agreement closes around 13–14 December.",
-      "sec": "world"
-    },
-    {
-      "date": "2026-12-13",
-      "t": "Geminid meteor shower: first peak night",
-      "x": "Watch from about 10 pm IST after the Moon sets; around 2 am should be best.",
-      "sec": "science",
-      "id": "geminids"
-    },
-    {
-      "date": "2026-12-13",
-      "t": "Xi Jinping in the United States, 13–16 December",
-      "x": "China’s foreign ministry announced the visit for the G20 summit.",
-      "sec": "world",
-      "id": "g20-miami"
-    },
     {
       "date": "2026-12-14",
       "t": "G20 summit opens at Trump’s Doral resort",
@@ -1753,11 +1821,18 @@
       "id": "india-markets"
     },
     {
+      "date": "2026-12-15",
+      "t": "Delhi’s air forecast to turn poor",
+      "x": "The India Meteorological Department expects poor air quality from Tuesday, likely for several days.",
+      "sec": "health",
+      "id": "delhi-air"
+    },
+    {
       "date": "2026-12-16",
       "t": "India v Sri Lanka, second ODI",
       "x": "At Bengaluru.",
       "sec": "sports",
-      "id": "sports-weekend"
+      "id": "sri-lanka-odi"
     },
     {
       "date": "2026-12-16",
@@ -1787,15 +1862,21 @@
       "date": "2026-12-17",
       "t": "Puigdemont expected to set out an independence plan",
       "x": "Days after his return to Catalonia.",
-      "sec": "world",
-      "id": "puigdemont-return"
+      "sec": "world"
     },
     {
       "date": "2026-12-17",
       "t": "European Central Bank rate decision",
       "x": "The next big central-bank decision after the US rate rise.",
       "sec": "business",
-      "id": "oil-week"
+      "id": "ai-selloff"
+    },
+    {
+      "date": "2026-12-17",
+      "t": "Australia v New Zealand, second Test begins",
+      "x": "At Adelaide Oval, 17–21 December, with the series level.",
+      "sec": "sports",
+      "id": "cricket-perth"
     },
     {
       "date": "2026-12-18",
@@ -1805,11 +1886,25 @@
       "id": "india-markets"
     },
     {
+      "date": "2026-12-18",
+      "t": "Bank of Japan rate decision",
+      "x": "A quarter-point rise is expected.",
+      "sec": "business",
+      "id": "ai-selloff"
+    },
+    {
+      "date": "2026-12-18",
+      "t": "Royal commission reports after the Bondi attack",
+      "x": "The Royal Commission into Antisemitism and Social Cohesion is due to report.",
+      "sec": "world",
+      "id": "bondi-anniversary"
+    },
+    {
       "date": "2026-12-19",
       "t": "India v Sri Lanka, third ODI",
       "x": "At Ahmedabad.",
       "sec": "sports",
-      "id": "sports-weekend"
+      "id": "sri-lanka-odi"
     },
     {
       "date": "2026-12-21",
@@ -1865,8 +1960,7 @@
       "date": "2027-01-03",
       "t": "New US Congress convenes",
       "x": "Senate Democratic leader Schumer has said Democrats will act on the Iran war after this date.",
-      "sec": "world",
-      "id": "us-shutdown"
+      "sec": "world"
     },
     {
       "date": "2027-01-06",
@@ -1898,8 +1992,7 @@
       "date": "2027-03-19",
       "t": "US government funding runs out",
       "x": "The deadline set by the stopgap signed on 12 December.",
-      "sec": "world",
-      "id": "us-shutdown"
+      "sec": "world"
     }
   ]
 }

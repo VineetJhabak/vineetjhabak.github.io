@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T01:42:31Z",
-  "editionLabel": "Vol. I · No. 13 · Sunday, 13 December 2026",
-  "stampLabel": "Morning edition · compiled Sun 13 Dec 2026, 7:12 am IST · markets as of the 11 Dec close; AP election counts not refreshed (no election feed in this run), so this edition carries no AP vote counts",
+  "generatedAt": "2026-12-14T01:44:59Z",
+  "editionLabel": "Vol. I · No. 14 · Monday, 14 December 2026",
+  "stampLabel": "Morning edition · compiled Mon 14 Dec 2026, 7:14 am IST · markets as of the 11 Dec close; AP election counts not refreshed (no election feed in this run), so this edition carries no AP vote counts",
   "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
   "config": {
     "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
@@ -178,7 +178,7 @@
         "change": -0.37
       }
     ],
-    "note": "Source: InvestSights data feed, Friday 11 December close, read Sunday 13 December; markets are shut for the weekend. The feed has revised some Friday readings since yesterday’s edition, including the Sensex close (84,605.19, was 84,623.56). Commodity readings can differ from official settlements; Brent settled at $84.77 on Friday, per EnergyNow. Descriptive data, not investment advice."
+    "note": "Source: InvestSights data feed, Friday 11 December close, read Monday 14 December before the market opened. Commodity readings are that feed’s and can differ from official settlements and from Monday’s early trade. Descriptive data, not investment advice."
   },
   "scoreboard": {
     "leagues": [
@@ -186,12 +186,12 @@
         "name": "Cricket",
         "lines": [
           {
-            "head": "Australia v New Zealand, 1st Test, Perth",
-            "sub": "Day 4 stumps: Australia 379 and 185-4 · New Zealand 480 · Australia lead by 84 · day 5 from about 7:50 am IST today"
+            "head": "India v Sri Lanka, 1st ODI, Visakhapatnam",
+            "sub": "Sri Lanka 345-4 (42.1 ov) beat India 340 by six wickets · 2nd ODI Wed 16 Dec, Bengaluru, 2 pm IST"
           },
           {
-            "head": "Today: India v Sri Lanka, 1st ODI",
-            "sub": "Sun 13 Dec, 2 pm IST · Visakhapatnam · then 16 Dec Bengaluru, 19 Dec Ahmedabad"
+            "head": "Australia v New Zealand, 1st Test, Perth",
+            "sub": "Match drawn · Australia 379 and 307-6 · New Zealand 480 · 2nd Test from 17 Dec, Adelaide"
           }
         ]
       },
@@ -199,44 +199,32 @@
         "name": "Premier League",
         "rows": [
           {
-            "a": "Manchester City",
-            "as": 3,
-            "b": "Chelsea",
-            "bs": 3,
-            "meta": "Full time · Sat 12 Dec"
+            "a": "Bournemouth",
+            "as": 1,
+            "b": "Arsenal",
+            "bs": 4,
+            "meta": "Full time · Sun 13 Dec"
           },
           {
-            "a": "Liverpool",
-            "as": 0,
-            "b": "Leeds",
-            "bs": 0,
-            "meta": "Full time · Sat 12 Dec"
+            "a": "Brighton",
+            "as": 2,
+            "b": "Everton",
+            "bs": 1,
+            "meta": "Full time · Sun 13 Dec"
           },
           {
-            "a": "Fulham",
-            "as": 0,
-            "b": "Brentford",
+            "a": "Sunderland",
+            "as": 2,
+            "b": "Nottingham Forest",
             "bs": 2,
-            "meta": "Full time · Sat 12 Dec"
+            "meta": "Full time · Sun 13 Dec"
           },
           {
-            "a": "Ipswich",
-            "as": 0,
-            "b": "Newcastle",
-            "bs": 3,
-            "meta": "Full time · Sat 12 Dec"
-          }
-        ]
-      },
-      {
-        "name": "NBA Cup final",
-        "rows": [
-          {
-            "a": "Boston Celtics",
-            "as": 94,
-            "b": "San Antonio Spurs",
-            "bs": 84,
-            "meta": "Final · Fri 11 Dec (US), Indianapolis"
+            "a": "Crystal Palace",
+            "as": 2,
+            "b": "Manchester United",
+            "bs": 1,
+            "meta": "Full time · Sun 13 Dec"
           }
         ]
       },
@@ -246,1080 +234,727 @@
           {
             "a": "Anders Antonsen",
             "as": 2,
-            "b": "Lakshya Sen",
+            "b": "Alwi Farhan",
             "bs": 0,
-            "meta": "21-11, 21-12 · World Tour Finals semi-final, Sat 12 Dec"
+            "meta": "21-9, 21-9 · World Tour Finals final, Sun 13 Dec"
+          },
+          {
+            "a": "Wang Zhiyi",
+            "as": 2,
+            "b": "Chen Yufei",
+            "bs": 0,
+            "meta": "21-19, 21-7 · World Tour Finals final, Sun 13 Dec"
           }
         ]
       }
     ],
-    "note": "Football lists the home side first; the NBA and badminton rows list the winner first. Scores come from web sources and may be revised. All times IST unless marked."
+    "note": "Football lists the home side first; badminton rows list the winner first. Scores come from web sources and may be revised. All times IST unless marked."
   },
   "stories": [
     {
-      "id": "delimitation-law",
+      "id": "asansol-mine",
       "section": "india",
       "front": true,
       "rank": 1,
-      "art": "dome",
-      "at": "2026-12-12",
+      "art": "ribbon",
+      "at": "2026-12-14T06:51:00+05:30",
       "geo": {
-        "place": "New Delhi",
-        "lat": 28.61,
-        "lon": 77.21
+        "place": "Asansol",
+        "lat": 23.68,
+        "lon": 86.98
       },
-      "kicker": "India · Parliament",
-      "headline": "President signs India’s delimitation laws, clearing the way for more seats and a one-third quota for women",
-      "dek": "Saturday’s assent completes constitutional approval, but the new seats and the quota still wait for a Delimitation Commission to redraw constituencies.",
-      "body": "President Droupadi Murmu gave assent on Saturday to the laws that enlarge the Lok Sabha and state assemblies and reserve a third of seats for women, Outlook India and BusinessToday reported.\n\nEach state and Union Territory gets 50% more Lok Sabha seats, and the House’s maximum strength rises from 543 to 850, BusinessToday said. Assemblies grow to match. The women’s quota takes effect only after the first delimitation, the redrawing of constituencies. Outlook India said this will use the 2011 Census, that the Centre is likely to form a Delimitation Commission later in December, and that official sources expect its work to start by March.\n\nKerala rejected ratification. Congress and other INDIA bloc parties opposed tying the quota to delimitation, while the DMK backed the bill.",
-      "when": "Sat 12 Dec",
-      "why": "It changes how many MPs and MLAs India elects, and who can stand, once the new map is drawn.",
+      "kicker": "India · West Bengal",
+      "headline": "Coal mine blast near Asansol kills two, with dozens feared trapped",
+      "dek": "Rescuers are working underground after a suspected methane explosion at a state-owned colliery on Sunday evening; the count of people below is still preliminary.",
+      "body": "An explosion during Sunday evening’s shift at the Chinakuri No. 3 colliery near Asansol has killed two workers, the Press Trust of India reported. An official’s preliminary information put 82 workers on the shift, with 48 feared trapped.\n\nFive have been brought out, and both of the dead were among them, said Satish Jha, chairman of state-owned Eastern Coalfields, which owns the mine. He said the blast knocked out the ventilation fan, which crews were trying to restore.\n\nState minister Ajay Poddar, who visited the site, called it a methane explosion. The company’s rescue team has gone underground, a specialist team was summoned from Nagpur, and National Disaster Response Force units were being deployed.\n\nThese are early figures and may change. The cause has not been formally established.",
+      "when": "Sun–Mon 13–14 Dec",
+      "why": "Dozens of people may still be underground, and the next few hours matter most.",
       "keyPoints": [
-        "The President assented on Saturday to the constitutional amendment, a Delimitation Act and a Union Territories amendment, Outlook India said.",
-        "Each state and Union Territory gets 50% more Lok Sabha seats; the House’s maximum strength rises to 850.",
-        "A third of Lok Sabha and assembly seats will be reserved for women after the first new delimitation.",
-        "A Delimitation Commission using the 2011 Census is expected later in December."
+        "Two workers are dead after a blast on Sunday evening at a colliery near Asansol.",
+        "A preliminary count has 48 of 82 workers feared trapped.",
+        "Five people have been brought out, the mine company’s chairman said.",
+        "Methane is suspected, and the ventilation fan was put out of action."
       ],
       "numbers": [
         {
-          "v": "850",
-          "l": "new maximum strength of the Lok Sabha"
+          "v": "2",
+          "l": "workers confirmed dead, per PTI"
         },
         {
-          "v": "+50%",
-          "l": "more seats for each state and Union Territory"
+          "v": "48",
+          "l": "feared trapped, preliminary"
         },
         {
-          "v": "1 in 3",
-          "l": "seats reserved for women after delimitation"
+          "v": "82",
+          "l": "workers on the shift"
         },
         {
-          "v": "21 of 28",
-          "l": "state legislatures that ratified, per Outlook India"
-        }
-      ],
-      "visuals": [
-        {
-          "type": "timeline",
-          "title": "From bill to law",
-          "items": [
-            {
-              "d": "1 Dec",
-              "t": "Lok Sabha passes the amendment, 363–166"
-            },
-            {
-              "d": "3 Dec",
-              "t": "Rajya Sabha passes it, 177–65"
-            },
-            {
-              "d": "10 Dec",
-              "t": "The 14th state ratifies"
-            },
-            {
-              "d": "12 Dec",
-              "t": "President gives assent"
-            },
-            {
-              "d": "Later Dec",
-              "t": "Delimitation Commission expected"
-            },
-            {
-              "d": "By March",
-              "t": "Commission expected to begin work"
-            }
-          ]
+          "v": "~150",
+          "l": "disaster response personnel being sent"
         }
       ],
       "developing": true,
-      "short": "Delimitation is now law",
+      "short": "Rescue under way at Asansol",
       "know": [
-        "Assent was given on Saturday 12 December.",
-        "Seats rise 50% for each state and Union Territory."
+        "A blast hit a state-owned colliery near Asansol on Sunday evening.",
+        "Two workers have died.",
+        "Rescue teams are underground."
       ],
       "unknown": [
-        "The date the laws take effect, which the Centre has to notify.",
-        "Who will sit on the Delimitation Commission.",
-        "How the new constituency boundaries will fall."
+        "How many people are still below ground.",
+        "What set off the explosion.",
+        "The condition of those not yet reached."
       ],
       "next": [
         {
-          "d": "Later in December",
-          "t": "Centre likely to set up the Delimitation Commission"
-        },
-        {
-          "d": "By March 2027",
-          "t": "Commission expected to begin work"
+          "d": "Mon 14 Dec",
+          "t": "Rescue operation continues underground"
         }
       ],
       "tags": [
-        "Delimitation",
-        "Women’s quota",
-        "Indian Parliament"
-      ],
-      "related": [
-        "explain-delimitation"
+        "Mining",
+        "West Bengal",
+        "Safety"
       ],
       "full": [
-        "The constitutional amendment that expands the Lok Sabha and reserves a third of seats for women received the President’s assent on Saturday, along with two linked laws, Outlook India reported. BusinessToday, citing PTI, reported assent to the amendment.",
-        "## What changes",
-        "- Each state and Union Territory gets 50% more Lok Sabha seats, and state and Union Territory legislatures expand to match.",
-        "- The maximum strength of the Lok Sabha rises from 543 to 850.",
-        "- One-third of seats in the Lok Sabha and state assemblies are reserved for women.",
-        "- BusinessToday said the states’ relative share of parliamentary seats is maintained until 2051 while boundaries are redrawn.",
-        "## When it happens",
-        "Not yet. Outlook India said the Acts take effect on a date the Centre will notify, and the women’s reservation applies only after the first delimitation exercise that follows. The Centre is likely to set up a Delimitation Commission later in December, and official sources told the outlet it would begin work by March next year. The commission will redraw constituencies using the 2011 Census. BusinessToday said it is expected to include a serving or retired Supreme Court judge, election officials and representatives of the states concerned.",
-        "## The politics",
-        "Outlook India counted ratification by 21 of 28 state legislatures, well past the 14 required, with Kerala rejecting it. Congress and other INDIA bloc parties opposed linking the women’s quota to delimitation, arguing that it could alter representation and weaken the federal balance. The DMK, the NCP (Sharadchandra Pawar) and three of the RJD’s four Lok Sabha members backed the bill.",
-        "## A note on the number",
-        "The bill was known as the Constitution (132nd Amendment) Bill. Outlook India says the law as enacted is the Constitution (107th Amendment) Act, 2026."
+        "A suspected methane explosion tore through part of an underground coal mine in West Bengal’s Paschim Bardhaman district on Sunday evening.",
+        "## What happened",
+        "The blast struck during the second shift at the Chinakuri No. 3 colliery in the Kulti area, about 10 km from Asansol. Deccan Herald reported that 82 workers were on the shift and that, on preliminary information, 48 were feared trapped.",
+        "## The rescue",
+        "Jha told the Press Trust of India that the blast had disabled the ventilation fan and that the rescue team had gone down as far as the sixth pillar, with workings to be covered up to the 32nd. Poddar said rescuers would descend with gas masks and oxygen cylinders, and that underground conditions were making the work hard.",
+        "Poddar also warned that methane mixed with coal dust can set off a series of blasts, ANI reported. Hospitals were put on alert and ambulances stationed nearby.",
+        "## What is uncertain",
+        "Early counts differed between outlets, with some first reports speaking of one death. Deccan Herald reported that the mine is worked by a private company under a developer-and-operator contract, and that an employee of that company who was not on the shift alleged blasting safety rules had not been followed. That allegation has not been verified."
       ],
       "sources": [
         {
-          "name": "BusinessToday: President Murmu gives assent to amendment linked to women’s reservation",
-          "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12"
+          "name": "The Federal: Bengal coal mine blast kills 2; 48 feared trapped (PTI)",
+          "url": "https://thefederal.com/category/states/east/west-bengal/bengal-coal-mine-blast-kills-2-48-feared-trapped-as-rescue-intensifies-266085"
         },
         {
-          "name": "Outlook India: President Murmu approves delimitation laws",
-          "url": "https://www.outlookindia.com/national/president-murmu-approves-delimitation-laws-clears-path-for-33-womens-reservation"
+          "name": "Deccan Herald: One worker dead, 48 feared trapped after blast at coal mine in Bengal",
+          "url": "https://www.deccanherald.com/india/west-bengal/one-worker-dead-48-feared-trapped-after-blast-at-coal-mine-in-bengal-4253024"
         },
         {
-          "name": "Outlook India: Delimitation Bill clears another hurdle as 14 states complete ratification",
-          "url": "https://www.outlookindia.com/national/delimitation-bill-ratification-state-assembly-14-states-president-droupadi-murmu-assent"
+          "name": "ANI via Webindia123: One person rescued, says minister of Asansol blast",
+          "url": "https://news.webindia123.com/news/Articles/India/20261214/4532291.html"
+        },
+        {
+          "name": "Free Press Journal: West Bengal coal mine explosion, NDRF being deployed",
+          "url": "https://www.freepressjournal.in/india/west-bengal-coal-mine-explosion-at-least-1-dead-nearly-50-workers-missing-in-asansols-kulti-area-150-ndrf-personnel-being-deployed"
         }
       ],
-      "alt": "Illustration of a parliament dome with columns and a flag."
+      "alt": "Illustration of a ribbon."
     },
     {
-      "id": "canada-cepa",
+      "id": "modi-miami",
       "section": "india",
       "front": true,
       "rank": 2,
-      "art": "globe",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "Ottawa",
-        "lat": 45.42,
-        "lon": -75.7
-      },
-      "kicker": "India · Trade",
-      "headline": "India and Canada conclude trade talks, with barriers due to fall on more than 95% of trade",
-      "dek": "Modi and Mark Carney also announced defence, security and energy agreements in Ottawa; the trade pact is not yet in force.",
-      "body": "India and Canada said on Saturday that they have concluded negotiations on a Comprehensive Economic Partnership Agreement. Carney’s office said the deal, once implemented, is expected to remove or cut barriers on more than 95% of trade. The two aim to more than double trade to C$70 billion by 2030.\n\nThe visit also produced agreements on protecting classified information, defence cooperation and customs, plus a joint security task force on organised crime, drugs and cyber threats. Canada listed more than 27 commercial agreements worth up to $10 billion.\n\nSikh protesters outside Modi’s Toronto rally on Friday demanded accountability for the 2023 killing of Hardeep Singh Nijjar, which Canada has blamed on agents linked to India’s government; India denies it. Carney said the talks included frank discussion of preventing foreign interference.",
-      "when": "Sat 12 Dec",
-      "why": "It is a large new trade pact for India and the clearest sign yet that ties with Canada are being reset.",
-      "keyPoints": [
-        "Negotiations on the trade pact are concluded; it has still to be implemented.",
-        "Canada expects barriers removed or cut on more than 95% of trade, with a C$70 billion target for 2030.",
-        "New pacts cover classified information, defence and customs, with a joint security task force.",
-        "Sikh protesters in Toronto pressed the Nijjar case; India denies involvement."
-      ],
-      "numbers": [
-        {
-          "v": "95%+",
-          "l": "of trade due to see barriers removed or cut"
-        },
-        {
-          "v": "C$70bn",
-          "l": "two-way trade target for 2030"
-        },
-        {
-          "v": "C$30.3bn",
-          "l": "two-way trade in 2025"
-        },
-        {
-          "v": "27+",
-          "l": "commercial agreements listed by Canada"
-        }
-      ],
-      "visuals": [
-        {
-          "type": "bars",
-          "title": "Two-way trade, C$ billion",
-          "max": 75,
-          "items": [
-            {
-              "l": "2025, actual",
-              "v": 30.3,
-              "t": "30.3"
-            },
-            {
-              "l": "2030, target",
-              "v": 70,
-              "t": "70"
-            }
-          ]
-        }
-      ],
-      "know": [
-        "Negotiations are concluded.",
-        "Defence, security, customs and energy cooperation documents were announced."
-      ],
-      "unknown": [
-        "When the pact will be signed and when tariffs will actually change.",
-        "The product-by-product tariff schedule."
-      ],
-      "next": [
-        {
-          "d": "14–15 Dec",
-          "t": "Modi attends the G20 summit in Miami"
-        }
-      ],
-      "tags": [
-        "India–Canada",
-        "Trade",
-        "Diplomacy"
-      ],
-      "related": [
-        "explain-cepa",
-        "g20-miami"
-      ],
-      "full": [
-        "India and Canada have finished negotiating a trade agreement, the centrepiece of their reset. Canada’s Prime Minister’s Office announced it on Saturday during Narendra Modi’s visit to Ottawa.",
-        "## The trade pact",
-        "Once implemented, the agreement is expected to remove or reduce barriers on more than 95% of trade, Canada said, and to add about 1.5 billion people to Canada’s free trade network. Two-way trade was C$30.3 billion in 2025 and the target is C$70 billion by 2030. Agriculture, critical minerals and energy are among the sectors highlighted.",
-        "## Beyond tariffs",
-        "- A General Security of Information Agreement sets rules for exchanging and protecting classified material.",
-        "- A Defence Cooperation Arrangement covers exercises, defence innovation and maritime and aerospace security.",
-        "- A Joint Security Task Force will work on organised crime, drug trafficking and cyber threats.",
-        "- A civil nuclear working group was renewed. A $2.6 billion Cameco uranium supply deal, announced in March, runs from 2027 to 2035.",
-        "- Further documents cover migration, skills, civil aviation and food safety.",
-        "## The dispute in the background",
-        "Modi addressed thousands of supporters in Toronto on Friday; Carney did not attend, citing his schedule. Sikh separatists protested outside, calling for accountability over Nijjar’s killing near Vancouver, which Ottawa has blamed on agents linked to India’s government. India denies the allegation."
-      ],
-      "sources": [
-        {
-          "name": "Prime Minister of Canada: Carney deepens partnership with India across trade, security, energy and culture",
-          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
-        },
-        {
-          "name": "Yahoo News UK: India, Canada end trade talks to cut tariffs, Carney says",
-          "url": "https://uk.news.yahoo.com/india-news-modis-toronto-rally-052900348.html"
-        }
-      ],
-      "alt": "Illustration of a globe with a route marked across it."
-    },
-    {
-      "id": "ukraine-holiday-truce",
-      "section": "world",
-      "front": true,
-      "rank": 3,
-      "art": "olive",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "Zaporizhzhia",
-        "lat": 47.84,
-        "lon": 35.14
-      },
-      "kicker": "Ukraine war · Diplomacy",
-      "headline": "Zelensky backs holiday pauses in the war, as Russian strikes kill 31 in a day",
-      "dek": "Kyiv now supports the New Year and Orthodox Christmas ceasefires announced by Trump; a third pause on 24–26 December is still only under discussion.",
-      "body": "President Volodymyr Zelensky said Ukraine will support the temporary ceasefires Donald Trump announced after calling Vladimir Putin: 31 December to 2 January and 6 to 8 January. Zelensky, who spoke with Trump for more than 50 minutes, also listed 24 to 26 December as under discussion and again invited Trump to visit Ukraine.\n\nAn exchange of 1,702 prisoners from each side is tentatively set for 15 and 16 December, the Kremlin said. Zelensky called it the largest of the war.\n\nThe fighting has not paused. Russian attacks killed 31 people and injured at least 92 over one day, Ukrainian regional authorities said, most of them in Zaporizhzhia, where strikes hit public transport. A car bomb in central Kyiv on Friday killed a brigadier general and three others.",
-      "when": "Sat 12 Dec",
-      "why": "Both sides have now backed two short pauses and a large prisoner swap, though the war continues in the meantime.",
-      "keyPoints": [
-        "Zelensky backed pauses on 31 Dec–2 Jan and 6–8 Jan; a 24–26 December pause is not agreed.",
-        "A swap of 1,702 prisoners from each side is tentatively set for 15–16 December.",
-        "Russian attacks killed 31 and injured at least 92 in a day, regional authorities said.",
-        "An April Easter truce failed, with each side accusing the other of violations."
-      ],
-      "numbers": [
-        {
-          "v": "31",
-          "l": "killed across Ukraine in a day, officials said"
-        },
-        {
-          "v": "1,702",
-          "l": "prisoners to be exchanged by each side"
-        },
-        {
-          "v": "151",
-          "l": "drones launched overnight to Saturday, per Ukraine’s Air Force"
-        },
-        {
-          "v": "2",
-          "l": "holiday pauses both sides have backed"
-        }
-      ],
-      "visuals": [
-        {
-          "type": "timeline",
-          "title": "What is on the calendar",
-          "items": [
-            {
-              "d": "15–16 Dec",
-              "t": "Prisoner exchange, tentative"
-            },
-            {
-              "d": "24–26 Dec",
-              "t": "Possible pause, not agreed"
-            },
-            {
-              "d": "31 Dec–2 Jan",
-              "t": "New Year ceasefire"
-            },
-            {
-              "d": "6–8 Jan",
-              "t": "Orthodox Christmas ceasefire"
-            }
-          ]
-        }
-      ],
-      "developing": true,
-      "short": "Holiday ceasefire plans",
-      "know": [
-        "Ukraine and Russia have both voiced support for the two January-period pauses.",
-        "A prisoner exchange has been announced by all three governments."
-      ],
-      "unknown": [
-        "Whether the 24–26 December pause will happen.",
-        "How any ceasefire would be monitored.",
-        "Whether the pauses will lead to wider talks."
-      ],
-      "next": [
-        {
-          "d": "15–16 Dec",
-          "t": "Prisoner exchange, tentative"
-        },
-        {
-          "d": "31 Dec",
-          "t": "First pause due to begin"
-        }
-      ],
-      "tags": [
-        "Ukraine war",
-        "Diplomacy",
-        "Ceasefire"
-      ],
-      "full": [
-        "Ukraine has signed up to the holiday ceasefires announced on Friday. Yesterday’s edition reported that Kyiv had not yet confirmed them; it now has.",
-        "## What is on the table",
-        "- Pauses from 31 December to 2 January and from 6 to 8 January, each starting one minute after midnight.",
-        "- A pause on 24–26 December, which Trump asked for and Zelensky listed among dates under discussion. The Kremlin’s account leaves it out.",
-        "- An exchange of 3,404 prisoners, 1,702 from each side, under a deal Trump said was agreed in Abu Dhabi in November.",
-        "## Who proposed it",
-        "Kremlin aide Yuri Ushakov said Putin proposed the truces and the exchange and that Trump backed them at once. Zelensky said a Christmas and New Year truce showed how much can happen when the United States wants it.",
-        "## The war meanwhile",
-        "Regional authorities said attacks over the day to Saturday morning killed 31 people, including a child. Zaporizhzhia Governor Ivan Fedorov reported 27 dead and 71 injured. Ukraine’s Air Force said Russia launched 151 drones overnight and that 134 were shot down or suppressed. These are Ukrainian figures that we could not check independently.",
-        "A car bomb in Kyiv killed Brigadier General Serhii Sirchenko and three others. Zelensky said a suspect with ties to Russia had been taken there through Poland and Belarus.",
-        "## Reasons for caution",
-        "A truce over Orthodox Easter in April broke down, with both sides accusing each other of violating it."
-      ],
-      "sources": [
-        {
-          "name": "ClickOnDetroit: Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
-          "url": "https://www.clickondetroit.com/news/world/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/"
-        },
-        {
-          "name": "The Defense Post: Russia, Ukraine back holiday ceasefires",
-          "url": "https://thedefensepost.com/2026/12/12/russia-ukraine-back-holiday-ceasefires-over-new-year-orthodox-christmas/"
-        },
-        {
-          "name": "Kyiv Independent: Russian attacks kill 31, injure 92 across Ukraine over past day",
-          "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
-        }
-      ],
-      "alt": "Illustration of an olive branch."
-    },
-    {
-      "id": "hormuz-tanker",
-      "section": "world",
-      "front": true,
-      "rank": 4,
-      "art": "strait",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "Strait of Hormuz",
-        "lat": 26.57,
-        "lon": 56.25
-      },
-      "kicker": "Middle East · Iran war",
-      "headline": "Tanker with 19 Indian crew is hit in the Strait of Hormuz; all are safe",
-      "dek": "India’s shipping minister said nobody was hurt. Who fired is not known, and Iran separately claims that a supertanker struck a sea mine.",
-      "body": "An oil and chemical tanker with 19 Indian crew, the Marshall Islands-flagged Captain Leon, was hit by an unidentified projectile while crossing the Strait of Hormuz on Saturday. All are safe and uninjured, Shipping Minister Sarbananda Sonowal said. The Week reported that no one had been blamed, that it could not confirm the extent of the damage, and that this was the tanker’s second attack in a few weeks.\n\nIran’s Revolutionary Guards Navy separately said a supertanker carrying two million barrels hit a sea mine, exploded and was abandoned, a claim not independently verified.\n\nUS Treasury Secretary Scott Bessent said the American blockade has effectively cut off Iran’s oil exports to China. Inside Iran, Tehran faces power and heating cuts during a cold snap.",
-      "when": "Sat 12 Dec",
-      "why": "Indian seafarers crew many ships in the Gulf, and every attack raises insurance costs and risks to energy supplies.",
-      "keyPoints": [
-        "All 19 Indians aboard the Captain Leon are safe, the shipping minister said.",
-        "The source of the projectile is unknown and nobody has been blamed.",
-        "The Guards’ claim that a supertanker hit a mine is unverified.",
-        "Bessent says the blockade has cut off Iran’s oil exports to China."
-      ],
-      "numbers": [
-        {
-          "v": "19",
-          "l": "Indian crew aboard, all safe"
-        },
-        {
-          "v": "2m",
-          "l": "barrels on the supertanker, according to the Guards"
-        },
-        {
-          "v": "11 of 31",
-          "l": "Iranian provinces that may struggle for heating gas"
-        },
-        {
-          "v": "$84.77",
-          "l": "Brent crude at Friday’s close"
-        }
-      ],
-      "developing": true,
-      "short": "Hormuz shipping attacks",
-      "know": [
-        "The Captain Leon was hit on Saturday and its crew are safe.",
-        "Tehran is rationing power and heating."
-      ],
-      "unknown": [
-        "Who attacked the tanker and how badly it was damaged.",
-        "Whether the mine incident happened as Iran describes.",
-        "Iran’s answer to Bessent’s claim."
-      ],
-      "tags": [
-        "Iran war",
-        "Strait of Hormuz",
-        "Shipping",
-        "Oil"
-      ],
-      "related": [
-        "oil-week"
-      ],
-      "full": [
-        "A tanker crewed by 19 Indians was struck in the Strait of Hormuz on Saturday, the latest attack on commercial shipping during the war.",
-        "## What is known",
-        "Sonowal said all 19 seafarers were safe and accounted for and that authorities were in touch with the ship’s managers. The Week said the projectile has not been identified and no one has been blamed. It reported that tracking data had shown the vessel out of range for nearly two days.",
-        "## Iran’s claim",
-        "The Revolutionary Guards Navy said a supertanker with two million barrels of crude hit a mine overnight on what it called a fake southern route, suffered severe engine damage and was abandoned. Pakistan Today, which carried the claim, did not verify it.",
-        "## Pressure on Iran",
-        "Bessent wrote on X that the blockade had effectively cut off oil exports to China, once Iran’s biggest customer. No reply from Tehran was reported in what we read. Iran has ordered power and heating cuts in Tehran and declared public holidays to save fuel, and almost all its power plants and heating rely on natural gas, Pakistan Today reported. The National reported on 9 December that at least 11 of 31 provinces could struggle to get enough heating gas, and that rolling power cuts of up to two hours were under way.",
-        "## Oil",
-        "Brent settled at $84.77 a barrel on Friday, down 7.5% on the week, and US crude at $77.20, EnergyNow reported; both were the lowest since August."
-      ],
-      "sources": [
-        {
-          "name": "The Week: 19 Indian crew aboard tanker targeted in Strait of Hormuz",
-          "url": "https://www.theweek.in/news/middle-east/2026/12/12/captain-leon-tanker-attack-strait-of-hormuz.html"
-        },
-        {
-          "name": "Pakistan Today: Hormuz tensions rise as tankers come under attack",
-          "url": "https://www.pakistantoday.com.pk/2026/12/12/hormuz-tensions-escalate-as-tankers-come-under-attack-iran-faces-wartime-energy-crunch"
-        },
-        {
-          "name": "Kurdistan24: US Treasury Secretary says blockade has cut off Iran’s oil exports to China",
-          "url": "https://www.kurdistan24.net/en/story/959623/us-treasury-secretary-says-blockade-has-cut-off-irans-oil-exports-to-china"
-        },
-        {
-          "name": "The National: Iran declares nationwide holiday to save energy",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/iran-declares-nationwide-holiday-to-save-energy-as-winter-heating-is-at-risk/"
-        },
-        {
-          "name": "EnergyNow: Oil prices plunge on Iran peace hopes",
-          "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
-        }
-      ],
-      "alt": "Illustration of a boat in a narrow strait between two coastlines."
-    },
-    {
-      "id": "us-shutdown",
-      "section": "world",
-      "front": true,
-      "rank": 5,
-      "art": "capitol",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "Washington",
-        "lat": 38.89,
-        "lon": -77.01
-      },
-      "kicker": "United States · Congress",
-      "headline": "Trump signs stopgap funding bill, keeping the US government open until 19 March",
-      "dek": "The Senate passed it 82–14 late on Friday after a one-senator delay, leaving the farm bill, defence policy and war funding for later.",
-      "body": "The United States has avoided a government shutdown. The Senate passed a stopgap funding bill 82–14 late on Friday, hours before money was due to run out, and President Trump said on Saturday that he had signed it. The House had passed it 344–74 on Wednesday.\n\nThe law funds the government until 19 March, mostly at current levels, and includes full-year bills for Congress itself and for military construction and veterans’ affairs. A wider package with the farm bill, defence policy and extra war money stalled over a dispute about barring Pentagon funds for offensive use in the Iran war.\n\nSenator Rick Scott had held up the final vote while seeking a vote on making daylight saving time permanent.",
-      "when": "Sat 12 Dec",
-      "why": "It removes the immediate risk of a shutdown and moves the next funding fight to the new Congress.",
-      "keyPoints": [
-        "The Senate vote was 82–14; the House had passed the bill 344–74.",
-        "Funding now runs to 19 March, mostly at current levels.",
-        "Farm, defence-policy and war-funding measures were left out.",
-        "Both chambers have about a week left in session, CBS said."
-      ],
-      "numbers": [
-        {
-          "v": "82–14",
-          "l": "Senate vote on final passage"
-        },
-        {
-          "v": "344–74",
-          "l": "House vote on Wednesday"
-        },
-        {
-          "v": "19 Mar",
-          "l": "new funding deadline"
-        }
-      ],
-      "visuals": [
-        {
-          "type": "timeline",
-          "title": "How it got done",
-          "items": [
-            {
-              "d": "Wed 9 Dec",
-              "t": "House passes the stopgap 344–74"
-            },
-            {
-              "d": "Wed 9 Dec",
-              "t": "Senate’s wider package fails a test vote"
-            },
-            {
-              "d": "Fri 11 Dec",
-              "t": "Senate passes the stopgap 82–14"
-            },
-            {
-              "d": "Sat 12 Dec",
-              "t": "President says he has signed it"
-            },
-            {
-              "d": "19 Mar",
-              "t": "Funding runs out again"
-            }
-          ]
-        }
-      ],
-      "tags": [
-        "US Congress",
-        "Government funding",
-        "Iran war"
-      ],
-      "full": [
-        "A short lapse had looked possible on Friday because bringing the final Senate vote forward needed every senator to agree. It came in time.",
-        "## What the law does",
-        "It keeps agencies open to 19 March, mostly at current spending levels, CBS News reported, and carries two full-year appropriations measures: one for the legislative branch, and one for military construction, veterans’ affairs and related agencies.",
-        "## What was dropped",
-        "The broader year-end package would have added the farm bill, health provisions, the National Defense Authorization Act, an extension of a warrantless surveillance programme and supplemental defence money. It stalled over the Iran war language. The House passed a farm bill separately on Friday, and CBS said the Senate could take it up next week. The two chambers still have differences to settle on the defence bill.",
-        "## The holdout",
-        "Scott delayed passage for hours to demand a vote on the Sunshine Protection Act, and lifted his hold after speaking with Trump and Senate Majority Leader John Thune, ABC News said.",
-        "## What’s next",
-        "The 19 March deadline falls in the new Congress, which takes office on 3 January."
-      ],
-      "sources": [
-        {
-          "name": "CBS News: Government shutdown averted as Trump signs short-term funding bill",
-          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
-        },
-        {
-          "name": "ABC News (US): ‘No shutdown’: Trump signs funding bill to keep government open",
-          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-        }
-      ],
-      "alt": "Illustration of a domed government building."
-    },
-    {
-      "id": "g20-miami",
-      "section": "world",
-      "front": true,
-      "rank": 6,
-      "art": "globe",
-      "at": "2026-12-12",
+      "art": "skyline",
+      "at": "2026-12-13",
       "geo": {
         "place": "Miami",
-        "lat": 25.81,
-        "lon": -80.34
+        "lat": 25.79,
+        "lon": -80.13
       },
-      "kicker": "World · Diplomacy",
-      "headline": "G20 opens in Miami on Monday; Trump will host Xi for dinner as it closes",
-      "dek": "A US official expects no announcements from the Trump–Xi dinner; Modi is due at all three working sessions, and an India–US trade deal is close but unscheduled.",
-      "body": "Leaders of the G20 meet on Monday and Tuesday at Trump National Doral near Miami. China says President Xi Jinping will be in the United States from 13 to 16 December. Trump will host him for a small dinner on Tuesday night, Miami time, and a senior US official expects no announcements. The two are likely to review trade, including a truce that expires on 10 January.\n\nPrime Minister Narendra Modi travels on from Canada and is due to attend all three working sessions, on growth, innovation including AI, and energy, and to hold bilateral meetings. Talks on an India–US trade deal are near the end, officials say; Secretary of State Marco Rubio has called it very close, but no announcement is scheduled for Miami.",
-      "when": "Summit 14–15 Dec",
-      "why": "It puts Trump, Xi and Modi in one place, with the US–China trade truce a few weeks from expiry.",
+      "kicker": "India · Diplomacy",
+      "headline": "Modi meets UK and German leaders in Miami; Trump says the India trade deal is going fine",
+      "dek": "The prime minister is in the United States for the G20 summit and is due to meet the president, though no trade announcement is on the schedule.",
+      "body": "Prime Minister Narendra Modi arrived in Miami on Sunday for the G20 summit and met British Prime Minister Andy Burnham and German Chancellor Friedrich Merz on its sidelines, ANI reported. He also addressed more than 300 members of the Indian diaspora.\n\nUS President Donald Trump confirmed he will meet Modi and said the “trade deal is going fine with India.” US Ambassador Sergio Gor said an agreement is as close as it has ever been, and a senior US official saw a good chance of announcing that the main terms are settled.\n\nSecretary of State Marco Rubio was cooler, saying there had been significant progress but no announcement was scheduled.\n\nTalks began in February 2025, with a goal of $500 billion in two-way trade by 2030. Modi goes on to Brussels on 16 and 17 December.",
+      "when": "Sun 13 Dec",
+      "why": "A trade agreement with the US would be one of the most consequential economic decisions India makes this year.",
       "keyPoints": [
-        "The summit runs 14–15 December at Trump’s Doral resort.",
-        "Xi’s dinner with Trump is on Tuesday night; no announcements are expected.",
-        "The US–China trade truce expires on 10 January.",
-        "Modi attends all three sessions; no India–US trade announcement is scheduled."
+        "Modi met the British and German leaders in Miami on Sunday.",
+        "Trump confirmed a meeting and said the trade deal is going fine.",
+        "No trade announcement is scheduled, Rubio said.",
+        "Modi speaks at all three summit sessions, then goes to Brussels."
       ],
       "numbers": [
         {
-          "v": "14–15",
-          "l": "December, summit dates"
+          "v": "300+",
+          "l": "people at the Miami diaspora meeting"
         },
         {
-          "v": "10 Jan",
-          "l": "US–China trade truce expires"
+          "v": "$500bn",
+          "l": "two-way trade goal for 2030"
         },
         {
           "v": "3",
-          "l": "working sessions Modi will attend"
+          "l": "summit sessions Modi will address"
         }
       ],
-      "developing": true,
-      "short": "G20 summit in Miami",
       "next": [
         {
           "d": "14–15 Dec",
-          "t": "G20 Leaders’ Summit"
+          "t": "G20 summit at Doral, near Miami"
         },
         {
-          "d": "Tue 15 Dec",
-          "t": "Trump–Xi dinner (Wednesday morning IST)"
-        },
-        {
-          "d": "10 Jan",
-          "t": "US–China trade truce expires"
+          "d": "16–17 Dec",
+          "t": "Modi in Brussels for talks with EU leaders"
         }
       ],
       "tags": [
-        "G20",
-        "US–China",
         "India–US",
-        "Diplomacy"
+        "Trade",
+        "G20"
       ],
       "related": [
-        "canada-cepa"
+        "g20-miami",
+        "explain-g20"
       ],
       "full": [
-        "The year’s G20 summit starts on Monday under the theme “Unleashing prosperity, delivering real results”.",
-        "## Trump and Xi",
-        "Reuters, carried by WHBL, said this will be their fourth meeting this year and fifth since Trump returned to office. The White House describes the dinner as a return for the lunch Xi hosted when Trump visited Shenzhen in November. A senior official expects it to be fairly unscripted, without detailed talk on artificial intelligence.",
-        "Issues hanging over it include US limits on exports of advanced AI chips, Washington’s complaints about Chinese industrial overcapacity and US reliance on Chinese critical minerals. A White House official said rare earth supplies are part of the trade picture.",
-        "## India at the summit",
-        "The Statesman reported that Modi will present India’s positions at all three sessions. Canadian Prime Minister Mark Carney attends, and the European Union is represented by António Costa and Ursula von der Leyen.",
-        "## What could get in the way",
-        "Differences over energy and trade may make a common position hard, the paper said, citing a Reuters report that Brazil opposes some US proposals."
+        "India’s prime minister reached Miami on Sunday, on a tour that has already taken in the Czech Republic and Canada.",
+        "## The meetings",
+        "Modi held talks with Burnham, whose government’s trade pact with India came into force on 15 July, and with Merz. Trump confirmed a separate meeting with the Indian leader.",
+        "## Where the trade deal stands",
+        "The signals from Washington differ in warmth. Gor’s assessment was the most upbeat, and the senior official held out the prospect of announcing a substantial conclusion. Rubio said an announcement might not come.",
+        "## What India wants from the summit",
+        "Outlook India listed counter-terrorism and terrorist financing, freedom of navigation, critical minerals, food security, affordable finance and debt sustainability. India hopes members will agree a joint Doral Declaration. Commerce Minister Piyush Goyal is travelling with the prime minister.",
+        "## Then Brussels",
+        "Modi is due to meet European Council President António Costa, European Commission President Ursula von der Leyen, Belgian Prime Minister Bart De Wever and King Philippe, address the leaders of the 27 EU states and join a business roundtable."
       ],
       "sources": [
         {
-          "name": "WHBL (Reuters): Trump to host Xi for dinner at end of G20 summit",
-          "url": "https://whbl.com/2026/12/12/trump-to-host-xi-for-dinner-at-end-of-g20-summit/"
+          "name": "ANI via India’s News: PM Modi holds bilateral meeting with UK PM Burnham on G20 sidelines",
+          "url": "https://www.indiasnews.net/news/279501835/pm-modi-holds-bilateral-meeting-with-uk-pm-burnham-on-g20-sidelines"
         },
         {
-          "name": "China Foreign Ministry: Xi Jinping to attend the G20 Summit in the US",
-          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261211_12077755.html"
+          "name": "India TV: Trade deal is going fine, Trump confirms bilateral meeting with PM Modi",
+          "url": "https://www.indiatvnews.com/news/world/trade-deal-is-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit-in-miami-2026-12-13-1061709"
         },
         {
-          "name": "The Statesman: PM Modi, Trump, Xi to attend G20 Summit in Miami",
-          "url": "https://www.thestatesman.com/world/g20-summit-2026-in-miami-pm-modi-trump-xi-to-attend-india-us-trade-deal-in-focus-1503673672.html"
-        }
-      ],
-      "alt": "Illustration of a globe with a route marked across it."
-    },
-    {
-      "id": "gaza-strikes",
-      "section": "world",
-      "front": true,
-      "rank": 7,
-      "art": "radar",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "Khan Younis",
-        "lat": 31.34,
-        "lon": 34.3
-      },
-      "kicker": "Middle East · Gaza",
-      "headline": "Israeli strikes kill at least four in Gaza, including a pregnant woman, days into the new government",
-      "dek": "Doctors delivered her baby. Israel’s army says it targeted militants, while Hamas calls the strikes an escalation under Prime Minister Gadi Eisenkot.",
-      "body": "Israeli strikes killed at least four Palestinians in Gaza on Saturday, the territory’s civil defence agency said; Al Jazeera, citing medics, put the toll at five or more. Among the dead were a man and his pregnant wife, whose tent west of Khan Younis was hit. Doctors delivered the baby, who was placed in an incubator.\n\nThe Israeli army confirmed strikes targeting military operatives but gave no further details. Friday’s strikes killed at least 10, local sources said. Israel said one was an Islamic Jihad commander; Palestinian health officials described him as a national-team basketball player.\n\nEisenkot, sworn in on Thursday, has vowed to keep striking Hamas. Hamas called the attacks a significant escalation.",
-      "when": "Sat 12 Dec",
-      "why": "The first days of the new government have brought no let-up in Gaza, despite the ceasefire agreed in October 2025.",
-      "keyPoints": [
-        "At least four were killed on Saturday, civil defence said; medics cited by Al Jazeera gave five or more.",
-        "A couple were killed in a tent west of Khan Younis; their baby was delivered.",
-        "Israel says it struck military operatives; both sides accuse each other of breaking the ceasefire.",
-        "An AFP tally of Gaza health ministry figures counts more than 1,720 Palestinians killed since the ceasefire."
-      ],
-      "numbers": [
-        {
-          "v": "4+",
-          "l": "killed on Saturday, civil defence said"
+          "name": "indica News: Modi arrives in Miami for G20 summit",
+          "url": "https://indicanews.com/modi-arrives-in-miami-for-g20-summit-to-hold-talks-with-trump-and-meet-indian-diaspora/"
         },
         {
-          "v": "10+",
-          "l": "killed on Friday, local sources said"
-        },
-        {
-          "v": "1,720+",
-          "l": "Palestinians killed since the October 2025 ceasefire, AFP tally"
-        }
-      ],
-      "tags": [
-        "Gaza",
-        "Israel",
-        "Ceasefire"
-      ],
-      "full": [
-        "Gaza had a second day of deadly strikes with Israel’s new government in office.",
-        "## The toll",
-        "Figures differ. Civil defence, quoted by AFP, gave four dead on Saturday, including two people near an intersection in central Gaza City. Al Jazeera, citing medical sources, said at least five. For Friday, The National reported at least 10 dead, and AFP reported 11, including a young girl.",
-        "The pregnant woman and her husband were identified as Rawya and Tawfiq Abu Musa. Al Jazeera said international organisations last delivered fuel on 2 December and that hospitals are postponing urgent operations.",
-        "## Israel’s account",
-        "The military confirmed it struck operatives in both areas on Saturday. It said Friday’s strike that killed Mousa Khaled Omar Mousa targeted a deputy sector commander of Islamic Jihad; the group has not commented.",
-        "Separately, Arab News reported, citing Israeli army radio, that Eisenkot has told the military it may continue targeted killings and given it more discretion over them. There was no independent confirmation.",
-        "## The wider picture",
-        "Hamas urged the UN Security Council and President Trump’s Board of Peace to act. In the West Bank, The National reported, troops shot dead a 22-year-old on Friday; the military said he tried to seize a weapon and that it is looking into the incident.",
-        "Since the ceasefire the Israeli military says seven of its soldiers and one civilian contractor have been killed. Local health authorities say more than 74,000 Palestinians have been killed in the war."
-      ],
-      "sources": [
-        {
-          "name": "Arab News (AFP): Israeli strikes kill four in Gaza, emergency workers say",
-          "url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-four-in-gaza-emergency-workers-3016195"
-        },
-        {
-          "name": "Al Jazeera: Pregnant woman and husband among those killed in Israeli attacks on Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
-        },
-        {
-          "name": "The National: Israeli strikes kill at least 10 in Gaza on Eisenkot’s first full day",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
-        },
-        {
-          "name": "Arab News: Eisenkot reportedly authorizes Israeli military to continue Gaza assassinations",
-          "url": "https://www.arabnews.com/middle-east/eisenkot-reportedly-authorizes-israeli-military-to-continue-gaza-assassinations-3016221"
-        }
-      ],
-      "alt": "Illustration of a radar screen with a sweep."
-    },
-    {
-      "id": "serbia-blast",
-      "section": "world",
-      "front": true,
-      "rank": 8,
-      "art": "skyline",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "Baric",
-        "lat": 44.65,
-        "lon": 20.26
-      },
-      "kicker": "Europe · Serbia",
-      "headline": "Explosions at a factory near Belgrade kill at least 11 and injure more than 1,600",
-      "dek": "A whole town was evacuated, the cause is unknown and the defence minister says investigators are not yet ruling out sabotage.",
-      "body": "A chain of blasts at the Prva Iskra explosives factory in Baric, about 30 km from Belgrade, killed at least 11 people and injured more than 1,600 on Saturday, ABC News of Australia reported, citing Serbian officials. Sixty of the injured are children and 122 people remained in hospital.\n\nThe town of about 6,600 was evacuated, a state of emergency was declared in Obrenovac municipality and residents were told not to drink the water. The factory’s director said the first explosion was in the drying facility and set off others.\n\nThe cause is not known. Defence Minister Bratislav Gašić said no possibility was being ruled out, including sabotage. Organised-crime prosecutors are investigating with police and the army.",
-      "when": "Sat 12 Dec",
-      "why": "It is a disaster for a whole town, and the question of how an explosives plant blew up is still open.",
-      "keyPoints": [
-        "At least 11 people died and more than 1,600 were injured, with later counts nearing 1,800.",
-        "The town of Baric was evacuated and water declared unsafe.",
-        "The first blast was in the drying facility, the factory director said.",
-        "The cause is unknown; sabotage has not been ruled out."
-      ],
-      "numbers": [
-        {
-          "v": "11+",
-          "l": "people killed"
-        },
-        {
-          "v": "1,600+",
-          "l": "people injured"
-        },
-        {
-          "v": "60",
-          "l": "children among the injured"
-        },
-        {
-          "v": "122",
-          "l": "still in hospital"
-        }
-      ],
-      "developing": true,
-      "short": "Serbia factory blasts",
-      "know": [
-        "Blasts at an explosives factory in Baric killed at least 11.",
-        "The town was evacuated."
-      ],
-      "unknown": [
-        "What caused the first explosion.",
-        "The final number of dead and injured."
-      ],
-      "tags": [
-        "Serbia",
-        "Industrial accident"
-      ],
-      "full": [
-        "Explosions tore through an industrial compound south-west of Belgrade on Saturday, shattering much of the neighbouring town.",
-        "## The damage",
-        "One emergency official said hardly a house had escaped damage. The local seismology institute registered a tremor, according to N1 television, as cited by CBS News. A resident told the public broadcaster RTS it was like something from a film.",
-        "## The count",
-        "Early reports spoke of hundreds of injured. ABC News later reported more than 1,600, and an Al Jazeera headline put the figure at nearly 1,800. Police warned that some injuries could prove fatal.",
-        "The town sits on the Sava River. Authorities ordered it evacuated over fears of more explosions and of fire spreading to other parts of the factory, and warned that drinking water was contaminated.",
-        "## The inquiry",
-        "Factory director Stanoje Biočanin said the drying process where the first blast happened is automated and should be safe, and officials promised a detailed investigation. Gašić said sabotage was among the possibilities not excluded; nothing made public shows that it happened.",
-        "## Reaction",
-        "The government, serving in an outgoing capacity, called an emergency session. European Commission President Ursula von der Leyen said she was deeply affected."
-      ],
-      "sources": [
-        {
-          "name": "ABC News: At least 11 killed, 1,600 injured in Serbian explosives factory blast",
-          "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
-        },
-        {
-          "name": "CBS News: Explosions at Serbian explosives factory",
-          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
-        },
-        {
-          "name": "Al Jazeera: Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
-          "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+          "name": "Outlook India: G20 Summit 2026, Modi–Trump trade deal in focus",
+          "url": "https://www.outlookindia.com/international/g20-summit-2026-modi-trump-trade-deal-xi-jinpings-us-visit-putin-zelenskyy-tensions-on-cards"
         }
       ],
       "alt": "Illustration of a city skyline."
     },
     {
-      "id": "cricket-perth",
-      "section": "sports",
+      "id": "g20-miami",
+      "section": "world",
       "front": true,
-      "rank": 9,
-      "art": "cricket",
-      "at": "2026-12-12",
+      "rank": 3,
+      "art": "globe",
+      "at": "2026-12-13",
       "geo": {
-        "place": "Perth",
-        "lat": -31.95,
-        "lon": 115.88
+        "place": "Doral, Miami",
+        "lat": 25.81,
+        "lon": -80.34
       },
-      "kicker": "Cricket · Australia v New Zealand",
-      "type": "results",
-      "headline": "Australia lead New Zealand by 84 with six wickets left going into the final day in Perth",
-      "dek": "Jack Clayton followed his first-innings 144 with 65, an Australian record for runs on Test debut, as the match goes to its fifth day.",
-      "body": "Australia reached 185 for 4 in their second innings by stumps on Saturday, 84 runs ahead of New Zealand with six wickets in hand.\n\nNew Zealand had been bowled out for 480, a first-innings lead of 101, with Henry Nicholls making 125 and Tom Blundell 100. Spinner Corey Rocchiccioli took 4 for 125 on debut.\n\nClayton then scored 65 to go with his 144, a total of 209 that passes Kepler Wessels’ Australian record of 208 on Test debut. Steven Smith made 44. Cameron Green, 19 not out, and Josh Inglis, 6 not out, resume on day five today. Will O’Rourke has 3 for 32.",
-      "when": "Day 4, Sat 12 Dec",
-      "why": "A lead of 84 with six wickets left means the first Test of the series is still open on its last day.",
+      "kicker": "World · G20",
+      "headline": "G20 opens in Miami with Russia’s role in focus and Xi due at Trump’s dinner table on Tuesday",
+      "dek": "Leaders of major economies meet at the president’s Doral resort, with South Africa and Ukraine left out and Saudi Arabia’s crown prince staying away.",
+      "body": "The two-day summit of the Group of 20 opens on Monday at Trump National Doral near Miami. China’s President Xi Jinping arrived on Sunday and met EU leaders.\n\nRussia’s Foreign Minister Sergey Lavrov has flown in. President Vladimir Putin had been expected to join by video and may still do so, though Trump later spoke of Lavrov representing Moscow.\n\nTrump said he was sure leaders would be “respectful” to Putin. British Prime Minister Andy Burnham said he would stay if Putin appeared and call out the invasion of Ukraine, whose president was not invited. South Africa is excluded, and Saudi Arabia’s crown prince has cancelled.\n\nThe agenda covers growth, energy and innovation, including artificial intelligence. Trump hosts Xi for dinner on Tuesday; the White House expects no announcements. A US–China trade truce expires in January.",
+      "when": "Mon–Tue 14–15 Dec",
+      "why": "The summit puts the US, China and India in one place while wars, trade and oil are all unsettled.",
       "keyPoints": [
-        "Australia are 185 for 4 in their second innings, 84 ahead.",
-        "New Zealand made 480, a first-innings lead of 101.",
-        "Clayton’s 209 runs are an Australian record for a Test debut.",
-        "Green and Inglis resume on the fifth and final day."
+        "The summit runs on 14 and 15 December at Trump National Doral.",
+        "Lavrov represents Russia in Miami; whether Putin appears by video is uncertain.",
+        "Zelensky was not invited, South Africa is excluded and Saudi Arabia’s crown prince has cancelled.",
+        "Trump and Xi dine on Tuesday, with no announcements expected."
       ],
       "numbers": [
         {
-          "v": "185/4",
-          "l": "Australia, second innings, at stumps"
+          "v": "~85%",
+          "l": "of world output represented"
         },
         {
-          "v": "84",
-          "l": "runs ahead with six wickets left"
+          "v": "4th",
+          "l": "Trump–Xi meeting this year"
         },
         {
-          "v": "480",
-          "l": "New Zealand’s first innings"
-        },
-        {
-          "v": "209",
-          "l": "Clayton’s runs on debut"
+          "v": "10½ h",
+          "l": "Miami is behind Indian time"
         }
       ],
-      "developing": true,
-      "short": "Perth Test, day five",
       "next": [
         {
-          "d": "Sun 13 Dec",
-          "t": "Day five, from about 7:50 am IST"
+          "d": "Mon 14 Dec",
+          "t": "Summit opens; dinner at Mar-a-Lago"
+        },
+        {
+          "d": "Tue 15 Dec",
+          "t": "Trump–Xi dinner"
+        },
+        {
+          "d": "January",
+          "t": "US–China trade truce due to expire"
         }
       ],
       "tags": [
-        "Cricket",
-        "Test cricket"
+        "G20",
+        "US–China",
+        "Diplomacy"
       ],
       "related": [
-        "sports-weekend"
+        "modi-miami",
+        "explain-g20",
+        "ukraine-holiday-truce"
       ],
       "full": [
-        "The first Test goes into its final day with Australia in front on the second innings but not yet safe.",
-        "## The scores",
-        "- Australia 379 all out and 185 for 4 (63 overs).",
-        "- New Zealand 480 all out (168.2 overs).",
-        "## Day four",
-        "New Zealand’s wickets went to Rocchiccioli (four), Mitchell Starc, Scott Boland and Pat Cummins (two each). ESPN reported that Rocchiccioli hurt a finger and was sent for scans.",
-        "Matt Renshaw made 15 and Travis Head 24 before Clayton and Smith put on 94 for the third wicket. O’Rourke removed Clayton in a spell that kept New Zealand in the game.",
-        "## How New Zealand got to 480",
-        "Henry Nicholls made 125 and Tom Blundell 100, with Glenn Phillips adding 79 and Devon Conway 68 across 168.2 overs. Rocchiccioli bowled 43 of them for his four wickets.",
-        "## Still to bat",
-        "Alex Carey, Cummins, Starc, Rocchiccioli and Boland are yet to bat behind Green and Inglis."
+        "The United States is hosting the G20’s 21st leaders’ summit and has shaped both the guest list and the agenda.",
+        "## Who is there, and who is not",
+        "The group has 19 member countries plus the European Union and the African Union. Critics have called the choice of a Trump-owned resort a conflict of interest.",
+        "Saudi Crown Prince Mohammed bin Salman cancelled because of near-daily Houthi attacks, Agence France-Presse reported.",
+        "## Trade",
+        "Trump is due to sign a trade agreement with Vietnam and has spoken of a good chance of one with India. No deals are expected with Mexico or Canada.",
+        "## China",
+        "Xi’s visit runs from 13 to 16 December, China says, and Foreign Minister Wang Yi is with him. In Doral on Sunday he met European Commission President Ursula von der Leyen and European Council President António Costa; Chinese state media gave no details.",
+        "## The weather",
+        "Severe thunderstorms and possible tornadoes were forecast around the summit."
       ],
       "sources": [
         {
-          "name": "The Sports Encounter: Perth Test day 4, Blundell, O’Rourke and a debut record",
-          "url": "https://thesportsencounter.com/2026/12/12/perth-test-day-4-blundell-orourke-clayton-debut-record/"
+          "name": "AFP via Kuwait Times: Trump hosts G20 with Putin on video link, Xi dinner on agenda",
+          "url": "https://kuwaittimes.com/article/55455/world/trump-hosts-g20-with-putin-on-video-link-xi-dinner-on-agenda/"
         },
         {
-          "name": "ESPN: Australia v New Zealand, 1st Test match report",
-          "url": "https://www.espn.com.au/cricket/series/24270/report/1528711/australia-vs-new-zealand-1st-test-24270"
+          "name": "Arab News: Trump urges respect for Putin as UK vows to confront Russia over Ukraine at G20",
+          "url": "https://www.arabnews.com/world/trump-urges-respect-for-putin-as-uk-vows-to-confront-russia-over-ukraine-at-g20-3016376"
+        },
+        {
+          "name": "Kyiv Independent: Russia’s Lavrov arrives in Miami ahead of G20 summit",
+          "url": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/"
+        },
+        {
+          "name": "SBS News: Xi arrives in Miami",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890932"
+        },
+        {
+          "name": "Arab News: Xi meets EU chiefs ahead of G20 summit, Chinese state media",
+          "url": "https://www.arabnews.com/world/xi-meets-eu-chiefs-ahead-of-g20-summit-chinese-state-media-3016340"
+        },
+        {
+          "name": "IANS: Modi, Trump, Xi set for Miami G20 summit",
+          "url": "https://ianslive.in/modi-trump-xi-set-for-miami-g20-summit--20261212100902"
         }
       ],
-      "alt": "Illustration of cricket stumps and a ball."
+      "alt": "Illustration of a globe with a route marked across it."
     },
     {
-      "id": "geminids",
-      "section": "science",
+      "id": "gansu-quake",
+      "section": "world",
       "front": true,
-      "rank": 10,
-      "art": "spacecraft",
-      "at": "2026-12-13",
-      "kicker": "Science · Night sky",
-      "headline": "The Geminid meteor shower peaks tonight and tomorrow: look up after 10 pm",
-      "dek": "December’s big shower needs no telescope, and a thin crescent Moon sets early, leaving skies over India dark from about 10 pm until dawn.",
-      "body": "The Geminid meteor shower is at its best on the nights of 13–14 and 14–15 December. The forecast maximum is about 7:30 pm IST on Monday, and the peak is broad.\n\nIn India the thin crescent Moon sets around 9 pm tonight, so watch from roughly 10 pm to 5:30 am, with the most meteors likely around 2 am. The textbook peak rate is 150 an hour, but that assumes ideal conditions. One guide expects 40 to 60 an hour from rural sites, 15 to 20 from suburbs and only 5 to 8 in cities.\n\nNo telescope or binoculars are needed. Get away from bright lights, lie back, give your eyes 20 to 30 minutes to adjust and dress warmly.",
-      "when": "Tonight, 13–14 Dec",
-      "why": "It is one of the easiest astronomy sights of the year, and the timing suits India well this time.",
+      "rank": 4,
+      "art": "skyline",
+      "at": "2026-12-14T05:13:00+08:00",
+      "geo": {
+        "place": "Huining County",
+        "lat": 35.79,
+        "lon": 105.38
+      },
+      "kicker": "World · China",
+      "headline": "Earthquake in China’s Gansu province kills at least 14",
+      "dek": "A shallow quake struck a county in the northwest before dawn on Monday, bringing down homes and leaving people trapped, state media said.",
+      "body": "At least 14 people died when an earthquake struck Huining County in China’s Gansu province at 5:13 am local time on Monday, 2:43 am in India, the official Xinhua news agency said, as reported by Reuters.\n\nHomes collapsed and people were trapped, and rescue work was under way. No count of the injured had been given.\n\nThe China Earthquake Networks Center measured the quake at magnitude 5.8, while the US Geological Survey’s preliminary figure was 5.4. It was shallow, at about 10 km, and centred about 142 km east of Lanzhou, the provincial capital.\n\nThese figures are from the first hours after the quake and may be revised.",
+      "when": "Mon 14 Dec",
+      "why": "Shallow quakes near villages can be deadly even at moderate strength.",
       "keyPoints": [
-        "Best nights: 13–14 and 14–15 December.",
-        "Watch from about 10 pm to 5:30 am IST; around 2 am is best.",
-        "Expect far fewer than the ideal 150 an hour, especially in cities.",
-        "No equipment is needed, only a dark sky and patience."
+        "State media reported at least 14 dead in Huining County.",
+        "The quake struck before dawn on Monday and homes collapsed.",
+        "Magnitude estimates are 5.8 from China and 5.4 from the US.",
+        "No figure for the injured had been released."
       ],
       "numbers": [
         {
-          "v": "10 pm",
-          "l": "a good time to start watching, IST"
+          "v": "14",
+          "l": "dead in the first official reports"
         },
         {
-          "v": "2 am",
-          "l": "when the count should be highest"
+          "v": "5.8",
+          "l": "magnitude, China’s estimate"
         },
         {
-          "v": "150",
-          "l": "meteors an hour in ideal conditions"
+          "v": "10 km",
+          "l": "depth"
         },
         {
-          "v": "5–8",
-          "l": "an hour you might see from a city"
+          "v": "5:13 am",
+          "l": "local time, Monday"
         }
       ],
+      "developing": true,
+      "short": "Gansu quake rescue",
+      "know": [
+        "The quake hit Huining County early on Monday.",
+        "Homes collapsed and people were trapped.",
+        "Rescue work is under way."
+      ],
+      "unknown": [
+        "How many people were injured.",
+        "How many are still trapped.",
+        "The extent of damage in outlying villages."
+      ],
+      "tags": [
+        "Earthquake",
+        "China"
+      ],
+      "full": [
+        "A quake hit northwest China before most people were up.",
+        "## Where",
+        "Huining County is part of Baiyin city. The epicentre was placed at 35.79 degrees north and 105.38 degrees east.",
+        "## Why there are two magnitudes",
+        "Agencies use different stations and methods, and early estimates are often adjusted."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via KELO: Earthquake in northwest China kills 14, state media reports",
+          "url": "https://kelo.com/2026/12/13/earthquake-in-northwest-china-kills-14-state-media-reports/"
+        },
+        {
+          "name": "Xinhua: Earthquake in Gansu",
+          "url": "https://english.news.cn/20261214/f365354de03a44e4aee3187435232093/c.html"
+        },
+        {
+          "name": "BNO News: Casualties reported after 5.4-magnitude earthquake strikes northwest China",
+          "url": "https://bnonews.com/index.php/2026/12/casualties-reported-after-5-4-magnitude-earthquake-strikes-northwest-china/"
+        }
+      ],
+      "alt": "Illustration of a city skyline."
+    },
+    {
+      "id": "sri-lanka-odi",
+      "section": "sports",
+      "front": true,
+      "rank": 5,
+      "art": "cricket",
+      "at": "2026-12-13",
+      "geo": {
+        "place": "Visakhapatnam",
+        "lat": 17.69,
+        "lon": 83.22
+      },
+      "kicker": "Sport · Cricket",
+      "headline": "Sri Lanka chase down 341 to beat India despite Kohli and Rohit centuries",
+      "dek": "Kusal Mendis and Rathnayake both made hundreds as the visitors won the first one-day international in Visakhapatnam with nearly eight overs to spare.",
+      "body": "Sri Lanka beat India by six wickets in the first one-day international in Visakhapatnam on Sunday, reaching 345 for four in 42.1 overs. It was a record chase against India, the International Cricket Council said.\n\nIndia had made 340 all out. Virat Kohli hit 136 from 96 balls, his 56th one-day century, and Rohit Sharma 116 from 108; they added 230 for the second wicket. From 276 for two the innings fell away, with Asitha Fernando taking four for 72.\n\nBrar removed both Sri Lankan openers, but Kusal Mendis made 123, reaching his hundred in 81 balls, and Rathnayake 119. Jasprit Bumrah finally broke their stand of 243. Dasun Shanaka hit the winning six.\n\nSri Lanka lead the three-match series 1-0. The second game is in Bengaluru on Wednesday.",
+      "when": "Sun 13 Dec",
+      "why": "India made 340 at home and still lost with room to spare, which raises questions about the bowling.",
+      "keyPoints": [
+        "Sri Lanka won by six wickets with 47 balls to spare.",
+        "Kohli made 136 and Rohit 116 in India’s 340.",
+        "Mendis (123) and Rathnayake (119) added 243.",
+        "The series moves to Bengaluru on 16 December."
+      ],
+      "numbers": [
+        {
+          "v": "345/4",
+          "l": "Sri Lanka’s score in 42.1 overs"
+        },
+        {
+          "v": "56",
+          "l": "one-day centuries for Kohli"
+        },
+        {
+          "v": "243",
+          "l": "third-wicket stand"
+        },
+        {
+          "v": "4/72",
+          "l": "Asitha Fernando’s figures"
+        }
+      ],
+      "type": "results",
       "visuals": [
         {
-          "type": "bars",
-          "title": "Meteors an hour you might see",
-          "max": 150,
-          "items": [
+          "type": "scores",
+          "title": "First ODI, Visakhapatnam",
+          "rows": [
             {
-              "l": "Ideal sky",
-              "v": 150,
-              "t": "150"
-            },
-            {
-              "l": "Rural",
-              "v": 60,
-              "t": "40–60"
-            },
-            {
-              "l": "Suburbs",
-              "v": 20,
-              "t": "15–20"
-            },
-            {
-              "l": "City",
-              "v": 8,
-              "t": "5–8"
+              "a": "Sri Lanka",
+              "as": "345/4",
+              "b": "India",
+              "bs": "340",
+              "meta": "42.1 overs · Sri Lanka won by six wickets"
             }
           ]
         }
       ],
       "next": [
         {
-          "d": "13–14 Dec",
-          "t": "First peak night"
+          "d": "Wed 16 Dec",
+          "t": "Second ODI, Bengaluru, 2 pm IST"
         },
         {
-          "d": "14–15 Dec",
-          "t": "Second night, after the forecast maximum"
+          "d": "Sat 19 Dec",
+          "t": "Third ODI, Ahmedabad, 2 pm IST"
         }
       ],
       "tags": [
-        "Astronomy",
-        "Meteor shower"
+        "Cricket",
+        "India",
+        "Sri Lanka"
+      ],
+      "related": [
+        "cricket-perth",
+        "sports-weekend"
       ],
       "full": [
-        "If the sky is clear tonight, the Geminids are worth staying up for.",
-        "## When to look",
-        "A guide from Homestead Corbett, citing the International Meteor Organization, puts the peak at 7:30 pm IST on 14 December and advises watching after moonset on either night. The Moon sets about 9 pm on the 13th and 10 pm on the 14th. If you can manage only one night, it recommends the 14th.",
-        "## How many",
-        "The often-quoted figure of 150 an hour is a zenithal rate: what a single observer would see under a perfect dark sky with the source overhead. Little Astronomy estimates that real observers see roughly 40 to 60 in rural areas, 15 to 20 in suburbs and 5 to 8 in cities.",
-        "## How to watch",
-        "- Choose somewhere dark with a wide view, well outside city lights.",
-        "- Lie back and take in as much sky as you can; meteors can appear anywhere.",
-        "- Keep phone screens off so your eyes stay adapted to the dark.",
-        "- Stay for at least an hour, and take warm layers."
+        "Two of India’s most experienced batters scored centuries and still finished on the losing side.",
+        "## India’s innings",
+        "Shubman Gill fell for 2 before Kohli and Rohit took over. The ICC noted that they are the first pair to share six double-century stands in men’s one-day internationals. Kohli’s hundred was also the 61st of his List A career, passing Sachin Tendulkar’s 60, and it was Rohit’s 36th one-day century. India lost their way after reaching 276 for two in the 39th over.",
+        "## The chase",
+        "Sri Lanka were 175 for two at halfway, needing 166 more. Mendis and Rathnayake, who scored his fourth one-day hundred in his 15th match, put the game out of reach. Shanaka finished unbeaten on 26 and Liyanage made 23.",
+        "## What is next",
+        "Games follow in Bengaluru on 16 December and Ahmedabad on 19 December, both starting at 2 pm IST."
       ],
       "sources": [
         {
-          "name": "Little Astronomy: Geminid Meteor Shower 2026",
-          "url": "https://littleastronomy.com/geminid-meteor-shower/"
+          "name": "ICC: Sri Lanka seal record chase against India in first ODI",
+          "url": "https://www.icc-cricket.com/news/sri-lanka-seal-record-chase-against-india-in-first-odi"
         },
         {
-          "name": "Homestead Corbett: Geminid meteor shower time in India 2026",
-          "url": "https://www.homesteadcorbett.com/night-sky/geminids"
+          "name": "Gulf News: Mendis, Rathnayake centuries power Sri Lanka to win over India",
+          "url": "https://gulfnews.com/sport/cricket/mendis-rathnayake-centuries-power-sri-lanka-to-stunning-win-over-india-in-odi-opener-1.500782236"
+        },
+        {
+          "name": "VAVEL: India vs Sri Lanka 1st ODI, live score and updates",
+          "url": "https://www.vavel.com/en/cricket/2026/12/13/1283508-india-vs-sri-lanka-1st-odi-cricket-live-latest-score-wickets-and-updates.html"
         }
       ],
-      "alt": "Illustration of a craft crossing a starry night sky."
+      "alt": "Illustration of a cricket bat and ball."
+    },
+    {
+      "id": "ukraine-holiday-truce",
+      "section": "world",
+      "front": true,
+      "rank": 6,
+      "art": "olive",
+      "at": "2026-12-13",
+      "geo": {
+        "place": "Kyiv",
+        "lat": 50.45,
+        "lon": 30.52
+      },
+      "kicker": "World · Ukraine",
+      "headline": "Zelensky warns allies against welcoming Russia back as a prisoner swap and holiday truces approach",
+      "dek": "Ukraine’s president says Moscow is still trying to black out his country in winter, days before both sides are due to exchange prisoners.",
+      "body": "President Volodymyr Zelensky on Sunday warned partners against welcoming Russia back while it is trying to cut Ukraine’s power in winter. Over the past week, he said, Russia used about 1,740 drones, nearly 1,500 aerial bombs and more than 80 missiles, according to The Associated Press.\n\nOvernight strikes damaged infrastructure in six regions, including Zaporizhzhia, Chernihiv and Mykolaiv.\n\nTrump has said Putin agreed to halt fighting from 31 December to 2 January and from 6 to 8 January. Ukraine says it will support temporary ceasefires, and a pause from 24 to 26 December has also been discussed.\n\nTrump says the two sides will exchange 1,702 prisoners each. A Kremlin aide, Yuri Ushakov, said they would return home on Tuesday and Wednesday.\n\nZelensky says Ukraine needs more American Patriot interceptors.",
+      "when": "Sun 13 Dec",
+      "why": "The pauses and the swap are the most concrete steps on offer, but neither ends the war.",
+      "keyPoints": [
+        "Zelensky cautioned partners against readmitting Russia.",
+        "Two holiday pauses have been announced; a third has been discussed.",
+        "A swap of 1,702 prisoners each is due on 15–16 December.",
+        "Ukraine wants more Patriot interceptors."
+      ],
+      "numbers": [
+        {
+          "v": "1,702",
+          "l": "prisoners due to be freed by each side"
+        },
+        {
+          "v": "~1,740",
+          "l": "Russian drones in a week, per Zelensky"
+        },
+        {
+          "v": "80+",
+          "l": "missiles in the same week"
+        }
+      ],
+      "next": [
+        {
+          "d": "15–16 Dec",
+          "t": "Prisoner exchange"
+        },
+        {
+          "d": "24–26 Dec",
+          "t": "Possible pause, not agreed"
+        },
+        {
+          "d": "31 Dec–2 Jan",
+          "t": "First announced pause"
+        },
+        {
+          "d": "6–8 Jan",
+          "t": "Second announced pause"
+        }
+      ],
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "Ceasefire"
+      ],
+      "related": [
+        "g20-miami"
+      ],
+      "full": [
+        "Ukraine is preparing for an exchange of prisoners and short pauses in fighting while strikes continue.",
+        "## Zelensky’s warning",
+        "His remarks came as Russia prepared to take part in the G20 summit at Trump’s invitation.",
+        "## The pauses",
+        "Zelensky spoke with Trump by phone on Friday for more than 50 minutes and confirmed the exchange, calling it the largest of the war. Earlier short ceasefires have proved fragile, with each side accusing the other of breaking them.",
+        "## A missile claim",
+        "Putin said the Sarmat intercontinental ballistic missile has entered service. The Kyiv Independent noted that the monitoring outlet Astra has counted at least 10 similar announcements since 2021, and that claims about its capabilities are unverified.",
+        "## What comes next",
+        "The Associated Press reported little sign that US-brokered talks will end the war soon."
+      ],
+      "sources": [
+        {
+          "name": "Philadelphia Inquirer: Zelensky warns against welcoming Russia back (AP)",
+          "url": "https://www.inquirer.com/news/nation-world/zelensky-ukraine-russia-europe-international-stage-20261213.html"
+        },
+        {
+          "name": "Kyiv Independent: Russia’s most powerful missile Sarmat enters active service, Putin claims",
+          "url": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/"
+        }
+      ],
+      "alt": "Illustration of an olive branch."
+    },
+    {
+      "id": "hormuz-mines",
+      "section": "world",
+      "front": true,
+      "rank": 7,
+      "art": "strait",
+      "at": "2026-12-14",
+      "geo": {
+        "place": "Strait of Hormuz",
+        "lat": 26.57,
+        "lon": 56.25
+      },
+      "kicker": "World · Gulf",
+      "headline": "US denies Iran’s claim that mines hit five tankers in the Strait of Hormuz",
+      "dek": "Iran’s Revolutionary Guards said the ships were struck within a day; the American military said no vessel has ever hit a mine in the recognised shipping lanes.",
+      "body": "Iran’s Islamic Revolutionary Guard Corps said five tankers had struck mines in the Strait of Hormuz within 24 hours. US Central Command rejected the claim on Sunday, saying “NO ships have ever hit sea mines” in the recognised lanes, which it said were cleared earlier this year and remain clear.\n\nWe found no independent confirmation of either account.\n\nThe strait is the main sea route for Gulf oil. Iran’s Foreign Minister Abbas Araghchi said the wars waged by the US and Israel show there is “no military solution”.\n\nOil barely moved early on Monday: Brent crude rose 0.3% to $85.01 a barrel after falling 7.5% last week, Reuters reported.\n\nOn Saturday a tanker with 19 Indians among its crew was hit in the strait. All were reported safe, and it was not known who attacked it.",
+      "when": "Sun–Mon 13–14 Dec",
+      "why": "Any real danger to tankers in Hormuz would matter quickly for India’s fuel bill and for Indian seafarers.",
+      "keyPoints": [
+        "Iran’s Revolutionary Guards say mines hit five tankers.",
+        "US Central Command calls the claim false and says the lanes are clear.",
+        "Neither account has been independently confirmed.",
+        "Brent crude was little changed at about $85 on Monday."
+      ],
+      "numbers": [
+        {
+          "v": "5",
+          "l": "tankers Iran says were hit"
+        },
+        {
+          "v": "$85.01",
+          "l": "Brent crude early Monday"
+        },
+        {
+          "v": "−7.5%",
+          "l": "Brent’s fall last week"
+        }
+      ],
+      "developing": true,
+      "short": "Claim and denial on mines",
+      "know": [
+        "Iran’s Revolutionary Guards have claimed five mine strikes.",
+        "The US military says no ship has hit a mine in the recognised lanes."
+      ],
+      "unknown": [
+        "Whether any tanker was damaged.",
+        "Who attacked the tanker with Indian crew on Saturday."
+      ],
+      "tags": [
+        "Iran",
+        "Shipping",
+        "Oil"
+      ],
+      "related": [
+        "yemen-saudi",
+        "india-markets"
+      ],
+      "full": [
+        "Two sharply different accounts emerged at the weekend about a channel that carries much of the Gulf’s oil.",
+        "## Iran’s claim",
+        "The Revolutionary Guards said five tankers had hit mines within a day.",
+        "## The American response",
+        "Central Command said the claim was false and that the recognised transit lanes, cleared earlier in 2026, remain clear.",
+        "## Oil",
+        "Brent rose 0.3% to $85.01 in early Asian trade on Monday and US crude 0.2% to $77.34."
+      ],
+      "sources": [
+        {
+          "name": "Al Arabiya: US denies any ships hit after Iran claims mines hit five tankers",
+          "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz"
+        },
+        {
+          "name": "Al Jazeera: Iran war live, Araghchi urges talks",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+        },
+        {
+          "name": "Reuters via KRRO: Asia stocks bounce, eyes on central banks and Nvidia",
+          "url": "https://krro.com/2026/12/13/asia-stocks-bounce-eyes-on-central-banks-and-nvidia/"
+        },
+        {
+          "name": "The Week: Tanker with Indian crew attacked in Strait of Hormuz",
+          "url": "https://www.theweek.in/news/middle-east/2026/12/12/captain-leon-tanker-attack-strait-of-hormuz.html"
+        }
+      ],
+      "alt": "Illustration of a ship in a narrow strait."
     },
     {
       "id": "india-markets",
       "section": "markets",
       "front": true,
-      "rank": 11,
+      "rank": 8,
       "art": "bell",
-      "type": "data",
-      "at": "2026-12-11",
+      "at": "2026-12-14",
       "geo": {
         "place": "Mumbai",
         "lat": 18.93,
         "lon": 72.83
       },
-      "kicker": "Markets · The week ahead",
-      "headline": "IT shares led a 1% weekly gain for the Nifty; India’s inflation figures are due on Monday",
-      "dek": "Shares closed higher on Friday, and consumer and wholesale price data for November arrive on Monday, with trade figures the day after.",
-      "body": "The Nifty 50 gained about 1% last week, InvestSights’ digest said. On Friday it closed at 25,921.80, up 0.79%; the Sensex ended at 84,605.19, up 0.91%, and Bank Nifty at 64,552.90, up 1.07%. The data feed has since revised the Sensex close from the 84,623.56 we printed yesterday.\n\nOver the week IT and technology shares averaged a 4.4% rise and automobiles 3.0%, while FMCG fell 2.0%. Foreign institutions were net sellers of about ₹1,593 crore across five sessions and domestic institutions net buyers of about ₹22,786 crore.\n\nMonday brings November inflation. The calendar consensus for consumer prices is 6.3%, against about 6.1% in October. This is descriptive data, not investment advice.",
-      "when": "Week to Fri 11 Dec",
-      "why": "Monday’s price figures matter after the Reserve Bank’s rate rise on 4 December.",
+      "kicker": "Markets · Today",
+      "headline": "India’s November inflation figure lands today, with economists expecting about 6.3%",
+      "dek": "A reading above the Reserve Bank’s 6% upper limit would come ten days after it raised rates; shares ended Friday higher.",
+      "body": "The government is due to publish November consumer and wholesale price data on Monday. A Reuters poll of 36 economists put median consumer inflation at 6.30%, up from 6.09% in October, with food the main pressure, BusinessToday reported. That would be above the Reserve Bank of India’s 6% upper tolerance limit.\n\nMarkets go into the release after a firm Friday. The Nifty 50 closed at 25,921.80, up 0.79%, the Sensex at 84,605.19, up 0.91%, and Bank Nifty at 64,552.90, up 1.07%. Foreign institutions were net sellers of ₹444 crore that day and domestic institutions net buyers of ₹1,272 crore.\n\nAlso ahead: November trade figures on Tuesday, European and British rate decisions on Thursday, and the minutes of the Reserve Bank’s meeting on Friday.\n\nThis is descriptive data, not investment advice.",
+      "when": "Mon 14 Dec",
+      "why": "The figure will shape expectations for the next move in loan and deposit rates.",
       "keyPoints": [
-        "The Nifty 50 rose about 1% on the week and closed at 25,921.80 on Friday.",
-        "IT (+4.4%) and automobiles (+3.0%) led; FMCG fell 2.0%.",
-        "Domestic institutions bought a net ₹22,786 crore; foreign institutions sold a net ₹1,593 crore.",
-        "November consumer and wholesale inflation are due on Monday."
+        "November inflation data are due today; the Reuters poll median is 6.30%.",
+        "October’s 6.09% was already above the 6% upper limit.",
+        "The Nifty closed Friday at 25,921.80, up 0.79%.",
+        "The Reserve Bank’s meeting minutes follow on Friday."
       ],
       "numbers": [
+        {
+          "v": "6.30%",
+          "l": "Reuters poll median for November"
+        },
+        {
+          "v": "6.09%",
+          "l": "October inflation"
+        },
         {
           "v": "25,921.80",
           "l": "Nifty 50 close, Fri 11 Dec"
         },
         {
-          "v": "+4.4%",
-          "l": "IT and technology sector, on the week"
-        },
-        {
-          "v": "₹22,786cr",
-          "l": "net buying by domestic institutions, 7–11 Dec"
-        },
-        {
-          "v": "6.3%",
-          "l": "forecast November consumer inflation"
+          "v": "₹1,272cr",
+          "l": "net buying by domestic institutions, Friday"
         }
       ],
+      "type": "data",
       "visuals": [
         {
           "type": "bars",
-          "title": "Sector averages, week to 11 Dec (%)",
-          "max": 5,
-          "diverge": true,
+          "title": "Consumer inflation, % on a year earlier",
+          "max": 7,
           "items": [
             {
-              "l": "IT & technology",
-              "v": 4.38,
-              "t": "+4.4"
+              "l": "October, actual",
+              "v": 6.09,
+              "t": "6.09"
             },
             {
-              "l": "Automobile",
-              "v": 2.95,
-              "t": "+3.0"
+              "l": "November, poll",
+              "v": 6.3,
+              "t": "6.30"
             },
             {
-              "l": "Banking",
-              "v": 1.41,
-              "t": "+1.4"
-            },
-            {
-              "l": "Capital goods",
-              "v": -1.74,
-              "t": "−1.7"
-            },
-            {
-              "l": "FMCG",
-              "v": -2.0,
-              "t": "−2.0"
+              "l": "RBI upper limit",
+              "v": 6,
+              "t": "6.00"
             }
           ]
         },
@@ -1333,7 +968,7 @@
       "next": [
         {
           "d": "Mon 14 Dec",
-          "t": "November wholesale and consumer inflation"
+          "t": "November consumer and wholesale inflation"
         },
         {
           "d": "Tue 15 Dec",
@@ -1350,883 +985,1209 @@
         "RBI"
       ],
       "related": [
-        "oil-week"
+        "explain-inflation",
+        "ai-selloff"
       ],
       "full": [
-        "Indian shares ended the week higher, with software services the strongest large group.",
+        "The week’s first number is the one that matters most for interest rates.",
+        "## What is expected",
+        "Alongside the Reuters median of 6.30%, an Informist poll of 11 economists averaged 6.31% and Union Bank of India’s researchers estimated 6.33%.",
         "## Friday’s close",
-        "The Nifty 50 rose 202.35 points to 25,921.80, the Sensex 765.42 points to 84,605.19 and Bank Nifty 683.35 points to 64,552.90. Breadth was soft: InvestSights counted 44.7% of stocks rising, with an overall sentiment score of 57, which it labels mild optimism.",
-        "## The week",
-        "Airlines and auto components topped the sector table, though each is represented by a single stock in the data. Among broader groups, IT rose 4.4%, automobiles 3.0%, oil, gas and energy 1.6% and banking 1.4%. FMCG fell 2.0%, capital goods 1.7% and infrastructure and realty 1.6%.",
-        "## New share sales",
-        "Several mainboard issues are open. At the latest reading Atomberg Technologies was 2.0 times subscribed and Lalbaba Engineering 1.53 times, while OYO’s parent Oravel Stays was at 0.40 times and Fibe’s parent Social Worth Technologies at 0.38 times. Lalbaba and Fibe close on Monday, Atomberg and Oravel on Tuesday.",
-        "## The week ahead",
-        "Wholesale and consumer price data for November are due on Monday, trade figures on Tuesday, early purchasing-manager surveys on Wednesday and the minutes of the Reserve Bank’s meeting on Friday. BusinessToday reported that food price pressures were expected to keep November inflation high."
+        "The Nifty rose 202.35 points, the Sensex 765.42 points and Bank Nifty 683.35 points. InvestSights counted 44.7% of stocks rising, with a sentiment score of 57, which it labels mild optimism. In its data Swiggy gained most, up 12.67%, and Patanjali Foods fell most, down 15.47%.",
+        "## Later this week",
+        "The European Central Bank and Bank of England decide on 17 December. The Bank of Japan follows on 18 December, the same day as the Reserve Bank’s minutes."
       ],
       "sources": [
         {
-          "name": "InvestSights market data: daily digest, sector returns and calendar (read 13 Dec)"
+          "name": "BusinessToday: India’s inflation likely rose to 6.3% in November on elevated food prices",
+          "url": "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13"
         },
         {
-          "name": "BusinessToday: Retail inflation expected to stay high in November",
-          "url": "https://www.businesstoday.in/india/story/your-home-cooked-thali-gets-11-costlier-as-retail-inflation-is-expected-to-stay-high-in-november-571666-2026-12-07"
+          "name": "Upstox: Week ahead, India inflation, RBI minutes and global rate decisions",
+          "url": "https://upstox.com/news/market-news/trading/week-ahead-india-inflation-rbi-minutes-us-tech-earnings-and-global-rate-decisions-in-focus/article-204952/"
+        },
+        {
+          "name": "InvestSights: market data for 11 December",
+          "url": "https://investsights.in"
         }
       ],
-      "alt": "Illustration of a rising market chart."
+      "alt": "Illustration of a market bell."
     },
     {
-      "id": "yemen-saada",
-      "section": "world",
-      "rank": 12,
-      "art": "radar",
-      "at": "2026-12-12",
+      "id": "ai-selloff",
+      "section": "business",
+      "front": true,
+      "rank": 9,
+      "art": "chip",
+      "at": "2026-12-14",
       "geo": {
-        "place": "Saada",
-        "lat": 16.94,
-        "lon": 43.76
+        "place": "New York",
+        "lat": 40.71,
+        "lon": -74.01
       },
-      "kicker": "Middle East · Yemen",
-      "headline": "Houthis say a Saudi air strike on a prison in Saada killed 55",
-      "dek": "The toll comes from the Houthis and has not been independently verified; the movement says it has since struck Saudi port and oil pipeline targets.",
-      "body": "Yemen’s Houthi movement says a Saudi air strike on Friday hit a prison run by its security service in Saada, its northern stronghold, and killed 55 people. The Houthi-run Saba news agency said 55 bodies had been recovered and 27 wounded treated. The toll is not independently verified, though Reuters checked the site’s location against satellite imagery, The Times of Israel reported.\n\nOn Saturday the Houthis said they had carried out five operations against Saudi targets, including Jeddah’s port and a pumping station on the East-West oil pipeline. Saudi Arabia made no immediate comment on those claims, which Reuters could not verify.\n\nFighting resumed in July after about four years of relative calm. The UN says nearly 400,000 people have been displaced since early August.",
-      "when": "Fri–Sat 11–12 Dec",
-      "why": "A second war front is growing, with strikes on both sides of the Saudi–Yemeni border and civilians bearing the cost.",
+      "kicker": "Business · Markets",
+      "headline": "AI bubble worries hang over a heavy week of central bank decisions",
+      "dek": "Asian shares bounced on Monday after a rough week, with Nvidia still far below its October peak and three major central banks expected to raise rates.",
+      "body": "Asian markets steadied on Monday after a rough week for technology shares. Japan’s Nikkei rose 2.0% in early trade, having lost almost 4% last week, and South Korea’s main index gained 1.9%, Reuters reported.\n\nThe unease is about artificial intelligence and whether the vast spending on it will pay off. Nvidia, the leading maker of AI chips, has almost halved since October, losing $2.8 trillion in market value. AI-related shares still make up 40% to 45% of the S&P 500, Al Jazeera reported.\n\nThe European Central Bank and Bank of Japan are expected to raise interest rates this week, as is the Bank of England, though that is a closer call. Results from Oracle and Micron will test the mood.",
+      "when": "Mon 14 Dec",
+      "why": "Many global funds, including those Indians invest in, lean heavily on a few technology companies.",
       "keyPoints": [
-        "The Houthis put the toll at 55, with 27 wounded; it is unverified.",
-        "The site was a detention facility run by Houthi security services.",
-        "The Houthis then claimed attacks on Jeddah’s port and an oil pipeline pumping station.",
-        "Nearly 400,000 people have been displaced since early August, the UN says."
+        "The Nikkei bounced 2% on Monday after falling almost 4% last week.",
+        "Nvidia has almost halved since October.",
+        "Three major central banks are expected to raise rates this week.",
+        "Oracle and Micron report earnings."
       ],
       "numbers": [
         {
-          "v": "55",
-          "l": "killed, according to the Houthis"
+          "v": "$2.8tn",
+          "l": "wiped off Nvidia since its October peak"
         },
         {
-          "v": "27",
-          "l": "wounded treated, according to the Houthis"
+          "v": "40–45%",
+          "l": "of the S&P 500 in AI-related shares"
         },
         {
-          "v": "400,000",
-          "l": "displaced since early August, nearly, per the UN"
+          "v": "4.90%",
+          "l": "US 10-year bond yield"
+        },
+        {
+          "v": "161.45",
+          "l": "yen to the dollar"
+        }
+      ],
+      "next": [
+        {
+          "d": "17 Dec",
+          "t": "ECB and Bank of England rate decisions"
+        },
+        {
+          "d": "18 Dec",
+          "t": "Bank of Japan decision"
+        }
+      ],
+      "tags": [
+        "AI",
+        "Markets",
+        "Central banks"
+      ],
+      "related": [
+        "india-markets"
+      ],
+      "full": [
+        "Investors are trying to work out whether the artificial intelligence boom has paused or turned.",
+        "## Monday morning",
+        "MSCI’s index of Asia-Pacific shares outside Japan rose 0.5%, and US stock futures pointed slightly higher. Gold gained 0.4% to $3,744 an ounce.",
+        "## The case for worry",
+        "The largest cloud companies can fund only about a quarter of their planned investment through 2030 from cash and share sales, according to JPMorgan, leaving $2.8 trillion to be borrowed. Some analysts note that AI has not yet lifted productivity across the economy.",
+        "## The case for calm",
+        "Prices are less stretched than they were. The S&P 500 traded at about 20 times earnings on 11 December against about 26 a year earlier, on Wall Street Journal figures cited by Al Jazeera. At the dot-com peak the ratio was roughly 44."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via KRRO: Asia stocks bounce, eyes on central banks and Nvidia",
+          "url": "https://krro.com/2026/12/13/asia-stocks-bounce-eyes-on-central-banks-and-nvidia/"
+        },
+        {
+          "name": "Al Jazeera: Fears of an AI bubble have waned, but not gone away",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears"
+        },
+        {
+          "name": "Upstox: Week ahead, US tech earnings and global rate decisions",
+          "url": "https://upstox.com/news/market-news/trading/week-ahead-india-inflation-rbi-minutes-us-tech-earnings-and-global-rate-decisions-in-focus/article-204952/"
+        }
+      ],
+      "alt": "Illustration of a computer chip."
+    },
+    {
+      "id": "israel-inquiry",
+      "section": "world",
+      "front": true,
+      "rank": 10,
+      "art": "dome",
+      "at": "2026-12-13",
+      "geo": {
+        "place": "Jerusalem",
+        "lat": 31.78,
+        "lon": 35.22
+      },
+      "kicker": "World · Middle East",
+      "headline": "Israel’s new prime minister moves to open a state inquiry into the 7 October attacks",
+      "dek": "Gadi Eisenkot says he will ask Monday’s cabinet to approve a commission whose members would be chosen by the Supreme Court president, not politicians.",
+      "body": "Israeli Prime Minister Gadi Eisenkot said on Sunday he would ask his cabinet on Monday to approve a state commission of inquiry into the Hamas-led attack of 7 October 2023. He informed Supreme Court President Yitzhak Amit, who would appoint the chair and members, according to a statement reported by Euronews.\n\nHis predecessor, Benjamin Netanyahu, had favoured a commission appointed by politicians.\n\nThe move comes amid street tension around Eisenkot’s government, which was approved by 58 votes to 50 with 11 abstentions. Thousands joined rival rallies in Tel Aviv on Saturday; police arrested 16 people and four officers were hurt.\n\nIn Gaza, strikes continued. Al Jazeera reported at least seven people killed on Sunday, while Israel’s army said weekend strikes had killed at least 10 Hamas and Palestinian Islamic Jihad operatives.",
+      "when": "Sun 13 Dec",
+      "why": "A state commission is the strongest tool Israel has for assigning responsibility for the worst day in its recent history.",
+      "keyPoints": [
+        "Eisenkot will ask the cabinet on Monday to approve a state commission.",
+        "The Supreme Court president would appoint its members.",
+        "Netanyahu had favoured a politically appointed body.",
+        "Rival rallies in Tel Aviv led to 16 arrests."
+      ],
+      "numbers": [
+        {
+          "v": "58–50",
+          "l": "vote that installed the government"
+        },
+        {
+          "v": "16",
+          "l": "people arrested after Saturday’s rallies"
+        },
+        {
+          "v": "4",
+          "l": "police officers injured"
         }
       ],
       "developing": true,
-      "short": "Yemen prison strike",
+      "short": "Cabinet due to vote",
       "know": [
-        "A detention site in Saada was hit on Friday.",
-        "The Houthis say they have struck back at Saudi targets."
+        "Eisenkot has said he will bring the inquiry to Monday’s cabinet."
       ],
       "unknown": [
-        "The true death toll.",
-        "Whether the claimed attacks on Saudi sites caused damage.",
-        "Saudi Arabia’s account of the prison strike."
+        "Who will sit on the commission.",
+        "Its exact terms and timetable."
+      ],
+      "next": [
+        {
+          "d": "Mon 14 Dec",
+          "t": "Cabinet vote on the inquiry"
+        },
+        {
+          "d": "Next week",
+          "t": "Trump expected to host Eisenkot at Mar-a-Lago, officials say"
+        }
+      ],
+      "tags": [
+        "Israel",
+        "Gaza",
+        "Politics"
+      ],
+      "full": [
+        "More than three years after the attack, Israel is moving towards its most formal kind of investigation.",
+        "## What a state commission is",
+        "It is a panel whose chair and members are named by the president of the Supreme Court, which keeps the choice out of politicians’ hands.",
+        "## The politics",
+        "Eisenkot had promised an early start, and Sunday’s statement from his office set the timing.",
+        "## Gaza",
+        "The casualty figures and military claims from Gaza come from the sides reporting them and have not been independently verified."
+      ],
+      "sources": [
+        {
+          "name": "Euronews: Israeli PM Eisenkot moves to establish state commission of inquiry",
+          "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
+        },
+        {
+          "name": "Al Jazeera: Eisenkot takes over as strikes hit Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill"
+        },
+        {
+          "name": "Al Jazeera: Trump to host Israeli Prime Minister Eisenkot at Mar-a-Lago next week",
+          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+        }
+      ],
+      "alt": "Illustration of a domed government building."
+    },
+    {
+      "id": "geminids",
+      "section": "science",
+      "front": true,
+      "rank": 11,
+      "art": "spacecraft",
+      "at": "2026-12-14",
+      "kicker": "Science · Night sky",
+      "headline": "The Geminids are still on: look up late tonight, ideally around 2 am",
+      "dek": "December’s big meteor shower reaches its forecast maximum this evening, and the hours after midnight should still be rich over India.",
+      "body": "The Geminid meteor shower reaches its forecast maximum at about 7:30 pm IST on Monday, according to the International Meteor Organization’s prediction. That does not make dusk the best time to watch: over Delhi, the point the meteors seem to come from is then barely above the horizon.\n\nIt climbs to about halfway up the sky by 11 pm and is nearly overhead around 2 am, the best window. The thin crescent Moon sets in the evening and will not spoil the view.\n\nUnder a dark sky you might see 50 or more an hour. The often-quoted 150 assumes ideal conditions, and city lights cut the count sharply.\n\nNo telescope is needed. Get away from bright lights, lie back, give your eyes 20 to 30 minutes to adjust and dress warmly.",
+      "when": "Tonight, 14–15 Dec",
+      "why": "It is one of the easiest astronomy sights of the year, and the Moon stays out of the way.",
+      "keyPoints": [
+        "The forecast maximum is about 7:30 pm IST today.",
+        "Viewing is best later, around 2 am.",
+        "The thin crescent Moon sets early.",
+        "Expect 50 or more an hour from a dark site, far fewer in cities."
+      ],
+      "numbers": [
+        {
+          "v": "7:30 pm",
+          "l": "forecast peak, IST"
+        },
+        {
+          "v": "2 am",
+          "l": "best time to watch"
+        },
+        {
+          "v": "50+",
+          "l": "meteors an hour from a dark site"
+        },
+        {
+          "v": "150",
+          "l": "an hour only in ideal conditions"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "Tonight over Delhi",
+          "items": [
+            {
+              "d": "7:30 pm",
+              "t": "Forecast maximum; source point about 6° above the horizon"
+            },
+            {
+              "d": "11 pm",
+              "t": "Source point about 47° up"
+            },
+            {
+              "d": "2 am",
+              "t": "Nearly overhead: the best window"
+            }
+          ]
+        }
+      ],
+      "next": [
+        {
+          "d": "Tonight",
+          "t": "Watch from about 10 pm into the small hours"
+        }
+      ],
+      "tags": [
+        "Astronomy",
+        "Meteor shower"
+      ],
+      "full": [
+        "The shower is active from 4 to 20 December, but tonight is still one of its best.",
+        "## Why later is better",
+        "Meteors can appear anywhere in the sky, but more of them are visible when the point they radiate from is high. Over India that is in the hours after midnight.",
+        "## How to watch",
+        "Pick the darkest spot you safely can, face a wide stretch of sky and put the phone away so your eyes stay adjusted. Cloud and haze will cut the count, so check the sky before travelling."
+      ],
+      "sources": [
+        {
+          "name": "BusinessToday: When to watch the Geminids from Delhi, Mumbai and Chennai",
+          "url": "https://www.businesstoday.in/science/photo/up-to-150-meteors-an-hour-when-to-watch-the-geminids-from-delhi-mumbai-and-chennai-570309-2026-11-30"
+        },
+        {
+          "name": "Little Astronomy: Geminid Meteor Shower 2026",
+          "url": "https://littleastronomy.com/geminid-meteor-shower/"
+        }
+      ],
+      "alt": "Illustration of a craft crossing a starry night sky."
+    },
+    {
+      "id": "cricket-perth",
+      "section": "sports",
+      "rank": 12,
+      "art": "cricket",
+      "at": "2026-12-13",
+      "geo": {
+        "place": "Perth",
+        "lat": -31.95,
+        "lon": 115.86
+      },
+      "kicker": "Sport · Cricket",
+      "headline": "Carey and Cummins block out New Zealand to save the Perth Test",
+      "dek": "Australia’s seventh-wicket pair batted for nearly 48 overs on the final day to draw a match New Zealand had been pushing to win.",
+      "body": "Australia drew the first Test against New Zealand in Perth on Sunday, with Alex Carey and captain Pat Cummins unbeaten at the close. Carey made 60 from 202 balls and Cummins 16 from 151, an unbroken stand of 52 that lasted 286 balls.\n\nAustralia finished on 307 for six, 206 runs ahead, after scoring 379 in their first innings. New Zealand had replied with 480. Will O’Rourke took five for 44 in Australia’s second innings.\n\nJack Clayton, who made 144 and 65, was named player of the match.\n\nThe second Test starts at Adelaide Oval on Thursday.",
+      "when": "Sun 13 Dec",
+      "why": "A rare chance of a New Zealand win in Australia slipped away, and the series is still open.",
+      "keyPoints": [
+        "The match was drawn, with Australia 307 for six.",
+        "Carey and Cummins batted together for 286 balls.",
+        "O’Rourke took five for 44.",
+        "The second Test begins in Adelaide on 17 December."
+      ],
+      "numbers": [
+        {
+          "v": "286",
+          "l": "balls in the Carey–Cummins stand"
+        },
+        {
+          "v": "5/44",
+          "l": "Will O’Rourke’s figures"
+        },
+        {
+          "v": "144 & 65",
+          "l": "Jack Clayton, player of the match"
+        }
+      ],
+      "type": "results",
+      "visuals": [
+        {
+          "type": "scores",
+          "title": "First Test, Perth",
+          "rows": [
+            {
+              "a": "Australia",
+              "as": "379 & 307/6",
+              "b": "New Zealand",
+              "bs": "480",
+              "meta": "Match drawn"
+            }
+          ]
+        }
+      ],
+      "next": [
+        {
+          "d": "17–21 Dec",
+          "t": "Second Test, Adelaide Oval"
+        }
+      ],
+      "tags": [
+        "Cricket",
+        "Australia",
+        "New Zealand"
+      ],
+      "related": [
+        "sri-lanka-odi"
+      ],
+      "full": [
+        "A Test that New Zealand pushed hard to win ended with two Australians refusing to get out.",
+        "## The final day",
+        "Australia began day five on 185 for four, 84 ahead. After slipping to 255 for six, Carey and Cummins came together and held on for 47.4 overs.",
+        "## The series",
+        "It stands level going to Adelaide."
+      ],
+      "sources": [
+        {
+          "name": "The Sports Encounter: Perth Test, Carey and Cummins deny New Zealand",
+          "url": "https://thesportsencounter.com/2026/12/13/perth-test-carey-cummins-deny-new-zealand-historic-win/"
+        },
+        {
+          "name": "Al Jazeera: Carey and Cummins dig in to draw first New Zealand Test",
+          "url": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test"
+        },
+        {
+          "name": "IANS: Cummins, Carey stand firm as Australia hold New Zealand to draw",
+          "url": "https://ianslive.in/cummins-carey-stand-firm-as-australia-hold-new-zealand-to-draw-in-perth-test--20261213143144"
+        }
+      ],
+      "alt": "Illustration of a cricket bat and ball."
+    },
+    {
+      "id": "delhi-air",
+      "section": "health",
+      "rank": 13,
+      "art": "skyline",
+      "at": "2026-12-13",
+      "geo": {
+        "place": "Delhi",
+        "lat": 28.61,
+        "lon": 77.21
+      },
+      "kicker": "Health · Delhi",
+      "headline": "Delhi’s air cleared to ‘moderate’ on Sunday, but a turn to ‘poor’ is forecast from Tuesday",
+      "dek": "Strong winds brought the city’s air quality index down to 150 from 294 on Friday; forecasters expect the relief to be brief.",
+      "body": "Delhi’s air quality index improved to 150 on Sunday, from 257 on Saturday and 294 on Friday, as strong north-westerly winds scattered pollution, The Patriot reported.\n\nThe improvement is not expected to last. The India Meteorological Department forecast moderate air on Sunday and Monday, turning poor from Tuesday and likely staying that way for several days.\n\nConditions vary across the city. Of 59 monitoring stations, 32 read moderate, 13 poor and 14 satisfactory on Sunday, with Jahangirpuri at 255.\n\nOn India’s index, 101 to 200 counts as moderate and 201 to 300 as poor. People with asthma or heart or lung disease can feel effects even at moderate levels.",
+      "when": "Sun 13 Dec",
+      "why": "Monday may be the better day for outdoor plans before the air worsens again.",
+      "keyPoints": [
+        "The index fell to 150 on Sunday from 294 on Friday.",
+        "Winds from the north-west drove the improvement.",
+        "Poor air is forecast to return from Tuesday.",
+        "Readings differ widely between neighbourhoods."
+      ],
+      "numbers": [
+        {
+          "v": "150",
+          "l": "Delhi’s index on Sunday"
+        },
+        {
+          "v": "294",
+          "l": "on Friday"
+        },
+        {
+          "v": "255",
+          "l": "at Jahangirpuri on Sunday"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Delhi air quality index",
+          "max": 300,
+          "items": [
+            {
+              "l": "Friday",
+              "v": 294,
+              "t": "294"
+            },
+            {
+              "l": "Saturday",
+              "v": 257,
+              "t": "257"
+            },
+            {
+              "l": "Sunday",
+              "v": 150,
+              "t": "150"
+            }
+          ]
+        }
+      ],
+      "next": [
+        {
+          "d": "Tue 15 Dec",
+          "t": "Air forecast to turn poor"
+        }
+      ],
+      "tags": [
+        "Air quality",
+        "Delhi",
+        "Health"
+      ],
+      "full": [
+        "A windy weekend gave the capital a break from heavy pollution.",
+        "## The last three days",
+        "The index stood at 294 on Friday, 257 on Saturday and 150 on Sunday.",
+        "## What is forecast",
+        "The India Meteorological Department expects moderate conditions on Monday, then poor air from Tuesday, likely for several days.",
+        "## Plan ahead",
+        "If you are sensitive to pollution, check the reading for your nearest station each morning, since neighbourhoods differ."
+      ],
+      "sources": [
+        {
+          "name": "The Patriot: Delhi’s AQI improves to 150 as strong winds push pollutants away",
+          "url": "https://thepatriot.in/delhi-ncr/delhis-aqi-improves-to-150-as-strong-winds-push-pollutants-away-93252"
+        }
+      ],
+      "alt": "Illustration of a city skyline."
+    },
+    {
+      "id": "yemen-saudi",
+      "section": "world",
+      "rank": 14,
+      "art": "radar",
+      "at": "2026-12-13",
+      "geo": {
+        "place": "Riyadh",
+        "lat": 24.71,
+        "lon": 46.68
+      },
+      "kicker": "World · Gulf",
+      "headline": "Houthis claim five attacks inside Saudi Arabia, which has not confirmed them",
+      "dek": "Yemen’s Houthi movement says it hit a pipeline pumping station, a port and targets in Riyadh, while fighting and air strikes continue inside Yemen.",
+      "body": "Yemen’s Houthi movement claimed five attacks inside Saudi Arabia, including on a pumping station on the East–West oil pipeline, Jeddah port, a gas plant and Riyadh’s King Abdullah Financial District, The Defense Post reported on Sunday. Saudi Arabia had not commented, and the claims are unverified.\n\nThe Saudi-led coalition said it destroyed a drone aimed at the Riyadh region early on Sunday. Saudi Arabia had earlier said a Houthi strike on Riyadh’s Kingdom Tower injured 13 people.\n\nInside Yemen, the Houthi-run Saba news agency said 55 people were killed and 27 injured at a detention facility in Saada. Satellite imagery shows new damage, but the toll has not been verified.\n\nYemen’s government accuses the Houthis of firing missiles at Marib and shelling Taiz.",
+      "when": "Sun 13 Dec",
+      "why": "Attacks on Saudi oil sites can move fuel prices, and millions of Indians work in the Gulf.",
+      "keyPoints": [
+        "The Houthis claim five strikes in Saudi Arabia; none is confirmed.",
+        "The coalition says it shot down a drone heading for the Riyadh region.",
+        "A reported 55 deaths at a Saada detention site remain unverified.",
+        "Yemen’s government reports attacks on Marib and Taiz."
+      ],
+      "numbers": [
+        {
+          "v": "5",
+          "l": "attacks claimed by the Houthis"
+        },
+        {
+          "v": "55",
+          "l": "reported dead in Saada, unverified"
+        },
+        {
+          "v": "4",
+          "l": "missiles reported fired at Marib"
+        }
+      ],
+      "developing": true,
+      "short": "Claims and strikes continue",
+      "know": [
+        "The Houthis have claimed five attacks in Saudi Arabia.",
+        "The coalition reports destroying one drone."
+      ],
+      "unknown": [
+        "Whether any claimed target was hit.",
+        "The true toll at the Saada facility."
       ],
       "tags": [
         "Yemen",
         "Saudi Arabia",
         "Houthis"
       ],
+      "related": [
+        "hormuz-mines",
+        "g20-miami"
+      ],
       "full": [
-        "A strike on a detention site in northern Yemen has, on the Houthi account, killed dozens of the people held there.",
-        "## What is claimed",
-        "The Houthi-run Health Ministry first reported at least 32 dead on Friday. The Associated Press, as carried by GSM Global News, said the facility held 80 to 90 prisoners and that it could not verify the figures. The count rose on Saturday as more bodies were recovered. Television pictures from the Houthis’ Almasirah channel showed a small concrete building partly collapsed.",
-        "## Saudi Arabia",
-        "The Saudi government’s communication centre said only that it was looking into a Reuters request for comment on the prison strike, The Times of Israel reported. Earlier on Saturday the Saudi-led coalition said it had intercepted ballistic missiles and drones fired at Riyadh.",
-        "## Retaliation claims",
-        "The Houthis’ list of targets included Jeddah’s port and a pumping station on the East-West oil pipeline. On Friday they had issued evacuation warnings for Riyadh’s financial district and Jeddah’s port. They also reported Saudi strikes in the capital, Sanaa, including one on a poultry slaughterhouse that killed a person.",
-        "## The wider toll",
-        "The Yemen Data Project, an independent monitor, counts 509 civilians, among them 113 children, killed by Saudi air strikes from July to the end of November. The UN’s humanitarian office says more than a third of those newly displaced are in Taiz governorate and that food basket costs are up 75%."
+        "Both sides reported new attacks at the weekend, and most of the claims cannot be checked.",
+        "## Inside Saudi Arabia",
+        "The Houthis also named a border guard headquarters on Ramin Island among their targets.",
+        "## Inside Yemen",
+        "The government-run Saba news agency said two children were killed and 17 civilians injured in Taiz."
       ],
       "sources": [
         {
-          "name": "The New Arab: Houthis say 55 killed in prison strike in Yemen",
-          "url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen"
+          "name": "The Defense Post: Houthis claim five attacks on Saudi pipeline, Jeddah port, Riyadh",
+          "url": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"
         },
         {
-          "name": "The Times of Israel: Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison",
-          "url": "https://www.timesofisrael.com/houthis-claim-strikes-on-key-saudi-oil-sites-after-deadly-bombing-of-yemen-prison/"
-        },
-        {
-          "name": "GSM Global News: Houthis say strike on Saada detention facility killed at least 32",
-          "url": "https://gsmglobalnews.com/article/d20261211-saadaprison1.html"
-        },
-        {
-          "name": "UN News: World News in Brief, Yemen displacement",
-          "url": "https://news.un.org/en/story/2026/12/1168971"
+          "name": "Al Jazeera: Iran war live, Houthis fire four missiles at Marib",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
         }
       ],
-      "alt": "Illustration of a radar screen with a sweep."
+      "alt": "Illustration of a radar screen."
     },
     {
-      "id": "milwaukee-mosque",
+      "id": "serbia-blast",
       "section": "world",
-      "rank": 13,
-      "art": "ribbon",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "Milwaukee",
-        "lat": 43.04,
-        "lon": -87.91
-      },
-      "kicker": "United States · Attack",
-      "headline": "Milwaukee mosque shooting was a targeted attack on Muslims, police say",
-      "dek": "A volunteer guard, David Alston, was killed and another person wounded on Friday before an armed witness shot the attacker, who later died.",
-      "body": "A gunman attacked the Islamic Dawah Center in Milwaukee shortly after 1:15 pm on Friday, killing David Alston, who had been volunteering on security duty, and wounding another person. An armed person who saw the attack shot the suspect, a 19-year-old from Wisconsin, who died in hospital.\n\nPolice Chief Jeffrey Norman said police believe it was a targeted attack on the Muslim community. Officials who spoke to CBS News anonymously said the suspect’s writings showed anti-Muslim hatred and neo-Nazi influences. The FBI is working with Milwaukee police.\n\nMayor Cavalier Johnson called the shooting senseless, Governor Tony Evers condemned the violence and a White House official said President Trump had been briefed.",
-      "when": "Fri 11 Dec",
-      "why": "Police are treating it as an attack aimed at Muslims, which raises concern well beyond one city.",
-      "keyPoints": [
-        "David Alston, who was volunteering as security, was killed; one other person was wounded.",
-        "The 19-year-old suspect was shot by an armed witness and died.",
-        "Police call it a targeted attack on the Muslim community.",
-        "The FBI is working with local police."
-      ],
-      "numbers": [
-        {
-          "v": "1",
-          "l": "victim killed"
-        },
-        {
-          "v": "1",
-          "l": "other person wounded"
-        },
-        {
-          "v": "19",
-          "l": "age of the suspect"
-        }
-      ],
-      "tags": [
-        "United States",
-        "Hate attack"
-      ],
-      "full": [
-        "Friday’s shooting at a Milwaukee mosque is being treated by police as an attack directed at Muslims.",
-        "## What happened",
-        "The attack began shortly after 1:15 pm local time. Alston, a resident of Aurora, Illinois, was killed; his uncle and the mayor of Aurora said he had been volunteering for security duties. The wounded person was taken to hospital in an unreported condition.",
-        "Police say the person who shot the suspect was armed and had seen the attack. The suspect died at a hospital.",
-        "## The investigation",
-        "Norman’s statement about a targeted attack is the police view so far. The account of the suspect’s writings comes from unnamed law enforcement officials and has not been set out publicly in the report we read.",
-        "The FBI is working with Milwaukee police. The report we read did not say whether federal hate-crime charges are being considered for anyone, and the man police identified as the attacker is dead.",
-        "## Reaction",
-        "City and state leaders condemned the shooting. The investigation is continuing."
-      ],
-      "sources": [
-        {
-          "name": "CBS News: Deadly shooting at Milwaukee Islamic center was a targeted attack, police say",
-          "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
-        }
-      ],
-      "alt": "Illustration of an awareness ribbon."
-    },
-    {
-      "id": "lebanon-protests",
-      "section": "world",
-      "rank": 14,
+      "rank": 15,
       "art": "skyline",
-      "at": "2026-12-12",
+      "at": "2026-12-13",
       "geo": {
-        "place": "Beirut",
-        "lat": 33.89,
-        "lon": 35.5
+        "place": "Barič",
+        "lat": 44.65,
+        "lon": 20.26
       },
-      "kicker": "Middle East · Lebanon",
-      "headline": "Hezbollah supporters rally in central Beirut on a 12th day of protests",
-      "dek": "Several hundred gathered in Hamra on Saturday, a day after soldiers fired tear gas; the prime minister says the disputed decision stands.",
-      "body": "Several hundred Hezbollah supporters rallied on the main street of Beirut’s Hamra district on Saturday, the 12th straight day of protests against the government, as soldiers and security forces deployed nearby. Some protesters destroyed signs of President Joseph Aoun and Prime Minister Nawaf Salam.\n\nThe dispute began when the government referred the seizure of about half a tonne of explosives belonging to Hezbollah to a special court. Hezbollah says the explosives were for use against Israel, which still occupies parts of southern Lebanon. Its leader, Naim Qassem, accuses the authorities of giving in to US and Israeli demands to disarm the group.\n\nOn Friday night the army fired tear gas near the government headquarters after protesters blocked roads. Salam says the government will not reverse its decisions.",
-      "when": "Sat 12 Dec",
-      "why": "It is a direct test of the Lebanese government’s commitment to disarming Hezbollah.",
+      "kicker": "World · Serbia",
+      "headline": "Death toll from the Belgrade-area factory blasts rises to 14",
+      "dek": "Serbia has begun three days of mourning, and organised-crime prosecutors are investigating what set off the explosions.",
+      "body": "The death toll from Saturday’s explosions at a factory in Barič, near Belgrade, has risen to 14, caretaker Interior Minister Ivica Dačić said, according to IBTimes UK.\n\nMore than 1,700 people were injured and about 240 were in hospital. About 6,000 were evacuated, according to the international Red Cross federation. A firefighter and a police officer are among the dead.\n\nThe cause is still unknown. Organised-crime prosecutors are investigating, and caretaker Defence Minister Bratislav Gašić has said sabotage cannot be ruled out, though nothing has established it. The acting president urged people not to speculate.\n\nThree days of national mourning began on Sunday.",
+      "when": "Sun 13 Dec",
+      "why": "The toll is still rising and the question of how the plant blew up is open.",
       "keyPoints": [
-        "Several hundred rallied in Hamra on Saturday, the 12th consecutive day.",
-        "The trigger is a court referral over seized Hezbollah explosives.",
-        "Troops used tear gas on Friday night after roads were blocked.",
-        "The prime minister says the government will not back down."
+        "At least 14 people have died and more than 1,700 were injured.",
+        "About 240 people were in hospital.",
+        "Sabotage has been neither ruled out nor established.",
+        "Serbia is observing three days of mourning."
       ],
       "numbers": [
         {
-          "v": "12",
-          "l": "consecutive days of protest"
+          "v": "14",
+          "l": "dead, interior minister’s count"
         },
         {
-          "v": "½ tonne",
-          "l": "of explosives at the centre of the case"
+          "v": "1,700+",
+          "l": "injured"
         },
         {
-          "v": "2 Mar",
-          "l": "date of the ban on Hezbollah military activity it wants reversed"
+          "v": "~6,000",
+          "l": "evacuated"
         }
       ],
-      "developing": false,
+      "developing": true,
+      "short": "Serbia blast inquiry",
+      "know": [
+        "Fourteen people have died.",
+        "Prosecutors are investigating."
+      ],
+      "unknown": [
+        "What caused the first explosion.",
+        "The final number of dead."
+      ],
       "tags": [
-        "Lebanon",
-        "Hezbollah"
+        "Serbia",
+        "Industrial accident"
       ],
       "full": [
-        "Lebanon’s stand-off between the government and Hezbollah ran into a second weekend.",
-        "## The rally",
-        "Demonstrators waved Hezbollah and other party flags and chanted slogans, and some signs accused the government of being beholden to foreign powers, AFP reported. Earlier protests forced a cabinet session to be postponed and have left dozens of military and security personnel wounded.",
-        "On Friday, the day before, soldiers fired tear gas near the government headquarters after protesters blocked major roads, burned bins and tyres and threw stones and fireworks at security forces, the National News Agency reported. Supporters also gathered outside mosques in mostly Christian northern suburbs, where the protests passed without incident.",
-        "## The demands",
-        "Mohammad Raad, who heads Hezbollah’s parliamentary bloc, wants the government to reverse both the court referral and its 2 March ban on the group’s military activities. Hezbollah refuses to disarm while Israeli forces remain in Lebanon, and demands Israeli withdrawal, an end to attacks and the release of Lebanese prisoners.",
-        "## The government’s position",
-        "Salam said on Thursday evening that the authorities would not retreat under pressure or threats. The protests have run since 1 December, and the army has stepped up security at the entrances to the southern suburbs and on roads to the presidential palace."
+        "Serbia is mourning the dead from a chain of explosions that emptied a town near its capital.",
+        "## The toll",
+        "Caretaker Interior Minister Ivica Dačić gave the figure of 14 dead. Earlier counts, including the one we printed on Sunday, were lower.",
+        "## The investigation",
+        "Organised-crime prosecutors have taken up the case. No cause has been established."
       ],
       "sources": [
         {
-          "name": "Ahram Online: Hezbollah supporters hold fresh anti-government rally in central Beirut",
-          "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585735"
+          "name": "IBTimes UK: Serbia defence plant explosions death toll",
+          "url": "https://www.ibtimes.co.uk/serbia-defence-plant-explosions-baric-death-toll-1838441"
         },
         {
-          "name": "Arab News: Lebanese security forces clash with Hezbollah supporters in Beirut",
-          "url": "https://www.arabnews.com/middle-east/lebanese-security-forces-clash-with-hezbollah-supporters-in-beirut-3016125"
+          "name": "Irish Times: Serbia begins three days of national mourning",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/13/serbia-begins-three-days-of-national-mourning-following-factory-blast-that-killed-11-people/"
         },
         {
-          "name": "Al Jazeera: Hezbollah supporters rally in central Beirut on 12th day of protests",
-          "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+          "name": "Al Jazeera: Serbia mourns as factory explosions death toll rises",
+          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
         }
       ],
       "alt": "Illustration of a city skyline."
     },
     {
-      "id": "ebola-drc",
-      "section": "health",
-      "rank": 15,
-      "art": "ribbon",
-      "at": "2026-12-11",
-      "geo": {
-        "place": "Bunia",
-        "lat": 1.57,
-        "lon": 30.25
-      },
-      "kicker": "Health · DR Congo",
-      "headline": "Ebola passes 13,000 confirmed cases in DR Congo as fighting hampers the response",
-      "dek": "Health authorities count 6,495 deaths since May, and the WHO chief says insecurity is now a bigger obstacle than money or vaccines.",
-      "body": "Congolese health authorities have recorded 13,037 confirmed Ebola cases and 6,495 deaths since the outbreak began in May, UN News reported on Friday, a fatality rate of nearly 50%. More than 80 new cases and 50 confirmed deaths were reported in 24 hours, 35 of the deaths in the community.\n\nFighting is getting in the way. Clashes in Ituri and North Kivu and access restrictions in South Kivu have closed or moved at least 10 health centres. A fire at a treatment centre in Bafwasende, amid rumours about response teams, caused health workers to flee.\n\nWHO Director-General Tedros Adhanom Ghebreyesus warned that unless violence stops at once it will become almost impossible to contain the disease, and repeated his call for a six-month humanitarian truce.",
-      "when": "Fri 11 Dec",
-      "why": "Deaths in the community suggest many patients are not reaching care, and fighting makes that harder to change.",
-      "keyPoints": [
-        "13,037 confirmed cases and 6,495 deaths have been recorded since May.",
-        "Of 50 deaths in the latest 24 hours, 35 were in the community.",
-        "At least 10 health centres have closed or moved because of insecurity.",
-        "WHO is asking for a six-month humanitarian truce."
-      ],
-      "numbers": [
-        {
-          "v": "13,037",
-          "l": "confirmed cases"
-        },
-        {
-          "v": "6,495",
-          "l": "deaths"
-        },
-        {
-          "v": "6 months",
-          "l": "length of the truce WHO wants"
-        }
-      ],
-      "visuals": [
-        {
-          "type": "bars",
-          "title": "Confirmed cases",
-          "items": [
-            {
-              "l": "By 2 Dec",
-              "v": 12550,
-              "t": "12,550"
-            },
-            {
-              "l": "Reported 11 Dec",
-              "v": 13037,
-              "t": "13,037"
-            }
-          ]
-        }
-      ],
-      "developing": true,
-      "short": "Ebola in DR Congo",
-      "tags": [
-        "Ebola",
-        "DR Congo",
-        "WHO"
-      ],
-      "full": [
-        "The Ebola outbreak in the Democratic Republic of the Congo has passed another grim mark.",
-        "## The numbers",
-        "UN News, citing national authorities, gave 13,037 confirmed cases and 6,495 deaths. Our earlier editions reported 12,550 cases and 6,209 deaths as of 2 December. Daily new cases rose to more than 80 from 68 the previous day.",
-        "## What is blocking the response",
-        "Artillery fire near the Plaine de Savo displacement camp in Ituri, clashes between the army and armed groups, and at least 156,000 people displaced in South Kivu’s Uvira territory since 20 November are all cited. Health centres have shut or relocated.",
-        "## What WHO wants",
-        "Tedros says a truce is now the priority. Catherine Smallwood, WHO’s incident manager in Congo, said extra rapid-response support in Mabalako would help teams make up lost time.",
-        "At the reported totals, nearly one in two people with a confirmed infection has died."
-      ],
-      "sources": [
-        {
-          "name": "UN News: DR Congo: Ebola cases top 13,000 as fighting hampers response",
-          "url": "https://news.un.org/en/story/2026/12/1168991"
-        }
-      ],
-      "alt": "Illustration of an awareness ribbon."
-    },
-    {
-      "id": "mp-ucc",
-      "section": "india",
+      "id": "canada-cepa",
+      "section": "business",
       "rank": 16,
-      "art": "dome",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "Bhopal",
-        "lat": 23.26,
-        "lon": 77.41
-      },
-      "kicker": "India · Law",
-      "headline": "Madhya Pradesh’s Uniform Civil Code receives the President’s assent",
-      "dek": "It is the fourth such state law to be approved, banning polygamy, triple talaq and nikah halala and requiring live-in relationships to be registered.",
-      "body": "President Droupadi Murmu has assented to the Madhya Pradesh Uniform Civil Code Bill, 2026, Chief Minister Mohan Yadav announced. News On AIR, the public broadcaster’s service, said on Saturday that it makes Madhya Pradesh the fourth state with such a law approved, after Uttarakhand, Gujarat and Assam.\n\nThe law makes marriage registration compulsory, sets uniform divorce procedures and bans polygamy, triple talaq and nikah halala. Couples in live-in relationships must register within a month, and entering one while already married can bring up to five years in prison. Sons and daughters get equal rights to property and inheritance.\n\nScheduled Tribes and certain constitutionally protected communities are exempt.",
-      "when": "Sat 12 Dec",
-      "why": "It changes family law for marriage, divorce, live-in partners and inheritance in one of India’s largest states.",
-      "keyPoints": [
-        "Madhya Pradesh is the fourth state with an approved Uniform Civil Code.",
-        "Polygamy, triple talaq and nikah halala are banned.",
-        "Live-in relationships must be registered within one month.",
-        "Scheduled Tribes are exempt."
-      ],
-      "numbers": [
-        {
-          "v": "4th",
-          "l": "state with an approved code"
-        },
-        {
-          "v": "1 month",
-          "l": "to register a live-in relationship"
-        },
-        {
-          "v": "5 years",
-          "l": "maximum term for a married person entering one"
-        }
-      ],
-      "tags": [
-        "Uniform Civil Code",
-        "Family law"
-      ],
-      "full": [
-        "Madhya Pradesh has joined the small group of states with a common civil code for family matters.",
-        "## The main provisions",
-        "- Registration of marriages becomes compulsory, with uniform rules for divorce.",
-        "- Polygamy, triple talaq and nikah halala are prohibited.",
-        "- Live-in partners must register the relationship within a month.",
-        "- Sons and daughters have equal property and inheritance rights.",
-        "## Who is left out",
-        "Scheduled Tribes and certain communities protected under the Constitution are exempt.",
-        "## Where it fits",
-        "Uttarakhand, Gujarat and Assam had their codes approved earlier, so Madhya Pradesh is the fourth state. These are state laws; there is no single national code.",
-        "## What is still unknown",
-        "The report we read did not give the date the law takes effect or explain how registration of live-in relationships will work in practice."
-      ],
-      "sources": [
-        {
-          "name": "News On AIR: President gives assent to Madhya Pradesh Uniform Civil Code Bill, 2026",
-          "url": "https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/"
-        }
-      ],
-      "alt": "Illustration of a parliament dome with columns and a flag."
-    },
-    {
-      "id": "sports-weekend",
-      "section": "sports",
-      "rank": 17,
-      "art": "football",
-      "at": "2026-12-13",
-      "geo": {
-        "place": "Visakhapatnam",
-        "lat": 17.69,
-        "lon": 83.22
-      },
-      "kicker": "Sport · The weekend",
-      "type": "results",
-      "headline": "India begin the Sri Lanka series today; City and Chelsea draw 3–3, and Lakshya Sen bows out",
-      "dek": "The first one-day international starts at 2 pm IST in Visakhapatnam, after Boston won the NBA Cup and Brentford and Newcastle won away.",
-      "body": "India play Sri Lanka in the first of three one-day internationals today in Visakhapatnam, from 2 pm IST, with Shubman Gill leading the side.\n\nIn the Premier League on Saturday, Manchester City and Chelsea drew 3–3 after long video reviews. Cole Palmer put Chelsea 3–2 ahead before Levi Colwill, who had scored Chelsea’s first, turned the ball into his own net. Brentford won 2–0 at Fulham, Newcastle won 3–0 at Ipswich and Liverpool drew 0–0 with Leeds.\n\nBoston beat San Antonio 94–84 in the NBA Cup final, with Jayson Tatum named most valuable player despite Victor Wembanyama’s 30 points.\n\nLakshya Sen lost 11–21, 12–21 to Denmark’s Anders Antonsen in the semi-finals of badminton’s World Tour Finals in Hangzhou.",
-      "when": "Sat–Sun 12–13 Dec",
-      "why": "A one-day series starts at home for India, and Saturday’s results reshape the chasing pack in England.",
-      "keyPoints": [
-        "India v Sri Lanka, first ODI, starts at 2 pm IST today.",
-        "Manchester City 3, Chelsea 3; Liverpool 0, Leeds 0.",
-        "Boston beat San Antonio 94–84 to win the NBA Cup.",
-        "Lakshya Sen lost his badminton semi-final in straight games."
-      ],
-      "numbers": [
-        {
-          "v": "2 pm",
-          "l": "first ODI start, IST"
-        },
-        {
-          "v": "3–3",
-          "l": "Manchester City v Chelsea"
-        },
-        {
-          "v": "94–84",
-          "l": "Celtics beat Spurs"
-        },
-        {
-          "v": "30",
-          "l": "points for Wembanyama in defeat"
-        }
-      ],
-      "next": [
-        {
-          "d": "Sun 13 Dec",
-          "t": "First ODI, Visakhapatnam"
-        },
-        {
-          "d": "16 Dec",
-          "t": "Second ODI, Bengaluru"
-        },
-        {
-          "d": "19 Dec",
-          "t": "Third ODI, Ahmedabad"
-        }
-      ],
-      "tags": [
-        "Cricket",
-        "Premier League",
-        "NBA",
-        "Badminton"
-      ],
-      "related": [
-        "cricket-perth"
-      ],
-      "full": [
-        "A busy Saturday gives way to the start of India’s home one-day series.",
-        "## India v Sri Lanka",
-        "CricTracker lists a 2 pm start at the ACA-VDCA stadium, with Kusal Mendis captaining Sri Lanka. Its squad list for India includes Rohit Sharma, Virat Kohli, Ravindra Jadeja and Jasprit Bumrah; the elevens it prints are predictions, not team sheets.",
-        "## Premier League",
-        "Erling Haaland and Iliman Ndiaye put City ahead after Colwill’s opener, before Morgan Rogers and Palmer struck for Chelsea. ESPN’s table had City second on 28 points and Chelsea seventh on 23. Brentford moved up to fourth, and Ipswich slipped into the relegation zone.",
-        "## NBA Cup",
-        "Paul George led Boston with 22 points and Tatum took 18 rebounds in Friday’s final in Indianapolis.",
-        "## Badminton",
-        "Sen had been unbeaten in his group, and was playing his second semi-final at the season-ending event. PV Sindhu went out in the group stage."
-      ],
-      "sources": [
-        {
-          "name": "CricTracker: India v Sri Lanka, 1st ODI preview",
-          "url": "https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-1st-odi-preview-2655/"
-        },
-        {
-          "name": "ESPN: Man City 3-3 Chelsea, game analysis",
-          "url": "https://www.espn.co.uk/football/report/_/gameId/401878742"
-        },
-        {
-          "name": "101 Great Goals: Premier League round-up",
-          "url": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-fulham-brentford-newcastle-ipswich/"
-        },
-        {
-          "name": "NBA.com: Emirates NBA Cup Championship, Spurs v Celtics",
-          "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
-        },
-        {
-          "name": "The Tribune: Lakshya Sen’s run ends in semifinals",
-          "url": "https://www.tribuneindia.com/news/sports/lakshya-sens-impressive-run-ends-in-semifinals-as-india-draw-blank-at-bwf-world-tour-finals"
-        }
-      ],
-      "alt": "Illustration of a football."
-    },
-    {
-      "id": "puigdemont-return",
-      "section": "world",
-      "rank": 18,
-      "art": "ballot",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "Barcelona",
-        "lat": 41.39,
-        "lon": 2.17
-      },
-      "kicker": "Europe · Spain",
-      "headline": "Carles Puigdemont returns to Catalonia after nine years in Belgium",
-      "dek": "Thousands welcomed the former regional president at the Catalan parliament, weeks after the Supreme Court applied an amnesty and closed the case against him.",
-      "body": "Carles Puigdemont, the former Catalan president who fled after the unauthorised independence referendum of 2017, returned to Barcelona on Saturday. He landed from Brussels shortly after 10 am and walked to the Catalan parliament, where thousands of supporters had gathered, Catalan News reported.\n\nHe called his return a defeat for those who had tried to make him give up. His path was cleared when Spain’s Supreme Court applied the 2024 amnesty law and closed the criminal case in November.\n\nHe returns to a changed scene. His party, Junts, has lost support, and the conservative People’s Party and far-right Vox are expected to form a government after the 29 November election without needing Catalan parties. He is expected to set out an independence plan on Thursday.",
-      "when": "Sat 12 Dec",
-      "why": "It closes one chapter of Spain’s 2017 crisis just as a new government less open to Catalan demands takes shape.",
-      "keyPoints": [
-        "Puigdemont returned after nine years in self-imposed exile.",
-        "The Supreme Court applied an amnesty and closed his case in November.",
-        "Former Catalan presidents attended the reception; the current one did not.",
-        "He is expected to unveil an independence plan on 17 December."
-      ],
-      "numbers": [
-        {
-          "v": "9",
-          "l": "years in exile in Belgium"
-        },
-        {
-          "v": "45%",
-          "l": "of Catalans backed independence in a July survey"
-        },
-        {
-          "v": "186",
-          "l": "seats held by the PP and Vox together"
-        }
-      ],
-      "next": [
-        {
-          "d": "Thu 17 Dec",
-          "t": "Puigdemont expected to set out an independence plan"
-        }
-      ],
-      "tags": [
-        "Spain",
-        "Catalonia"
-      ],
-      "full": [
-        "The man who led Catalonia’s failed break with Spain is home.",
-        "## The return",
-        "Speaker Josep Rull received him at parliament around midday. Former regional presidents Pere Aragonès, Quim Torra, Artur Mas and Jordi Pujol attended. President Salvador Illa did not, though his office says he intends to receive Puigdemont; the Socialists, the People’s Party, Vox and Aliança Catalana stayed away.",
-        "## The legal position",
-        "He had faced up to 12 years on a charge of misusing public money. The Constitutional Court ruled in October that the amnesty covered it, and the Supreme Court then lifted his warrant and applied the amnesty. The People’s Party has pledged to repeal the law, but Al Jazeera said that would not reopen his case.",
-        "## What he returns to",
-        "Al Jazeera reported that a July survey found 45% of Catalans wanted independence and 51% did not, and that housing, immigration and safety were voters’ main concerns."
-      ],
-      "sources": [
-        {
-          "name": "Catalan News: Puigdemont returns to Catalonia after nine years in exile",
-          "url": "https://www.catalannews.com/politics/item/carles-puigdemont-returns-to-catalonia-december-12-2026"
-        },
-        {
-          "name": "Euronews: Puigdemont returns to Barcelona a free man",
-          "url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum"
-        },
-        {
-          "name": "Al Jazeera: Puigdemont returns to Catalonia. Can he revive its independence push?",
-          "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push"
-        }
-      ],
-      "alt": "Illustration of a ballot paper going into a box."
-    },
-    {
-      "id": "oil-week",
-      "section": "business",
-      "rank": 19,
-      "art": "barrel",
-      "at": "2026-12-11",
-      "geo": {
-        "place": "New York",
-        "lat": 40.71,
-        "lon": -74.01
-      },
-      "kicker": "Business · The week",
-      "headline": "Oil fell 7.5% and Wall Street about 3% in a week of war news and higher US rates",
-      "dek": "Brent closed Friday at its lowest since August, while US shares absorbed a Federal Reserve rate rise and doubts about spending on AI infrastructure.",
-      "body": "Brent crude settled at $84.77 a barrel on Friday, down 6% on the day and 7.5% on the week, and US crude at $77.20, EnergyNow reported. Both were at their lowest since August. It cited hopes of de-escalation in the Middle East, rising US inventories, weaker Chinese demand and worries about growth.\n\nUS shares had a poor week. The S&P 500 closed Friday at 7,066.17, down 3.2% over five days; the Dow lost 3.5% and the Nasdaq 2.5%, despite a Friday rebound led by chip stocks.\n\nThe Federal Reserve raised its rate to 4%–4.25% on Wednesday, its second rise of the year, and its officials expect two more in 2027. The next big decision is the European Central Bank’s on Thursday.",
-      "when": "Week to Fri 11 Dec",
-      "why": "Cheaper oil helps importers such as India, while higher US rates tend to tighten money around the world.",
-      "keyPoints": [
-        "Brent settled at $84.77, its lowest since August.",
-        "The S&P 500 fell 3.2% on the week and the Dow 3.5%.",
-        "The Fed raised rates to 4%–4.25% on 9 December.",
-        "The European Central Bank decides on 17 December."
-      ],
-      "numbers": [
-        {
-          "v": "$84.77",
-          "l": "Brent close on Friday"
-        },
-        {
-          "v": "−3.2%",
-          "l": "S&P 500 on the week"
-        },
-        {
-          "v": "4–4.25%",
-          "l": "US policy rate range"
-        }
-      ],
-      "visuals": [
-        {
-          "type": "bars",
-          "title": "Fall on the week (%)",
-          "max": 8,
-          "items": [
-            {
-              "l": "Brent crude",
-              "v": 7.5,
-              "t": "7.5"
-            },
-            {
-              "l": "US crude",
-              "v": 7.2,
-              "t": "7.2"
-            },
-            {
-              "l": "Dow",
-              "v": 3.5,
-              "t": "3.5"
-            },
-            {
-              "l": "S&P 500",
-              "v": 3.2,
-              "t": "3.2"
-            },
-            {
-              "l": "Nasdaq",
-              "v": 2.5,
-              "t": "2.5"
-            }
-          ]
-        }
-      ],
-      "next": [
-        {
-          "d": "Thu 17 Dec",
-          "t": "European Central Bank rate decision"
-        }
-      ],
-      "tags": [
-        "Oil",
-        "US Federal Reserve",
-        "Markets",
-        "Iran war"
-      ],
-      "related": [
-        "hormuz-tanker",
-        "india-markets"
-      ],
-      "full": [
-        "Oil and shares both fell last week, for partly different reasons.",
-        "## Oil",
-        "EnergyNow linked Friday’s drop to a US House vote to restrict military involvement in Iran and the change of leadership in Israel, while noting that neither guarantees an end to hostilities or normal shipping through Hormuz. It said the International Energy Agency now expects a surplus of about 2.5 million barrels a day in 2027, down from 3.8 million.",
-        "## Shares",
-        "Eurasia Business News said Thursday’s selling followed November inflation data, in which core inflation rose to a five-month high of 2.9%, adding to fears of more rate rises. Concerns about AI infrastructure hit some cloud-computing stocks.",
-        "## The Fed",
-        "The rate rise was unanimous. Chair Kevin Warsh declined to give his own forecast, and President Trump had pushed publicly for cuts."
-      ],
-      "sources": [
-        {
-          "name": "EnergyNow: Oil prices plunge on Iran peace hopes, WTI and Brent lose more than 7% for the week",
-          "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
-        },
-        {
-          "name": "Eurasia Business News: Nasdaq rebounds but Wall Street ends a rough week",
-          "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
-        },
-        {
-          "name": "OPB (NPR): Federal Reserve raises key interest rate despite pressure from Trump to cut",
-          "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
-        }
-      ],
-      "alt": "Illustration of oil barrels and a drop of oil."
-    },
-    {
-      "id": "explain-delimitation",
-      "section": "india",
-      "rank": 30,
-      "art": "dome",
-      "type": "explainer",
-      "at": "2026-12-12",
-      "geo": {
-        "place": "New Delhi",
-        "lat": 28.61,
-        "lon": 77.21
-      },
-      "kicker": "India · Explained",
-      "headline": "Explained: India’s seat law is signed, so when do the new seats and women’s quota arrive?",
-      "dek": "Assent is done, but a notification and a fresh drawing of constituencies come first; here is what is known and what is still open.",
-      "body": "Not immediately. President Droupadi Murmu’s assent on Saturday made the law, but Outlook India says it takes effect only on a date the Centre notifies.\n\nNext comes delimitation: redrawing constituencies. The Centre is likely to set up a commission later in December, using the 2011 Census, and official sources expect it to start work by March. The one-third reservation for women applies after that first delimitation.\n\nBusinessToday says each state and Union Territory gets 50% more Lok Sabha seats and that the states’ relative share is maintained until 2051. No date has been published for the commission to finish.",
-      "when": "Explainer, Sun 13 Dec",
-      "why": "Signing the law is one step; voters will only see the change after a new map is drawn.",
-      "keyPoints": [
-        "The laws take effect on a date the Centre notifies.",
-        "A Delimitation Commission must first redraw constituencies.",
-        "The women’s quota follows the first delimitation.",
-        "No completion date for the commission has been published."
-      ],
-      "numbers": [
-        {
-          "v": "2011",
-          "l": "Census the commission will use"
-        },
-        {
-          "v": "2051",
-          "l": "until when states’ relative share is maintained"
-        },
-        {
-          "v": "1 in 3",
-          "l": "seats for women"
-        }
-      ],
-      "related": [
-        "delimitation-law"
-      ],
-      "tags": [
-        "Delimitation",
-        "Women’s quota",
-        "Explainer"
-      ],
-      "full": [
-        "## Is it law now?",
-        "Yes. The President gave assent on 12 December, completing constitutional approval. Outlook India said the Acts come into force on a date to be notified by the Centre.",
-        "## What is delimitation?",
-        "It is the redrawing of constituency boundaries. A commission will do it, expected to include a serving or retired Supreme Court judge, election officials and representatives of the states concerned, BusinessToday reported.",
-        "## Will some states lose out?",
-        "BusinessToday said every state and Union Territory gets a 50% increase in Lok Sabha seats and that the relative allocation among states is maintained until 2051. Opponents still argued that linking the quota to delimitation could alter representation and weaken the federal balance.",
-        "## When will women get reserved seats?",
-        "After the first delimitation exercise following the amendment’s commencement. Official sources expect the commission to begin by March 2027, but no finishing date has been published.",
-        "## What should you watch next?",
-        "The notification bringing the laws into force and the order setting up the commission."
-      ],
-      "sources": [
-        {
-          "name": "BusinessToday: President Murmu gives assent to amendment linked to women’s reservation",
-          "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12"
-        },
-        {
-          "name": "Outlook India: President Murmu approves delimitation laws",
-          "url": "https://www.outlookindia.com/national/president-murmu-approves-delimitation-laws-clears-path-for-33-womens-reservation"
-        }
-      ],
-      "alt": "Illustration of a parliament dome with columns and a flag."
-    },
-    {
-      "id": "explain-cepa",
-      "section": "business",
-      "rank": 31,
       "art": "globe",
-      "type": "explainer",
-      "at": "2026-12-12",
+      "at": "2026-12-13",
       "geo": {
         "place": "Ottawa",
         "lat": 45.42,
         "lon": -75.7
       },
-      "kicker": "Business · Explained",
-      "headline": "Explained: what India and Canada agreed, and what concluding trade talks does not yet change",
-      "dek": "Negotiators have finished, but the benefits start only once the pact is implemented; here is what has been announced so far.",
-      "body": "India and Canada have finished negotiating a Comprehensive Economic Partnership Agreement, a broad trade pact. That does not change any tariff today: Canada says the benefits are expected once it is implemented.\n\nAt that point barriers on more than 95% of trade are due to be removed or reduced. The governments want two-way trade to rise from C$30.3 billion in 2025 to C$70 billion by 2030. Separately, they announced documents on defence, classified information, customs, migration and security.\n\nThe announcements we read give no date for implementation and no product-by-product tariff list, so it is too early to say what will become cheaper for households or which exporters gain most.",
-      "when": "Explainer, Sun 13 Dec",
-      "why": "Headlines about a finished deal can sound like prices are changing now; they are not.",
+      "kicker": "Business · Trade",
+      "headline": "What India and Canada each get from their new trade deal",
+      "dek": "Canada would drop duties on almost all product categories, mostly at once, while India opens up more gradually and keeps farm staples protected.",
+      "body": "Details of the India–Canada trade pact, expected to be signed next year, show a deal that moves faster on the Canadian side, Al Jazeera reported.\n\nCanada would remove duties on 97.77% of product categories, covering 99.64% of import value, most of them immediately. Textile duties of up to 18%, leather and footwear duties of up to 20% and jewellery duties of up to 8.5% would go.\n\nIndia would give preferential access on 84% of tariff lines, or 96.6% by value, phased in over five to 10 years. Canada stands to gain in potash, pulses, timber and energy, while dairy, poultry and cereals stay protected.\n\nLentils get a tariff quota, which economist Biswajit Dhar expects farmers to oppose. The governments want trade of $50 billion by 2030.",
+      "when": "Sun 13 Dec",
+      "why": "The detail shows which Indian exporters and farmers have the most at stake.",
       "keyPoints": [
-        "Talks are concluded; the pact is not yet in force.",
-        "It is expected to cover barriers on more than 95% of trade.",
-        "No tariff schedule or implementation date has been published in what we read.",
-        "Security and defence agreements were announced alongside it."
+        "Canada would scrap duties on 97.77% of categories.",
+        "India opens 84% of tariff lines over five to 10 years.",
+        "Dairy, poultry and cereals remain protected.",
+        "Signing is expected next year."
       ],
       "numbers": [
         {
-          "v": "95%+",
-          "l": "of trade due for lower or no barriers"
+          "v": "97.77%",
+          "l": "of Canadian categories to be duty-free"
         },
         {
-          "v": "C$70bn",
-          "l": "trade target for 2030"
+          "v": "84%",
+          "l": "of Indian tariff lines opened"
         },
         {
-          "v": "12",
-          "l": "agreements and memorandums highlighted"
+          "v": "$50bn",
+          "l": "trade goal for 2030"
+        },
+        {
+          "v": "$7bn",
+          "l": "value of 27 commercial agreements"
         }
       ],
-      "related": [
-        "canada-cepa"
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Share of product lines opened, %",
+          "max": 100,
+          "items": [
+            {
+              "l": "By Canada",
+              "v": 97.77,
+              "t": "97.77"
+            },
+            {
+              "l": "By India",
+              "v": 84,
+              "t": "84"
+            }
+          ]
+        }
+      ],
+      "next": [
+        {
+          "d": "2027",
+          "t": "Signing expected"
+        }
       ],
       "tags": [
         "India–Canada",
-        "Trade",
-        "Explainer"
+        "Trade"
+      ],
+      "related": [
+        "modi-miami"
       ],
       "full": [
-        "## What has actually been agreed?",
-        "The negotiation of the trade pact is complete, according to Prime Minister Mark Carney and his office. Canada highlighted 12 agreements and memorandums from the visit as a whole.",
-        "## Do tariffs change now?",
-        "No. Canada’s statement says the pact is expected to remove or reduce barriers on more than 95% of trade once implemented.",
-        "## Why had relations been strained?",
-        "Relations broke down after Canada blamed agents linked to India’s government for the 2023 killing of Hardeep Singh Nijjar near Vancouver. India denies it. Sikh protesters raised the case again during this visit.",
-        "## What else is in the package?",
-        "A defence cooperation arrangement, an information security agreement, customs cooperation, a migration and mobility arrangement and a joint security task force.",
-        "## What is still unknown?",
-        "The implementation date and the detailed tariff lines."
+        "India and Canada said on Saturday that negotiations were complete. The fuller terms now show who gains what.",
+        "## Canada’s side",
+        "Most Canadian duties would disappear immediately, including those on textiles, leather, footwear and jewellery. Indian car parts, medicines, chemicals and machinery would pay no duty.",
+        "## India’s side",
+        "India opens more gradually. Potash, pulses and timber are among the Canadian exports expected to gain, while dairy, poultry and cereals are kept out.",
+        "## Still to come",
+        "The pact has to be signed and put into force before any tariff changes."
       ],
       "sources": [
         {
-          "name": "Prime Minister of Canada: Carney deepens partnership with India across trade, security, energy and culture",
-          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
-        },
-        {
-          "name": "Yahoo News UK: India, Canada end trade talks to cut tariffs, Carney says",
-          "url": "https://uk.news.yahoo.com/india-news-modis-toronto-rally-052900348.html"
+          "name": "Al Jazeera: India, Canada announce trade deal, how do they each gain?",
+          "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
         }
       ],
       "alt": "Illustration of a globe with a route marked across it."
+    },
+    {
+      "id": "bondi-anniversary",
+      "section": "world",
+      "rank": 17,
+      "art": "ribbon",
+      "at": "2026-12-14",
+      "geo": {
+        "place": "Bondi Beach",
+        "lat": -33.89,
+        "lon": 151.27
+      },
+      "kicker": "World · Australia",
+      "headline": "Australia marks a year since the Bondi Beach attack",
+      "dek": "Flags fly at half-mast and a minute’s silence will be held for the people killed when gunmen targeted a Hanukkah festival.",
+      "body": "Australia on Monday marks a year since gunmen attacked a Hanukkah festival at Sydney’s Bondi Beach. Fifteen people were killed that day, and a 16th victim died last month.\n\nFlags are at half-mast, a memorial is being held at the Sydney Opera House and a minute’s silence is due at 6:42 pm local time, 1:12 pm in India.\n\nPolice say the alleged gunmen, a father who was shot dead and his son, were inspired by Islamic State. The son faces about 80 charges, including murder and terrorism, which have yet to be tried.\n\nThe attack led to tighter gun laws and new laws against extremist groups, which drew criticism on civil liberties grounds. A Royal Commission into Antisemitism and Social Cohesion reports on Friday.",
+      "when": "Mon 14 Dec",
+      "why": "The attack changed Australia’s laws, and its official inquiry is about to report.",
+      "keyPoints": [
+        "Sixteen people have died as a result of the attack.",
+        "A minute’s silence is due at 1:12 pm IST.",
+        "The surviving suspect faces about 80 charges and has not been convicted.",
+        "A royal commission reports on 18 December."
+      ],
+      "numbers": [
+        {
+          "v": "16",
+          "l": "victims, one of whom died last month"
+        },
+        {
+          "v": "~80",
+          "l": "charges against the surviving suspect"
+        },
+        {
+          "v": "18 Dec",
+          "l": "royal commission report"
+        }
+      ],
+      "next": [
+        {
+          "d": "18 Dec",
+          "t": "Royal commission reports"
+        }
+      ],
+      "tags": [
+        "Australia",
+        "Security"
+      ],
+      "full": [
+        "The country is remembering the dead a year after the attack.",
+        "## Today",
+        "Commemorations include half-mast flags, the Opera House memorial and the evening silence.",
+        "## Since the attack",
+        "Ahmed al-Ahmed, praised for his actions that day, has received Australia’s top civilian bravery award."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Australia remembers Bondi Beach mass shooting a year after tragedy",
+          "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy"
+        }
+      ],
+      "alt": "Illustration of a ribbon."
+    },
+    {
+      "id": "sports-weekend",
+      "section": "sports",
+      "rank": 18,
+      "art": "football",
+      "at": "2026-12-13",
+      "kicker": "Sport · The weekend",
+      "headline": "Arsenal go six points clear, Palace stun United and Antonsen takes the badminton title",
+      "dek": "Arsenal won 4-1 at Bournemouth, Crystal Palace beat Manchester United but stayed in the relegation zone, and Wang Zhiyi won the women’s singles.",
+      "body": "Arsenal beat Bournemouth 4-1 away on Sunday to move six points clear of Manchester City at the top of the Premier League. Martin Ødegaard scored twice, Kai Havertz converted a penalty and Guimaraes also scored.\n\nCrystal Palace beat Manchester United 2-1, Jean-Philippe Mateta scoring both their goals before Bryan Mbeumo replied. Brighton beat Everton 2-1 to go third, and Sunderland drew 2-2 with Nottingham Forest.\n\nAt badminton’s World Tour Finals, Anders Antonsen beat Indonesia’s Alwi Farhan 21-9, 21-9 to take the men’s title. China’s Wang Zhiyi beat Chen Yufei 21-19, 21-7 to win the women’s.",
+      "when": "Sun 13 Dec",
+      "why": "Arsenal have opened up a clear gap at the top before the busy holiday fixtures.",
+      "keyPoints": [
+        "Arsenal lead Manchester City by six points.",
+        "Mateta scored twice as Palace beat United 2-1.",
+        "Brighton moved up to third.",
+        "Antonsen and Wang Zhiyi won the singles titles."
+      ],
+      "numbers": [
+        {
+          "v": "6 pts",
+          "l": "Arsenal’s lead over City"
+        },
+        {
+          "v": "4-1",
+          "l": "Arsenal at Bournemouth"
+        },
+        {
+          "v": "21-9, 21-9",
+          "l": "Antonsen’s final win"
+        }
+      ],
+      "type": "results",
+      "visuals": [
+        {
+          "type": "scores",
+          "title": "Premier League, Sunday",
+          "rows": [
+            {
+              "a": "Bournemouth",
+              "as": 1,
+              "b": "Arsenal",
+              "bs": 4,
+              "meta": "Full time"
+            },
+            {
+              "a": "Brighton",
+              "as": 2,
+              "b": "Everton",
+              "bs": 1,
+              "meta": "Full time"
+            },
+            {
+              "a": "Sunderland",
+              "as": 2,
+              "b": "Nottingham Forest",
+              "bs": 2,
+              "meta": "Full time"
+            },
+            {
+              "a": "Crystal Palace",
+              "as": 2,
+              "b": "Manchester United",
+              "bs": 1,
+              "meta": "Full time"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Premier League",
+        "Badminton"
+      ],
+      "related": [
+        "sri-lanka-odi",
+        "cricket-perth"
+      ],
+      "full": [
+        "Sunday reshaped the top of the Premier League and settled badminton’s season-ending titles.",
+        "## Premier League",
+        "Arsenal’s win at Bournemouth ended a run without victory and stretched their lead to six points. Palace remain in the relegation zone despite beating United.",
+        "## Badminton",
+        "It was Antonsen’s second World Tour Finals title. He had beaten India’s Lakshya Sen in the semi-finals."
+      ],
+      "sources": [
+        {
+          "name": "ClickOnDetroit: Arsenal ends winless run and extends lead to 6 points (AP)",
+          "url": "https://www.clickondetroit.com/sports/2026/12/13/arsenal-ends-winless-run-and-extends-lead-at-the-top-of-the-premier-league-to-6-points/"
+        },
+        {
+          "name": "ESPN: Crystal Palace v Manchester United, match report",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401879207"
+        },
+        {
+          "name": "Free Malaysia Today: Antonsen beats Farhan to win second BWF World Tour Finals title",
+          "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/13/antonsen-beats-farhan-to-win-second-bwf-world-tour-finals-title"
+        }
+      ],
+      "alt": "Illustration of a football."
+    },
+    {
+      "id": "nasa-artemis",
+      "section": "science",
+      "rank": 19,
+      "art": "spacecraft",
+      "at": "2026-12-12",
+      "kicker": "Science · Space",
+      "headline": "NASA teams up with Northrop Grumman on an engine stage for Moon missions",
+      "dek": "The extra propulsion stage would help position spacecraft for lunar orbit, though ground tests come first and no date is guaranteed.",
+      "body": "NASA says it is working with Northrop Grumman on a secondary propulsion stage to help position spacecraft for lunar orbit in its Artemis programme. It will be test-fired on the ground before any flight.\n\nThe next step in the wider plan is Artemis III in 2027, a test in Earth orbit of docking with lunar landers from SpaceX and Blue Origin. Artemis IV, planned for 2028, is intended to put astronauts on the Moon for the first time since 1972.\n\nThe announcement does not guarantee that date.",
+      "when": "Announced 12 Dec",
+      "why": "Getting people back to the Moon depends on several pieces of hardware that are not yet proven.",
+      "keyPoints": [
+        "Northrop Grumman will work on a secondary propulsion stage.",
+        "Ground firing tests come first.",
+        "Artemis III in 2027 is a docking test in Earth orbit.",
+        "A crewed landing is planned for 2028."
+      ],
+      "numbers": [
+        {
+          "v": "2027",
+          "l": "Artemis III docking test"
+        },
+        {
+          "v": "2028",
+          "l": "planned crewed landing"
+        },
+        {
+          "v": "1972",
+          "l": "year of the last crewed landing"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "The plan",
+          "items": [
+            {
+              "d": "2027",
+              "t": "Artemis III: docking test in Earth orbit"
+            },
+            {
+              "d": "2028",
+              "t": "Artemis IV: crewed landing planned"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "NASA",
+        "Artemis",
+        "Moon"
+      ],
+      "full": [
+        "NASA is adding another industry partner to its plan to return astronauts to the Moon.",
+        "## What the stage is for",
+        "A secondary propulsion stage would give spacecraft an extra push to position themselves for lunar orbit.",
+        "## What has to happen first",
+        "The hardware is to be fired on the ground before it flies, and the later landing depends on docking tests planned for 2027."
+      ],
+      "sources": [
+        {
+          "name": "The News International: NASA reveals new rocket plan for astronauts’ return to the Moon",
+          "url": "https://thenews.com.pk/latest/1427537-nasa-reveals-new-rocket-plan-for-astronauts-return-to-the-moon"
+        }
+      ],
+      "alt": "Illustration of a spacecraft against the stars."
+    },
+    {
+      "id": "explain-g20",
+      "section": "world",
+      "rank": 30,
+      "art": "globe",
+      "at": "2026-12-14",
+      "geo": {
+        "place": "Miami",
+        "lat": 25.79,
+        "lon": -80.13
+      },
+      "kicker": "World · Explained",
+      "headline": "Explained: what happens at a G20 summit, and what India wants from this one",
+      "dek": "The group has no power to make binding rules; its summits produce statements and pledges, and much of the action happens on the side.",
+      "body": "The Group of 20 brings together 19 countries, the European Union and the African Union, accounting for about 85% of the world’s output. It is a forum, not a treaty body: leaders can agree statements and pledges, but cannot make binding law.\n\nThe presidency rotates. India hosted in 2023, Brazil in 2024 and South Africa in 2025. The United States is in the chair now and has set a narrower agenda of growth and deregulation, energy and innovation.\n\nMuch of the weight falls on side meetings, such as this week’s Trump–Modi talks and Trump–Xi dinner.\n\nIndia is seeking a joint Doral Declaration covering counter-terrorism, freedom of navigation, critical minerals, food security, finance and debt, according to Outlook India.",
+      "when": "Explainer, Mon 14 Dec",
+      "why": "Summit headlines make more sense once you know what the group can and cannot do.",
+      "keyPoints": [
+        "G20 statements are not legally binding.",
+        "Its members account for about 85% of world output.",
+        "The host shapes the agenda; this year it is the United States.",
+        "India wants a joint statement, including on terrorism and critical minerals."
+      ],
+      "numbers": [
+        {
+          "v": "85%",
+          "l": "of world output"
+        },
+        {
+          "v": "21st",
+          "l": "leaders’ summit"
+        },
+        {
+          "v": "3",
+          "l": "working sessions"
+        }
+      ],
+      "type": "explainer",
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "Recent hosts",
+          "items": [
+            {
+              "d": "2023",
+              "t": "India"
+            },
+            {
+              "d": "2024",
+              "t": "Brazil"
+            },
+            {
+              "d": "2025",
+              "t": "South Africa"
+            },
+            {
+              "d": "2026",
+              "t": "United States"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "G20",
+        "Explainer"
+      ],
+      "related": [
+        "g20-miami",
+        "modi-miami"
+      ],
+      "full": [
+        "## What is the G20?",
+        "It is a grouping of the largest economies, set up to coordinate on the world economy. Finance ministers began meeting in 1999 and leaders in 2008.",
+        "## Can it make anyone do anything?",
+        "No. Statements are agreed by consensus, and each government decides what to carry out at home.",
+        "## Why is this summit unusual?",
+        "South Africa, last year’s host, is excluded after a rift with Washington, Russia’s president is absent from the room and Saudi Arabia’s crown prince has cancelled.",
+        "## What should you watch?",
+        "Whether a joint statement is agreed at all, what comes out of the Trump–Modi meeting on trade, and whether Tuesday’s dinner changes anything between the US and China."
+      ],
+      "sources": [
+        {
+          "name": "IANS: Modi, Trump, Xi set for Miami G20 summit",
+          "url": "https://ianslive.in/modi-trump-xi-set-for-miami-g20-summit--20261212100902"
+        },
+        {
+          "name": "Outlook India: G20 Summit 2026, Modi–Trump trade deal in focus",
+          "url": "https://www.outlookindia.com/international/g20-summit-2026-modi-trump-trade-deal-xi-jinpings-us-visit-putin-zelenskyy-tensions-on-cards"
+        },
+        {
+          "name": "AFP via Kuwait Times: Trump hosts G20 with Putin on video link",
+          "url": "https://kuwaittimes.com/article/55455/world/trump-hosts-g20-with-putin-on-video-link-xi-dinner-on-agenda/"
+        }
+      ],
+      "alt": "Illustration of a globe with a route marked across it."
+    },
+    {
+      "id": "explain-inflation",
+      "section": "markets",
+      "rank": 31,
+      "art": "bank",
+      "at": "2026-12-14",
+      "geo": {
+        "place": "Mumbai",
+        "lat": 18.93,
+        "lon": 72.83
+      },
+      "kicker": "Markets · Explained",
+      "headline": "Explained: why today’s inflation figure matters after the Reserve Bank’s rate rise",
+      "dek": "The central bank raised its key rate by half a point on 4 December and said further steps depend on the data.",
+      "body": "The Reserve Bank of India raised its repo rate, the rate at which it lends to banks, by half a percentage point to 6% on 4 December. It kept a stance of “calibrated tightening”, with the size and length of the cycle depending on the data.\n\nConsumer inflation was 6.09% in October, above the 6% upper tolerance limit, with food, fuel and core prices rising. The bank also pointed to El Niño.\n\nIt expects inflation of 5.3% for the financial year and 6.3% in the October–December quarter. A November figure near the 6.3% economists expect would fit that forecast; a much higher one would add pressure for another rise.\n\nFor households, a higher policy rate usually feeds into costlier floating-rate loans.",
+      "when": "Explainer, Mon 14 Dec",
+      "why": "It links today’s number to what you may pay on a loan or earn on a deposit.",
+      "keyPoints": [
+        "The repo rate is 6% after a half-point rise.",
+        "October inflation of 6.09% breached the 6% upper limit.",
+        "The Reserve Bank forecasts 6.3% for October–December.",
+        "Future moves depend on incoming data."
+      ],
+      "numbers": [
+        {
+          "v": "6%",
+          "l": "repo rate since 4 December"
+        },
+        {
+          "v": "5.75%",
+          "l": "standing deposit facility rate"
+        },
+        {
+          "v": "5.3%",
+          "l": "inflation forecast for 2026-27"
+        }
+      ],
+      "type": "explainer",
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Reserve Bank inflation forecasts, %",
+          "max": 7,
+          "items": [
+            {
+              "l": "Oct–Dec 2026",
+              "v": 6.3,
+              "t": "6.3"
+            },
+            {
+              "l": "Jan–Mar 2027",
+              "v": 6.1,
+              "t": "6.1"
+            },
+            {
+              "l": "Apr–Jun 2027",
+              "v": 5.8,
+              "t": "5.8"
+            },
+            {
+              "l": "Jul–Sep 2027",
+              "v": 5.3,
+              "t": "5.3"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "RBI",
+        "Inflation",
+        "Explainer"
+      ],
+      "related": [
+        "india-markets"
+      ],
+      "full": [
+        "## What is the repo rate?",
+        "It is the rate at which the Reserve Bank lends short-term money to banks. When it rises, borrowing across the economy tends to become dearer.",
+        "## What changed on 4 December?",
+        "The Monetary Policy Committee, which met from 2 to 4 December, lifted the rate to 6%. The standing deposit facility rate moved to 5.75% and the marginal standing facility and bank rates to 6.25%.",
+        "## What is the 6% limit?",
+        "India targets consumer inflation of 4%, with a tolerance band from 2% to 6%. October’s reading was above the top of it.",
+        "## Why does food matter so much?",
+        "Union Bank of India expects food inflation of about 9.09% in November, up from 8.50%, making it the main force behind the headline figure.",
+        "## What would a surprise mean?",
+        "A reading well above forecasts would strengthen the case for more increases; a softer one would give the committee room to wait."
+      ],
+      "sources": [
+        {
+          "name": "Moneylife: RBI raises repo rate by 50bps to 6%, retains calibrated tightening stance",
+          "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+        },
+        {
+          "name": "BusinessToday: India’s inflation likely rose to 6.3% in November",
+          "url": "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13"
+        }
+      ],
+      "alt": "Illustration of a bank building."
     }
   ],
   "picks": [
-    "explain-delimitation",
-    "explain-cepa",
+    "explain-g20",
+    "explain-inflation",
+    "canada-cepa",
     "ukraine-holiday-truce",
-    "geminids",
-    "yemen-saada"
+    "geminids"
   ],
   "quiz": [
     {
-      "q": "What is the Lok Sabha’s new maximum strength under the delimitation law?",
+      "q": "How many runs did Virat Kohli make in Visakhapatnam?",
       "o": [
-        "750",
-        "850",
-        "545"
+        "116",
+        "136",
+        "123"
       ],
       "a": 1,
-      "why": "It rises from 543 to 850.",
-      "id": "delimitation-law"
+      "why": "He hit 136 from 96 balls.",
+      "id": "sri-lanka-odi"
     },
     {
-      "q": "How much of India–Canada trade is expected to see barriers removed or cut once the pact is in force?",
+      "q": "Who has flown to Miami to represent Russia at the G20?",
       "o": [
-        "More than 95%",
-        "About 70%",
-        "About half"
+        "Sergey Lavrov",
+        "Vladimir Putin",
+        "Yuri Ushakov"
       ],
       "a": 0,
-      "why": "Canada’s statement gives more than 95%.",
-      "id": "canada-cepa"
+      "why": "Lavrov, the foreign minister, leads the delegation.",
+      "id": "g20-miami"
     },
     {
-      "q": "Until when does the new US stopgap law fund the government?",
+      "q": "Roughly what November inflation do economists expect?",
       "o": [
-        "31 January",
-        "30 September",
-        "19 March"
+        "4.3%",
+        "5.3%",
+        "6.3%"
       ],
       "a": 2,
-      "why": "It runs to 19 March.",
-      "id": "us-shutdown"
+      "why": "The Reuters poll median is 6.30%.",
+      "id": "india-markets"
     },
     {
-      "q": "How many Indian crew were aboard the tanker hit in the Strait of Hormuz?",
+      "q": "What is the upper limit of India’s inflation tolerance band?",
       "o": [
-        "9",
-        "29",
-        "19"
-      ],
-      "a": 2,
-      "why": "All 19 were reported safe.",
-      "id": "hormuz-tanker"
-    },
-    {
-      "q": "When should the Geminids be at their best from India tonight?",
-      "o": [
-        "Around 2 am",
-        "Around 6 pm",
-        "Around noon"
+        "6%",
+        "4%",
+        "8%"
       ],
       "a": 0,
-      "why": "The radiant is highest and the Moon has set.",
-      "id": "geminids"
+      "why": "The target is 4%, with a band from 2% to 6%.",
+      "id": "explain-inflation"
     },
     {
-      "q": "Whose Australian record for runs on Test debut did Jack Clayton pass?",
+      "q": "How did the first Test in Perth end?",
       "o": [
-        "Ricky Ponting",
-        "Kepler Wessels",
-        "Michael Hussey"
+        "Australia won",
+        "New Zealand won",
+        "In a draw"
       ],
-      "a": 1,
-      "why": "Wessels made 208 runs on debut in 1982.",
+      "a": 2,
+      "why": "Carey and Cummins batted out the final day.",
       "id": "cricket-perth"
+    },
+    {
+      "q": "When is the best time to watch the Geminids tonight?",
+      "o": [
+        "At sunset",
+        "Around 2 am",
+        "After sunrise"
+      ],
+      "a": 1,
+      "why": "The source point is then nearly overhead.",
+      "id": "geminids"
     }
   ]
 }

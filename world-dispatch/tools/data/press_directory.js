@@ -108,6 +108,7 @@ module.exports = {
       ['Khaleej Times', 'https://www.khaleejtimes.com', 'en']
     ]],
     ['Saudi Arabia', 'SA', 'Middle East', [['Arab News', 'https://www.arabnews.com', 'en']]],
+    ['Kuwait', 'KW', 'Middle East', [['Kuwait Times', 'https://kuwaittimes.com', 'en']]],
     ['Israel', 'IL', 'Middle East', [
       ['Haaretz', 'https://www.haaretz.com', 'en'],
       ['The Times of Israel', 'https://www.timesofisrael.com', 'en'],

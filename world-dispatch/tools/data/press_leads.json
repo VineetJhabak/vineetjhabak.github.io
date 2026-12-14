@@ -1,58 +1,39 @@
 {
-  "read": "2026-12-13",
+  "read": "2026-12-14",
   "leads": [
     {
       "n": "Al Jazeera",
       "c": "Qatar",
       "u": "https://www.aljazeera.com",
-      "how": "Public RSS feed, read 13 Dec 2026 (stored copy from 12 Dec)",
+      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
       "items": [
         {
-          "t": "Hungry Yemeni families ask why aid has been cut as the war goes on",
-          "u": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war",
-          "at": "2026-12-12T11:57:49Z"
+          "t": "Iran’s foreign minister urges talks as the Houthis fire missiles at Marib",
+          "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
+          "sid": "hormuz-mines"
         },
         {
-          "t": "Catalan separatist Puigdemont is back in Spain after nine years away",
-          "u": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
-          "sid": "puigdemont-return",
-          "at": "2026-12-12T11:40:51Z"
+          "t": "Australia remembers the Bondi Beach shooting a year on",
+          "u": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy",
+          "sid": "bondi-anniversary"
         },
         {
-          "t": "After the Milwaukee mosque shooting, a question about right-wing rhetoric and hate",
-          "u": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate",
-          "sid": "milwaukee-mosque",
-          "at": "2026-12-12T10:40:43Z"
+          "t": "Trump to host Israel’s new prime minister at Mar-a-Lago next week",
+          "u": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+          "sid": "israel-inquiry"
         },
         {
-          "t": "A pregnant woman and her husband are among the dead in Israeli attacks on Gaza",
-          "u": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
-          "sid": "gaza-strikes",
-          "at": "2026-12-12T10:02:37Z"
+          "t": "Fears of an AI bubble have eased but not gone away",
+          "u": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears",
+          "sid": "ai-selloff"
         },
         {
-          "t": "US Senate passes the bill to avoid a shutdown and sends it to Trump",
-          "u": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
-          "sid": "us-shutdown",
-          "at": "2026-12-12T07:47:21Z"
+          "t": "Israel’s new foreign minister calls violent West Bank settlers terrorists",
+          "u": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are"
         },
         {
-          "t": "Hezbollah supporters block Beirut roads overnight ahead of a planned march",
-          "u": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march",
-          "sid": "lebanon-protests",
-          "at": "2026-12-12T07:21:53Z"
-        },
-        {
-          "t": "Blasts at a Serbian explosives factory leave several dead and hundreds hurt",
-          "u": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
-          "sid": "serbia-blast",
-          "at": "2026-12-12T06:51:55Z"
-        },
-        {
-          "t": "Sikh protesters confront Modi’s rally in Toronto",
-          "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally",
-          "sid": "canada-cepa",
-          "at": "2026-12-12T06:39:01Z"
+          "t": "Iran’s authorities stay defiant as the US eyes its oil exports to China",
+          "u": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports"
         }
       ]
     },
@@ -60,21 +41,24 @@
       "n": "The Times of Israel",
       "c": "Israel",
       "u": "https://www.timesofisrael.com",
-      "how": "Headlines seen in web-search results limited to this outlet and pages read 13 Dec 2026",
+      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
       "items": [
         {
-          "t": "Houthis claim hits on key Saudi oil sites after the deadly bombing of a Yemen prison",
-          "u": "https://www.timesofisrael.com/houthis-claim-strikes-on-key-saudi-oil-sites-after-deadly-bombing-of-yemen-prison/",
-          "sid": "yemen-saada"
+          "t": "Sixteen arrested as right-wing protesters again try to block a Tel Aviv highway",
+          "u": "https://www.timesofisrael.com/liveblog-december-13-2026/",
+          "sid": "israel-inquiry"
         },
         {
-          "t": "Hundreds of Hezbollah supporters rally in Beirut for a 12th straight day",
-          "u": "https://www.timesofisrael.com/liveblog_entry/hundreds-of-hezbollah-supporters-rally-against-lebanese-government-in-beirut-for-12th-day-straight/",
-          "sid": "lebanon-protests"
+          "t": "Five reported killed in Gaza, including a child, as the army says it targets militants",
+          "u": "https://www.timesofisrael.com/5-reported-killed-including-child-as-idf-targets-terror-operatives-in-gaza/"
         },
         {
-          "t": "Britain’s foreign secretary congratulates Lapid on the new government",
-          "u": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+          "t": "Shin Bet says it uncovered a gun-smuggling ring involving soldiers and Syrians",
+          "u": "https://www.timesofisrael.com/shin-bet-says-it-uncovered-major-gun-smuggling-ring-involving-idf-troops-syrians/"
+        },
+        {
+          "t": "Pro-Hezbollah protesters rally against Lebanon’s government for a 13th day",
+          "u": "https://www.timesofisrael.com/pro-hezbollah-protesters-rally-against-lebanons-government-for-13th-day-straight/"
         }
       ]
     },
@@ -82,26 +66,30 @@
       "n": "Arab News",
       "c": "Saudi Arabia",
       "u": "https://www.arabnews.com",
-      "how": "Headlines seen in web-search results limited to this outlet, read 13 Dec 2026",
+      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
       "items": [
         {
-          "t": "Eisenkot reportedly lets the military go on with targeted killings in Gaza",
-          "u": "https://www.arabnews.com/middle-east/eisenkot-reportedly-authorizes-israeli-military-to-continue-gaza-assassinations-3016221",
-          "sid": "gaza-strikes",
-          "at": "2026-12-12T17:01:00Z"
+          "t": "Trump urges respect for Putin as Britain vows to confront Russia at the G20",
+          "u": "https://www.arabnews.com/world/trump-urges-respect-for-putin-as-uk-vows-to-confront-russia-over-ukraine-at-g20-3016376",
+          "sid": "g20-miami"
         },
         {
-          "t": "Israeli strikes kill four in Gaza, emergency workers say",
-          "u": "https://www.arabnews.com/middle-east/israeli-strikes-kill-four-in-gaza-emergency-workers-3016195",
-          "sid": "gaza-strikes"
+          "t": "Yemen’s army says it killed 271 Houthi fighters in strikes",
+          "u": "https://www.arabnews.com/middle-east/yemens-army-says-it-killed-271-houthi-fighters-in-1057-strikes-3016351",
+          "sid": "yemen-saudi"
         },
         {
-          "t": "Yemen’s army says Houthi drones attacked a coast guard headquarters in Aden",
-          "u": "https://www.arabnews.com/middle-east/yemens-army-says-houthis-attack-coast-guard-headquarters-in-aden-with-3-drones-3016208"
+          "t": "Saudi foreign minister in Brussels for EU–Gulf talks",
+          "u": "https://www.arabnews.com/saudi-arabia/saudi-foreign-minister-in-brussels-for-eu-gcc-strategic-talks-3016349"
         },
         {
-          "t": "Egypt’s Sisi congratulates Eisenkot and restates a commitment to peace",
-          "u": "https://www.arabnews.com/middle-east/egypts-sisi-congratulates-eisenkot-on-election-victory-reaffirms-commitment-to-peace-in-middle-east-3016200"
+          "t": "Serbia tightens security at military sites after the deadly blasts",
+          "u": "https://www.arabnews.com/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says-3016367",
+          "sid": "serbia-blast"
+        },
+        {
+          "t": "Syrian forces arrest suspects in a deadly attack in Hasakah",
+          "u": "https://www.arabnews.com/middle-east/syrian-forces-arrest-daesh-suspects-in-hasakah-attack-seize-weapons-cache-in-raqqa-3016366"
         }
       ]
     },
@@ -109,21 +97,19 @@
       "n": "The National",
       "c": "United Arab Emirates",
       "u": "https://www.thenationalnews.com",
-      "how": "Headlines seen in web-search results limited to this outlet, read 13 Dec 2026",
+      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
       "items": [
         {
-          "t": "Explosives factory blast near the Serbian capital injures hundreds",
-          "u": "https://www.thenationalnews.com/news/2026/12/12/powerful-blast-at-explosives-factory-injures-hundreds-in-serbia/",
-          "sid": "serbia-blast"
+          "t": "Syria reports a major Islamic State arrest as the group steps up attacks",
+          "u": "https://www.thenationalnews.com/news/mena/2026/12/13/syria-makes-big-isis-catch-as-group-steps-up-attacks-against-post-assad-state/"
         },
         {
-          "t": "Israeli strikes kill at least 10 in Gaza on Eisenkot’s first full day",
-          "u": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/",
-          "sid": "gaza-strikes"
+          "t": "Iran’s labour minister survives an impeachment motion",
+          "u": "https://www.thenationalnews.com/news/mena/2026/12/13/irans-labour-minister-survives-impeachment-motion-amid-economic-unrest/"
         },
         {
-          "t": "Al Hilal are held, giving Al Nassr a chance to close the gap in the Saudi title race",
-          "u": "https://www.thenationalnews.com/sport/football/2026/12/12/al-hilal-held-as-cristiano-ronaldos-al-nassr-handed-chance-to-close-gap-in-saudi-pro-league-title-race/"
+          "t": "Saudi Arabia executes a man convicted of terrorism-related crimes",
+          "u": "https://www.thenationalnews.com/news/gulf/2026/12/13/saudi-arabia-executes-man-convicted-of-terrorism-related-crimes/"
         }
       ]
     },
@@ -131,93 +117,29 @@
       "n": "The Kyiv Independent",
       "c": "Ukraine",
       "u": "https://kyivindependent.com",
-      "how": "Headlines seen in web-search results limited to this outlet, read 13 Dec 2026",
+      "how": "Home page, a stored copy from 13 Dec, read 14 Dec 2026",
       "items": [
         {
-          "t": "Russian attacks kill 31 and injure 92 across Ukraine in a day",
-          "u": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/",
+          "t": "Investigation names nearly 292,000 Russian soldiers killed in the war",
+          "u": "https://kyivindependent.com/media-investigation-identifies-nearly-292-000-russian-soldiers-killed-in-ukraine/"
+        },
+        {
+          "t": "Russia’s foreign minister arrives in Miami for the G20",
+          "u": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/",
+          "sid": "g20-miami"
+        },
+        {
+          "t": "Israel’s new foreign minister invites his Ukrainian counterpart to visit",
+          "u": "https://kyivindependent.com/israels-new-foreign-minister-invites-ukrainian-counterpart-to-visit-expresses-condolences-over-russian-attacks/"
+        },
+        {
+          "t": "Fire at a Russian chemical plant in Voronezh region after a drone strike",
+          "u": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/"
+        },
+        {
+          "t": "Putin says the Sarmat missile has entered service",
+          "u": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/",
           "sid": "ukraine-holiday-truce"
-        },
-        {
-          "t": "Zelensky and Trump speak after the holiday ceasefire announcement",
-          "u": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/",
-          "sid": "ukraine-holiday-truce"
-        },
-        {
-          "t": "Russian strikes on buses in Zaporizhzhia cause heavy casualties",
-          "u": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-          "sid": "ukraine-holiday-truce"
-        }
-      ]
-    },
-    {
-      "n": "The Japan Times",
-      "c": "Japan",
-      "u": "https://www.japantimes.co.jp",
-      "how": "Headlines seen in web-search results limited to this outlet, read 13 Dec 2026",
-      "items": [
-        {
-          "t": "Modi looks for big trade deals on his tour as talks with the US drag on",
-          "u": "https://www.japantimes.co.jp/business/2026/12/12/economy/modi-global-trip-trade-deals/",
-          "sid": "canada-cepa"
-        },
-        {
-          "t": "An analysis of the loneliness of power in Xi’s China",
-          "u": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/"
-        },
-        {
-          "t": "US Supreme Court to weigh Trump’s power to name acting US attorneys",
-          "u": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/supreme-court-trump-us-attorneys/"
-        },
-        {
-          "t": "Ilia Malinin lands a record-scoring element on the way to the Grand Prix Final title",
-          "u": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/ilia-malinin-grand-prix-final/"
-        }
-      ]
-    },
-    {
-      "n": "ABC News",
-      "c": "Australia",
-      "u": "https://www.abc.net.au/news",
-      "how": "Headlines seen in web-search results and pages read 13 Dec 2026",
-      "items": [
-        {
-          "t": "At least 11 killed and 1,600 injured in a Serbian explosives factory blast",
-          "u": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070",
-          "sid": "serbia-blast"
-        },
-        {
-          "t": "Live coverage of day four of the Perth Test between Australia and New Zealand",
-          "u": "https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508",
-          "sid": "cricket-perth"
-        },
-        {
-          "t": "How to watch this year’s Geminid meteor shower from around Australia",
-          "u": "https://www.abc.net.au/news/science/2026-12-12/how-to-see-2026-geminid-meteor-shower/107429330",
-          "sid": "geminids"
-        }
-      ]
-    },
-    {
-      "n": "CBS News",
-      "c": "United States",
-      "u": "https://www.cbsnews.com",
-      "how": "Pages read 13 Dec 2026",
-      "items": [
-        {
-          "t": "Shutdown averted as Trump signs the short-term funding bill",
-          "u": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-          "sid": "us-shutdown"
-        },
-        {
-          "t": "Explosions wreck buildings around a Serbian explosives factory",
-          "u": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-          "sid": "serbia-blast"
-        },
-        {
-          "t": "Police call the Milwaukee Islamic centre shooting a targeted attack",
-          "u": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
-          "sid": "milwaukee-mosque"
         }
       ]
     },
@@ -225,161 +147,117 @@
       "n": "News On AIR",
       "c": "India",
       "u": "https://newsonair.gov.in",
-      "how": "Public broadcaster’s front page and article, read 13 Dec 2026 (stored copy from 12 Dec)",
+      "how": "National page, a stored copy from 13 Dec, read 14 Dec 2026",
       "items": [
         {
-          "t": "President assents to Madhya Pradesh’s Uniform Civil Code bill",
-          "u": "https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/",
-          "sid": "mp-ucc",
-          "at": "2026-12-12T08:51:00+05:30"
+          "t": "Modi due in Miami on the third stop of a four-nation tour",
+          "u": "https://newsonair.gov.in/pm-modi-to-arrive-in-miami-tonight-on-third-leg-of-four-nation-tour/",
+          "sid": "modi-miami"
         },
         {
-          "t": "Modi reaches Toronto on the second leg of a four-nation visit",
-          "u": "https://newsonair.gov.in/pm-modi-reaches-toronto-on-second-leg-of-four-nation-visit/",
+          "t": "India and Canada finish negotiating their trade pact",
+          "u": "https://newsonair.gov.in/india-and-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement-canada-to-offer-duty-free-access-to-over-97-of-tariff-lines/",
           "sid": "canada-cepa"
         },
         {
-          "t": "Modi addresses the Indian community at a Toronto stadium",
-          "u": "https://newsonair.gov.in/pm-modi-to-arrive-in-canada-today-on-a-two-day-official-visit/",
-          "sid": "canada-cepa"
+          "t": "Orange alert for dense fog over several north Indian states",
+          "u": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-north-india-for-tomorrow/"
+        },
+        {
+          "t": "President assents to the delimitation and women’s reservation bills",
+          "u": "https://newsonair.gov.in/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-reservation/"
+        }
+      ]
+    },
+    {
+      "n": "ABC News",
+      "c": "Australia",
+      "u": "https://www.abc.net.au",
+      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
+      "items": [
+        {
+          "t": "Live: leaders lay flowers as Australia marks the Bondi attack anniversary",
+          "u": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084",
+          "sid": "bondi-anniversary"
+        },
+        {
+          "t": "A year on from Bondi, a community still reeling but defiant",
+          "u": "https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-community-reflects/107475960",
+          "sid": "bondi-anniversary"
+        },
+        {
+          "t": "Albanese says advanced AI models were discussed with company bosses",
+          "u": "https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226"
         }
       ]
     }
   ],
   "coverage": [
     {
-      "t": "Explosions at an explosives factory near Belgrade",
-      "sid": "serbia-blast",
-      "o": [
-        {
-          "n": "ABC News",
-          "c": "Australia"
-        },
-        {
-          "n": "CBS News",
-          "c": "United States"
-        },
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        },
-        {
-          "n": "The National",
-          "c": "United Arab Emirates"
-        }
-      ]
-    },
-    {
-      "t": "Deadly Israeli strikes in Gaza in the new government’s first days",
-      "sid": "gaza-strikes",
+      "t": "G20 summit opens in Miami",
+      "sid": "g20-miami",
       "o": [
         {
           "n": "Arab News",
           "c": "Saudi Arabia"
         },
         {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        },
-        {
-          "n": "The National",
-          "c": "United Arab Emirates"
-        }
-      ]
-    },
-    {
-      "t": "Russia and Ukraine back holiday pauses as strikes continue",
-      "sid": "ukraine-holiday-truce",
-      "o": [
-        {
           "n": "The Kyiv Independent",
           "c": "Ukraine"
         },
         {
-          "n": "The Defense Post",
-          "c": "United States"
-        }
-      ]
-    },
-    {
-      "t": "A Saudi strike on a prison in Saada, on the Houthi account",
-      "sid": "yemen-saada",
-      "o": [
-        {
-          "n": "The Times of Israel",
-          "c": "Israel"
+          "n": "SBS News",
+          "c": "South Korea"
         },
         {
-          "n": "The New Arab",
-          "c": "United Kingdom"
-        },
-        {
-          "n": "Dhaka Tribune",
-          "c": "Bangladesh"
-        }
-      ]
-    },
-    {
-      "t": "Hezbollah supporters protest in central Beirut",
-      "sid": "lebanon-protests",
-      "o": [
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        },
-        {
-          "n": "The Times of Israel",
-          "c": "Israel"
-        },
-        {
-          "n": "Ahram Online",
-          "c": "Egypt"
-        }
-      ]
-    },
-    {
-      "t": "The US avoids a government shutdown",
-      "sid": "us-shutdown",
-      "o": [
-        {
-          "n": "CBS News",
-          "c": "United States"
-        },
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        }
-      ]
-    },
-    {
-      "t": "Modi in Canada and the trade talks",
-      "sid": "canada-cepa",
-      "o": [
-        {
-          "n": "News On AIR",
+          "n": "IANS",
           "c": "India"
-        },
-        {
-          "n": "The Japan Times",
-          "c": "Japan"
-        },
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
         }
       ]
     },
     {
-      "t": "Puigdemont returns to Catalonia",
-      "sid": "puigdemont-return",
+      "t": "Serbia factory blasts",
+      "sid": "serbia-blast",
       "o": [
         {
           "n": "Al Jazeera",
           "c": "Qatar"
         },
         {
-          "n": "Catalan News",
-          "c": "Spain"
+          "n": "Arab News",
+          "c": "Saudi Arabia"
+        },
+        {
+          "n": "The Irish Times",
+          "c": "Ireland"
+        },
+        {
+          "n": "IBTimes UK",
+          "c": "United Kingdom"
+        }
+      ]
+    },
+    {
+      "t": "Bondi attack anniversary",
+      "sid": "bondi-anniversary",
+      "o": [
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        },
+        {
+          "n": "ABC News",
+          "c": "Australia"
+        }
+      ]
+    },
+    {
+      "t": "Israel moves to open a 7 October inquiry",
+      "sid": "israel-inquiry",
+      "o": [
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
         },
         {
           "n": "Euronews",
@@ -388,20 +266,30 @@
       ]
     },
     {
-      "t": "A tanker with Indian crew is hit in the Strait of Hormuz",
-      "sid": "hormuz-tanker",
+      "t": "Sri Lanka beat India in Visakhapatnam",
+      "sid": "sri-lanka-odi",
       "o": [
         {
-          "n": "The Week",
+          "n": "Gulf News",
+          "c": "United Arab Emirates"
+        },
+        {
+          "n": "VAVEL",
+          "c": "Spain"
+        }
+      ]
+    },
+    {
+      "t": "Modi in Miami",
+      "sid": "modi-miami",
+      "o": [
+        {
+          "n": "News On AIR",
           "c": "India"
         },
         {
-          "n": "Pakistan Today",
-          "c": "Pakistan"
-        },
-        {
-          "n": "The Times of Israel",
-          "c": "Israel"
+          "n": "indica News",
+          "c": "United States"
         }
       ]
     }

@@ -1,297 +1,295 @@
 {
-  "read": "2026-12-14",
-  "leads": [
+ "read": "2026-12-15",
+ "leads": [
+  {
+   "n": "Al Jazeera",
+   "c": "Qatar",
+   "u": "https://www.aljazeera.com",
+   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "items": [
     {
-      "n": "Al Jazeera",
-      "c": "Qatar",
-      "u": "https://www.aljazeera.com",
-      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
-      "items": [
-        {
-          "t": "Iran’s foreign minister urges talks as the Houthis fire missiles at Marib",
-          "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
-          "sid": "hormuz-mines"
-        },
-        {
-          "t": "Australia remembers the Bondi Beach shooting a year on",
-          "u": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy",
-          "sid": "bondi-anniversary"
-        },
-        {
-          "t": "Trump to host Israel’s new prime minister at Mar-a-Lago next week",
-          "u": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
-          "sid": "israel-inquiry"
-        },
-        {
-          "t": "Fears of an AI bubble have eased but not gone away",
-          "u": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears",
-          "sid": "ai-selloff"
-        },
-        {
-          "t": "Israel’s new foreign minister calls violent West Bank settlers terrorists",
-          "u": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are"
-        },
-        {
-          "t": "Iran’s authorities stay defiant as the US eyes its oil exports to China",
-          "u": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports"
-        }
-      ]
+     "t": "US and India announce a trade deal at the G20 summit",
+     "u": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+     "sid": "india-us-deal"
     },
     {
-      "n": "The Times of Israel",
-      "c": "Israel",
-      "u": "https://www.timesofisrael.com",
-      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
-      "items": [
-        {
-          "t": "Sixteen arrested as right-wing protesters again try to block a Tel Aviv highway",
-          "u": "https://www.timesofisrael.com/liveblog-december-13-2026/",
-          "sid": "israel-inquiry"
-        },
-        {
-          "t": "Five reported killed in Gaza, including a child, as the army says it targets militants",
-          "u": "https://www.timesofisrael.com/5-reported-killed-including-child-as-idf-targets-terror-operatives-in-gaza/"
-        },
-        {
-          "t": "Shin Bet says it uncovered a gun-smuggling ring involving soldiers and Syrians",
-          "u": "https://www.timesofisrael.com/shin-bet-says-it-uncovered-major-gun-smuggling-ring-involving-idf-troops-syrians/"
-        },
-        {
-          "t": "Pro-Hezbollah protesters rally against Lebanon’s government for a 13th day",
-          "u": "https://www.timesofisrael.com/pro-hezbollah-protesters-rally-against-lebanons-government-for-13th-day-straight/"
-        }
-      ]
+     "t": "Iran’s security chief threatens any place used to launch US attacks",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+     "sid": "hormuz-mines"
     },
     {
-      "n": "Arab News",
-      "c": "Saudi Arabia",
-      "u": "https://www.arabnews.com",
-      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
-      "items": [
-        {
-          "t": "Trump urges respect for Putin as Britain vows to confront Russia at the G20",
-          "u": "https://www.arabnews.com/world/trump-urges-respect-for-putin-as-uk-vows-to-confront-russia-over-ukraine-at-g20-3016376",
-          "sid": "g20-miami"
-        },
-        {
-          "t": "Yemen’s army says it killed 271 Houthi fighters in strikes",
-          "u": "https://www.arabnews.com/middle-east/yemens-army-says-it-killed-271-houthi-fighters-in-1057-strikes-3016351",
-          "sid": "yemen-saudi"
-        },
-        {
-          "t": "Saudi foreign minister in Brussels for EU–Gulf talks",
-          "u": "https://www.arabnews.com/saudi-arabia/saudi-foreign-minister-in-brussels-for-eu-gcc-strategic-talks-3016349"
-        },
-        {
-          "t": "Serbia tightens security at military sites after the deadly blasts",
-          "u": "https://www.arabnews.com/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says-3016367",
-          "sid": "serbia-blast"
-        },
-        {
-          "t": "Syrian forces arrest suspects in a deadly attack in Hasakah",
-          "u": "https://www.arabnews.com/middle-east/syrian-forces-arrest-daesh-suspects-in-hasakah-attack-seize-weapons-cache-in-raqqa-3016366"
-        }
-      ]
+     "t": "What powers Israel’s new 7 October commission will have",
+     "u": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission",
+     "sid": "israel-inquiry"
     },
     {
-      "n": "The National",
-      "c": "United Arab Emirates",
-      "u": "https://www.thenationalnews.com",
-      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
-      "items": [
-        {
-          "t": "Syria reports a major Islamic State arrest as the group steps up attacks",
-          "u": "https://www.thenationalnews.com/news/mena/2026/12/13/syria-makes-big-isis-catch-as-group-steps-up-attacks-against-post-assad-state/"
-        },
-        {
-          "t": "Iran’s labour minister survives an impeachment motion",
-          "u": "https://www.thenationalnews.com/news/mena/2026/12/13/irans-labour-minister-survives-impeachment-motion-amid-economic-unrest/"
-        },
-        {
-          "t": "Saudi Arabia executes a man convicted of terrorism-related crimes",
-          "u": "https://www.thenationalnews.com/news/gulf/2026/12/13/saudi-arabia-executes-man-convicted-of-terrorism-related-crimes/"
-        }
-      ]
+     "t": "Why China’s Gansu region is so exposed to earthquakes",
+     "u": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+     "sid": "gansu-quake"
     },
     {
-      "n": "The Kyiv Independent",
-      "c": "Ukraine",
-      "u": "https://kyivindependent.com",
-      "how": "Home page, a stored copy from 13 Dec, read 14 Dec 2026",
-      "items": [
-        {
-          "t": "Investigation names nearly 292,000 Russian soldiers killed in the war",
-          "u": "https://kyivindependent.com/media-investigation-identifies-nearly-292-000-russian-soldiers-killed-in-ukraine/"
-        },
-        {
-          "t": "Russia’s foreign minister arrives in Miami for the G20",
-          "u": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/",
-          "sid": "g20-miami"
-        },
-        {
-          "t": "Israel’s new foreign minister invites his Ukrainian counterpart to visit",
-          "u": "https://kyivindependent.com/israels-new-foreign-minister-invites-ukrainian-counterpart-to-visit-expresses-condolences-over-russian-attacks/"
-        },
-        {
-          "t": "Fire at a Russian chemical plant in Voronezh region after a drone strike",
-          "u": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/"
-        },
-        {
-          "t": "Putin says the Sarmat missile has entered service",
-          "u": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/",
-          "sid": "ukraine-holiday-truce"
-        }
-      ]
-    },
-    {
-      "n": "News On AIR",
-      "c": "India",
-      "u": "https://newsonair.gov.in",
-      "how": "National page, a stored copy from 13 Dec, read 14 Dec 2026",
-      "items": [
-        {
-          "t": "Modi due in Miami on the third stop of a four-nation tour",
-          "u": "https://newsonair.gov.in/pm-modi-to-arrive-in-miami-tonight-on-third-leg-of-four-nation-tour/",
-          "sid": "modi-miami"
-        },
-        {
-          "t": "India and Canada finish negotiating their trade pact",
-          "u": "https://newsonair.gov.in/india-and-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement-canada-to-offer-duty-free-access-to-over-97-of-tariff-lines/",
-          "sid": "canada-cepa"
-        },
-        {
-          "t": "Orange alert for dense fog over several north Indian states",
-          "u": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-north-india-for-tomorrow/"
-        },
-        {
-          "t": "President assents to the delimitation and women’s reservation bills",
-          "u": "https://newsonair.gov.in/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-reservation/"
-        }
-      ]
-    },
-    {
-      "n": "ABC News",
-      "c": "Australia",
-      "u": "https://www.abc.net.au",
-      "how": "Headlines from web-search results and pages opened on 14 Dec 2026",
-      "items": [
-        {
-          "t": "Live: leaders lay flowers as Australia marks the Bondi attack anniversary",
-          "u": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084",
-          "sid": "bondi-anniversary"
-        },
-        {
-          "t": "A year on from Bondi, a community still reeling but defiant",
-          "u": "https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-community-reflects/107475960",
-          "sid": "bondi-anniversary"
-        },
-        {
-          "t": "Albanese says advanced AI models were discussed with company bosses",
-          "u": "https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226"
-        }
-      ]
+     "t": "Australia remembers the Bondi Beach shooting a year on",
+     "u": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy",
+     "sid": "bondi-anniversary"
     }
-  ],
-  "coverage": [
+   ]
+  },
+  {
+   "n": "Arab News",
+   "c": "Saudi Arabia",
+   "u": "https://www.arabnews.com",
+   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "items": [
     {
-      "t": "G20 summit opens in Miami",
-      "sid": "g20-miami",
-      "o": [
-        {
-          "n": "Arab News",
-          "c": "Saudi Arabia"
-        },
-        {
-          "n": "The Kyiv Independent",
-          "c": "Ukraine"
-        },
-        {
-          "n": "SBS News",
-          "c": "South Korea"
-        },
-        {
-          "n": "IANS",
-          "c": "India"
-        }
-      ]
+     "t": "Trump opens the G20 with trade and wars at the centre",
+     "u": "https://www.arabnews.com/world/trump-kicks-off-g20-summit-with-trade-and-wars-in-focus-3016458",
+     "sid": "g20-xi"
     },
     {
-      "t": "Serbia factory blasts",
-      "sid": "serbia-blast",
-      "o": [
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        },
-        {
-          "n": "Arab News",
-          "c": "Saudi Arabia"
-        },
-        {
-          "n": "The Irish Times",
-          "c": "Ireland"
-        },
-        {
-          "n": "IBTimes UK",
-          "c": "United Kingdom"
-        }
-      ]
+     "t": "Saudi crown prince tells the G20 that securing sea lanes is a shared duty",
+     "u": "https://www.arabnews.com/saudi-arabia/saudi-crown-prince-tells-g20-safeguarding-security-of-maritime-corridors-is-shared-responsibility-3016460",
+     "sid": "hormuz-mines"
     },
     {
-      "t": "Bondi attack anniversary",
-      "sid": "bondi-anniversary",
-      "o": [
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        },
-        {
-          "n": "ABC News",
-          "c": "Australia"
-        }
-      ]
-    },
-    {
-      "t": "Israel moves to open a 7 October inquiry",
-      "sid": "israel-inquiry",
-      "o": [
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        },
-        {
-          "n": "Euronews",
-          "c": "France"
-        }
-      ]
-    },
-    {
-      "t": "Sri Lanka beat India in Visakhapatnam",
-      "sid": "sri-lanka-odi",
-      "o": [
-        {
-          "n": "Gulf News",
-          "c": "United Arab Emirates"
-        },
-        {
-          "n": "VAVEL",
-          "c": "Spain"
-        }
-      ]
-    },
-    {
-      "t": "Modi in Miami",
-      "sid": "modi-miami",
-      "o": [
-        {
-          "n": "News On AIR",
-          "c": "India"
-        },
-        {
-          "n": "indica News",
-          "c": "United States"
-        }
-      ]
+     "t": "Saudi Arabia takes Gulf priorities to a summit shaped by war",
+     "u": "https://www.arabnews.com/world/saudi-arabia-brings-gulf-priorities-to-a-g20-summit-shaped-by-war-3016420"
     }
-  ]
+   ]
+  },
+  {
+   "n": "The Times of Israel",
+   "c": "Israel",
+   "u": "https://www.timesofisrael.com",
+   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "items": [
+    {
+     "t": "Cabinet unanimously approves a state inquiry into the 7 October massacre",
+     "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/",
+     "sid": "israel-inquiry"
+    },
+    {
+     "t": "Netanyahu calls the inquiry a political whitewash; bereaved families welcome it",
+     "u": "https://www.timesofisrael.com/netanyahu-rejects-oct-7-state-inquiry-as-a-political-whitewash-bereaved-families-welcome-probe/",
+     "sid": "israel-inquiry"
+    }
+   ]
+  },
+  {
+   "n": "The Kyiv Independent",
+   "c": "Ukraine",
+   "u": "https://kyivindependent.com",
+   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "items": [
+    {
+     "t": "Putin adds a condition for peace and questions Ukraine’s leadership",
+     "u": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/",
+     "sid": "g20-putin"
+    },
+    {
+     "t": "Russia confirms ceasefires over the Christmas and New Year holidays",
+     "u": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+     "sid": "ukraine-holiday-truce"
+    },
+    {
+     "t": "The G20 exposes splits on everything from the war to the economy",
+     "u": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/",
+     "sid": "g20-putin"
+    }
+   ]
+  },
+  {
+   "n": "The Moscow Times",
+   "c": "Russia",
+   "u": "https://www.themoscowtimes.com",
+   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "items": [
+    {
+     "t": "Putin defends the invasion of Ukraine as self-determination in G20 speech",
+     "u": "https://www.themoscowtimes.com/2026/12/14/putin-defends-ukraine-invasion-as-self-determination-in-g20-speech-a812516",
+     "sid": "g20-putin"
+    }
+   ]
+  },
+  {
+   "n": "ABC News",
+   "c": "Australia",
+   "u": "https://www.abc.net.au/news",
+   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "items": [
+    {
+     "t": "Bondi Beach attack: how the anniversary was marked",
+     "u": "https://abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084",
+     "sid": "bondi-anniversary"
+    },
+    {
+     "t": "Vladimir Putin defends the war in Ukraine to the G20",
+     "u": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870",
+     "sid": "g20-putin"
+    },
+    {
+     "t": "Albanese meets artificial-intelligence company chiefs",
+     "u": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
+    }
+   ]
+  },
+  {
+   "n": "News On AIR",
+   "c": "India",
+   "u": "https://newsonair.gov.in",
+   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "items": [
+    {
+     "t": "Apple and Google chiefs discuss technology with PM Modi in Miami",
+     "u": "https://newsonair.gov.in/apple-google-ceos-discuss-indias-technology-potential-with-pm-modi-in-miami/",
+     "sid": "modi-g20"
+    },
+    {
+     "t": "Wholesale inflation eases to 11.92% in November",
+     "u": "https://newsonair.gov.in/wholesale-inflation-eases-to-11-92-in-november/",
+     "sid": "inflation-nov"
+    },
+    {
+     "t": "Centre promises help to West Bengal after the Asansol mine blast",
+     "u": "https://newsonair.gov.in/centre-assures-all-possible-assistance-to-west-bengal-after-asansol-coal-mine-explosion-over-50-feared-trapped/",
+     "sid": "asansol-mine"
+    },
+    {
+     "t": "Dense fog likely across north India, weather office warns",
+     "u": "https://newsonair.gov.in/dense-to-very-dense-fog-likely-in-north-india-imd-issues-orange-warning/",
+     "sid": "delhi-air"
+    },
+    {
+     "t": "Indian submersible Matsya-6000 completes uncrewed trials at 503 metres",
+     "u": "https://newsonair.gov.in/indigenous-submersible-matsya-6000-completes-uncrewed-sea-trials-at-503-metres/"
+    }
+   ]
+  },
+  {
+   "n": "Dawn",
+   "c": "Pakistan",
+   "u": "https://www.dawn.com",
+   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "items": [
+    {
+     "t": "Trump opens the G20 amid tension over Russia",
+     "u": "https://www.dawn.com/news/2051218/trump-opens-g20-amid-tensions-over-russia",
+     "sid": "g20-putin"
+    },
+    {
+     "t": "India opens its first commercial-scale rare-earth magnet plant",
+     "u": "https://www.dawn.com/news/2051205/india-opens-first-commercial-scale-rare-earth-magnet-plant"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "t": "Putin’s G20 address",
+   "sid": "g20-putin",
+   "o": [
+    {
+     "n": "Euronews",
+     "c": "France"
+    },
+    {
+     "n": "The Moscow Times",
+     "c": "Russia"
+    },
+    {
+     "n": "ABC News",
+     "c": "Australia"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "c": "Ukraine"
+    }
+   ]
+  },
+  {
+   "t": "India–US trade deal",
+   "sid": "india-us-deal",
+   "o": [
+    {
+     "n": "Al Jazeera",
+     "c": "Qatar"
+    },
+    {
+     "n": "ThePrint",
+     "c": "India"
+    },
+    {
+     "n": "Deccan Herald",
+     "c": "India"
+    }
+   ]
+  },
+  {
+   "t": "China earthquake",
+   "sid": "gansu-quake",
+   "o": [
+    {
+     "n": "Xinhua",
+     "c": "China"
+    },
+    {
+     "n": "Taipei Times",
+     "c": "Taiwan"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Qatar"
+    }
+   ]
+  },
+  {
+   "t": "Asansol mine rescue",
+   "sid": "asansol-mine",
+   "o": [
+    {
+     "n": "The Statesman",
+     "c": "India"
+    },
+    {
+     "n": "Taipei Times",
+     "c": "Taiwan"
+    },
+    {
+     "n": "News On AIR",
+     "c": "India"
+    }
+   ]
+  },
+  {
+   "t": "Hormuz shipping",
+   "sid": "hormuz-mines",
+   "o": [
+    {
+     "n": "Al Jazeera",
+     "c": "Qatar"
+    },
+    {
+     "n": "Arab News",
+     "c": "Saudi Arabia"
+    },
+    {
+     "n": "The National",
+     "c": "United Arab Emirates"
+    }
+   ]
+  },
+  {
+   "t": "Bondi attack anniversary",
+   "sid": "bondi-anniversary",
+   "o": [
+    {
+     "n": "ABC News",
+     "c": "Australia"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Qatar"
+    }
+   ]
+  }
+ ]
 }

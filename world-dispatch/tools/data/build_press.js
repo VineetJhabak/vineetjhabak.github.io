@@ -7,6 +7,13 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 15 Dec 2026
+  [/^US Trade Representative/, 'US Trade Representative', 'Primary sources and official data'], [/^Nation Press/, 'Nation Press', 'India'], [/^The Moscow Times/, 'The Moscow Times', 'Russia'],
+  [/^WSLS/, 'WSLS', 'United States', 'carrying AP'], [/^The Kyiv Independent/, 'The Kyiv Independent', 'Ukraine'], [/^ABC 33\/40/, 'ABC 33/40', 'United States'], [/^Axios/, 'Axios', 'United States'],
+  [/^Angel One/, 'Angel One', 'India'], [/^BusinessNewsWeek/, 'BusinessNewsWeek', 'India'], [/^The Nation:/, 'The Nation', 'Pakistan'], [/^People’s Daily/, 'People’s Daily', 'China'],
+  [/^Daily Excelsior/, 'Daily Excelsior', 'India'], [/^Swissinfo/, 'Swissinfo', 'Switzerland', 'carrying Bloomberg'], [/^Seatrade Maritime/, 'Seatrade Maritime', 'United Kingdom'],
+  [/^Oracle:/, 'Oracle', 'Primary sources and official data'], [/^South Asian Herald/, 'South Asian Herald', 'Aggregators & others'], [/^Spaceflight Now/, 'Spaceflight Now', 'United States'],
+  [/^The News:/, 'The News International', 'Pakistan'], [/^NewsX/, 'NewsX', 'India'], [/^The 42/, 'The 42', 'Ireland'], [/^Dongqiudi/, 'Dongqiudi', 'China'], [/^Kyiv Post/, 'Kyiv Post', 'Ukraine'],
   // added 14 Dec 2026
   [/^indica News/, 'indica News', 'United States'], [/^AFP via Kuwait Times/, 'Kuwait Times', 'Kuwait', 'carrying AFP'], [/^SBS News/, 'SBS News', 'South Korea'],
   [/^IANS/, 'IANS', 'India'], [/^Reuters via KELO/, 'KELO', 'United States', 'carrying Reuters'], [/^BNO News/, 'BNO News', 'Aggregators & others'], [/^VAVEL/, 'VAVEL', 'Spain'],

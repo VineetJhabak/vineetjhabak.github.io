@@ -1,36 +1,31 @@
 {
- "read": "2026-12-15",
+ "read": "2026-12-16",
  "leads": [
   {
    "n": "Al Jazeera",
    "c": "Qatar",
    "u": "https://www.aljazeera.com",
-   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
    "items": [
     {
-     "t": "US and India announce a trade deal at the G20 summit",
-     "u": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
-     "sid": "india-us-deal"
+     "t": "At least 50 miners trapped in an Indian coal mine 36 hours after the blast",
+     "u": "https://aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast",
+     "sid": "asansol-mine"
     },
     {
-     "t": "Iran’s security chief threatens any place used to launch US attacks",
-     "u": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
-     "sid": "hormuz-mines"
+     "t": "Ukraine, AI and energy security dominate the G20’s final day",
+     "u": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+     "sid": "g20-doral"
     },
     {
-     "t": "What powers Israel’s new 7 October commission will have",
-     "u": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission",
-     "sid": "israel-inquiry"
+     "t": "Putin’s full G20 speech: the Ukraine war was not an ‘invasion’",
+     "u": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion",
+     "sid": "kremlin-g20"
     },
     {
-     "t": "Why China’s Gansu region is so exposed to earthquakes",
-     "u": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
-     "sid": "gansu-quake"
-    },
-    {
-     "t": "Australia remembers the Bondi Beach shooting a year on",
-     "u": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy",
-     "sid": "bondi-anniversary"
+     "t": "G20 live: Trump says the US will work with China on AI before meeting Xi",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2",
+     "sid": "g20-ai"
     }
    ]
   },
@@ -38,21 +33,21 @@
    "n": "Arab News",
    "c": "Saudi Arabia",
    "u": "https://www.arabnews.com",
-   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
    "items": [
     {
-     "t": "Trump opens the G20 with trade and wars at the centre",
-     "u": "https://www.arabnews.com/world/trump-kicks-off-g20-summit-with-trade-and-wars-in-focus-3016458",
-     "sid": "g20-xi"
-    },
-    {
-     "t": "Saudi crown prince tells the G20 that securing sea lanes is a shared duty",
-     "u": "https://www.arabnews.com/saudi-arabia/saudi-crown-prince-tells-g20-safeguarding-security-of-maritime-corridors-is-shared-responsibility-3016460",
+     "t": "LNG tanker hit by projectile in the Strait of Hormuz, UKMTO says",
+     "u": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500",
      "sid": "hormuz-mines"
     },
     {
-     "t": "Saudi Arabia takes Gulf priorities to a summit shaped by war",
-     "u": "https://www.arabnews.com/world/saudi-arabia-brings-gulf-priorities-to-a-g20-summit-shaped-by-war-3016420"
+     "t": "Saudi Arabia in line to host the 2030 G20 summit",
+     "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-in-line-to-host-2030-g20-summit-3016560",
+     "sid": "g20-doral"
+    },
+    {
+     "t": "Oil slips on surplus worries even as Saudi Arabia cuts output",
+     "u": "https://www.arabnews.com/energy/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-3016507"
     }
    ]
   },
@@ -60,17 +55,16 @@
    "n": "The Times of Israel",
    "c": "Israel",
    "u": "https://www.timesofisrael.com",
-   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
    "items": [
     {
-     "t": "Cabinet unanimously approves a state inquiry into the 7 October massacre",
-     "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/",
+     "t": "Live blog, 15 Dec: EU’s top diplomat in Ramallah warns that delaying Palestinian elections will affect aid",
+     "u": "https://www.timesofisrael.com/liveblog-december-15-2026/",
      "sid": "israel-inquiry"
     },
     {
-     "t": "Netanyahu calls the inquiry a political whitewash; bereaved families welcome it",
-     "u": "https://www.timesofisrael.com/netanyahu-rejects-oct-7-state-inquiry-as-a-political-whitewash-bereaved-families-welcome-probe/",
-     "sid": "israel-inquiry"
+     "t": "Three arrested at an anti-government protest in Jerusalem; rioters said to target Arab drivers",
+     "u": "https://www.timesofisrael.com/liveblog-december-16-2026"
     }
    ]
   },
@@ -78,22 +72,27 @@
    "n": "The Kyiv Independent",
    "c": "Ukraine",
    "u": "https://kyivindependent.com",
-   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
    "items": [
     {
-     "t": "Putin adds a condition for peace and questions Ukraine’s leadership",
+     "t": "500 Ukrainian POWs return as the largest swap of the war begins",
+     "u": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/",
+     "sid": "ukraine-swap"
+    },
+    {
+     "t": "Russian ballistic missiles hit Kyiv while the prisoner exchange is under way",
+     "u": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+     "sid": "ukraine-swap"
+    },
+    {
+     "t": "Trump’s envoys expected to attend the 16 December POW exchange",
+     "u": "https://kyivindependent.com/exclusive-trumps-envoys-expected-to-attend-major-ukraine-russia-pow-exchange-on-dec-16/",
+     "sid": "ukraine-swap"
+    },
+    {
+     "t": "At the G20, Putin denies invading Ukraine and sets new conditions for peace",
      "u": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/",
-     "sid": "g20-putin"
-    },
-    {
-     "t": "Russia confirms ceasefires over the Christmas and New Year holidays",
-     "u": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
-     "sid": "ukraine-holiday-truce"
-    },
-    {
-     "t": "The G20 exposes splits on everything from the war to the economy",
-     "u": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/",
-     "sid": "g20-putin"
+     "sid": "kremlin-g20"
     }
    ]
   },
@@ -101,12 +100,21 @@
    "n": "The Moscow Times",
    "c": "Russia",
    "u": "https://www.themoscowtimes.com",
-   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
    "items": [
     {
-     "t": "Putin defends the invasion of Ukraine as self-determination in G20 speech",
-     "u": "https://www.themoscowtimes.com/2026/12/14/putin-defends-ukraine-invasion-as-self-determination-in-g20-speech-a812516",
-     "sid": "g20-putin"
+     "t": "Kremlin says Europe’s criticism of Putin at the G20 shows its refusal to compromise",
+     "u": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528",
+     "sid": "kremlin-g20"
+    },
+    {
+     "t": "Russia and Ukraine begin a major prisoner exchange",
+     "u": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524",
+     "sid": "ukraine-swap"
+    },
+    {
+     "t": "Putin says he wrote a line of Russia’s national anthem",
+     "u": "https://www.themoscowtimes.com/2026/12/15/putin-says-he-wrote-a-line-of-russias-national-anthem-a812534"
     }
    ]
   },
@@ -114,154 +122,87 @@
    "n": "ABC News",
    "c": "Australia",
    "u": "https://www.abc.net.au/news",
-   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
    "items": [
     {
-     "t": "Bondi Beach attack: how the anniversary was marked",
-     "u": "https://abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084",
-     "sid": "bondi-anniversary"
+     "t": "G20 summit opens with leaders split on trade, conflicts and AI risks",
+     "u": "https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158",
+     "sid": "g20-doral"
     },
     {
-     "t": "Vladimir Putin defends the war in Ukraine to the G20",
+     "t": "Putin defends the Ukraine war in a G20 video address",
      "u": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870",
-     "sid": "g20-putin"
+     "sid": "kremlin-g20"
     },
     {
-     "t": "Albanese meets artificial-intelligence company chiefs",
-     "u": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
+     "t": "How Putin dominated a surreal G20 summit at Mar-a-Lago",
+     "u": "https://www.abc.net.au/news/2026-12-15/how-putin-dominated-surreal-g20-summit-at-trump-mar-a-lago-resor/107503830",
+     "sid": "kremlin-g20"
+    },
+    {
+     "t": "Markets live: ASX opens sharply lower as Wall Street worries drive another losing session",
+     "u": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176",
+     "sid": "wall-street"
     }
    ]
   },
   {
-   "n": "News On AIR",
+   "n": "The Tribune",
    "c": "India",
-   "u": "https://newsonair.gov.in",
-   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "u": "https://www.tribuneindia.com",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
    "items": [
     {
-     "t": "Apple and Google chiefs discuss technology with PM Modi in Miami",
-     "u": "https://newsonair.gov.in/apple-google-ceos-discuss-indias-technology-potential-with-pm-modi-in-miami/",
-     "sid": "modi-g20"
-    },
-    {
-     "t": "Wholesale inflation eases to 11.92% in November",
-     "u": "https://newsonair.gov.in/wholesale-inflation-eases-to-11-92-in-november/",
-     "sid": "inflation-nov"
-    },
-    {
-     "t": "Centre promises help to West Bengal after the Asansol mine blast",
-     "u": "https://newsonair.gov.in/centre-assures-all-possible-assistance-to-west-bengal-after-asansol-coal-mine-explosion-over-50-feared-trapped/",
-     "sid": "asansol-mine"
-    },
-    {
-     "t": "Dense fog likely across north India, weather office warns",
-     "u": "https://newsonair.gov.in/dense-to-very-dense-fog-likely-in-north-india-imd-issues-orange-warning/",
-     "sid": "delhi-air"
-    },
-    {
-     "t": "Indian submersible Matsya-6000 completes uncrewed trials at 503 metres",
-     "u": "https://newsonair.gov.in/indigenous-submersible-matsya-6000-completes-uncrewed-sea-trials-at-503-metres/"
+     "t": "PM Modi heads to Brussels for the final leg of his four-nation visit; India–EU trade deal on the agenda",
+     "u": "https://www.tribuneindia.com/news/usa-news/pm-modi-heads-to-brussels-for-final-leg-of-four-nation-visit-india-eu-fta-on-agenda",
+     "sid": "india-eu-fta"
     }
    ]
   },
   {
-   "n": "Dawn",
-   "c": "Pakistan",
-   "u": "https://www.dawn.com",
-   "how": "Headlines from web-search results and pages opened on 15 Dec 2026",
+   "n": "ETV Bharat",
+   "c": "India",
+   "u": "https://www.etvbharat.com",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
    "items": [
     {
-     "t": "Trump opens the G20 amid tension over Russia",
-     "u": "https://www.dawn.com/news/2051218/trump-opens-g20-amid-tensions-over-russia",
-     "sid": "g20-putin"
-    },
+     "t": "Asansol mine blast, day 3 live: NDRF finds four bodies, rescuers hit by toxic gas",
+     "u": "https://www.etvbharat.com/en/state/live-blog--asansol-mine-blast-rescue-day-3-live-updates-workers-trapped-rescuers-injured-toxic-gases-hamper-operations-west-bengal-suvendu-adhikari-enn26121501420",
+     "sid": "asansol-mine"
+    }
+   ]
+  },
+  {
+   "n": "The Daily Jagran",
+   "c": "India",
+   "u": "https://www.thedailyjagran.com",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
+   "items": [
     {
-     "t": "India opens its first commercial-scale rare-earth magnet plant",
-     "u": "https://www.dawn.com/news/2051205/india-opens-first-commercial-scale-rare-earth-magnet-plant"
+     "t": "Asansol mine blast toll reaches five; Army and an Australian expert to help rescue",
+     "u": "https://www.thedailyjagran.com/india/news/asansol-coal-mine-blast-death-toll-reaches-5-after-4-more-bodies-identified-army-australian-expert-to-aid-rescue-10340080",
+     "sid": "asansol-mine"
+    }
+   ]
+  },
+  {
+   "n": "News24",
+   "c": "India",
+   "u": "https://news24online.com",
+   "how": "Headlines from web-search results and pages opened on 16 Dec 2026",
+   "items": [
+    {
+     "t": "Delhi AQI today: air quality ‘moderate’ at 182 for a third day, pollution may rise from 16 December",
+     "u": "https://news24online.com/india/delhi-aqi-today-air-quality-remains-moderate-at-182-for-third-day-pollution-may-rise-from-december-16-check-imd-forecast/963214/",
+     "sid": "delhi-air"
     }
    ]
   }
  ],
  "coverage": [
   {
-   "t": "Putin’s G20 address",
-   "sid": "g20-putin",
-   "o": [
-    {
-     "n": "Euronews",
-     "c": "France"
-    },
-    {
-     "n": "The Moscow Times",
-     "c": "Russia"
-    },
-    {
-     "n": "ABC News",
-     "c": "Australia"
-    },
-    {
-     "n": "The Kyiv Independent",
-     "c": "Ukraine"
-    }
-   ]
-  },
-  {
-   "t": "India–US trade deal",
-   "sid": "india-us-deal",
-   "o": [
-    {
-     "n": "Al Jazeera",
-     "c": "Qatar"
-    },
-    {
-     "n": "ThePrint",
-     "c": "India"
-    },
-    {
-     "n": "Deccan Herald",
-     "c": "India"
-    }
-   ]
-  },
-  {
-   "t": "China earthquake",
-   "sid": "gansu-quake",
-   "o": [
-    {
-     "n": "Xinhua",
-     "c": "China"
-    },
-    {
-     "n": "Taipei Times",
-     "c": "Taiwan"
-    },
-    {
-     "n": "Al Jazeera",
-     "c": "Qatar"
-    }
-   ]
-  },
-  {
-   "t": "Asansol mine rescue",
-   "sid": "asansol-mine",
-   "o": [
-    {
-     "n": "The Statesman",
-     "c": "India"
-    },
-    {
-     "n": "Taipei Times",
-     "c": "Taiwan"
-    },
-    {
-     "n": "News On AIR",
-     "c": "India"
-    }
-   ]
-  },
-  {
-   "t": "Hormuz shipping",
-   "sid": "hormuz-mines",
+   "t": "G20 summit closes in Miami",
+   "sid": "g20-doral",
    "o": [
     {
      "n": "Al Jazeera",
@@ -272,22 +213,62 @@
      "c": "Saudi Arabia"
     },
     {
-     "n": "The National",
-     "c": "United Arab Emirates"
+     "n": "ABC News",
+     "c": "Australia"
     }
    ]
   },
   {
-   "t": "Bondi attack anniversary",
-   "sid": "bondi-anniversary",
+   "t": "Putin’s G20 address and the reaction",
+   "sid": "kremlin-g20",
    "o": [
+    {
+     "n": "Al Jazeera",
+     "c": "Qatar"
+    },
     {
      "n": "ABC News",
      "c": "Australia"
     },
     {
+     "n": "The Moscow Times",
+     "c": "Russia"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "c": "Ukraine"
+    }
+   ]
+  },
+  {
+   "t": "Russia–Ukraine prisoner exchange",
+   "sid": "ukraine-swap",
+   "o": [
+    {
+     "n": "The Kyiv Independent",
+     "c": "Ukraine"
+    },
+    {
+     "n": "The Moscow Times",
+     "c": "Russia"
+    }
+   ]
+  },
+  {
+   "t": "Asansol mine rescue",
+   "sid": "asansol-mine",
+   "o": [
+    {
      "n": "Al Jazeera",
      "c": "Qatar"
+    },
+    {
+     "n": "ETV Bharat",
+     "c": "India"
+    },
+    {
+     "n": "The Daily Jagran",
+     "c": "India"
     }
    ]
   }

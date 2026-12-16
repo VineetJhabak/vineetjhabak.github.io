@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-15T01:48:42Z",
- "editionLabel": "Vol. I · No. 15 · Tuesday, 15 December 2026",
- "stampLabel": "Morning edition · compiled Tue 15 Dec 2026, 7:18 am IST · markets as of the 14 Dec close; AP election counts not refreshed for this edition, so it carries no AP vote counts",
+ "generatedAt": "2026-12-16T01:43:39Z",
+ "editionLabel": "Vol. I · No. 16 · Wednesday, 16 December 2026",
+ "stampLabel": "Morning edition · compiled Wed 16 Dec 2026, 7:13 am IST · markets as of the 15 Dec close; AP election counts not refreshed for this edition, so it carries no AP vote counts",
  "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
  "config": {
   "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
@@ -10,127 +10,127 @@
  "ticker": [
   {
    "l": "NIFTY",
-   "v": "25,931.50",
-   "c": 0.04
+   "v": "25,900.60",
+   "c": -0.12
   },
   {
    "l": "SENSEX",
-   "v": "84,602.55",
-   "c": 0.0
+   "v": "84,459.91",
+   "c": -0.17
   },
   {
    "l": "BANK NIFTY",
-   "v": "64,391.65",
-   "c": -0.25
+   "v": "64,081.75",
+   "c": -0.48
   },
   {
    "l": "GOLD",
-   "v": "$3,705.70",
-   "c": -1.35
+   "v": "$3,727.10",
+   "c": 1.11
   },
   {
    "l": "CRUDE",
-   "v": "$77.50",
-   "c": 1.55
+   "v": "$76.04",
+   "c": -0.96
   },
   {
    "l": "USD/INR",
-   "v": "92.17",
-   "c": -0.16
+   "v": "91.99",
+   "c": -0.2
   }
  ],
  "markets": {
   "indices": [
    {
     "name": "NIFTY 50",
-    "value": 25931.5,
-    "change_percent": 0.04,
-    "points_change": 9.7,
-    "open": 25989.15,
-    "day_high": 26046.4,
-    "day_low": 25798.1,
-    "previous_close": 25921.8
+    "value": 25900.6,
+    "change_percent": -0.12,
+    "points_change": -30.9,
+    "open": 26017.2,
+    "day_high": 26050.2,
+    "day_low": 25815.25,
+    "previous_close": 25931.5
    },
    {
     "name": "SENSEX",
-    "value": 84602.55,
-    "change_percent": 0.0,
-    "points_change": -2.64,
-    "open": 84916.24,
-    "day_high": 84980.45,
-    "day_low": 84098.32,
-    "previous_close": 84605.19
+    "value": 84459.91,
+    "change_percent": -0.17,
+    "points_change": -142.64,
+    "open": 84907.71,
+    "day_high": 84984.44,
+    "day_low": 84212.8,
+    "previous_close": 84602.55
    },
    {
     "name": "BANK NIFTY",
-    "value": 64391.65,
-    "change_percent": -0.25,
-    "points_change": -161.25,
-    "open": 64640.45,
-    "day_high": 64682.6,
-    "day_low": 63899.45,
-    "previous_close": 64552.9
+    "value": 64081.75,
+    "change_percent": -0.48,
+    "points_change": -309.9,
+    "open": 64519.7,
+    "day_high": 64843.45,
+    "day_low": 63950.05,
+    "previous_close": 64391.65
    }
   ],
   "psychology": {
-   "bull_pct": 40.1,
-   "bear_pct": 59.9,
-   "score": 55.3,
+   "bull_pct": 46.1,
+   "bear_pct": 53.9,
+   "score": 56.2,
    "label": "Mild Optimism"
   },
   "movers": {
    "gainers": [
     {
+     "name": "CMPDI",
+     "price": 209.69,
+     "change": 9.11
+    },
+    {
+     "name": "SPR Auto Technologies",
+     "price": 4721.0,
+     "change": 7.75
+    },
+    {
+     "name": "SJVN",
+     "price": 55.43,
+     "change": 6.68
+    },
+    {
+     "name": "Ramkrishna Forgings",
+     "price": 910.55,
+     "change": 6.56
+    },
+    {
      "name": "Avanti Feeds",
-     "price": 798.7,
-     "change": 11.09
-    },
-    {
-     "name": "Tata Communications",
-     "price": 1884.3,
-     "change": 8.64
-    },
-    {
-     "name": "Minda Corporation",
-     "price": 780.6,
-     "change": 7.85
-    },
-    {
-     "name": "Endurance Technologies",
-     "price": 2970.4,
-     "change": 7.71
-    },
-    {
-     "name": "Paradeep Phosphates",
-     "price": 148.45,
-     "change": 7.64
+     "price": 848.65,
+     "change": 6.25
     }
    ],
    "losers": [
     {
-     "name": "Ola Electric",
-     "price": 30.99,
-     "change": -7.16
+     "name": "GAIL",
+     "price": 186.65,
+     "change": -7.08
     },
     {
-     "name": "Swiggy",
-     "price": 204.21,
-     "change": -5.99
+     "name": "Patanjali Foods",
+     "price": 329.5,
+     "change": -6.91
     },
     {
-     "name": "Cupid",
-     "price": 437.75,
-     "change": -5.9
+     "name": "Nuvoco Vistas",
+     "price": 332.2,
+     "change": -5.71
     },
     {
-     "name": "Emmvee Photovoltaic",
-     "price": 247.0,
-     "change": -5.29
+     "name": "Great Eastern Shipping",
+     "price": 1556.9,
+     "change": -5.07
     },
     {
-     "name": "Cohance Lifesciences",
-     "price": 543.15,
-     "change": -5.23
+     "name": "Tata Chemicals",
+     "price": 670.0,
+     "change": -4.96
     }
    ]
   },
@@ -139,46 +139,46 @@
     "name": "Gold",
     "unit": "per ounce",
     "prefix": "$",
-    "price": 3705.7,
-    "change": -1.35
+    "price": 3727.1,
+    "change": 1.11
    },
    {
     "name": "Silver",
     "unit": "per ounce",
     "prefix": "$",
-    "price": 42.78,
-    "change": -2.93
+    "price": 42.9,
+    "change": 2.07
    },
    {
     "name": "Crude oil",
     "unit": "per barrel",
     "prefix": "$",
-    "price": 77.5,
-    "change": 1.55
+    "price": 76.04,
+    "change": -0.96
    },
    {
     "name": "Natural gas",
     "unit": "per MMBtu",
     "prefix": "$",
-    "price": 3.92,
-    "change": 0.44
+    "price": 3.91,
+    "change": 0.41
    },
    {
     "name": "Copper",
     "unit": "per lb",
     "prefix": "$",
-    "price": 5.37,
-    "change": -2.24
+    "price": 5.31,
+    "change": 0.23
    },
    {
     "name": "USD/INR",
     "unit": "rupees per dollar",
     "prefix": "₹",
-    "price": 92.17,
-    "change": -0.16
+    "price": 91.99,
+    "change": -0.2
    }
   ],
-  "note": "Source: InvestSights data feed, Monday 14 December close, read Tuesday 15 December before the market opened. Commodity readings are that feed’s and can differ from official settlements and from Tuesday’s early trade. Descriptive data, not investment advice."
+  "note": "Source: InvestSights data feed, Tuesday 15 December close, read Wednesday 16 December before the market opened. Commodity readings are that feed’s and can differ from official settlements and from Wednesday’s early trade. Descriptive data, not investment advice."
  },
  "scoreboard": {
   "leagues": [
@@ -186,16 +186,29 @@
     "name": "Cricket",
     "lines": [
      {
-      "head": "India v Sri Lanka, 2nd ODI, Bengaluru",
-      "sub": "Wed 16 Dec, 2 pm IST · Sri Lanka lead the series 1-0"
-     },
-     {
       "head": "IPL 2027 auction, Goa",
       "sub": "Wed 16 Dec, from 11 am IST · 282 players, 66 places"
      },
      {
+      "head": "India v Sri Lanka, 2nd ODI, Bengaluru",
+      "sub": "Wed 16 Dec, 2 pm IST · Sri Lanka lead the series 1-0"
+     },
+     {
       "head": "Australia v New Zealand, 2nd Test, Adelaide",
       "sub": "From Thu 17 Dec · the 1st Test in Perth was drawn"
+     }
+    ]
+   },
+   {
+    "name": "Carabao Cup",
+    "lines": [
+     {
+      "head": "Crystal Palace v Sunderland",
+      "sub": "Quarter-final · Wed 16 Dec, 7.30 pm UK (Thu 1 am IST)"
+     },
+     {
+      "head": "Liverpool v Bournemouth",
+      "sub": "Quarter-final · Wed 16 Dec, 8 pm UK (Thu 1.30 am IST)"
      }
     ]
    },
@@ -212,7 +225,7 @@
     ],
     "lines": [
      {
-      "head": "Top of the table",
+      "head": "Table, as last read on 15 Dec",
       "sub": "Arsenal 34 · Manchester City 28 · Brighton 27"
      }
     ]
@@ -222,58 +235,778 @@
  },
  "stories": [
   {
-   "id": "india-us-deal",
+   "id": "india-eu-fta",
    "section": "india",
    "front": true,
    "rank": 1,
    "art": "globe",
+   "at": "2026-12-16",
+   "geo": {
+    "place": "Brussels",
+    "lat": 50.85,
+    "lon": 4.35
+   },
+   "kicker": "India · Trade",
+   "headline": "India and the EU are due to sign their landmark trade deal in Brussels tonight",
+   "dek": "Prime Minister Modi is on his way to Brussels, where signing is set for 8.30 pm IST; the European Parliament must still consent before the deal fully takes effect.",
+   "body": "India and the European Union are scheduled to sign their free trade agreement in Brussels on Wednesday at 8.30 pm IST, according to an ANI report. Prime Minister Narendra Modi has left Miami for Belgium, the last leg of a four-nation tour.\n\nEU governments cleared the signing, and provisional use of the deal, on 9 December. The two sides reached political agreement on 27 January after talks that began in 2007.\n\nUnder the EU’s summary, India would cut duties on European cars from as much as 110% to 10% within a quota of 250,000 vehicles a year, and remove duties on machinery, medicines and olive oil. The EU says its exporters would save about €4 billion a year.\n\nAfter signing, the European Parliament must give its consent.",
+   "when": "Wed 16 Dec, Brussels",
+   "why": "A signed deal would open a large rich-world market to Indian exporters and cheapen European goods in India, but the gains come only after approvals and phase-ins.",
+   "keyPoints": [
+    "Signing is scheduled for 8.30 pm IST today in Brussels, according to an ANI report.",
+    "EU governments cleared signature and provisional application on 9 December.",
+    "India would cut duties on European cars, wine, spirits, machinery and medicines, some at once and some over several years.",
+    "The European Parliament must still consent before the deal fully takes effect."
+   ],
+   "numbers": [
+    {
+     "v": "8.30 pm",
+     "l": "IST today: signing scheduled in Brussels"
+    },
+    {
+     "v": "110% → 10%",
+     "l": "Indian duty on EU cars, within a 250,000-car yearly quota"
+    },
+    {
+     "v": "93%",
+     "l": "of EU goods trade value India would fully open"
+    },
+    {
+     "v": "€4bn",
+     "l": "yearly duty saving for EU exporters, per the EU"
+    }
+   ],
+   "developing": true,
+   "short": "Signing due tonight",
+   "know": [
+    "Both sides have scheduled signing for 8.30 pm IST today.",
+    "EU governments cleared signing and provisional use on 9 December.",
+    "The European Parliament must still consent."
+   ],
+   "unknown": [
+    "Whether the signing goes ahead exactly as scheduled.",
+    "When provisional application would start.",
+    "How Indian industry will react; the reports I read carry none."
+   ],
+   "next": [
+    {
+     "d": "Wed 16 Dec",
+     "t": "Signing scheduled in Brussels, 8.30 pm IST"
+    },
+    {
+     "d": "After signing",
+     "t": "European Parliament consent, then a final Council decision"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "timeline",
+     "title": "How the deal got here",
+     "items": [
+      {
+       "d": "2007",
+       "t": "Talks begin"
+      },
+      {
+       "d": "2013",
+       "t": "Talks suspended"
+      },
+      {
+       "d": "Jun 2022",
+       "t": "Talks relaunched"
+      },
+      {
+       "d": "27 Jan 2026",
+       "t": "Political agreement at the 16th EU–India summit"
+      },
+      {
+       "d": "9 Dec",
+       "t": "EU governments clear signing and provisional use"
+      },
+      {
+       "d": "16 Dec",
+       "t": "Signing scheduled in Brussels"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "India",
+    "EU",
+    "Trade",
+    "Modi"
+   ],
+   "related": [
+    "explain-fta",
+    "india-us-deal",
+    "india-trade-gap"
+   ],
+   "full": [
+    "India and the European Union are set to turn a deal agreed in January into a signed text, with Prime Minister Narendra Modi in Brussels for the occasion.",
+    "## What is scheduled",
+    "ANI reported that Modi had left Miami for Brussels, the last stop of a four-nation tour, and that the two sides will sign the agreement on 16 December at 8.30 pm IST during his two-day engagements. The Tribune’s earlier coverage said signing would take place on the sidelines of an EU–India leaders’ meeting. I found no report yet of the signing itself.",
+    "## How the deal got here",
+    "- Talks began in 2007, were suspended in 2013 and restarted in June 2022.",
+    "- Leaders announced a political conclusion on 27 January 2026, at the 16th EU–India summit.",
+    "- On 9 December EU governments authorised both the signing and the provisional application of the agreement.",
+    "## What changes, according to the EU",
+    "- Cars: Indian duties fall from as much as 110% to 10%, within an annual quota of 250,000 vehicles.",
+    "- Wine: from 150% to 20–30%. Spirits fall to 40% and beer from 110% to 50%.",
+    "- Olive oil and many processed foods, which now face duties of up to 50%, go to zero.",
+    "- Machinery and electrical equipment (up to 44%), medicines (11%) and chemicals (up to 22%) go to zero.",
+    "The EU says most cuts apply immediately, while some phase in over three, five or seven years. India would fully open 93% of the trade value of EU imports and partly open another 3.6%; the EU would fully open 91.4% of imports from India, reaching almost 99% with partial cuts.",
+    "## The size of the relationship",
+    "Goods trade was €118 billion in 2025 and services €67 billion, roughly €180 billion in all, according to the EU. ANI described the deal as covering nearly two billion people and about a quarter of global output. The EU says more than 6,000 European companies operate in India.",
+    "## After signing",
+    "The European Parliament must give its consent and the Council must adopt a final decision. Provisional application can begin once both sides tell each other their internal procedures are complete. The reports I read quote the EU side in detail; they carry no Indian industry reaction and no Indian-side tariff schedule."
+   ],
+   "sources": [
+    {
+     "name": "The Tribune (ANI): PM Modi heads to Brussels for final leg of four-nation visit",
+     "url": "https://www.tribuneindia.com/news/usa-news/pm-modi-heads-to-brussels-for-final-leg-of-four-nation-visit-india-eu-fta-on-agenda"
+    },
+    {
+     "name": "The Tribune: Cheaper cars, wine and olive oil as EU Council clears signing",
+     "url": "https://www.tribuneindia.com/news/india/cheaper-cars-wine-and-olive-oil-eu-council-clears-signing-of-landmark-free-trade-agreement-with-india/"
+    },
+    {
+     "name": "Brussels Times: EU Council greenlights signing of €180 billion trade pact with India",
+     "url": "https://www.brusselstimes.com/eu-affairs/2444678/eu-council-greenlights-singing-of-e180-billion-trade-pact-with-india"
+    }
+   ],
+   "alt": "Illustration of a globe with a route marked between India and Europe."
+  },
+  {
+   "id": "asansol-mine",
+   "section": "india",
+   "front": true,
+   "rank": 2,
+   "art": "ribbon",
+   "at": "2026-12-15",
+   "geo": {
+    "place": "Asansol",
+    "lat": 23.68,
+    "lon": 86.98
+   },
+   "kicker": "India · West Bengal",
+   "headline": "Rescuers push deeper into the Asansol coal mine as the Army is called in for more than 50 trapped miners",
+   "dek": "Toxic gas and debris keep slowing teams at the Chinakuri colliery; counts of the trapped and the dead differ between reports, and two people, one a director, have been arrested.",
+   "body": "More than 50 miners remain trapped nearly three days after a blast at the Chinakuri No. 3 colliery near Asansol, West Bengal, according to reports on Tuesday.\n\nEastern Coalfields said ventilation had been restored down to the 27th of 32 levels, and officials told Reuters rescuers had advanced about 1,190 metres. The trapped miners are thought to be roughly 3,000 metres from the entrance, and teams have not made contact with them.\n\nChief Minister Suvendu Adhikari said rescue teams had identified four more bodies on Tuesday night, after two deaths declared earlier. One outlet puts the toll at five, so the figures do not agree. The Army is being called in and an Australian mining expert is due on Wednesday.\n\nTwo people, one of them a director, have been arrested.",
+   "when": "Mon–Tue 14–15 Dec",
+   "why": "The longer miners stay underground in methane-laden air, the lower their chances, and the blame fight over who ran the mine has begun.",
+   "keyPoints": [
+    "At least 50 miners are trapped; one live blog gives about 58, and counts of the dead differ.",
+    "Ventilation has been restored to the 27th of 32 levels, but methane is still high.",
+    "Teams are limited to about two hours underground, and five rescuers collapsed from gas at one point.",
+    "Two people, one a director, have been arrested; a methane build-up is the preliminary explanation."
+   ],
+   "numbers": [
+    {
+     "v": "50–58",
+     "l": "miners trapped, depending on the report"
+    },
+    {
+     "v": "27 of 32",
+     "l": "levels with ventilation restored"
+    },
+    {
+     "v": "1,190 m",
+     "l": "distance rescuers had advanced"
+    },
+    {
+     "v": "2",
+     "l": "people arrested"
+    }
+   ],
+   "developing": true,
+   "short": "Search continues underground",
+   "know": [
+    "A blast hit the colliery on Sunday evening, 13 December.",
+    "Eastern Coalfields’ preliminary view is a methane build-up.",
+    "Two people, one a director, have been arrested."
+   ],
+   "unknown": [
+    "The exact number trapped, and whether any are alive.",
+    "The exact death toll: one outlet says five, though two earlier deaths plus four identified bodies would make six.",
+    "What set off the blast; the methane explanation is preliminary."
+   ],
+   "next": [
+    {
+     "d": "Wed 16 Dec",
+     "t": "Army personnel and an Australian mining expert due at the site"
+    },
+    {
+     "d": "Wed 16 Dec",
+     "t": "A 16-member Singareni rescue team due in Durgapur, per Union minister G Kishan Reddy"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "timeline",
+     "title": "The first three days",
+     "items": [
+      {
+       "d": "Sun 13 Dec",
+       "t": "Explosion in the evening at Chinakuri No. 3"
+      },
+      {
+       "d": "Mon 14 Dec",
+       "t": "Rescue begins; prohibitory orders after disturbances"
+      },
+      {
+       "d": "Tue 15 Dec",
+       "t": "Ventilation reaches the 27th level; four more bodies identified at night"
+      },
+      {
+       "d": "Wed 16 Dec",
+       "t": "Army and an Australian expert due; search continues"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "West Bengal",
+    "Coal mining",
+    "Rescue"
+   ],
+   "related": [
+    "india-trade-gap"
+   ],
+   "full": [
+    "Rescuers at the Chinakuri No. 3 colliery have spent a third day working through debris and toxic air towards dozens of miners who have not been heard from since Sunday’s blast.",
+    "## Where the search stands",
+    "Eastern Coalfields (ECL) said 21 rescue teams have entered in phases. Officials told Reuters they had advanced about 1,190 metres along the roadways and that the trapped miners are probably about 3,000 metres from the entrance. Ventilation was restored down to the 27th of 32 levels. A fresh-air base has been set up at Pillar No. 5. Rescue-team captain Keshab Banerjee told AFP the conditions were “unbearable”, and teams can stay underground only about two hours at a time.",
+    "## The setbacks",
+    "Chief Minister Suvendu Adhikari said five rescuers fell unconscious while trying to reach the deepest level, a delay of two to four hours. An ECL engineer said methane levels were still high, and officials said the blast had wrecked the ventilation system. A debris-blocked route forced teams to try another approach, which an official said could also hold pockets of gas.",
+    "## The numbers do not agree",
+    "Al Jazeera, citing AFP and Reuters, said at least 50 miners were trapped 36 hours after the blast. An ETV Bharat live blog put the figure at about 57 to 58 and listed where they come from: 29 from Jharkhand, 13 from West Bengal, 7 from Madhya Pradesh, 5 from Chhattisgarh, 2 from Bihar and one each from Uttar Pradesh and Odisha. A BJP MP said 105 workers had gone in. A Congress leader claimed up to 200 could be missing; that is his claim and the reports I read do not verify it.",
+    "On the dead, two workers were declared dead earlier. On Tuesday night Adhikari said NDRF teams had identified four more bodies beyond level 28; the Daily Jagran reported the toll as five. None of the reports I read explains how the difference arises.",
+    "## Cause, arrests and blame",
+    "ECL’s preliminary assessment is that methane built up during coal extraction, triggering the blast and damaging the ventilation. That is not a final finding. Adhikari said an FIR had been registered, two people including a director were arrested and five more accused would be booked. The mine lies in ECL’s area and is run under a private mine developer and operator arrangement.",
+    "Jharkhand’s chief minister, Hemant Soren, said a stalled methane-extraction plan had put residents at risk, and workers quoted by PTI alleged that blasts rose to 15–16 a shift under the private operator. These are allegations, not findings.",
+    "## What comes next",
+    "Adhikari said the Army was being brought in and an Australian mining expert would reach the site on Wednesday morning. Union Coal Minister G Kishan Reddy said a 16-member rescue team from Singareni Collieries would reach Durgapur on Wednesday."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: At least 50 miners trapped in an Indian coal mine 36 hours after blast",
+     "url": "https://aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+    },
+    {
+     "name": "ETV Bharat: Asansol mine blast, day 3 live",
+     "url": "https://www.etvbharat.com/en/state/live-blog--asansol-mine-blast-rescue-day-3-live-updates-workers-trapped-rescuers-injured-toxic-gases-hamper-operations-west-bengal-suvendu-adhikari-enn26121501420"
+    },
+    {
+     "name": "The Daily Jagran: Asansol blast toll reaches 5; Army, Australian expert to aid rescue",
+     "url": "https://www.thedailyjagran.com/india/news/asansol-coal-mine-blast-death-toll-reaches-5-after-4-more-bodies-identified-army-australian-expert-to-aid-rescue-10340080"
+    }
+   ],
+   "alt": "Illustration of a ribbon of remembrance over a dark mine entrance."
+  },
+  {
+   "id": "ukraine-swap",
+   "section": "world",
+   "front": true,
+   "rank": 3,
+   "art": "olive",
+   "at": "2026-12-15",
+   "geo": {
+    "place": "Kyiv",
+    "lat": 50.45,
+    "lon": 30.52
+   },
+   "kicker": "World · Ukraine",
+   "headline": "Russia and Ukraine begin their largest prisoner swap, with a second day due today",
+   "dek": "Each side handed over 500 prisoners on Tuesday and the final total is unclear; Russian missiles hit Kyiv late that night while the exchange was under way.",
+   "body": "Russia and Ukraine each returned 500 prisoners on Tuesday, the first day of a two-day exchange that Ukrainian President Volodymyr Zelensky calls the largest of the war. Russia’s defence ministry said the UAE and the United States mediated.\n\nA second day is due on Wednesday, and Zelensky said further stages would follow in the coming days. The final size is unclear. Donald Trump has said 1,702 prisoners will go home from each side, while Reuters, via The Moscow Times, expected more than 3,000 in all across Tuesday and Wednesday. Russia’s human rights commissioner is due to announce the final figure on Wednesday.\n\nLate on Tuesday, while the exchange was under way, Russian ballistic missiles struck Kyiv, the Kyiv Independent reported. Its first report gave no casualty figures.",
+   "when": "Tue–Wed 15–16 Dec",
+   "why": "A swap of this size brings thousands of families relief, yet it comes with no sign yet of a wider settlement and with strikes continuing.",
+   "keyPoints": [
+    "Each side returned 500 prisoners on Tuesday, according to Zelensky and Russia’s defence ministry.",
+    "The UAE and the US mediated, per Russia’s defence ministry.",
+    "Trump’s total of 1,702 each way and Reuters’ figure of more than 3,000 in all do not match.",
+    "Russian ballistic missiles hit Kyiv on Tuesday night during the exchange."
+   ],
+   "numbers": [
+    {
+     "v": "500",
+     "l": "prisoners returned by each side on Tuesday"
+    },
+    {
+     "v": "1,702",
+     "l": "prisoners per side, as Trump described the deal"
+    },
+    {
+     "v": "1,000",
+     "l": "per side in the previous largest swap, in May"
+    },
+    {
+     "v": "18,000+",
+     "l": "people returned from captivity since 2022, per official figures"
+    }
+   ],
+   "developing": true,
+   "short": "Swap enters second day",
+   "know": [
+    "500 prisoners went each way on Tuesday.",
+    "The UAE and the US mediated, per Russia’s defence ministry.",
+    "Russian missiles struck Kyiv while the swap was under way."
+   ],
+   "unknown": [
+    "The final number swapped; Trump’s figure and Reuters’ differ.",
+    "Casualties and damage from the Kyiv missile strike.",
+    "Whether US envoys attend; that report rests on anonymous sources."
+   ],
+   "next": [
+    {
+     "d": "Wed 16 Dec",
+     "t": "Second day of the swap; Russia to announce the final number"
+    },
+    {
+     "d": "Wed 16 Dec",
+     "t": "Trump envoys Witkoff and Kushner reportedly plan to attend, per anonymous sources"
+    },
+    {
+     "d": "23 Dec",
+     "t": "First Russian holiday-pause window begins, 11.01 pm Kyiv time"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Prisoners returned by each side",
+     "max": 1800,
+     "items": [
+      {
+       "l": "Tuesday, day one",
+       "v": 500,
+       "t": "500"
+      },
+      {
+       "l": "May swap, previous largest",
+       "v": 1000,
+       "t": "1,000"
+      },
+      {
+       "l": "Total Trump described",
+       "v": 1702,
+       "t": "1,702"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Ukraine war",
+    "Prisoners",
+    "Ceasefire"
+   ],
+   "related": [
+    "explain-swap",
+    "kremlin-g20",
+    "g20-doral"
+   ],
+   "full": [
+    "The first day of the largest prisoner exchange of the war passed on Tuesday, with a second day due today and more stages promised.",
+    "## What happened on Tuesday",
+    "Zelensky said Ukraine received 500 prisoners, and Russia’s defence ministry confirmed that 500 were returned to Russia. The ministry said the UAE and the United States mediated. The Kyiv Independent called it only the first stage of a wider exchange; Zelensky said the next stages should come in the coming days.",
+    "## How big will it be?",
+    "Trump said on Friday that the agreement would let 3,404 prisoners return, 1,702 from each side. The Moscow Times, citing Reuters, said more than 3,000 prisoners were expected over Tuesday and Wednesday, and that Russia’s human rights commissioner, Yana Lantratova, would give the final number on Wednesday. The sources I read do not reconcile the two figures. The previous largest exchange, in May, involved 1,000 prisoners from each side over several days.",
+    "## The US role",
+    "Three people familiar with the planning told the Kyiv Independent that Trump’s envoys Steve Witkoff and Jared Kushner plan to attend today’s exchange, at a border crossing between Ukraine and Belarus. That rests on anonymous sources. A Ukrainian official, also unnamed, told the paper a negotiating breakthrough is not expected soon.",
+    "## The strike on Kyiv",
+    "At about 9.20 pm local time on Tuesday Ukraine’s air force warned of ballistic missiles heading for Kyiv, and explosions were reported in the centre of the city, including Podilskyi district. Mayor Vitali Klitschko told residents to take shelter. The first report, marked as developing, gave no casualty figures, damage or missile count.",
+    "## The holiday pauses",
+    "Russia’s defence ministry has set out three windows of about 48 hours, starting at 11.01 pm Kyiv time on 23 December, 30 December and 5 January. Trump has described different, longer dates. Zelensky welcomed the US-brokered plan for temporary pauses around Western Christmas, New Year and Orthodox Christmas."
+   ],
+   "sources": [
+    {
+     "name": "The Kyiv Independent: 500 Ukrainian POWs returned as multiple-stage swap starts",
+     "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+    },
+    {
+     "name": "The Moscow Times (Reuters): Russia and Ukraine begin major prisoner exchange",
+     "url": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524"
+    },
+    {
+     "name": "The Kyiv Independent: Russian ballistic missiles slam Kyiv as prisoner exchange underway",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+    },
+    {
+     "name": "The Kyiv Independent: Trump’s envoys expected to attend POW exchange on 16 December",
+     "url": "https://kyivindependent.com/exclusive-trumps-envoys-expected-to-attend-major-ukraine-russia-pow-exchange-on-dec-16/"
+    }
+   ],
+   "alt": "Illustration of an olive branch."
+  },
+  {
+   "id": "g20-doral",
+   "section": "world",
+   "front": true,
+   "rank": 4,
+   "art": "capitol",
+   "at": "2026-12-15",
+   "geo": {
+    "place": "Doral, Miami",
+    "lat": 25.81,
+    "lon": -80.35
+   },
+   "kicker": "World · G20",
+   "headline": "The G20 ends in Miami with a declaration that leaves out Ukraine, climate and tariffs",
+   "dek": "Brazil declined to sign. Trump hosted Xi for a private dinner at the resort on Tuesday night, and I found no report of any announcement from it.",
+   "body": "The G20 summit at Trump National Doral in Miami ended on Tuesday with leaders endorsing a “Doral Declaration”, Al Jazeera reported. It makes no mention of climate change, the war in Ukraine, the US-Israel war on Iran or tariffs. Brazil declined to sign. Russia’s foreign minister, Sergei Lavrov, said the US opposed any reference to Ukraine.\n\nThe text does call free, safe and predictable navigation through the Strait of Hormuz, the Bab al-Mandab and the Black Sea “essential” to lasting growth.\n\nPresident Donald Trump then hosted China’s Xi Jinping for a private dinner at the resort, the last event of the summit. Trump had said they would discuss guardrails for artificial intelligence.\n\nThe UK takes over the presidency for 2027. Reuters reported, citing three sources, that Saudi Arabia is expected to be named 2030 host.",
+   "when": "Tue 15 Dec, Miami",
+   "why": "A summit statement that avoids the biggest disputes shows how little the world’s largest economies could agree on, even with the leaders in one room.",
+   "keyPoints": [
+    "The Doral Declaration omits climate change, Ukraine, the Iran war and tariffs, per Al Jazeera.",
+    "Brazil did not sign; Ukraine and South Africa were not invited.",
+    "It calls free navigation through Hormuz, the Bab al-Mandab and the Black Sea “essential”.",
+    "The UK holds the 2027 presidency; Saudi Arabia is expected to host in 2030, per Reuters sources."
+   ],
+   "numbers": [
+    {
+     "v": "4",
+     "l": "topics the declaration leaves out: climate, Ukraine, the Iran war, tariffs"
+    },
+    {
+     "v": "3",
+     "l": "countries Trump said are joining the Trump Route peace corridor: Türkiye, Uzbekistan, Kazakhstan"
+    },
+    {
+     "v": "2027",
+     "l": "UK takes over the G20 presidency"
+    },
+    {
+     "v": "2030",
+     "l": "Saudi Arabia expected host, per Reuters sources"
+    }
+   ],
+   "tags": [
+    "G20",
+    "Trump",
+    "Xi Jinping",
+    "Ukraine war"
+   ],
+   "related": [
+    "kremlin-g20",
+    "g20-ai",
+    "hormuz-mines",
+    "ukraine-swap"
+   ],
+   "full": [
+    "Leaders closed the G20 at Trump’s Doral resort on Tuesday with a short text that avoids most of the issues that dominated the talks.",
+    "## What the declaration says and omits",
+    "Al Jazeera reported that the “Doral Declaration” makes no mention of climate change, the Ukraine war, the US-Israel war on Iran or tariffs. Brazil declined to sign, and Ukraine and South Africa were not invited. Lavrov said the US had opposed any reference to Ukraine. Italian Prime Minister Giorgia Meloni said Zelensky should have been invited.",
+    "The one firm commitment on the seas is a line calling free, safe and predictable navigation through the Strait of Hormuz, the Bab al-Mandab and the Black Sea “essential” to lasting growth. Turkish President Recep Tayyip Erdoğan urged that maritime routes such as Hormuz be kept open.",
+    "## What Trump announced",
+    "Trump said Türkiye, Uzbekistan and Kazakhstan are joining the Trump Route, the transport corridor in the Armenia–Azerbaijan peace deal, and called it historic. On Ukraine he said: “We’ll now see whether the war between Russia and Ukraine can be ended.”",
+    "## The Xi dinner",
+    "Trump hosted Xi for a private dinner at Doral on Tuesday night, the last event of the summit. Headtopics, summarising reports dated 16 December, said Trump told a press conference they would discuss AI guardrails and that his account was that Xi had insisted on going ahead with the dinner. The White House had said beforehand that it expected no announcements, and I found none reported.",
+    "## What is next",
+    "The US hands the presidency to the UK, which hosts the 2027 summit, with AI expected to be a top agenda item. Reuters, citing three people familiar with the plans, reported that Saudi Arabia is expected to be named host of the 2030 summit; no source on record has confirmed it."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Ukraine, AI, energy security dominate final day of G20 discussions",
+     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+    },
+    {
+     "name": "Arab News (Reuters): Saudi Arabia in line to host 2030 G20 summit",
+     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-in-line-to-host-2030-g20-summit-3016560"
+    },
+    {
+     "name": "Headtopics: Trump hosts private dinner with Xi at Doral as final G20 event",
+     "url": "https://uk.headtopics.com/news/trump-hosts-private-dinner-with-xi-at-doral-as-final-g20-90776370"
+    }
+   ],
+   "alt": "Illustration of a domed building with flags."
+  },
+  {
+   "id": "hormuz-mines",
+   "section": "world",
+   "front": true,
+   "rank": 5,
+   "art": "strait",
+   "at": "2026-12-15",
+   "geo": {
+    "place": "Strait of Hormuz",
+    "lat": 26.57,
+    "lon": 56.25
+   },
+   "kicker": "World · Gulf",
+   "headline": "An LNG tanker is hit by an unidentified projectile in Hormuz as Iran and the US trade claims about mines",
+   "dek": "Iran’s Revolutionary Guards say five tankers struck mines; US Central Command calls that false, and a maritime watchdog says Iran’s account is unconfirmed.",
+   "body": "An outbound LNG tanker was hit by an unidentified projectile about 11 nautical miles west of Khasab, Oman, on Monday, the UK Maritime Trade Operations centre said, according to Reuters. A fire broke out in the engine room and all crew were safe. Qatar’s Nakilat said its vessel Al-Kharsaah was involved in an incident that day and had sustained damage. The reports do not say whether it is the same ship, and no party was blamed.\n\nSeparately, Iran’s Revolutionary Guards say five tankers exploded after hitting mines since Saturday night. US Central Command called that false and said the main shipping lanes remain clear. The Joint Maritime Information Center said Iran’s claims are unconfirmed, rates the strait a “severe” risk and counts four tankers struck there since 1 December.",
+   "when": "Sun–Tue 13–15 Dec",
+   "why": "Much of the world’s oil and gas passes the strait, so every claim of a strike moves insurance, freight and fuel prices.",
+   "keyPoints": [
+    "UKMTO says an unidentified projectile hit an LNG tanker west of Khasab; the crew are safe.",
+    "Iran’s Guards say five tankers hit mines; CENTCOM says the lanes are clear.",
+    "The Joint Maritime Information Center says Iran’s claims are unconfirmed.",
+    "It counts four tankers struck in the strait since 1 December and rates the risk “severe”."
+   ],
+   "numbers": [
+    {
+     "v": "219",
+     "l": "maritime security incidents since 1 March, per the JMIC"
+    },
+    {
+     "v": "4",
+     "l": "tankers struck in the strait since 1 December, officially confirmed"
+    },
+    {
+     "v": "5",
+     "l": "tankers Iran says hit mines (unverified)"
+    },
+    {
+     "v": "11 nm",
+     "l": "west of Khasab, where the LNG tanker was hit"
+    }
+   ],
+   "developing": true,
+   "short": "Mine claims disputed",
+   "know": [
+    "A projectile hit an LNG tanker on Monday and the crew are safe.",
+    "Iran says mines; the US says the main lanes are clear.",
+    "The JMIC has not confirmed Iran’s account."
+   ],
+   "unknown": [
+    "Who fired the projectile, or whether it is the same ship Nakilat reported.",
+    "Whether any vessel has hit a mine.",
+    "How badly the tanker is damaged."
+   ],
+   "visuals": [
+    {
+     "type": "timeline",
+     "title": "Three days of competing accounts",
+     "items": [
+      {
+       "d": "Sat–Sun 12–13 Dec",
+       "t": "Iran’s Guards say tankers hit mines; US Central Command calls the claim false"
+      },
+      {
+       "d": "Mon 14 Dec",
+       "t": "UKMTO: an unidentified projectile hits an LNG tanker west of Khasab; crew safe"
+      },
+      {
+       "d": "Tue 15 Dec",
+       "t": "Reuters reports the strike; Nakilat says its vessel was damaged; no party is named"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Strait of Hormuz",
+    "Iran",
+    "Shipping",
+    "Energy"
+   ],
+   "related": [
+    "g20-doral",
+    "india-markets"
+   ],
+   "full": [
+    "Shipping in the Gulf is again at the centre of rival claims, with a tanker damaged on Monday and no agreement on the cause of other incidents.",
+    "## The LNG tanker",
+    "Reuters, via Arab News, reported that UKMTO said an unidentified projectile struck an outbound LNG tanker about 11 nautical miles west of Khasab on 14 December, starting a fire in its engine room. All crew were safe and accounted for. A separate UKMTO report describes a tanker hit by an unidentified projectile with no significant damage, which stayed under its own power; the report does not reconcile the two accounts. Nakilat, Qatar’s shipping company, said its vessel Al-Kharsaah was involved in an incident while transiting on Monday, that it sustained damage, that no one was hurt and that it was checking for any pollution. The reports do not confirm that this is the same vessel and name no party responsible.",
+    "## Iran’s mine claims",
+    "Gulf News, citing Tasnim and the Guards’ news outlet, reported that Iran’s Revolutionary Guards navy said five tankers exploded after hitting naval mines since Saturday night: one east of the strait and two north of Oman’s Al Ghanam Island, then two more, north of Qeshm Island and in the eastern part of the waterway. The Guards said the ships were using unauthorised routes under escort from US fighter jets.",
+    "## The US reply",
+    "US Central Command said on X that no ship had ever hit a mine while transiting recognised lanes, that US forces cleared all primary routes earlier this year, and that they remain clear. It called the Guards’ account false.",
+    "## What independent monitors say",
+    "The Joint Maritime Information Center said Iran’s mine-strike claims remain unconfirmed by official or national authorities. It has counted 219 maritime security incidents since 1 March, and four tankers struck in the strait since 1 December in incidents officially confirmed. Two tankers were attacked on 11 December, one in the Gulf of Aden and one near Oman after leaving Hormuz; all crew were reported safe. The centre rates the strait at severe risk.",
+    "## The wider backdrop",
+    "At the G20, Saudi Crown Prince Mohammed bin Salman, speaking by video, called for normal shipping through Hormuz to resume. The summit’s declaration calls free navigation through the strait “essential”."
+   ],
+   "sources": [
+    {
+     "name": "Arab News (Reuters): LNG tanker hit by projectile in Strait of Hormuz, UKMTO says",
+     "url": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500"
+    },
+    {
+     "name": "Gulf News: Fact check, Iran reports five tankers hit mines in Hormuz; US disputes claim",
+     "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
+    },
+    {
+     "name": "Arab News: Saudi Arabia in line to host 2030 G20 summit",
+     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-in-line-to-host-2030-g20-summit-3016560"
+    }
+   ],
+   "alt": "Illustration of a narrow strait between two coastlines with a tanker."
+  },
+  {
+   "id": "india-trade-gap",
+   "section": "business",
+   "front": true,
+   "rank": 6,
+   "art": "chart",
    "at": "2026-12-14",
+   "type": "data",
+   "geo": {
+    "place": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "kicker": "Business · Trade data",
+   "headline": "India’s monthly trade gap hits a record $49.6 billion as oil and gold imports surge",
+   "dek": "Imports jumped 45% in November while exports rose 11%, and an economist warns that the current account deficit could top 3% of output.",
+   "body": "India’s merchandise trade deficit reached a record $49.6 billion in November, according to commerce ministry data reported by Business Standard. That is nearly double the $25 billion of a year earlier and above October’s $39.9 billion.\n\nImports rose 45% to $91.7 billion, led by crude oil, up 90% to $26.8 billion, even though the price of the Indian crude basket fell to $93.3 a barrel from $119.9 in October. Gold imports rose 140.8% and silver 163.4%. Exports grew 11.2% to $42.1 billion, led by petroleum products, electronics and rice, while 15 of 30 major export groups fell.\n\nICRA’s chief economist, Aditi Nayar, called the deterioration sharp. She expects the current account deficit to exceed 3% of GDP in the October–December quarter, a level she called “unpalatable”.",
+   "when": "Mon 14 Dec, data for November",
+   "why": "A wider gap weighs on the rupee and the current account just as India is signing new trade deals.",
+   "keyPoints": [
+    "The November merchandise deficit was a record $49.6 billion, up from $39.9 billion in October.",
+    "Imports rose 45% to $91.7 billion; crude oil, gold and silver imports surged.",
+    "Exports rose 11.2% to $42.1 billion, but 15 of 30 major export groups declined.",
+    "ICRA expects the current account deficit to pass 3% of GDP in the October–December quarter."
+   ],
+   "numbers": [
+    {
+     "v": "$49.6bn",
+     "l": "record merchandise trade deficit in November"
+    },
+    {
+     "v": "+45%",
+     "l": "imports, to $91.7 billion"
+    },
+    {
+     "v": "+11.2%",
+     "l": "exports, to $42.1 billion"
+    },
+    {
+     "v": "$268bn",
+     "l": "cumulative deficit, April–November"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "November merchandise trade, $ billion",
+     "max": 100,
+     "items": [
+      {
+       "l": "Imports",
+       "v": 91.7,
+       "t": "91.7"
+      },
+      {
+       "l": "Exports",
+       "v": 42.1,
+       "t": "42.1"
+      },
+      {
+       "l": "Deficit",
+       "v": 49.6,
+       "t": "49.6"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "title": "Monthly trade deficit, $ billion",
+     "max": 55,
+     "items": [
+      {
+       "l": "Nov 2025",
+       "v": 25,
+       "t": "25"
+      },
+      {
+       "l": "Oct 2026",
+       "v": 39.9,
+       "t": "39.9"
+      },
+      {
+       "l": "Nov 2026",
+       "v": 49.6,
+       "t": "49.6"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Trade",
+    "Imports",
+    "Gold",
+    "Oil"
+   ],
+   "related": [
+    "india-us-deal",
+    "india-eu-fta",
+    "india-markets"
+   ],
+   "full": [
+    "India bought far more from the world in November than it sold, pushing the monthly goods trade gap to its widest on record.",
+    "## The headline figures",
+    "Commerce ministry data released on Monday, reported by Business Standard, show merchandise imports of $91.7 billion, up 45% on a year earlier, against exports of $42.1 billion, up 11.2%. The deficit of $49.6 billion, which the paper rounds to $50 billion, compares with about $25 billion in November 2025 and $39.9 billion in October.",
+    "## What drove imports",
+    "Crude oil imports rose 90% to $26.8 billion, even as the price of the Indian crude basket fell to $93.3 a barrel from $119.9 in October. Commerce Secretary Rajesh Agrawal cited petroleum and crude imports, $12.7 billion higher than a year earlier, gold imports up about 140% and continued growth in electronics imports. Gold imports rose 140.8% and silver 163.4%.",
+    "## Exports",
+    "Exports were led by petroleum products (up 59.5%), electronics (up 45.2%) and rice (up 32.5%). Fifteen of 30 major export categories fell, including gems and jewellery (down 12.4%) and engineering goods (down 4.3%).",
+    "## Services and China",
+    "Services exports were $37.4 billion (up 9.2%) and services imports $21.3 billion (up 26.2%), a surplus of $16.1 billion. Over the first eight months of the financial year, imports from China rose 32% to $111.2 billion while exports to China rose 29.2% to $15.75 billion, leaving a bilateral gap of $95.5 billion.",
+    "## What economists say",
+    "ICRA’s Aditi Nayar called the deterioration sharp and noted it came despite more festival-season holidays. She expects the current account deficit to exceed 3% of GDP in the October–December quarter, which she called “unpalatable”. Over April to November, exports rose 20.5% to $350.8 billion and imports rose 20% to $618.8 billion, a cumulative deficit of $268 billion."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard: India’s trade deficit balloons to record $49.6 billion as imports surge",
+     "url": "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html"
+    }
+   ],
+   "alt": "Illustration of a bar chart rising steeply."
+  },
+  {
+   "id": "india-us-deal",
+   "section": "india",
+   "front": true,
+   "rank": 7,
+   "art": "globe",
+   "at": "2026-12-15",
    "geo": {
     "place": "Miami",
     "lat": 25.81,
     "lon": -80.35
    },
    "kicker": "India · Trade",
-   "headline": "India and the US agree an interim trade deal in outline, with a $500bn shopping list",
-   "dek": "Washington says the talks are substantially concluded, but the final text is unsigned and the tariff Indian goods will pay is still open.",
-   "body": "India and the United States announced on Monday that talks on an interim trade agreement are substantially concluded, as Prime Minister Narendra Modi met President Donald Trump at the G20 near Miami.\n\nUS Trade Representative Jamieson Greer said India will cut or remove tariffs on all American industrial goods and many farm products, and buy $500 billion of US energy, aircraft, technology and coal over five years. Indian accounts call the purchases an intention, subject to availability and commercial terms.\n\nIndia offers no duty relief on dairy, meat, poultry, cereals or genetically modified food.\n\nThe catch is the US tariff. Most Indian goods now pay an extra 10%. A separate US investigation has proposed 25%, and suggested 17% if there is a deal. Neither is final, and the agreement takes effect only after signature and legal procedures.",
-   "when": "Mon 14 Dec, Miami",
-   "why": "It is the biggest step yet towards settled terms with India’s largest export market, but the number exporters care most about is not fixed.",
+   "headline": "India’s commerce secretary says the US trade deal is “very close” but is not being signed now",
+   "dek": "Accounts of Monday’s Miami announcement differ on whether anything was signed; legal work and a US tariff investigation still stand in the way.",
+   "body": "India’s commerce secretary, Rajesh Agrawal, said on Monday that India and the United States are “very close” to a trade deal but are “not signing now”, Business Standard reported. He said talks are in their last leg and named the US Section 301 investigation into alleged excess capacity as one factor in the timing. An official told PTI legal scrubbing could take two to three months.\n\nAccounts of Miami differ. The US Trade Representative said talks on an interim first phase are substantially concluded. ABC’s markets blog said Trump and Modi signed a deal that Trump valued at “at least $US500 billion”, and The Statesman headlined a signing.\n\nThe US duty on most Indian goods is 10%. A separate inquiry has proposed 25%, and 17% with a deal. Neither is final.",
+   "when": "Mon 14 Dec, Miami and Delhi",
+   "why": "The number exporters care about most, the US tariff rate, is still open, and reports disagree on what was actually signed.",
    "keyPoints": [
-    "Both sides say talks on the interim first phase are substantially concluded.",
-    "India is to cut or remove tariffs on US industrial goods and many farm products.",
-    "Dairy, meat, poultry, cereals and genetically modified food get no Indian duty relief.",
-    "The final text is still to be signed and the US rate on Indian goods is not settled."
+    "Agrawal says the two sides are “very close” but not signing now.",
+    "The US Section 301 inquiry and legal scrubbing, which could take two to three months, affect timing.",
+    "Reports differ: some say a deal was signed in Miami, Indian officials say it was not.",
+    "The tariff on Indian goods is 10% now; 25% is proposed, and 17% suggested with a deal."
    ],
    "numbers": [
+    {
+     "v": "2–3 months",
+     "l": "legal scrubbing an official expects"
+    },
     {
      "v": "$500bn",
      "l": "US goods India intends to buy over five years"
     },
     {
+     "v": "10%",
+     "l": "extra US duty on most Indian goods now"
+    },
+    {
      "v": "17%",
-     "l": "tariff suggested for India with a deal; not final"
-    },
-    {
-     "v": "$140.8bn",
-     "l": "two-way trade in 2025-26"
-    },
-    {
-     "v": "2–3 months",
-     "l": "an official’s estimate to finalise the text"
+     "l": "rate suggested with a deal; not final"
     }
    ],
    "developing": true,
-   "short": "Final text still to come",
+   "short": "Signing not yet",
    "know": [
-    "Both governments say the talks are substantially concluded.",
-    "A list of sensitive Indian farm goods is left out.",
-    "The agreement is not yet in force."
+    "India’s commerce secretary says the deal is very close but not being signed now.",
+    "The US says talks on the interim first phase are substantially concluded.",
+    "The US tariff on Indian goods is not settled."
    ],
    "unknown": [
+    "Whether anything was signed in Miami; reports conflict.",
     "The final US tariff on Indian goods.",
-    "Whether 17% would come on top of normal duties.",
-    "When the full text will be published and signed."
+    "When the full text will be published."
    ],
    "next": [
     {
@@ -307,699 +1040,49 @@
        "t": "17"
       }
      ]
-    },
-    {
-     "type": "timeline",
-     "title": "What happens next",
-     "items": [
-      {
-       "d": "5 Jan",
-       "t": "Comments on proposed US tariffs close"
-      },
-      {
-       "d": "25 Jan",
-       "t": "Hearings in Washington"
-      },
-      {
-       "d": "2–3 months",
-       "t": "Estimated time to finalise the text"
-      }
-     ]
     }
    ],
    "tags": [
     "India",
     "Trade",
     "US",
-    "G20"
+    "Tariffs"
    ],
    "related": [
-    "explain-deal",
-    "modi-g20",
-    "g20-xi"
+    "india-eu-fta",
+    "india-trade-gap",
+    "g20-doral"
    ],
    "full": [
-    "India and the United States have carried their long-running trade talks to the edge of an agreement, though not yet over it.",
-    "## What was announced",
-    "Commerce Minister Piyush Goyal and Greer issued a joint statement in Miami saying that negotiations on an interim first phase of a bilateral trade agreement are substantially concluded. Modi and Trump were meeting on the sidelines of the summit.",
-    "## What India gives",
-    "- Lower or zero tariffs on all US industrial goods and a wide range of food and farm products, according to Greer.",
-    "- An intention to buy about $500 billion of US goods over five years, including energy, aircraft and engines, graphics processors and data-centre equipment, and coking coal.",
-    "## What India holds back",
-    "ThePrint reported that no duty benefit is offered on meat, poultry, dairy, cereals, millets, soy meal, maize, fuel ethanol, certain fruits or genetically modified food. Goyal said the deal protects farm and dairy interests and opens doors for marine products, spices, tea, coffee and processed fruit.",
+    "India and the United States say they are close to an interim trade agreement. What is less clear is what was signed in Miami, and when a final text will appear.",
+    "## What India’s commerce secretary said",
+    "Business Standard reported that Rajesh Agrawal told reporters on Monday: “We are very close on the deal, but not signing now.” He said negotiations are in the last leg, and he listed the US Section 301 investigation into alleged excess capacity among the factors affecting the signing timeline. An unnamed official told PTI that legal scrubbing could take two to three months after the announcement.",
+    "## What the US said",
+    "US Trade Representative Jamieson Greer said India will cut or remove tariffs on all American industrial goods and many farm products and will buy $500 billion of US energy, aircraft, technology and coal over five years. Indian accounts describe the purchases as an intention, subject to availability and commercial terms. India offers no duty relief on dairy, meat, poultry, cereals or genetically modified food.",
+    "## Why the accounts differ",
+    "The joint statement said talks on an interim first phase were substantially concluded. ABC’s markets blog said Trump and Modi had signed a trade deal that Trump valued at “at least $US500 billion” including Boeing purchases, with details “under wraps”. The Statesman’s headline also spoke of a signing. Agrawal’s remarks point the other way. I could not reconcile these accounts.",
     "## The tariff question",
-    "On top of normal rates, most Indian goods now pay a 10% US duty. Steel and aluminium face 50% and auto components 25%, while smartphones, medicines and energy are exempt. A second US investigation has proposed a 25% duty for India and suggested 17% if the two sides reach a deal. A rate of 17% would be lower than the proposal but higher than the 10% paid today.",
-    "## Reactions",
-    "Trump called it one of the largest trade deals and said it involves Boeing aircraft. Modi said the two countries were making new history in their relations. Analysts quoted by Al Jazeera questioned how India could reach $500 billion, and one said much of the detail is still missing.",
-    "## Still open",
-    "Either side may adjust its concessions if the other changes its tariffs. A US law also allows tariffs of up to 100% on big buyers of Russian oil and gas, and Al Jazeera said it is unclear how that would affect India."
+    "Most Indian goods now pay an extra 10% US duty. A separate US investigation has proposed 25% and suggested 17% if there is a deal. Neither is final, and the agreement takes effect only after signature and legal procedures. Comments in the US investigation close on 5 January and hearings open on 25 January."
    ],
    "sources": [
     {
-     "name": "ThePrint: India–US interim trade deal, an explainer",
-     "url": "https://theprint.in/economy/india-us-interim-trade-deal-an-explainer/3126743/"
+     "name": "Business Standard: Very close to India–US trade deal, but not signing now, says commerce secretary",
+     "url": "https://www.business-standard.com/economy/news/very-close-to-india-us-trade-deal-but-not-signing-now-commerce-secretary-126121400855_1.html"
     },
     {
      "name": "US Trade Representative: Ambassador Greer’s statement",
      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
     },
     {
-     "name": "Al Jazeera: US and India announce trade deal at G20 summit",
-     "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+     "name": "ABC News: Markets live, 15 December",
+     "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
     },
     {
      "name": "The Statesman: India, US sign interim agreement in Miami",
      "url": "https://www.thestatesman.com/india/india-us-sign-interim-bilateral-trade-agreement-miami-on-g20-sidelines-1503674468.html"
-    },
-    {
-     "name": "Nation Press: Goyal outlines trade deal gains",
-     "url": "https://www.nationpress.com/national/goyal-outlines-india-us-trade-deal-gains"
     }
    ],
    "alt": "Illustration of a globe with a route marked across it."
-  },
-  {
-   "id": "asansol-mine",
-   "section": "india",
-   "front": true,
-   "rank": 2,
-   "art": "ribbon",
-   "at": "2026-12-15",
-   "geo": {
-    "place": "Asansol",
-    "lat": 23.68,
-    "lon": 86.98
-   },
-   "kicker": "India · West Bengal",
-   "headline": "Toxic gas slows the search for more than 50 miners trapped near Asansol",
-   "dek": "Rescuers had reached only part of the way down by Monday night; two people have been arrested and official counts of the dead and missing differ.",
-   "body": "Rescuers spent Monday trying to reach more than 50 workers trapped at the Chinakuri No. 3 colliery near Asansol, where a blast struck on Sunday evening.\n\nOfficial counts differ. Chief Minister Suvendu Adhikari told the Assembly that at least one worker had died and 57 were trapped. Eastern Coalfields chairman Satish Jha and state minister Ajay Poddar put it at two dead and 51 trapped.\n\nMethane and carbon monoxide have held up the work. Crews had reached about level 19 of 32 on Monday night, when the operation paused, The Federal reported.\n\nPolice have arrested two people from the private company that operates the mine under contract and are looking for others. Union Coal Minister G Kishan Reddy has ordered an inquiry, to follow the rescue.",
-   "when": "Sun–Tue 13–15 Dec",
-   "why": "Dozens of workers are still underground more than a day after the blast, so every hour counts.",
-   "keyPoints": [
-    "More than 50 workers were still trapped on Monday night.",
-    "Counts differ: one or two dead, 51 or 57 trapped.",
-    "Toxic and explosive gases have slowed the rescue.",
-    "Two people have been arrested and an inquiry has been ordered."
-   ],
-   "numbers": [
-    {
-     "v": "51–57",
-     "l": "workers trapped, by differing official counts"
-    },
-    {
-     "v": "19 of 32",
-     "l": "approximate level reached by Monday night"
-    },
-    {
-     "v": "170",
-     "l": "National Disaster Response Force personnel"
-    },
-    {
-     "v": "2",
-     "l": "people arrested"
-    }
-   ],
-   "developing": true,
-   "short": "Rescue continues at Asansol",
-   "know": [
-    "A blast struck the colliery on Sunday evening.",
-    "Three injured workers were taken to a Kolkata hospital.",
-    "Two people have been arrested."
-   ],
-   "unknown": [
-    "The condition of those still underground.",
-    "The exact number dead and missing.",
-    "What set off the explosion."
-   ],
-   "next": [
-    {
-     "d": "Tue 15 Dec",
-     "t": "Rescue operation due to continue"
-    }
-   ],
-   "tags": [
-    "Mining",
-    "West Bengal",
-    "Safety"
-   ],
-   "full": [
-    "An explosion at a state-owned coal mine in West Bengal has turned into a long and difficult rescue.",
-    "## What happened",
-    "The blast struck at about 7pm on Sunday at the Chinakuri No. 3 colliery in the Kulti area. The mine belongs to Eastern Coalfields and is worked by Innovative Mining Project, a private developer and operator.",
-    "## The rescue",
-    "About 17 rescue teams and 170 National Disaster Response Force personnel have been deployed, along with state responders. A specialist team from Nagpur was flown in and another came from Dhanbad. A damaged ventilation fan has been restored, but work in the affected zone can begin only when gas levels are within safe limits.",
-    "Estimates of the time still needed have varied, from about 10 hours to at least a day.",
-    "## The survivors",
-    "Five workers were brought out on Sunday night. Two of them died, and three with fractures and burns were moved to SSKM Hospital in Kolkata.",
-    "## Accountability",
-    "Police have made two arrests in a case naming seven people. Adhikari has said compensation will follow the rescue and that Modi is following the operation from abroad. Taipei Times reported that protesters ransacked a mine office. The Week reported that some miners say safety warnings were ignored; that has not been verified."
-   ],
-   "sources": [
-    {
-     "name": "The Federal: Asansol mine blast, live updates",
-     "url": "https://thefederal.com/category/states/east/west-bengal/asansol-mine-blast-live-updates-266196"
-    },
-    {
-     "name": "The Statesman: Suvendu says rescue will take at least 24 hours more",
-     "url": "https://www.thestatesman.com/cities/kolkata/asansol-mine-blast-suvendu-warns-of-delays-says-rescue-will-take-at-least-24-hours-more-1503674408.html"
-    },
-    {
-     "name": "ThePrint: Probe into lapses to follow rescue, says coal minister",
-     "url": "https://theprint.in/india/probe-into-lapses-at-chinakuri-mine-explosion-to-follow-rescue-ops-union-coal-minister/3126403/"
-    },
-    {
-     "name": "The Week: Chinakuri blast updates",
-     "url": "https://www.theweek.in/news/india/2026/12/14/chinakuri-mine-explosion-rescue-operations.html"
-    },
-    {
-     "name": "Taipei Times: Rescue efforts after mine blast in India",
-     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869509"
-    }
-   ],
-   "alt": "Illustration of a ribbon."
-  },
-  {
-   "id": "g20-putin",
-   "section": "world",
-   "front": true,
-   "rank": 3,
-   "art": "capitol",
-   "at": "2026-12-14",
-   "geo": {
-    "place": "Miami",
-    "lat": 25.81,
-    "lon": -80.35
-   },
-   "kicker": "World · G20",
-   "headline": "Putin tells the G20 his war is no invasion, and European leaders hit back",
-   "dek": "Speaking by video to the Miami summit, Russia’s president set conditions for peace; Britain, France, Germany and Italy pressed him to end the war.",
-   "body": "Russian President Vladimir Putin used a video address to the G20 near Miami on Monday to deny that the war in Ukraine was an invasion, calling it a matter of self-determination. He said Ukraine’s leaders must confirm their legitimacy before any peace treaty, and attacked Western sanctions.\n\nThe replies were blunt. British Prime Minister Andy Burnham urged him to end the war now. French President Emmanuel Macron said Moscow could get sanctions lifted by ending the war it started. Italy’s Giorgia Meloni called on him to come to the negotiating table, and German Chancellor Friedrich Merz asked Foreign Minister Sergey Lavrov, who attended, how many more Russian soldiers he would sacrifice.\n\nTrump, the host, urged both sides to stop. Ukraine, which was not invited, called the speech a stream of lies.",
-   "when": "Mon 14 Dec, Miami",
-   "why": "It was Putin’s chance to address Western leaders directly, and it showed how far apart the two sides remain.",
-   "keyPoints": [
-    "Putin addressed the summit by video and denied that Russia invaded Ukraine.",
-    "He questioned the legitimacy of Ukraine’s leadership ahead of any treaty.",
-    "European leaders told him directly to end the war.",
-    "Trump urged both Russia and Ukraine to stop fighting."
-   ],
-   "numbers": [
-    {
-     "v": "20+",
-     "l": "leaders who did not mention Russia or Ukraine"
-    },
-    {
-     "v": "3",
-     "l": "holiday pauses Trump has announced"
-    },
-    {
-     "v": "2022",
-     "l": "year Russia’s full-scale invasion began"
-    }
-   ],
-   "tags": [
-    "G20",
-    "Russia",
-    "Ukraine"
-   ],
-   "related": [
-    "ukraine-holiday-truce",
-    "explain-truce",
-    "g20-xi"
-   ],
-   "full": [
-    "Russia’s president did not come to Florida, but he was heard there.",
-    "## What Putin said",
-    "Speaking from Valdai, he said the conflict was about the right of people to self-determination and not about an invasion. He welcomed calls for a peace treaty but said Kyiv would first have to confirm its legitimacy through its Constitutional Court. He also said sanctions had cost Europe industry.",
-    "## The reply",
-    "Burnham said Britain seeks neither escalation nor Russia’s strategic defeat, and asked Putin to end the war, something only he could do. Macron said the way to lift sanctions was simple. Meloni asked him to negotiate. Merz turned to Lavrov, who was in the room, and raised Russia’s battlefield losses.",
-    "## Ukraine’s answer",
-    "President Volodymyr Zelensky, who was not on the guest list, thanked leaders who stood up to Putin. Foreign Minister Andrii Sybiha dismissed the address as a string of lies.",
-    "## The host",
-    "Trump, who invited Putin to take part, urged Russia and Ukraine to end what he called a ridiculous war and said that it takes two to reach a deal. He also announced that both had agreed to a third holiday pause.",
-    "## What it leaves",
-    "The Kyiv Independent reported that the summit exposed divisions on the war and on the world economy. A large group of leaders did not mention Russia or Ukraine at all."
-   ],
-   "sources": [
-    {
-     "name": "Euronews: Putin hits out at sanctions and denies invasion",
-     "url": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit"
-    },
-    {
-     "name": "The Moscow Times: Putin defends invasion as self-determination",
-     "url": "https://www.themoscowtimes.com/2026/12/14/putin-defends-ukraine-invasion-as-self-determination-in-g20-speech-a812516"
-    },
-    {
-     "name": "WSLS (AP): Europeans hit back hard at Putin",
-     "url": "https://www.wsls.com/news/politics/2026/12/14/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard/"
-    },
-    {
-     "name": "The Kyiv Independent: G20 summit exposes divisions",
-     "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"
-    }
-   ],
-   "alt": "Illustration of a domed government building."
-  },
-  {
-   "id": "ukraine-holiday-truce",
-   "section": "world",
-   "front": true,
-   "rank": 4,
-   "art": "olive",
-   "at": "2026-12-14",
-   "geo": {
-    "place": "Kyiv",
-    "lat": 50.45,
-    "lon": 30.52
-   },
-   "kicker": "World · Ukraine",
-   "headline": "Russia and Ukraine accept a third holiday pause, but the dates do not quite match",
-   "dek": "Trump describes three breaks in the fighting adding up to nine days; the windows set out by Russia’s defence ministry each run for about 48 hours.",
-   "body": "Russia and Ukraine have accepted a third holiday pause in the war, Trump said on Monday, adding a Christmas break to two announced last week.\n\nHis dates are 24–26 December, 31 December to 2 January and 6–8 January. Russia’s defence ministry has confirmed pauses, but in narrower terms: roughly 48 hours each, starting at 11.01pm Kyiv time on 23 December, 30 December and 5 January, the Kyiv Independent reported.\n\nThe ministry’s windows would halt artillery, missiles, aircraft and long-range and drone strikes.\n\nZelensky backed the plan after a call with Trump. A swap of about 1,700 prisoners from each side is also due this week.\n\nEarlier short truces mostly failed to hold, with each side accusing the other of thousands of breaches.",
-   "when": "Mon 14 Dec",
-   "why": "These would be the most extensive holiday pauses of the war if both armies observe them.",
-   "keyPoints": [
-    "A third pause, over Christmas, has been added to two announced last week.",
-    "Trump’s dates and the Russian ministry’s windows differ in length.",
-    "About 1,700 prisoners from each side are due to be exchanged.",
-    "Earlier short truces largely broke down."
-   ],
-   "numbers": [
-    {
-     "v": "3",
-     "l": "holiday pauses announced"
-    },
-    {
-     "v": "48 hrs",
-     "l": "length of each window set out by Russia"
-    },
-    {
-     "v": "1,702",
-     "l": "prisoners due to be freed by each side"
-    }
-   ],
-   "developing": true,
-   "short": "Truce dates and prisoner swap",
-   "know": [
-    "Both sides have accepted holiday pauses.",
-    "Russia’s defence ministry has published its windows.",
-    "A prisoner exchange is expected."
-   ],
-   "unknown": [
-    "Which version of the dates will apply on the ground.",
-    "Whether the guns will actually fall silent.",
-    "The exact time of the prisoner exchange."
-   ],
-   "visuals": [
-    {
-     "type": "timeline",
-     "title": "Russia’s windows, Kyiv time",
-     "items": [
-      {
-       "d": "23–25 Dec",
-       "t": "11.01pm to 11.01pm"
-      },
-      {
-       "d": "30 Dec–1 Jan",
-       "t": "11.01pm to 11.01pm"
-      },
-      {
-       "d": "5–7 Jan",
-       "t": "11.01pm to 11.01pm"
-      }
-     ]
-    }
-   ],
-   "next": [
-    {
-     "d": "15–16 Dec",
-     "t": "Prisoner exchange expected"
-    },
-    {
-     "d": "23 Dec",
-     "t": "First window due to begin at night"
-    }
-   ],
-   "tags": [
-    "Ukraine",
-    "Russia",
-    "Ceasefire"
-   ],
-   "related": [
-    "explain-truce",
-    "g20-putin"
-   ],
-   "full": [
-    "Pauses over the winter holidays are now agreed in principle, though the fine print leaves room for dispute.",
-    "## What Trump announced",
-    "He said Putin agreed to stop fighting from 24 to 26 December, after earlier announcing pauses from 31 December to 2 January and from 6 to 8 January. Zelensky, who spoke with him for about 50 minutes on Friday, supports them.",
-    "## What Russia confirmed",
-    "The defence ministry’s windows run from 11.01pm on the eve of each period and last two days, ending at 11.01pm on 25 December, 1 January and 7 January. That is shorter than the three full days each that Trump’s dates suggest.",
-    "## The prisoners",
-    "Trump said more than 3,400 soldiers would be exchanged, about 1,700 from each side. A Kremlin aide had earlier named Tuesday and Wednesday as the days.",
-    "## Why caution is warranted",
-    "A short Easter pause in April ended with both sides reporting thousands of violations. Jared Kushner, the US envoy, said the holiday arrangement would be the most extensive of its kind if observed. None of the pauses ends the war.",
-    "## Meanwhile, the fighting",
-    "On Sunday Zelensky said Russia had used about 1,740 drones, nearly 1,500 aerial bombs and more than 80 missiles over the previous week, according to The Associated Press. He has warned partners against welcoming Russia back while it tries to cut Ukraine’s power in winter, and says the country needs more American Patriot interceptors."
-   ],
-   "sources": [
-    {
-     "name": "Kyiv Independent: Russia confirms ceasefire for the holidays",
-     "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
-    },
-    {
-     "name": "ABC 33/40: Trump says Putin agreed to a third holiday ceasefire",
-     "url": "https://abc3340.com/news/nation-world/president-donald-trump-says-russia-putin-agreed-to-3rd-ukraine-holiday-ceasefire-for-traditional-christmas-new-years-orthodox-g20-summit-florida-ukraine-zelenskyy-prisoner-exchange-soldiers"
-    },
-    {
-     "name": "Axios: Putin, Zelensky and Trump on the holiday ceasefire",
-     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
-    },
-    {
-     "name": "Al Jazeera: Russia and Ukraine agree holiday ceasefire, will it hold?",
-     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
-    },
-    {
-     "name": "Philadelphia Inquirer (AP): Zelensky warns against welcoming Russia back",
-     "url": "https://www.inquirer.com/news/nation-world/zelensky-ukraine-russia-europe-international-stage-20261213.html"
-    }
-   ],
-   "alt": "Illustration of an olive branch."
-  },
-  {
-   "id": "inflation-nov",
-   "section": "markets",
-   "front": true,
-   "rank": 5,
-   "art": "chart",
-   "at": "2026-12-14",
-   "type": "data",
-   "geo": {
-    "place": "New Delhi",
-    "lat": 28.61,
-    "lon": 77.21
-   },
-   "kicker": "Economy · Prices",
-   "headline": "Inflation edges up to 6.17%, above the Reserve Bank’s limit for a second month",
-   "dek": "Food prices rose 9.04% from a year earlier, led by onions, garlic and sugar; the headline figure was lower than economists had expected.",
-   "body": "Consumer prices in November were 6.17% higher than a year earlier, up from 6.09% in October, according to official data released on Monday.\n\nThat is below the 6.30% median in a Reuters poll, but above the Reserve Bank of India’s 6% upper tolerance limit for a second month.\n\nFood did much of the pushing, rising 9.04%. Onions were up 118%, garlic 66% and sugar 33%, while tomatoes and potatoes were cheaper than a year ago. Villages felt it more: rural inflation was 6.74% against 5.46% in towns.\n\nWholesale inflation eased to 11.92% from 12.29%.\n\nThe central bank raised its key rate to 6% on 4 December. Minutes of that meeting are due on Friday.",
-   "when": "Mon 14 Dec",
-   "why": "A reading above the limit keeps pressure on interest rates, and on the cost of floating-rate loans.",
-   "keyPoints": [
-    "Retail inflation was 6.17% in November against 6.09% in October.",
-    "Food inflation rose to 9.04%.",
-    "The reading was under the 6.30% economists had pencilled in.",
-    "Wholesale inflation slowed to 11.92%."
-   ],
-   "numbers": [
-    {
-     "v": "6.17%",
-     "l": "consumer inflation, November"
-    },
-    {
-     "v": "9.04%",
-     "l": "food inflation"
-    },
-    {
-     "v": "6.74%",
-     "l": "rural inflation; urban was 5.46%"
-    },
-    {
-     "v": "11.92%",
-     "l": "wholesale inflation"
-    }
-   ],
-   "visuals": [
-    {
-     "type": "bars",
-     "title": "Price rise on a year earlier, November, %",
-     "max": 10,
-     "items": [
-      {
-       "l": "Food",
-       "v": 9.04,
-       "t": "9.04"
-      },
-      {
-       "l": "Rural",
-       "v": 6.74,
-       "t": "6.74"
-      },
-      {
-       "l": "All consumer prices",
-       "v": 6.17,
-       "t": "6.17"
-      },
-      {
-       "l": "Urban",
-       "v": 5.46,
-       "t": "5.46"
-      },
-      {
-       "l": "RBI upper limit",
-       "v": 6,
-       "t": "6.00"
-      }
-     ]
-    }
-   ],
-   "next": [
-    {
-     "d": "Fri 18 Dec",
-     "t": "Minutes of the Reserve Bank’s rate meeting"
-    },
-    {
-     "d": "12 Jan",
-     "t": "December inflation data"
-    }
-   ],
-   "tags": [
-    "Inflation",
-    "RBI",
-    "Economy"
-   ],
-   "related": [
-    "india-markets"
-   ],
-   "full": [
-    "Inflation rose again in November, though by less than feared.",
-    "## The numbers",
-    "The consumer price index rose 6.17% over the year, a touch faster than October’s 6.09%. Economists polled by Reuters had a median estimate of 6.30%.",
-    "## Food",
-    "Food inflation climbed to 9.04% from 8.94%. Onions were 117.87% dearer than a year earlier, garlic 65.84% and sugar 32.64%. Tomatoes fell 19.23% and potatoes 16.73%.",
-    "## Town and country",
-    "Rural households faced inflation of 6.74%, well above the 5.46% recorded in urban areas.",
-    "## Wholesale prices",
-    "The wholesale price index, which tracks prices before they reach shoppers, was up 11.92% on a year earlier, slower than October’s 12.29%.",
-    "## The rate outlook",
-    "The Reserve Bank targets 4% inflation with a ceiling of 6%, and prices have run above the target for six months. It raised the repo rate by half a point to 6% on 4 December and forecast inflation of 6.3% for the October–December quarter and 5.3% for the financial year. What it does next will depend on the data that follow.",
-    "## What it means for households",
-    "Changes in the policy rate usually pass into floating-rate home and car loans over time, so borrowers may see instalments or loan terms rise after the latest increase. Savers can gain if banks lift deposit rates. Neither happens automatically or all at once, so check the terms of your own loan."
-   ],
-   "sources": [
-    {
-     "name": "Angel One: Retail inflation climbs to 6.17% in November",
-     "url": "https://www.angelone.in/news/economy/india-s-retail-inflation-climbs-to-6-17-in-november-2026"
-    },
-    {
-     "name": "BusinessNewsWeek: Retail inflation rises to 6.17%, food at 9.04%",
-     "url": "https://businessnewsweek.in/business/retail-inflation-rises-to-6-17-pc-in-november-2026-food-inflation-at-9-04-pc/"
-    },
-    {
-     "name": "News On AIR: Wholesale inflation eases to 11.92% in November",
-     "url": "https://newsonair.gov.in/wholesale-inflation-eases-to-11-92-in-november/"
-    }
-   ],
-   "alt": "Illustration of a rising chart line."
-  },
-  {
-   "id": "gansu-quake",
-   "section": "world",
-   "front": true,
-   "rank": 6,
-   "art": "radar",
-   "at": "2026-12-15",
-   "geo": {
-    "place": "Huining County, Gansu",
-    "lat": 35.69,
-    "lon": 105.05
-   },
-   "kicker": "World · China",
-   "headline": "China earthquake death toll passes 60 as rescuers work in freezing weather",
-   "dek": "Thousands of homes in Gansu province are damaged or destroyed, snow has fallen and temperatures are forecast to drop much further this week.",
-   "body": "At least 62 people are now known to have died in the earthquake in north-western China, 60 in Gansu province and two in neighbouring Ningxia. More than 120 others were injured.\n\nMore than 6,300 houses have been damaged or destroyed. Over 1,000 rescuers have been sent, and the emergency response level has been raised.\n\nThe weather is now a second threat. Snow and sub-zero temperatures are hampering the search and leaving survivors exposed, with lows of minus 14C forecast by Saturday.\n\nOfficials’ earlier estimates suggested dozens of people were under rubble. Casualty figures are likely to change as teams reach more villages.",
-   "when": "Mon–Tue 14–15 Dec",
-   "why": "In deep winter, people who survive the collapse of a house can still be lost to the cold.",
-   "keyPoints": [
-    "The death toll is at least 62.",
-    "More than 6,300 houses are damaged or destroyed.",
-    "Snow and freezing temperatures are complicating rescue work.",
-    "The figures may still change."
-   ],
-   "numbers": [
-    {
-     "v": "62",
-     "l": "people confirmed dead"
-    },
-    {
-     "v": "120+",
-     "l": "injured"
-    },
-    {
-     "v": "6,300+",
-     "l": "houses damaged or destroyed"
-    },
-    {
-     "v": "−14C",
-     "l": "low forecast by Saturday"
-    }
-   ],
-   "developing": true,
-   "short": "Search goes on in Gansu",
-   "know": [
-    "The quake killed people in Gansu and Ningxia.",
-    "More than 1,000 rescuers are at work.",
-    "Cold and snow are affecting the region."
-   ],
-   "unknown": [
-    "How many people are still unaccounted for.",
-    "The full scale of damage in remote villages."
-   ],
-   "tags": [
-    "China",
-    "Earthquake",
-    "Disaster"
-   ],
-   "full": [
-    "A strong earthquake has left dozens dead and many families without shelter in one of China’s colder regions.",
-    "The province has suffered far worse before: a quake in 2023 killed at least 151 people, according to Al Jazeera.",
-    "## The toll",
-    "Authorities counted at least 62 dead, 60 of them in Gansu and two in Ningxia, with more than 120 injured. Reports on Monday said around 40 people were believed to be under rubble at one stage.",
-    "## Damage",
-    "More than 6,300 houses were damaged or destroyed, according to official figures reported by Chinese and international outlets.",
-    "## The rescue",
-    "More than 1,000 rescue workers have been deployed and the emergency response was raised to a higher level. Snow and sub-zero temperatures are slowing the work.",
-    "## The cold",
-    "Temperatures are forecast to fall to minus 14C by Saturday, making tents, bedding and heating as urgent as the search itself.",
-    "## Why this region is exposed",
-    "Al Jazeera reported that the quake struck Huining County at 5.13am local time on Monday, only about 10 km down. Chinese state media put its magnitude at 5.8 and the US Geological Survey at 5.4. Several fault zones meet in Gansu, much of it is covered in loose, landslide-prone soil and many rural homes are not built to withstand shaking."
-   ],
-   "sources": [
-    {
-     "name": "Xinhua: Quake death toll rises in Gansu",
-     "url": "https://english.news.cn/20261214/de4912a55af64d4f95aeef61be1bbcd8/c.html"
-    },
-    {
-     "name": "Taipei Times: China quake rescue in freezing weather",
-     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869478"
-    },
-    {
-     "name": "The Nation: China earthquake kills 62",
-     "url": "https://www.nation.com.pk/15-Dec-2026/china-earthquake-kills-62-rescuers-search-survivors-freezing-weather"
-    },
-    {
-     "name": "Al Jazeera: Why the Gansu region is so vulnerable",
-     "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
-    }
-   ],
-   "alt": "Illustration of a radar sweep."
-  },
-  {
-   "id": "g20-xi",
-   "section": "world",
-   "front": true,
-   "rank": 7,
-   "art": "skyline",
-   "at": "2026-12-14",
-   "geo": {
-    "place": "Miami",
-    "lat": 25.81,
-    "lon": -80.35
-   },
-   "kicker": "World · Trade",
-   "headline": "Xi warns against protectionism beside Trump as their dinner nears",
-   "dek": "China’s president defended open trade at the G20; the two leaders dine on Tuesday evening with a tariff truce due to expire on 10 January.",
-   "body": "China’s President Xi Jinping used his turn at the G20 to defend open trade, with Trump seated beside him. “Protectionism cannot protect or nurture new industries or new jobs,” he said.\n\nThe two are due to have dinner on Tuesday evening in Miami, early Wednesday in India. Officials are not expecting announcements. The thing to watch is the two countries’ trade truce, which runs out on 10 January; Trump said late last week that an extension was likely.\n\nTrade filled other meetings too. Trump and Vietnam’s President To Lam signed an agreement on Monday under which Vietnam is to cut tariffs on American industrial goods to zero, along with those on nearly all farm goods, and buy Boeing aircraft.",
-   "when": "Mon–Tue 14–15 Dec",
-   "why": "What the two largest economies decide about tariffs affects prices and supply chains well beyond them, India’s included.",
-   "keyPoints": [
-    "Xi defended free trade in his G20 remarks.",
-    "He and Trump have dinner on Tuesday evening, Miami time.",
-    "Their trade truce expires on 10 January.",
-    "The US and Vietnam signed a trade agreement on Monday."
-   ],
-   "numbers": [
-    {
-     "v": "10 Jan",
-     "l": "US–China truce due to expire"
-    },
-    {
-     "v": "0%",
-     "l": "Vietnam’s tariff on US industrial goods under its deal"
-    },
-    {
-     "v": "Tue",
-     "l": "Trump–Xi dinner, Miami time"
-    }
-   ],
-   "developing": true,
-   "short": "Trump–Xi dinner due",
-   "know": [
-    "Xi has addressed the summit.",
-    "A dinner with Trump is scheduled.",
-    "The truce runs to 10 January."
-   ],
-   "unknown": [
-    "Whether the truce will be extended, and on what terms.",
-    "Whether anything will be announced after the dinner."
-   ],
-   "next": [
-    {
-     "d": "Tue 15 Dec",
-     "t": "Trump–Xi dinner in Miami"
-    },
-    {
-     "d": "10 Jan",
-     "t": "US–China trade truce expires"
-    }
-   ],
-   "tags": [
-    "G20",
-    "China",
-    "US",
-    "Trade"
-   ],
-   "related": [
-    "g20-putin",
-    "india-us-deal"
-   ],
-   "full": [
-    "Trade ran through the G20’s first day, with the leaders of the two largest economies side by side and their most important meeting still to come.",
-    "## What Xi said",
-    "Xi told leaders that unfettered trade is vital and argued that shutting markets would not produce the new industries or jobs that governments want. He said it with his host, whose government has leaned heavily on tariffs, seated beside him.",
-    "## The dinner",
-    "Trump is hosting Xi on Tuesday evening, at the close of the summit. US officials have played down the chance of announcements. Trump has said his talks would take in trade as well as war and peace.",
-    "For businesses and markets the main question is the truce that has kept a lid on the tariff fight between the two countries. It expires on 10 January, less than four weeks away. Trump said last week that he expected it to be extended.",
-    "## The Vietnam agreement",
-    "On Monday Trump also signed a trade agreement with To Lam. Vietnam agreed to remove tariffs on US industrial goods and on nearly all farm products, and to buy Boeing planes.",
-    "## Why India is watching",
-    "India announced its own interim trade terms with Washington on the same day. The tariffs that its Asian competitors face in the American market will help decide how much that deal is worth to Indian exporters."
-   ],
-   "sources": [
-    {
-     "name": "Yahoo Finance: Xi calls out protectionism while seated next to Trump",
-     "url": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html"
-    },
-    {
-     "name": "Yahoo Finance: Trump says US and Vietnam sign trade deal",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-vietnam-sign-204526018.html"
-    },
-    {
-     "name": "People’s Daily: Xi at the G20 summit",
-     "url": "https://en.people.cn/n3/2026/1215/c90000-20529326.html"
-    }
-   ],
-   "alt": "Illustration of a city skyline."
   },
   {
    "id": "india-markets",
@@ -1014,33 +1097,33 @@
     "lat": 18.93,
     "lon": 72.83
    },
-   "kicker": "Markets · Monday’s close",
-   "headline": "Indian shares end flat and the rupee gains before Wall Street slides",
-   "dek": "The Nifty inched up and the Sensex barely moved on Monday; US indices then fell more than 1% and Asian markets opened lower on Tuesday.",
-   "body": "India’s main indices ended Monday almost where they started. The Nifty 50 rose 9.70 points to 25,931.50, the Sensex slipped 2.64 points to 84,602.55 and Bank Nifty fell 0.25% to 64,391.65, all after recovering from deeper losses.\n\nDrug makers held up; auto parts, airlines and banks lagged. The rupee gained 32 paise to close at 92.19 to the dollar.\n\nThe mood abroad then soured. The S&P 500 fell 1.15%, the Dow 1.01% and the Nasdaq 1.18% as doubts about artificial-intelligence spending returned. Asian shares were lower early on Tuesday, with South Korean chipmakers under pressure.\n\nAhead: India’s November trade figures on Tuesday and the Reserve Bank’s meeting minutes on Friday.\n\nThis is descriptive data, not investment advice.",
-   "when": "Mon–Tue 14–15 Dec",
-   "why": "A weak lead from overseas could test Indian shares at the open after a flat Monday.",
+   "kicker": "Markets · Tuesday’s close",
+   "headline": "Indian shares slip as banks and energy stocks fall, and the rupee firms to 91.99",
+   "dek": "The Nifty ended 0.12% lower and the Sensex 0.17% lower on Tuesday, with Wall Street worries pointing to a soft start across Asia on Wednesday.",
+   "body": "Indian shares closed slightly lower on Tuesday. The Nifty 50 fell 0.12% to 25,900.60 and the Sensex 0.17% to 84,459.91, while the Bank Nifty lost 0.48% to 64,081.75, according to InvestSights data.\n\nAuto components led the sectors, up 1.5%, while oil, gas and energy shares fell 1.4%. GAIL dropped 7.1% and Patanjali Foods 6.9%; Central Mine Planning & Design Institute rose 9.1%.\n\nFewer than half of stocks rose, with the feed’s bull share at 46.1%. The rupee ended at 91.99 per dollar, 0.2% stronger. Gold rose 1.1% to $3,727.10 an ounce and crude fell about 1% to $76.04 a barrel in the same feed.\n\nABC’s markets blog said Wall Street lost more ground overnight and Australian futures pointed lower.",
+   "when": "Tue 15 Dec close",
+   "why": "A flat-to-lower Indian market masks sharp moves in single stocks, and the global tone has turned cautious.",
    "keyPoints": [
-    "The Nifty closed at 25,931.50, up 0.04%.",
-    "The rupee strengthened to 92.19 a dollar.",
-    "The three main US indices fell more than 1% on Monday.",
-    "Asian markets were down early on Tuesday."
+    "The Nifty closed at 25,900.60, down 0.12%; the Sensex at 84,459.91, down 0.17%.",
+    "Bank Nifty fell 0.48% to 64,081.75; auto components rose 1.5% while energy fell 1.4%.",
+    "The rupee strengthened 0.2% to 91.99 per dollar; gold rose 1.1% and crude fell about 1%.",
+    "Wall Street lost more ground overnight, ABC reported, and Australian futures pointed lower."
    ],
    "numbers": [
     {
-     "v": "25,931.50",
-     "l": "Nifty 50 close, Monday"
+     "v": "25,900.60",
+     "l": "Nifty 50 close, Tuesday"
     },
     {
-     "v": "92.19",
+     "v": "91.99",
      "l": "rupees per dollar at close"
     },
     {
-     "v": "−1.15%",
-     "l": "S&P 500, Monday"
+     "v": "46.1%",
+     "l": "share of stocks that rose, per InvestSights"
     },
     {
-     "v": "55.3",
+     "v": "56.2",
      "l": "InvestSights sentiment score"
     }
    ],
@@ -1052,11 +1135,17 @@
      "type": "movers"
     }
    ],
+   "tags": [
+    "Markets",
+    "Rupee",
+    "Stocks"
+   ],
+   "related": [
+    "wall-street",
+    "india-trade-gap",
+    "hormuz-mines"
+   ],
    "next": [
-    {
-     "d": "Tue 15 Dec",
-     "t": "November trade figures"
-    },
     {
      "d": "Thu 17 Dec",
      "t": "European Central Bank decision"
@@ -1066,53 +1155,30 @@
      "t": "Reserve Bank minutes; Bank of Japan decision"
     }
    ],
-   "tags": [
-    "Markets",
-    "Rupee",
-    "Stocks"
-   ],
-   "related": [
-    "inflation-nov",
-    "ai-selloff"
-   ],
    "full": [
-    "Monday brought a recovery from early losses that finished nowhere much.",
-    "## The close",
-    "The Nifty opened at 25,989.15, fell as low as 25,798.10 and finished at 25,931.50. The Sensex moved between 84,098.32 and 84,980.45. Bank Nifty lost 161.25 points.",
-    "## Winners and losers",
-    "BusinessToday listed Sun Pharma, Bajaj Finserv and Mahindra & Mahindra among the Sensex gainers, and Trent, ITC, Infosys, IndiGo, TCS and State Bank of India among the losers. In InvestSights data for the wider Nifty 500, Avanti Feeds rose 11.09% and Tata Communications 8.64%, while Ola Electric fell 7.16% and Swiggy 5.99%.",
-    "## Sentiment",
-    "InvestSights scored sentiment at 55.3, which it labels mild optimism, although only 40.1% of stocks rose. Pharma and healthcare was the strongest sector. The market regulator, SEBI, is meanwhile reviewing its rules on margin trading.",
-    "## Commodities",
-    "In the same data gold was $3,705.70 an ounce, down 1.35%, and crude $77.50 a barrel, up 1.55%.",
-    "## Overseas",
-    "Nvidia fell 3.16% in New York. Early on Tuesday the broad MSCI index of Asia-Pacific shares was down around half a percent and Korea’s Kospi had lost 1% or more, led lower by SK Hynix and Samsung.",
-    "## The rest of the week",
-    "Traders are watching November trade figures on Tuesday, decisions from the European Central Bank and the Bank of England on Thursday, and then the Bank of Japan and the minutes of the Reserve Bank’s meeting on Friday."
+    "Indian equities ended a quiet Tuesday slightly lower as banks and energy stocks slipped.",
+    "## Indices and sectors",
+    "The Nifty 50 closed at 25,900.60, down 30.9 points, and the Sensex at 84,459.91, down 142.64 points. The Bank Nifty fell 309.9 points to 64,081.75. InvestSights’ digest named auto components (up 1.5%), diversified (up 1.4%), IT (up 0.9%) and airlines (up 0.9%) among the stronger sectors, with oil, gas and energy down 1.4% and financial services down 0.1%.",
+    "## Stocks that moved",
+    "Among the Nifty 500’s biggest gainers were Central Mine Planning & Design Institute (up 9.1% to ₹209.69), SPR Auto Technologies (up 7.8%) and SJVN (up 6.7%). The biggest losers were GAIL (down 7.1% to ₹186.65), Patanjali Foods (down 6.9%) and Nuvoco Vistas (down 5.7%).",
+    "## Currency and commodities",
+    "The rupee closed at 91.99 per dollar, 0.2% firmer, in InvestSights’ readings. The same feed has gold up 1.1% at $3,727.10 an ounce, silver up 2.1% at $42.90, crude down 1% at $76.04 a barrel and copper up 0.2%. Commodity readings can differ from official settlements.",
+    "## Regulation in the news",
+    "InvestSights’ digest listed several items from the market regulator SEBI on Tuesday, including a report that proceedings against Axis Securities were settled for ₹2.51 crore, a proposal to set up a pre-IPO trading platform and AI tools to spot pump-and-dump schemes earlier.",
+    "## The global backdrop",
+    "ABC’s markets blog said Wall Street lost more ground overnight despite a tepid recovery in technology shares, that several large brokers are cutting their 2027 forecasts for the S&P 500, and that Australian futures pointed to a fourth straight losing session. Market sentiment in InvestSights’ index was 56.2, labelled mild optimism, though the share of stocks that rose was 46.1%."
    ],
    "sources": [
     {
-     "name": "BusinessToday: Sensex and Nifty close on a flat note",
-     "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14"
-    },
-    {
-     "name": "Daily Excelsior: Rupee rises 32 paise to close at 92.19",
-     "url": "https://www.dailyexcelsior.com/rupee-rises-32-paise-to-close-at-92-19-against-us-dollar/"
-    },
-    {
-     "name": "Yahoo Finance: US stocks on Monday",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-    },
-    {
-     "name": "Swissinfo (Bloomberg): Asian stocks drop, markets wrap",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-drop-as-oracle-fails-to-ease-ai-woes:-markets-wrap/92541958"
-    },
-    {
-     "name": "InvestSights: market data for 14 December",
+     "name": "InvestSights: market data and digest for 15 December",
      "url": "https://investsights.in"
+    },
+    {
+     "name": "ABC News: Markets live, Wall Street worries drive another losing session",
+     "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
     }
    ],
-   "alt": "Illustration of a market bell."
+   "alt": "Illustration of a trading-floor bell."
   },
   {
    "id": "israel-inquiry",
@@ -1120,758 +1186,607 @@
    "front": true,
    "rank": 9,
    "art": "dome",
-   "at": "2026-12-14",
+   "at": "2026-12-15",
    "geo": {
     "place": "Jerusalem",
     "lat": 31.78,
     "lon": 35.22
    },
-   "kicker": "World · Middle East",
-   "headline": "Israel’s cabinet approves a state inquiry into the failures of 7 October",
-   "dek": "The five-member commission will be chosen by the Supreme Court president; Netanyahu calls it a political whitewash, while bereaved families welcome it.",
-   "body": "Israel’s cabinet voted unanimously on Monday to set up a state commission of inquiry into the failures around the Hamas-led attack of 7 October 2023.\n\nSupreme Court President Yitzhak Amit will appoint its five members. They will examine events from August 2014 to January 2026, and are to deliver an interim report within a year and a final one within two.\n\nThe commission can summon witnesses and search for evidence, but it cannot convict anyone, and its recommendations are not binding.\n\nFormer Prime Minister Benjamin Netanyahu, who had favoured a body appointed by politicians, called it a “political whitewash”. Bereaved families welcomed the decision, and polls have shown more than 70% of the public in favour.",
-   "when": "Mon 14 Dec",
-   "why": "It is the strongest tool Israel has for assigning responsibility for the worst day in its recent history.",
+   "kicker": "World · Israel",
+   "headline": "Israel’s new government starts undoing Netanyahu-era laws as the 7 October inquiry takes shape",
+   "dek": "The Knesset repealed a law weakening the attorney general by 59 votes to 40, while the Supreme Court president prepares to name five members of the state commission.",
+   "body": "Israel’s Knesset voted 59 to 40 to repeal a law that would have let ministers disregard the attorney general’s binding legal opinions, the Times of Israel reported. Public Security Minister Yair Golan said the government will also move to repeal earlier coalition laws on media licensing and police investigations.\n\nPrime Minister Gadi Eisenkot formally fired Tzachi Braverman, Benjamin Netanyahu’s former chief of staff, who had been on leave during a probe into a 2024 leak of classified documents to Bild.\n\nOn the state inquiry into 7 October, President Isaac Herzog and Supreme Court President Isaac Amit discussed the need for broad public trust. Amit is to choose the five members. Netanyahu opposes the inquiry.\n\nIn Ramallah, EU foreign policy chief Kaja Kallas warned that a delay to Palestinian elections would affect future aid.",
+   "when": "Mon–Tue 14–15 Dec",
+   "why": "The new government is reversing the legal changes of its predecessor while the body that will judge the failures of 7 October is still being formed.",
    "keyPoints": [
-    "The cabinet approved a state commission without dissent.",
-    "The Supreme Court president appoints its five members.",
-    "It cannot convict and its recommendations are advisory.",
-    "Netanyahu rejects it; bereaved families welcome it."
+    "The Knesset repealed the attorney-general law, 59 to 40.",
+    "Golan says laws on media licensing and police investigations are next.",
+    "Supreme Court President Isaac Amit will pick the five commission members; Netanyahu opposes the inquiry.",
+    "Eisenkot fired Netanyahu’s former chief of staff, Tzachi Braverman."
+   ],
+   "numbers": [
+    {
+     "v": "59–40",
+     "l": "Knesset vote repealing the attorney-general law"
+    },
+    {
+     "v": "5",
+     "l": "members of the state commission, chosen by the Supreme Court president"
+    },
+    {
+     "v": "3",
+     "l": "areas of Netanyahu-era law targeted: attorney general, media licensing, police investigations"
+    },
+    {
+     "v": "7 Oct",
+     "l": "the attack the commission will examine"
+    }
+   ],
+   "developing": true,
+   "short": "Inquiry panel to be named",
+   "know": [
+    "The Knesset repealed the attorney-general law by 59 to 40.",
+    "Amit, the Supreme Court president, will choose the five members of the commission.",
+    "Eisenkot fired Netanyahu’s former chief of staff."
+   ],
+   "unknown": [
+    "Who will sit on the commission, and when it starts work.",
+    "Whether the repeal of media and police laws passes.",
+    "What Netanyahu’s opposition will do next."
+   ],
+   "tags": [
+    "Israel",
+    "7 October",
+    "Knesset"
+   ],
+   "related": [
+    "kremlin-g20"
+   ],
+   "full": [
+    "Israel’s government of Prime Minister Gadi Eisenkot spent the start of the week dismantling laws passed by the previous coalition while the inquiry into 7 October moves towards its first appointments.",
+    "## The attorney general",
+    "The Times of Israel reported that the Knesset passed, 59 to 40, a law repealing legislation that had weakened the attorney general. The earlier law would have let ministers ignore the attorney general’s binding legal opinions. Public Security Minister Yair Golan said on X that the government will move to repeal previous coalition laws on media licensing and police investigations.",
+    "## Braverman fired",
+    "Eisenkot formally fired Tzachi Braverman, the former chief of staff to Netanyahu, the prime minister’s office told the paper. Braverman had been on leave since a probe into the 2024 leak of a classified document to the German paper Bild.",
+    "## The state commission of inquiry",
+    "The cabinet approved a state commission into the failures of 7 October on Monday, and Netanyahu rejected it. President Isaac Herzog and Supreme Court President Isaac Amit discussed on Tuesday the need for broad public trust in the commission. Amit is responsible for choosing its five members.",
+    "## Gaza police training dispute",
+    "Eisenkot’s office denied that training for a Gaza police force had been approved, contradicting accounts from Likud and the Board of Peace, the Times of Israel reported on Monday night.",
+    "## Europe’s message",
+    "Visiting Ramallah, EU foreign policy chief Kaja Kallas warned that a delay in Palestinian elections would affect future aid. With Israel’s Foreign Minister Yair Lapid she spoke of a “new start” in EU–Israel ties. She also said Iran must never have nuclear weapons and that Hamas must be disarmed, while Lapid blamed Hamas for the situation in Gaza and said settler violence must be addressed."
+   ],
+   "sources": [
+    {
+     "name": "The Times of Israel: Live blog, 15 December",
+     "url": "https://www.timesofisrael.com/liveblog-december-15-2026/"
+    },
+    {
+     "name": "The Times of Israel: Eisenkot’s cabinet unanimously approves state inquiry into October 7",
+     "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+    },
+    {
+     "name": "The Times of Israel: Netanyahu rejects Oct 7 state inquiry as a political whitewash",
+     "url": "https://www.timesofisrael.com/netanyahu-rejects-oct-7-state-inquiry-as-a-political-whitewash-bereaved-families-welcome-probe/"
+    }
+   ],
+   "alt": "Illustration of a golden dome over a city skyline."
+  },
+  {
+   "id": "kremlin-g20",
+   "section": "world",
+   "front": false,
+   "rank": 10,
+   "art": "skyline",
+   "at": "2026-12-15",
+   "geo": {
+    "place": "Moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   },
+   "kicker": "World · Russia",
+   "headline": "Kremlin brushes off Europe’s G20 criticism of Putin as proof that Europe will not compromise",
+   "dek": "UK Prime Minister Andy Burnham led the criticism after Putin’s video address, in which he denied the war is an invasion and said Russia is ready to work on a settlement.",
+   "body": "The Kremlin said on Tuesday that Europe’s criticism of Vladimir Putin at the G20 was what it had expected, Reuters reported. Spokesman Dmitry Peskov accused Europeans of “totally rejecting Russia” and said they speak of negotiations while still arming Ukraine.\n\nPutin addressed the summit by video link. He denied the war is an illegal invasion, saying its aim is to defend the rights of Russians and Russian speakers, and said Russia is ready to work with Ukraine, the United States and Europe on a settlement.\n\nUK Prime Minister Andy Burnham led the response, putting the responsibility for ending the war on Putin. Germany’s Friedrich Merz, France’s Emmanuel Macron, Italy’s Giorgia Meloni and Canada’s Mark Carney echoed him. Ukrainian officials say Moscow’s terms amount to a demand for capitulation.",
+   "when": "Mon–Tue 14–15 Dec",
+   "why": "It shows the gap between Moscow’s and Europe’s positions is as wide as ever, even as prisoners are being swapped.",
+   "keyPoints": [
+    "Peskov said the criticism was expected and showed Europe’s refusal to understand Russia’s position.",
+    "Putin denied the war is an illegal invasion and said Russia is ready to work on a settlement.",
+    "Burnham, Merz, Macron, Meloni and Carney criticised Putin at the summit.",
+    "Ukraine does not appear in the final G20 declaration, per Al Jazeera."
    ],
    "numbers": [
     {
      "v": "5",
-     "l": "members"
+     "l": "Western leaders who criticised Putin at the summit"
     },
     {
-     "v": "1 year",
-     "l": "deadline for an interim report"
+     "v": "0",
+     "l": "mentions of the Ukraine war in the declaration, per Al Jazeera"
     },
     {
-     "v": "2 years",
-     "l": "deadline for the final report"
-    },
-    {
-     "v": "70%+",
-     "l": "public support in polls"
-    }
-   ],
-   "know": [
-    "The cabinet has approved the commission.",
-    "The Supreme Court president appoints members."
-   ],
-   "unknown": [
-    "Who will sit on it.",
-    "Whether politicians will act on its findings."
-   ],
-   "next": [
-    {
-     "d": "Within 1 year",
-     "t": "Interim report due"
-    },
-    {
-     "d": "Within 2 years",
-     "t": "Final report due"
+     "v": "23 Dec",
+     "l": "first Russian holiday-pause window begins"
     }
    ],
    "tags": [
-    "Israel",
-    "Inquiry",
-    "Politics"
+    "Russia",
+    "Ukraine war",
+    "G20"
+   ],
+   "related": [
+    "g20-doral",
+    "ukraine-swap",
+    "explain-swap"
    ],
    "full": [
-    "More than three years after the attack, Israel has committed itself to its most formal kind of investigation.",
-    "## What was decided",
-    "Prime Minister Gadi Eisenkot’s cabinet approved a state commission on Monday without a dissenting vote.",
-    "## How it works",
-    "- Five members, appointed by the president of the Supreme Court.",
-    "- A mandate covering 26 August 2014 to 26 January 2026.",
-    "- Power to summon witnesses and order searches.",
-    "- No power to convict; recommendations are not binding.",
-    "## Who may lead it",
-    "Reports say Esther Hayut, a former Supreme Court president, is expected to be asked to chair it. That has not been confirmed.",
-    "## The politics",
-    "Netanyahu rejected the commission as a political whitewash. Families who lost relatives and had campaigned for an inquiry welcomed the vote. Surveys cited by reporters show a large majority of Israelis back a state commission. Eisenkot, who took office last week, had promised to move early.",
-    "## Why the form matters",
-    "A state commission differs from a panel picked by ministers because a judge chooses who sits on it. That keeps the choice away from those whose own decisions may come under examination, which is why the question of its form has been disputed since the war began.",
-    "## What comes next",
-    "The court president now has to name the chair and members. Given the length of the period under review, the commission’s findings could bear on the conduct of ministers, army commanders and security chiefs across more than a decade."
+    "Moscow’s answer to Europe’s criticism was swift and unyielding: it was exactly what the Kremlin had expected.",
+    "## What Putin said",
+    "Putin spoke to the summit by video link and did not attend. According to The Moscow Times, citing Reuters, he denied that the war was an illegal invasion, said its aim was to uphold the rights of Russians and Russian speakers, and said Russia was ready to work with Ukraine, the United States and Europe on a settlement. The Kyiv Independent’s headline said he also challenged Kyiv’s legitimacy and set new conditions for peace.",
+    "## What European leaders said",
+    "UK Prime Minister Andy Burnham led the criticism, placing responsibility for ending the war on Putin. That contrasted with Trump’s frequent suggestions that Zelensky must do more. Merz, Macron, Meloni and Carney echoed Burnham.",
+    "## The Kremlin’s reply",
+    "Peskov said: “This is the criticism we expected.” He argued that Europeans were “totally rejecting Russia” and refusing to understand its position, and that talking of negotiations while arming Ukraine does not help a peaceful settlement. The Kremlin said it was pleased Putin was able to address the summit thanks to Trump.",
+    "## Where that leaves talks",
+    "European leaders accuse Russia of refusing to compromise, while Ukrainian officials say Moscow’s peace terms amount to a demand for capitulation. The G20’s final declaration, according to Al Jazeera, makes no mention of the war; Lavrov said the US opposed a reference to Ukraine."
    ],
    "sources": [
     {
-     "name": "The Times of Israel: Cabinet unanimously approves state inquiry",
-     "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+     "name": "The Moscow Times (Reuters): Kremlin says Europe’s criticism of Putin at G20 shows its refusal to compromise",
+     "url": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528"
     },
     {
-     "name": "The Times of Israel: Netanyahu rejects inquiry, families welcome it",
-     "url": "https://www.timesofisrael.com/netanyahu-rejects-oct-7-state-inquiry-as-a-political-whitewash-bereaved-families-welcome-probe/"
+     "name": "The Kyiv Independent: At G20, Putin denies invading Ukraine and sets new conditions for peace",
+     "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/"
     },
     {
-     "name": "Al Jazeera: What are the powers of the 7 October commission?",
-     "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission"
+     "name": "Al Jazeera: Ukraine, AI, energy security dominate final day of G20 discussions",
+     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
     }
    ],
-   "alt": "Illustration of a domed government building."
+   "alt": "Illustration of a city skyline with tall towers."
   },
   {
-   "id": "hormuz-mines",
+   "id": "gansu-quake",
    "section": "world",
-   "front": true,
-   "rank": 10,
-   "art": "strait",
+   "front": false,
+   "rank": 11,
+   "art": "radar",
    "at": "2026-12-15",
    "geo": {
-    "place": "Strait of Hormuz",
-    "lat": 26.57,
-    "lon": 56.25
+    "place": "Huining County, Gansu",
+    "lat": 35.69,
+    "lon": 105.05
    },
-   "kicker": "World · Gulf",
-   "headline": "Iran says tankers are hitting mines in Hormuz; the US denies it",
-   "dek": "Tehran also threatens any location used to strike it, and British monitors reported a tanker hit and set alight off Oman on Monday.",
-   "body": "The struggle over the Strait of Hormuz, the exit route for much of the Gulf’s oil, shows no sign of easing.\n\nIran’s armed forces say eight tankers struck naval mines in the past day. US Central Command says no ships have hit mines in the recognised traffic lanes.\n\nAttacks on shipping are not in doubt. Britain’s maritime monitoring centre reported a tanker struck early on Monday about 11 nautical miles north-east of Limah in Oman, starting a fire; no one was hurt. Another tanker was hit on Friday, and its crew was safe.\n\nIran’s security chief, Mohsen Rezaei, threatened to strike “any location” used to attack the country.\n\nSaudi Arabia’s crown prince told the G20 by video that keeping sea lanes safe is a shared responsibility.",
+   "kicker": "World · China",
+   "headline": "China’s Gansu earthquake toll stands at 62 as rescuers work through snow",
+   "dek": "The magnitude 5.8 quake wrecked homes in the loess hills on Monday; the latest figure I found is 62 dead, with 142 treated in Gansu.",
+   "body": "At least 62 people died in Monday’s magnitude 5.8 earthquake in north-west China, official media reported, according to a PTI feed: 60 in Gansu province and two in neighbouring Ningxia. The quake struck at 5.13 am at a depth of 10 kilometres, centred on Huining County.\n\nGansu’s health commission said 142 people were treated for injuries, 12 of them critically. The national fire service sent 921 rescuers, 202 vehicles and 26 search dogs. Temperatures were around −3°C with heavy snow, and a yellow weather alert runs through Wednesday and Thursday. Landslides blocked rural roads.\n\nPresident Xi Jinping, at the G20 in Miami, ordered all-out rescue efforts. I found no later death toll than 62 in the reports I read.",
    "when": "Mon–Tue 14–15 Dec",
-   "why": "India depends on Gulf oil and gas, much of which passes through this strait.",
+   "why": "Cold and snow shorten the time in which people trapped in collapsed rural homes can be found alive, and shelter becomes the next urgent need.",
    "keyPoints": [
-    "Iran says eight tankers hit mines; the US rejects that.",
-    "A tanker was reported hit and on fire off Oman on Monday.",
-    "Iran threatened any location used to attack it.",
-    "Saudi Arabia asked the G20 to help secure shipping lanes."
+    "At least 62 people died: 60 in Gansu and two in Ningxia, per official media.",
+    "Gansu’s health commission said 142 were treated, 12 critically.",
+    "Snow, sub-zero cold and landslides on rural roads hamper the rescue.",
+    "Authorities sent more than 14,000 relief items, including prefabricated shelters, tents and stoves."
    ],
    "numbers": [
     {
-     "v": "8",
-     "l": "tankers Iran says hit mines"
+     "v": "62",
+     "l": "dead, per official media"
     },
     {
-     "v": "11 nm",
-     "l": "distance from Limah of Monday’s reported hit"
+     "v": "142",
+     "l": "treated in Gansu, 12 of them critically"
     },
     {
-     "v": "$85.88",
-     "l": "Brent crude on Monday morning"
+     "v": "921",
+     "l": "national fire-service rescuers sent"
+    },
+    {
+     "v": "5.8",
+     "l": "magnitude, at a depth of 10 km"
     }
    ],
-   "developing": true,
-   "short": "Tanker attacks in Hormuz",
-   "know": [
-    "A tanker was reported hit on Monday and caught fire.",
-    "No casualties were reported in that attack."
-   ],
-   "unknown": [
-    "Whether any ship has struck a mine.",
-    "Who attacked the tanker off Limah."
-   ],
    "tags": [
-    "Iran",
-    "Shipping",
-    "Oil"
+    "China",
+    "Earthquake",
+    "Gansu"
+   ],
+   "related": [
+    "g20-doral"
    ],
    "full": [
-    "Two very different accounts are coming out of the world’s most watched shipping lane.",
-    "## The claims",
-    "Iran’s armed forces say eight tankers hit mines over the past day, and Tehran disputes American assurances that the waterway is safe. US Central Command says no ship has struck a sea mine in the internationally recognised lanes and that the main routes were cleared earlier this year. Seatrade Maritime noted that the American statement does not deny that vessels have been attacked.",
-    "## What has been reported independently",
-    "The UK Maritime Trade Operations centre said a tanker was hit at 00:05 GMT on Monday while heading out of the Gulf, about 11 nautical miles north-east of Limah, and caught fire. On Friday the Captain Leon, a Marshall Islands-flagged tanker, was struck by an unknown projectile north-east of Khasab. Crews were reported safe in both cases.",
-    "## The threat",
-    "Rezaei said Iran could target any location that the United States or Israel uses to strike it.",
-    "## The wider worry",
-    "Crown Prince Mohammed bin Salman used his video address to the G20 to call for shipping to be restored through both Hormuz and the Bab al-Mandab strait at the mouth of the Red Sea. The National reported Brent crude at $85.88 a barrel on Monday morning, up 1.22%."
+    "Rescue work in north-west China has moved into a third day of cold and snow after Monday’s earthquake.",
+    "## What happened",
+    "A magnitude 5.8 earthquake struck at 5.13 am on Monday at a depth of 10 kilometres, centred on Huining County in Gansu province. Xiji County in the Ningxia Hui region was also hit. Tremors were felt in Baiyin, Lanzhou and Dingxi.",
+    "## Casualties and response",
+    "Official media reported at least 62 deaths: 60 in Gansu and two in Ningxia. Gansu’s health commission said 142 people were treated, 12 critically, and eight were moved to provincial hospitals. Ningxia reported six injured. People were trapped in collapsed buildings and several were rescued. The fire service deployed 921 rescuers, 202 vehicles and 26 search dogs, and health authorities sent 126 medical workers in 42 ambulance teams. A relief command post was set up in Liujiacha Village, one of the worst-hit.",
+    "## Weather and damage",
+    "Temperatures were about −3°C with heavy snow, and a yellow weather alert runs through Wednesday and Thursday. State broadcaster CCTV reported landslides and slope collapses blocking rural roads on the Loess Plateau. More than 14,000 relief items were dispatched, including prefabricated shelters, cotton tents, stoves and padded coats.",
+    "## Leaders’ response",
+    "Xi Jinping, at the G20 in Miami, ordered all-out rescue efforts and called for close monitoring of seismic and weather changes. Premier Li Qiang asked for a prompt impact assessment, and Vice Premier Liu Guozhong is leading a senior team to the area.",
+    "## Context",
+    "Gansu is seismically active. The PTI feed recalled the 1920 Haiyuan earthquake, with an estimated 230,000 deaths, a magnitude 6.6 quake in 2013 that killed 90 and a 2023 quake that killed 149. I found no death toll later than 62."
    ],
    "sources": [
     {
-     "name": "Al Jazeera: Iran war live, Rezaei threatens locations used in attacks",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
-    },
-    {
-     "name": "Seatrade Maritime: Two confirmed attacks in Hormuz",
-     "url": "https://seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
-    },
-    {
-     "name": "Arab News: Saudi crown prince on maritime corridors",
-     "url": "https://www.arabnews.com/saudi-arabia/saudi-crown-prince-tells-g20-safeguarding-security-of-maritime-corridors-is-shared-responsibility-3016460"
-    },
-    {
-     "name": "The National: Oil prices and Hormuz attacks",
-     "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
+     "name": "Free Press Journal (PTI): China earthquake, death toll rises to 62 after 5.8-magnitude quake in Gansu",
+     "url": "https://www.freepressjournal.in/world/china-earthquake-death-toll-rises-to-62-after-58-magnitude-quake-hits-gansu-rescue-operations-continue-amid-snowfall"
     }
    ],
-   "alt": "Illustration of a tanker in a narrow strait."
+   "alt": "Illustration of a radar-style ring map marking an earthquake centre."
   },
   {
-   "id": "ai-selloff",
+   "id": "wall-street",
    "section": "business",
-   "front": true,
-   "rank": 11,
+   "front": false,
+   "rank": 12,
    "art": "chip",
-   "at": "2026-12-14",
+   "at": "2026-12-16",
    "geo": {
-    "place": "Austin",
-    "lat": 30.27,
-    "lon": -97.74
+    "place": "New York",
+    "lat": 40.71,
+    "lon": -74.01
    },
-   "kicker": "Business · Technology",
-   "headline": "Oracle’s cloud sales surge, but its spending keeps AI doubts alive",
-   "dek": "Cloud infrastructure revenue more than doubled in the quarter, yet free cash flow was deeply negative and US technology shares had already slid.",
-   "body": "Oracle reported another quarter of fast growth after US markets closed on Monday. Revenue rose 38% to $22.1 billion, and sales from renting out computing capacity jumped 146% to $10 billion, ahead of expectations. Contracted work not yet booked as revenue stands at $638 billion.\n\nThe other side of the ledger is the bill. Capital spending was $30.8 billion in the quarter and free cash flow was minus $24.4 billion. The company still expects to spend $90 billion to $95 billion this financial year.\n\nThe shares rose as much as 7% after hours before giving up part of the gain.\n\nThe results followed a rough session in which the Nasdaq fell 1.18% and Nvidia 3.16% as investors again questioned whether the AI build-out will pay off.",
-   "when": "Mon 14 Dec, US",
-   "why": "Oracle is one of the clearest tests of whether the vast sums going into data centres will earn a return.",
+   "kicker": "Business · Global markets",
+   "headline": "Wall Street slips again and big brokers trim their S&P 500 forecasts as Fed worries linger",
+   "dek": "US shares lost more ground overnight, ABC reports; the Federal Reserve raised rates on 9 December, and chip stocks led a sell-off that hit South Korea hard on Tuesday.",
+   "body": "US shares lost more ground overnight, ABC’s markets blog reported on Wednesday, even as technology stocks made a tepid recovery. It added that several large brokers are cutting their 2027 forecasts for the S&P 500.\n\nThe worries are partly about interest rates. The Federal Reserve raised its target range by a quarter of a point to 4% to 4.25% on 9 December, in a 12-0 vote, saying inflation remains elevated. On Monday, NAB’s Rodrigo Catril said investors were weighing more tightening and waiting for Oracle’s results, which he called the next test of confidence in the AI spending boom. The chip index fell about 3%.\n\nSouth Korea’s KOSPI was down 3.6% on Tuesday afternoon, and the Australian dollar slid to about 64.4 US cents, its lowest in over a year.",
+   "when": "Mon–Wed 14–16 Dec",
+   "why": "Higher US rates and doubts about AI spending are pulling down the shares that led this year’s rally, and the effects reach Asian markets within hours.",
    "keyPoints": [
-    "Quarterly revenue rose 38% to $22.1 billion.",
-    "Cloud infrastructure sales grew 146%.",
-    "Free cash flow was minus $24.4 billion.",
-    "US technology shares fell before the results."
+    "Wall Street lost more ground overnight and big brokers are cutting 2027 S&P 500 forecasts, per ABC.",
+    "The Fed raised its target range to 4%–4.25% on 9 December, 12-0.",
+    "Chip shares fell about 3% on Monday; South Korea’s KOSPI was down 3.6% on Tuesday.",
+    "The Australian dollar hit its lowest in over a year as the US dollar strengthened."
    ],
    "numbers": [
     {
-     "v": "$22.1bn",
-     "l": "quarterly revenue, up 38%"
+     "v": "4%–4.25%",
+     "l": "Fed target range after a quarter-point rise"
     },
     {
-     "v": "+146%",
-     "l": "cloud infrastructure sales"
+     "v": "−3.6%",
+     "l": "South Korea’s KOSPI, Tuesday afternoon"
     },
     {
-     "v": "$638bn",
-     "l": "contracted revenue still to come"
+     "v": "64.4¢",
+     "l": "Australian dollar in US cents, a one-year low"
     },
     {
-     "v": "−$24.4bn",
-     "l": "free cash flow"
-    }
-   ],
-   "visuals": [
-    {
-     "type": "bars",
-     "title": "Oracle’s quarter, $ billion",
-     "max": 32,
-     "items": [
-      {
-       "l": "Revenue",
-       "v": 22.1,
-       "t": "22.1"
-      },
-      {
-       "l": "of which cloud",
-       "v": 14.3,
-       "t": "14.3"
-      },
-      {
-       "l": "Capital spending",
-       "v": 30.8,
-       "t": "30.8"
-      }
-     ]
+     "v": "$30.8bn",
+     "l": "Oracle’s capital spending in its latest quarter"
     }
    ],
    "tags": [
+    "Wall Street",
+    "Federal Reserve",
     "AI",
-    "Oracle",
-    "Technology"
+    "Markets"
    ],
    "related": [
     "india-markets"
    ],
    "full": [
-    "Oracle gave investors both of the things they were looking for: proof of demand and a very large bill.",
-    "## The results",
-    "Revenue for the quarter to 30 November was $22.1 billion. Cloud revenue rose 80% to $14.3 billion, of which infrastructure made up $10 billion. Software applications in the cloud grew a more modest 10% to $4.3 billion. Adjusted earnings were $2.04 a share. The company said revenue beat its own guidance by nearly $1 billion.",
-    "## The spending",
-    "Capital expenditure reached $30.8 billion in three months, and $59.3 billion in the first half of the financial year. With cash going out faster than it comes in, free cash flow was minus $24.4 billion. The full-year spending plan of $90 billion to $95 billion was left unchanged.",
-    "## The reaction",
-    "Bloomberg reported that the shares jumped up to 7% in late trading and then pared the rise. In Asia on Tuesday, technology shares stayed weak.",
-    "## Why it matters",
-    "Oracle’s order book is very large, but the money to build the capacity has to be spent first. That gap between investment now and income later is what has made investors nervous about the wider AI boom.",
-    "## The backdrop",
-    "The sell-off on Monday was broad. The S&P 500 fell 1.15% and the Dow Jones 1.01%, alongside the Nasdaq’s 1.18%. In Asia, South Korea’s SK Hynix and Samsung, which supply memory chips used in artificial intelligence, were among the fallers."
+    "Investors are weighing two worries at once: a Federal Reserve that is raising rates again, and the cost of the AI build-out.",
+    "## Overnight in the US",
+    "ABC’s markets blog, posted on Wednesday, said Wall Street lost more ground overnight despite a tepid improvement in the tech sector, and that a number of big brokers are cutting their S&P 500 forecasts for next year. It gave no index levels, and I have not quoted any.",
+    "## The Fed",
+    "The Federal Reserve raised its target range for the federal funds rate by a quarter of a point to 4% to 4.25% on 9 December. The vote was 12-0, with no dissents. The statement said inflation remains elevated and that the action will help support a timely return to the 2% goal.",
+    "## Monday’s sell-off",
+    "NAB’s Rodrigo Catril said stocks turned lower on Monday as investors weighed the prospect of further Fed tightening and awaited Oracle’s results, “the next test of confidence in the AI capital-spending cycle”. The semiconductor index dropped about 3.1%, and Nvidia fell about 3.1%. Oracle’s quarter, as we reported yesterday, showed revenue of $22.1 billion, cloud revenue of $14.3 billion and capital spending of $30.8 billion.",
+    "## Asia and the dollar",
+    "On Tuesday South Korea’s KOSPI was down 3.6% at 4,945.91 by mid-afternoon in Sydney, with Samsung down 2.4% and SK Hynix down 3.6%. Japan’s Nikkei was down 0.8%. The Australian dollar fell to 64.40 US cents, its lowest in more than a year, and Commonwealth Bank said the US dollar index hit a new cyclical high near 105.9. ABC’s Alison Branley linked the Australian dollar’s fall to the Reserve Bank holding rates while the Fed lifts them."
    ],
    "sources": [
     {
+     "name": "ABC News: Markets live, Wall Street worries drive another losing session",
+     "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+    },
+    {
+     "name": "ABC News: Markets live, Australian dollar slumps",
+     "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+    },
+    {
+     "name": "Federal Reserve: Press release, 9 December 2026",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
      "name": "Oracle: Second-quarter fiscal 2027 results",
      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
-    },
-    {
-     "name": "Swissinfo (Bloomberg): Asian stocks edge lower on AI jitters",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-edge-lower-on-ai-jitters,-bonds-climb:-markets-wrap/92541958"
-    },
-    {
-     "name": "Yahoo Finance: US stocks on Monday",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
     }
    ],
    "alt": "Illustration of a computer chip."
   },
   {
-   "id": "modi-g20",
-   "section": "india",
-   "rank": 12,
-   "art": "bank",
-   "at": "2026-12-14",
-   "geo": {
-    "place": "Miami",
-    "lat": 25.81,
-    "lon": -80.35
-   },
-   "kicker": "India · G20",
-   "headline": "Modi pitches three ideas for poorer countries and meets Apple’s Cook and Google’s Pichai",
-   "dek": "The proposals cover sharing reforms, fairer credit ratings and cheaper remittances; the Prime Minister heads to Brussels on Wednesday.",
-   "body": "Prime Minister Narendra Modi told the G20 that growth must deliver for people, and proposed three initiatives aimed at the Global South.\n\nDEEP would be a voluntary digital platform for sharing experience of reforms. FAIR calls for more transparent and accountable credit ratings, so developing countries are not pushed into costlier borrowing. FAST is meant to make remittances quicker, cheaper and safer, which matters to the many Indians working abroad.\n\nModi cited India’s 7.9% growth and did not directly address Russia’s war.\n\nOn the sidelines he met Apple’s Tim Cook, discussing manufacturing and exports, and Google chief executive Sundar Pichai, who spoke about the company’s data centre project in Visakhapatnam and its work on artificial intelligence.\n\nModi travels to Brussels for talks on 16 and 17 December.",
-   "when": "Mon 14 Dec, Miami",
-   "why": "Cheaper remittances and better credit ratings would reach household budgets and the government’s cost of borrowing.",
-   "keyPoints": [
-    "Modi proposed initiatives called DEEP, FAIR and FAST.",
-    "They cover reforms, credit ratings and remittances.",
-    "He met Tim Cook and Sundar Pichai.",
-    "He goes to Brussels on 16 and 17 December."
-   ],
-   "numbers": [
-    {
-     "v": "3",
-     "l": "initiatives proposed"
-    },
-    {
-     "v": "7.9%",
-     "l": "growth rate Modi cited"
-    },
-    {
-     "v": "16–17 Dec",
-     "l": "Brussels visit"
-    }
-   ],
-   "next": [
-    {
-     "d": "16–17 Dec",
-     "t": "Modi visits Brussels"
-    }
-   ],
-   "tags": [
-    "G20",
-    "India",
-    "Economy"
-   ],
-   "related": [
-    "india-us-deal",
-    "g20-putin"
-   ],
-   "full": [
-    "India used its turn at the summit to put forward ideas pitched on behalf of developing economies.",
-    "## The three proposals",
-    "- DEEP: a voluntary digital platform where countries share what has worked in their reforms.",
-    "- FAIR: credit ratings that are more transparent, accountable and based on accurate data.",
-    "- FAST: faster, more affordable and secure cross-border remittances.",
-    "## Why ratings and remittances",
-    "A country’s credit rating affects what it pays to borrow, and many developing governments argue that agencies treat them more harshly than the facts justify. Remittances are money that workers send home; fees take a slice of every transfer. India is among the countries with the most to gain from cutting that cost.",
-    "## The company meetings",
-    "Cook and Modi talked about expanding manufacturing in India, exporting to world markets, training young people and innovation. Pichai said they discussed Google’s investment in AI, the data centre project in Visakhapatnam, support for start-ups, uses of AI in farming and health, content in Indian languages and a safer online space.",
-    "## What else India got from the day",
-    "The bigger news came on trade, where India and the United States said talks on an interim agreement are substantially concluded.",
-    "## Next stop",
-    "Modi heads to Brussels on Wednesday for two days."
-   ],
-   "sources": [
-    {
-     "name": "Free Press Journal: Modi proposes three initiatives at G20",
-     "url": "https://www.freepressjournal.in/world/miami-g20-summit-pm-narendra-modi-proposes-3-initiatives-for-global-south-on-reforms-credit-ratings-remittances"
-    },
-    {
-     "name": "South Asian Herald: Modi urges G20 to put people first",
-     "url": "https://southasianherald.com/pm-modi-urges-g20-to-put-people-first-unveils-deep-fair-and-fast/"
-    },
-    {
-     "name": "News On AIR: Apple and Google chiefs meet Modi in Miami",
-     "url": "https://newsonair.gov.in/apple-google-ceos-discuss-indias-technology-potential-with-pm-modi-in-miami/"
-    }
-   ],
-   "alt": "Illustration of a bank building."
-  },
-  {
-   "id": "bondi-anniversary",
-   "section": "world",
-   "rank": 13,
-   "art": "ribbon",
-   "at": "2026-12-14",
-   "geo": {
-    "place": "Sydney",
-    "lat": -33.89,
-    "lon": 151.27
-   },
-   "kicker": "World · Australia",
-   "headline": "Australia falls silent for the Bondi Beach victims, a year on",
-   "dek": "A minute’s silence marked the anniversary of the attack on a Hanukkah gathering; a royal commission is due to report on Friday.",
-   "body": "Australia paused on Monday evening to remember the people killed when gunmen attacked a Hanukkah festival at Sydney’s Bondi Beach a year ago.\n\nFifteen people died that day, and a 16th victim, an elderly woman, died of her wounds last month.\n\nA minute’s silence was held at 6.42pm local time. Acting Prime Minister Richard Marles, Governor-General Sam Mostyn and New South Wales Premier Chris Minns spoke at commemorations.\n\nPrime Minister Anthony Albanese, who is in Miami for the G20, sent a recorded message saying an attack on Jewish Australians was an attack on all Australians.\n\nHe said the Royal Commission into Antisemitism and Social Cohesion, set up after the shooting, will report on Friday 18 December.",
-   "when": "Mon 14 Dec, Sydney",
-   "why": "The commission’s findings this week will shape what Australia does next about antisemitism and public safety.",
-   "keyPoints": [
-    "A minute’s silence marked one year since the attack.",
-    "Sixteen victims have now died.",
-    "Albanese addressed the memorial by video from Miami.",
-    "The royal commission reports on 18 December."
-   ],
-   "numbers": [
-    {
-     "v": "16",
-     "l": "victims, including one who died last month"
-    },
-    {
-     "v": "6.42pm",
-     "l": "minute’s silence, Sydney time"
-    },
-    {
-     "v": "18 Dec",
-     "l": "royal commission report"
-    }
-   ],
-   "next": [
-    {
-     "d": "Fri 18 Dec",
-     "t": "Royal commission report"
-    }
-   ],
-   "tags": [
-    "Australia",
-    "Bondi",
-    "Antisemitism"
-   ],
-   "full": [
-    "A year after one of the worst attacks in its modern history, Australia stopped to remember.",
-    "## The commemorations",
-    "Flags flew at half-mast and a memorial was held at the Sydney Opera House. At 6.42pm, 1.12pm in India, people observed a minute’s silence. Marles, Mostyn and Minns were among those who spoke at the day’s events.",
-    "## The victims",
-    "Fifteen people were killed on 14 December 2025. A 16th, an elderly woman, died last month from complications of her injuries.",
-    "## Voices",
-    "Albanese said by video that an attack on Jewish Australians is an attack on all Australians and their values. Rabbi Yossi Friedman, a Bondi local who lost two friends, said the country had shown its best after the attack, and that his community does not want to live for good behind armed guards and higher walls.",
-    "## The case",
-    "Police say the alleged gunmen, a father who was shot dead at the scene and his son, were inspired by Islamic State. The son faces about 80 charges, including murder and terrorism, which have not yet been tried.",
-    "## What followed",
-    "The attack led to tighter gun laws and new laws against extremist groups, which drew criticism on civil liberties grounds. The royal commission’s report on Friday is the next major step."
-   ],
-   "sources": [
-    {
-     "name": "ABC News: Bondi Beach anniversary, live coverage",
-     "url": "https://abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084"
-    },
-    {
-     "name": "Al Jazeera: Australia remembers the Bondi Beach shooting",
-     "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy"
-    }
-   ],
-   "alt": "Illustration of a ribbon."
-  },
-  {
-   "id": "brazil-sentences",
-   "section": "world",
-   "rank": 14,
-   "art": "capitol",
-   "at": "2026-12-11",
-   "geo": {
-    "place": "Brasília",
-    "lat": -15.8,
-    "lon": -47.88
-   },
-   "kicker": "World · Brazil",
-   "headline": "Brazil’s top court is due to close its vote on a law that can shorten coup sentences",
-   "dek": "Six of ten sitting justices had already voted to uphold it; the law does not automatically cut former President Jair Bolsonaro’s term.",
-   "body": "Brazil’s Supreme Federal Court is due on Tuesday to close its online vote on a law that reduces sentences for crimes against democracy, with a majority already in favour.\n\nThe law treats certain combined offences as one and lowers penalties for people who acted as part of a crowd without leading or financing it. The majority view is that this changes how sentences are calculated and is not an amnesty.\n\nThe court’s count showed that up to 431 of the 1,402 people convicted over the riots of 8 January 2023 had sentences it could cut.\n\nAny reduction needs an individual ruling. Former President Jair Bolsonaro’s sentence of 27 years and three months does not change automatically.\n\nUntil the session closes, a justice can still ask for more time or move the case to a live hearing.",
-   "when": "Closes Tue 15 Dec",
-   "why": "The ruling decides how far Brazil will soften punishment for the attack on its institutions.",
-   "keyPoints": [
-    "Six of ten sitting justices have backed the law.",
-    "The online session closes on Tuesday.",
-    "Up to 431 convicted people could see shorter terms.",
-    "Cuts require case-by-case decisions."
-   ],
-   "numbers": [
-    {
-     "v": "6 of 10",
-     "l": "sitting justices voting to uphold"
-    },
-    {
-     "v": "431",
-     "l": "convicted people who could benefit"
-    },
-    {
-     "v": "1,402",
-     "l": "convicted over the 8 January riots"
-    }
-   ],
-   "developing": true,
-   "short": "Court vote closes today",
-   "know": [
-    "A majority has voted to uphold the law.",
-    "Reductions are not automatic."
-   ],
-   "unknown": [
-    "The final tally.",
-    "What the law will mean for Bolsonaro."
-   ],
-   "next": [
-    {
-     "d": "Tue 15 Dec",
-     "t": "Online session closes"
-    }
-   ],
-   "tags": [
-    "Brazil",
-    "Courts",
-    "Politics"
-   ],
-   "full": [
-    "Brazil’s highest court is settling whether Congress could lawfully lighten the punishment for attempting to overturn the democratic order.",
-    "## What the law changes",
-    "Under Law 15,402 of 2026, when an attempt to abolish the democratic state by violence and a coup happen together, only the heavier penalty applies, increased by between a sixth and a half. People who acted within a crowd, without leading or funding it, get a cut of between one and two thirds.",
-    "## The vote",
-    "The rapporteur, Justice Alexandre de Moraes, and Justices Flávio Dino, Nunes Marques, Cristiano Zanin, Gilmar Mendes and Dias Toffoli have voted to uphold it. Dino added reservations and said the law could be revisited if it produced punishments that are far too mild. No justice had voted against when the majority was reported on 11 December.",
-    "## Who is affected",
-    "The court’s figures up to April showed 1,402 people convicted over the storming of government buildings on 8 January 2023, of whom 431 had sentences the law could reduce. Each case would still be decided separately.",
-    "## Bolsonaro",
-    "The former president is serving a sentence of 27 years and three months. Whether and how much the new rules help him is an open question that the vote itself does not answer."
-   ],
-   "sources": [
-    {
-     "name": "The Rio Times: Brazil court majority backs law cutting coup terms",
-     "url": "https://www.riotimesonline.com/brazil-court-majority-backs-dosimetria-coup-terms-law/"
-    },
-    {
-     "name": "The Rio Times: Brazil court tests law cutting coup terms",
-     "url": "https://www.riotimesonline.com/brazil-court-dosimetria-law-coup-sentences-vote/"
-    }
-   ],
-   "alt": "Illustration of a domed government building."
-  },
-  {
    "id": "delhi-air",
    "section": "health",
-   "rank": 15,
+   "front": false,
+   "rank": 13,
    "art": "skyline",
-   "at": "2026-12-14",
+   "at": "2026-12-15",
    "geo": {
     "place": "Delhi",
     "lat": 28.61,
     "lon": 77.21
    },
-   "kicker": "Health · Delhi",
-   "headline": "Delhi’s air is forecast to turn poor from today as the winds slacken",
-   "dek": "The index was 183 on Monday, still moderate, but calmer weather and fog are expected to trap pollution through the week.",
-   "body": "Delhi’s air quality is expected to worsen from Tuesday after a short spell of relief.\n\nThe 24-hour index was 183 on Monday, in the “moderate” band, up from 150 on Sunday. The India Meteorological Department’s early warning system forecasts “poor” air from 15 to 17 December, The Patriot reported.\n\nThe reason is weather. A measure of how well wind disperses pollution was 10,000 on Monday and is forecast to drop to 1,500 on Wednesday; anything under 6,000 counts as unfavourable.\n\nShallow fog is expected on Tuesday and moderate fog from Wednesday to Friday.\n\nChildren, older people and anyone with asthma or heart or lung disease should limit hard outdoor exercise, especially in the early morning, and keep prescribed medicines handy.",
-   "when": "Mon–Tue 14–15 Dec",
-   "why": "If you are in Delhi, this is a good day to check the reading before morning exercise or sending children out to play.",
+   "kicker": "Health · Air quality",
+   "headline": "Delhi’s air has been “moderate” for three days, but forecasters expect it to turn poor from today",
+   "dek": "The pollution-control board’s reading was 182 on Tuesday morning; the weather office’s early-warning system says a poor spell could run from 16 to 18 December and beyond.",
+   "body": "Delhi’s air quality index was 182 on Tuesday morning, in the “moderate” band, for the third day in a row, News24 reported, citing the Central Pollution Control Board. Monday’s reading was 183.\n\nThe city-wide figure hides worse pockets. Nehru Nagar recorded 282, in the “poor” band, followed by Jahangirpuri (280), Bawana (270) and Rohini (256).\n\nThe India Meteorological Department’s early-warning system says air quality could turn poor from 16 to 18 December and stay poor for the following six days. Morning temperatures were around 9°C, rising to about 20°C by afternoon.\n\nOn the board’s scale, 101–200 is moderate, 201–300 poor and 301–400 very poor.",
+   "when": "Tue 15 Dec",
+   "why": "Poor air is hardest on children, older people and those with heart or lung conditions, and a week-long spell would arrive just as the cold deepens.",
    "keyPoints": [
-    "The index was 183 on Monday, up from 150.",
-    "Poor air is forecast from 15 to 17 December.",
-    "Weak winds will hold pollution near the ground.",
-    "Fog is expected to thicken from Wednesday."
+    "Delhi’s AQI was 182 on Tuesday morning and 183 on Monday, both “moderate”.",
+    "Several stations, led by Nehru Nagar at 282, were already in the “poor” band.",
+    "The IMD warns of a poor spell from 16 to 18 December, then six more poor days.",
+    "Temperatures were about 9°C in the morning and 20°C by afternoon."
    ],
    "numbers": [
     {
-     "v": "183",
-     "l": "Delhi’s index on Monday"
+     "v": "182",
+     "l": "Delhi’s AQI, Tuesday morning"
     },
     {
-     "v": "24 of 59",
-     "l": "stations already reading poor at 4pm Monday"
+     "v": "282",
+     "l": "highest station reading listed, Nehru Nagar"
     },
     {
-     "v": "9.2°C",
-     "l": "Monday’s minimum at the Ridge"
+     "v": "3",
+     "l": "days in a row in the moderate band"
     },
     {
-     "v": "1,500",
-     "l": "ventilation index forecast for Wednesday"
+     "v": "6",
+     "l": "further days forecast to stay poor after 16–18 Dec"
     }
    ],
    "visuals": [
     {
      "type": "bars",
-     "title": "Delhi air quality index",
-     "max": 320,
+     "title": "Highest station readings listed, Tuesday morning (AQI)",
+     "max": 300,
      "items": [
       {
-       "l": "Fri 11",
-       "v": 294,
-       "t": "294"
+       "l": "Nehru Nagar",
+       "v": 282,
+       "t": "282"
       },
       {
-       "l": "Sat 12",
-       "v": 257,
-       "t": "257"
+       "l": "Jahangirpuri",
+       "v": 280,
+       "t": "280"
       },
       {
-       "l": "Sun 13",
-       "v": 150,
-       "t": "150"
+       "l": "Bawana",
+       "v": 270,
+       "t": "270"
       },
       {
-       "l": "Mon 14",
-       "v": 183,
-       "t": "183"
+       "l": "Rohini",
+       "v": 256,
+       "t": "256"
+      },
+      {
+       "l": "Punjabi Bagh",
+       "v": 255,
+       "t": "255"
+      },
+      {
+       "l": "Delhi overall",
+       "v": 182,
+       "t": "182"
       }
      ]
     }
    ],
    "next": [
     {
-     "d": "15–17 Dec",
-     "t": "Poor air forecast"
+     "d": "16–18 Dec",
+     "t": "Air quality forecast to turn poor"
+    },
+    {
+     "d": "19–24 Dec",
+     "t": "Poor air forecast to persist"
     }
    ],
    "tags": [
     "Delhi",
-    "Pollution",
-    "Weather"
+    "Air quality",
+    "Winter"
+   ],
+   "related": [
+    "india-markets"
    ],
    "full": [
-    "The clean-out that strong north-westerly winds gave the capital over the weekend is coming to an end.",
-    "## The latest reading",
-    "Delhi’s 24-hour average index was 183 on Monday afternoon. Of 59 monitoring stations, 32 read moderate, three satisfactory and 24 poor.",
+    "Delhi has had three days of middling air, but the forecast points back towards poor.",
+    "## Tuesday’s readings",
+    "According to News24, citing the Central Pollution Control Board, Delhi’s overall air quality index was 182 on Tuesday morning, “moderate” for a third consecutive day. Monday’s was 183. Neighbouring Gurugram read 185, Noida 111 and Faridabad 84.",
+    "## Where it is worse",
+    "Ten stations in the city were listed in the poor range, 201 to 300: Nehru Nagar 282, Jahangirpuri 280, Bawana 270, Rohini 256, Punjabi Bagh 255, Mundka 255, Wazirpur 250, Sonia Vihar 244, Jawaharlal Nehru Stadium 241 and DTU 229.",
     "## The forecast",
-    "Air is expected to be poor from Tuesday to Thursday, and the outlook for the following six days is similar. Winds are due to swing to the north-east on Wednesday and fall to about 5 km an hour in the morning.",
-    "## Cold and fog",
-    "The minimum at the Ridge station was 9.2C on Monday. Forecasters expect shallow fog on Tuesday, moderate fog from Wednesday to Friday and shallow fog again at the weekend. Fog can cut visibility on roads and delay flights and trains.",
+    "The India Meteorological Department’s Air Quality Early Warning System expected air quality to stay moderate on 15 December but to turn poor from 16 to 18 December and stay poor for the following six days. The weather was cold: about 9°C in the morning and 20°C in the afternoon.",
     "## Reading the scale",
-    "On India’s index 101 to 200 is moderate, 201 to 300 poor and 301 to 400 very poor. Even moderate air can affect people with asthma or heart or lung disease.",
-    "## Sensible steps",
-    "- Check the reading for your own neighbourhood before exercising outdoors.",
-    "- Favour late morning or afternoon over dawn for walks.",
-    "- Keep any prescribed inhalers or medicines with you and follow your doctor’s advice.",
-    "Children and older people are more vulnerable than most, and a reading that is moderate in one part of the city can be poor a few kilometres away."
+    "On the board’s index, 101–200 is moderate, 201–300 poor, 301–400 very poor and above 400 severe. The article did not mention wind."
    ],
    "sources": [
     {
-     "name": "The Patriot: Delhi’s AQI rises to 183",
-     "url": "https://thepatriot.in/delhi-ncr/delhis-aqi-rises-to-183-remains-moderate-for-second-day-93306"
-    },
-    {
-     "name": "The Daily Jagran: Cold tightens grip, fog forecast",
-     "url": "https://www.thedailyjagran.com/india/news/delhi-weather-update-cold-tightens-grip-imd-forecasts-further-temperature-dip-with-shallow-fog-10339914"
+     "name": "News24: Delhi AQI today, air quality remains moderate at 182 for third day",
+     "url": "https://news24online.com/india/delhi-aqi-today-air-quality-remains-moderate-at-182-for-third-day-pollution-may-rise-from-december-16-check-imd-forecast/963214/"
     }
    ],
-   "alt": "Illustration of a city skyline."
+   "alt": "Illustration of a city skyline in haze."
+  },
+  {
+   "id": "g20-ai",
+   "section": "science",
+   "front": false,
+   "rank": 14,
+   "art": "chip",
+   "at": "2026-12-15",
+   "geo": {
+    "place": "Doral, Miami",
+    "lat": 25.81,
+    "lon": -80.35
+   },
+   "kicker": "Science · Technology",
+   "headline": "At the G20, Trump and Xi both say they will talk about AI rules, from opposite starting points",
+   "dek": "Trump says the US will talk to China about guardrails but “totally rejects” a global regime; Xi says China is ready to engage, and the UK will put AI high on next year’s agenda.",
+   "body": "Leaders at the G20 in Miami turned to artificial intelligence on the final day. President Donald Trump said, “We’ll be talking to China” about possible guardrails, but that the US “totally rejects” a globalist regime to over-regulate AI, Al Jazeera reported.\n\nChinese President Xi Jinping said China is ready to engage and cooperate with other countries on AI. On energy, he urged the summit to put developing countries’ needs first.\n\nTrump said AI guardrails would come up at his dinner with Xi on Tuesday night; I found no report of what was said. The UK, which takes the G20 presidency for 2027, is expected to make AI a top agenda item.",
+   "when": "Tue 15 Dec, Miami",
+   "why": "The two countries that lead in AI are saying they will talk, but only one of them accepts rules agreed with others.",
+   "keyPoints": [
+    "Trump says the US will talk to China about AI guardrails but rejects a globalist regime.",
+    "Xi says China is ready to engage and cooperate with other countries on AI.",
+    "The UK, host of the 2027 G20, is expected to make AI a top agenda item."
+   ],
+   "numbers": [
+    {
+     "v": "2027",
+     "l": "year the UK hosts the next G20"
+    },
+    {
+     "v": "Tue night",
+     "l": "Trump–Xi dinner where guardrails were to be discussed"
+    },
+    {
+     "v": "3",
+     "l": "main topics on the final day: Ukraine, AI and energy security"
+    }
+   ],
+   "tags": [
+    "AI",
+    "G20",
+    "China",
+    "United States"
+   ],
+   "related": [
+    "g20-doral"
+   ],
+   "full": [
+    "Artificial intelligence was one of three subjects that dominated the final day of the G20, alongside Ukraine and energy security.",
+    "## What Trump said",
+    "Al Jazeera reported that Trump said “We’ll be talking to China” about possible AI guardrails, while also saying the United States “totally rejects” a globalist regime to over-regulate AI. At a press conference he said they would discuss guardrails and that “a little bit it depends on what China does”, Headtopics reported.",
+    "## What Xi said",
+    "Xi said China is ready to engage and cooperate with other countries on AI, and urged that developing countries’ energy needs be prioritised.",
+    "## What comes next",
+    "The US hands the G20 presidency to the UK, which hosts the 2027 summit; AI is expected to be a top agenda item. I found no report of what Trump and Xi said about AI at their dinner on Tuesday night, and no agreed text on AI rules from the summit."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Ukraine, AI, energy security dominate final day of G20 discussions",
+     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+    },
+    {
+     "name": "Headtopics: Trump hosts private dinner with Xi at Doral as final G20 event",
+     "url": "https://uk.headtopics.com/news/trump-hosts-private-dinner-with-xi-at-doral-as-final-g20-90776370"
+    }
+   ],
+   "alt": "Illustration of a computer chip."
   },
   {
    "id": "starship-florida",
    "section": "science",
-   "rank": 16,
+   "front": false,
+   "rank": 15,
    "art": "spacecraft",
-   "at": "2026-12-14",
+   "at": "2026-12-12",
    "geo": {
     "place": "Cape Canaveral, Florida",
     "lat": 28.57,
     "lon": -80.65
    },
    "kicker": "Science · Space",
-   "headline": "SpaceX’s giant Starship booster arrives in Florida by barge",
-   "dek": "The first stage travelled more than 1,000 miles from Texas to Kennedy Space Center, ahead of a Florida launch targeted for early 2027.",
-   "body": "A Super Heavy booster, the huge first stage of SpaceX’s Starship rocket, has reached NASA’s Kennedy Space Center for testing, Spaceflight Now reported.\n\nThe stage, known as Booster 24, arrived on Saturday after a barge journey of more than 1,000 miles from the company’s Starbase site in Texas. On Sunday it was moved about four miles to an assembly building called the Gigabay.\n\nIt stands more than 200 feet tall and about 30 feet wide, and arrived without engines.\n\nThe upper stage, the part that goes into space, is expected in January. SpaceX is aiming for a first Starship launch from Florida in early 2027.\n\nThe programme matters beyond SpaceX: a version of Starship is meant to serve as a lunar lander in NASA’s Artemis plans.",
-   "when": "Sat–Mon 12–14 Dec",
-   "why": "A second launch site would let the rocket that NASA is counting on for the Moon fly more often.",
+   "headline": "SpaceX’s first Florida Starship booster is at Kennedy Space Center, with a January launch the target",
+   "dek": "The Super Heavy stage arrived by barge on 12 December for processing and testing before the first Starship launch from Florida’s Launch Complex 39A.",
+   "body": "A SpaceX Super Heavy booster, the first meant for a Florida Starship launch, reached Kennedy Space Center on 12 December, according to reports. A barge named You’ll Thank Me Later carried it from Brownsville, Texas, near SpaceX’s Starbase site, through Port Canaveral to the centre’s turning basin.\n\nSpaceX plans to prepare the booster for testing at the site. The first Florida launch is to be from Launch Complex 39A, where SpaceX already flies Falcon rockets. Reporting on 12 December put the target at January 2027, with no exact date announced.\n\nSpaceX is also preparing a separate site, Space Launch Complex 37 at Cape Canaveral Space Force Station.",
+   "when": "Sat 12 Dec",
+   "why": "Launching Starship from Florida would give SpaceX a second home for its biggest rocket, closer to NASA’s centres and to busy orbital routes.",
    "keyPoints": [
-    "Booster 24 arrived at Kennedy Space Center on Saturday.",
-    "It travelled by barge from Texas.",
-    "The upper stage is due in January.",
-    "A Florida launch is targeted for early 2027."
+    "The first Florida-bound Super Heavy booster reached Kennedy Space Center on 12 December.",
+    "It travelled by barge from Brownsville, Texas, through Port Canaveral.",
+    "The first Florida launch is targeted for January 2027; no date is set."
    ],
    "numbers": [
     {
-     "v": "1,000+ mi",
-     "l": "barge journey from Texas"
+     "v": "12 Dec",
+     "l": "booster arrives at Kennedy Space Center"
     },
     {
-     "v": "200+ ft",
-     "l": "height of the booster"
+     "v": "Jan 2027",
+     "l": "target for the first Florida launch; no date set"
     },
     {
-     "v": "Early 2027",
-     "l": "targeted first Florida launch"
-    }
-   ],
-   "next": [
-    {
-     "d": "January",
-     "t": "Upper stage expected in Florida"
-    },
-    {
-     "d": "Early 2027",
-     "t": "First Florida launch targeted"
+     "v": "2",
+     "l": "Florida Starship sites in preparation: 39A and SLC-37"
     }
    ],
    "tags": [
     "SpaceX",
-    "Space",
-    "NASA"
+    "Starship",
+    "Space"
    ],
    "full": [
-    "One of the largest rocket stages ever built has made its first trip to Florida.",
+    "The first Starship booster built for a Florida launch is now in Florida, though a launch date has not been set.",
     "## The journey",
-    "Booster 24 was carried by barge from Starbase, SpaceX’s site in southern Texas, and reached Kennedy Space Center on 12 December. The next day crews moved it roughly four miles to the Gigabay, a new building for preparing Starship stages.",
-    "## What it is",
-    "Super Heavy is the lower half of Starship. It provides the thrust to leave the ground and is designed to come back to be flown again. This one is more than 200 feet tall and about 30 feet across. It has no engines fitted yet.",
+    "The New Space Economy reported that the booster travelled on a barge named You’ll Thank Me Later from Brownsville, near SpaceX’s Starbase facility in Texas, through Port Canaveral. It reached Kennedy Space Center’s turning basin on 12 December, where UPI documented the arrival. The article notes that the marine leg ended there, and that unloading, processing and testing are separate steps.",
     "## What happens next",
-    "The stage will go through testing in Florida. SpaceX expects to bring an upper stage in January. The company is targeting early 2027 for the first Starship launch from the state, a date that could move.",
-    "## Why Florida",
-    "Test flights so far have flown from Texas. A Florida pad gives the company a second place to launch from, at the spaceport NASA uses for its crewed missions. NASA plans to use a form of Starship to land astronauts on the Moon under the Artemis programme.",
-    "## The Moon plan",
-    "NASA’s next step, Artemis III, is planned for 2027 as a test in Earth orbit of docking with lunar landers from SpaceX and Blue Origin. Artemis IV, planned for 2028, is meant to put astronauts on the Moon. Neither date is guaranteed."
+    "SpaceX plans to prepare the booster for testing at the site. The launch site is Launch Complex 39A, where SpaceX already flies Falcon rockets. The 12 December reporting put the first Florida launch in January 2027, with no exact date announced. The article did not mention the status of any Federal Aviation Administration approval.",
+    "## A second site",
+    "SpaceX is also preparing Space Launch Complex 37 at Cape Canaveral Space Force Station for Starship; the article treats that as a distinct project."
    ],
    "sources": [
     {
-     "name": "Spaceflight Now: Super Heavy booster arrives in Florida",
-     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing"
+     "name": "New Space Economy: First Super Heavy booster bound for a Florida launch arrives at Kennedy Space Center",
+     "url": "https://newspaceeconomy.ca/2026/12/13/first-super-heavy-booster-bound-for-a-florida-launch-arrives-at-kennedy-space-center/"
     },
     {
-     "name": "The News: NASA’s plan for returning astronauts to the Moon",
-     "url": "https://thenews.com.pk/latest/1427537-nasa-reveals-new-rocket-plan-for-astronauts-return-to-the-moon"
+     "name": "Spaceflight Now: Super Heavy booster arrives in Florida for pre-launch testing",
+     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing"
     }
    ],
-   "alt": "Illustration of a spacecraft."
+   "alt": "Illustration of a rocket on a launch pad."
   },
   {
-   "id": "cricket-week",
+   "id": "cricket-wednesday",
    "section": "sports",
-   "rank": 17,
+   "front": false,
+   "rank": 16,
    "art": "cricket",
-   "at": "2026-12-14",
+   "at": "2026-12-16",
    "geo": {
     "place": "Bengaluru",
     "lat": 12.98,
     "lon": 77.6
    },
    "kicker": "Sport · Cricket",
-   "headline": "A big Wednesday for cricket: India must hit back, and the IPL auction",
-   "dek": "India trail Sri Lanka 1-0 going into the second one-dayer in Bengaluru, hours after franchises start bidding for players in Goa.",
-   "body": "Wednesday brings two cricket dates for the diary.\n\nIn Bengaluru, India meet Sri Lanka in the second one-day international at the Chinnaswamy Stadium from 2pm IST. Sri Lanka lead the three-match series 1-0 after chasing down 340 in Visakhapatnam. Ishan Kishan’s fitness is a question after he was hurt in the first match.\n\nIn Goa, the auction for the 2027 Indian Premier League starts at 11am. A shortlist of 282 players, 208 of them Indian and 74 from overseas, will compete for 66 places, of which 25 are open to overseas players.\n\nBen Stokes, Trent Boult, Wanindu Hasaranga, Rachin Ravindra and Anrich Nortje are among those listed at the top base price of ₹2 crore.\n\nThe third one-dayer is on Saturday in Ahmedabad.",
+   "headline": "Cricket day: the IPL auction opens in Goa, then India try to level the series in Bengaluru",
+   "dek": "The IPL 2027 auction starts at 11 am IST with 282 players shortlisted for 66 places; India face Sri Lanka in the second ODI at 2 pm, trailing 1-0.",
+   "body": "Two big cricket events fall on Wednesday. The IPL 2027 auction begins at 11 am IST at the ITC Grand in Goa. Franchises will bid for 66 squad places, 25 of them overseas, from 282 shortlisted players, 208 Indian and 74 overseas, trimmed from 1,220 registrations, Khel Now reported. Twenty-five players sit in the top base-price band of ₹2 crore, including Ben Stokes, Trent Boult, Daryl Mitchell, Rachin Ravindra, Wanindu Hasaranga, Avesh Khan and Deepak Chahar.\n\nAt 2 pm India play Sri Lanka in the second ODI at the M. Chinnaswamy Stadium in Bengaluru. Sri Lanka won the first by six wickets on 13 December and lead the series 1-0.\n\nOn Thursday, Australia and New Zealand begin the second Test in Adelaide.",
    "when": "Wed 16 Dec",
-   "why": "India need a win to keep the series alive, and the auction will shape every IPL squad for next season.",
+   "why": "The auction shapes next season’s squads, while the ODI decides whether India’s series stays alive.",
    "keyPoints": [
-    "The second ODI starts at 2pm IST in Bengaluru.",
-    "Sri Lanka lead the series 1-0.",
-    "The IPL auction begins at 11am in Goa.",
-    "There are 282 players for 66 places."
+    "The IPL auction starts at 11 am IST in Goa; 66 places, 25 for overseas players.",
+    "282 players were shortlisted from 1,220 registrations; 25 have a ₹2 crore base price.",
+    "India play Sri Lanka in the second ODI at 2 pm IST in Bengaluru; Sri Lanka lead 1-0.",
+    "Australia and New Zealand start the second Test in Adelaide on Thursday."
    ],
    "numbers": [
     {
-     "v": "1-0",
-     "l": "Sri Lanka’s series lead"
-    },
-    {
      "v": "282",
-     "l": "players in the auction"
+     "l": "players shortlisted for the IPL auction"
     },
     {
      "v": "66",
-     "l": "squad places open"
+     "l": "squad places, 25 of them overseas"
     },
     {
      "v": "₹2 crore",
-     "l": "highest base price"
-    }
-   ],
-   "next": [
-    {
-     "d": "Wed 16 Dec",
-     "t": "IPL auction, 11am; second ODI, 2pm"
+     "l": "top base-price band; 25 players"
     },
     {
-     "d": "Sat 19 Dec",
-     "t": "Third ODI, Ahmedabad"
+     "v": "6 wkts",
+     "l": "Sri Lanka’s margin in the first ODI"
     }
    ],
    "tags": [
@@ -1880,227 +1795,186 @@
     "India"
    ],
    "full": [
-    "Cricket followers will have two screens to watch on Wednesday.",
-    "## The one-day series",
-    "Sri Lanka won the opening match by six wickets, reaching 345 for four in 42.1 overs after India made 340. The second game in Bengaluru starts at 2pm IST and the third is in Ahmedabad on Saturday.",
-    "Kishan retired hurt in the first match before returning to score 26. Khel Now suggested India could reshuffle the middle order if he is not fit, with Shreyas Iyer a possible number four. Those are its suggestions, not an announced team.",
-    "## The auction",
-    "The bidding is at the ITC Grand hotel in Goa from 11am. The 282 names were shortlisted from 1,220 registrations. Sides can fill up to 66 places, 25 of them with overseas players.",
-    "## Big names",
-    "The ₹2 crore base-price group includes Stokes, Boult, Hasaranga, Ravindra, Daryl Mitchell, Nortje, Shimron Hetmyer and Matheesha Pathirana. A base price is only the starting point; bidding can go far higher, and a listed player can also go unsold.",
-    "## Money to spend",
-    "Purses reported in November put Lucknow Super Giants first with ₹47.45 crore, followed by Kolkata Knight Riders with ₹41.65 crore and Sunrisers Hyderabad with ₹40.15 crore, out of ₹297.95 crore across the teams.",
-    "## Also this week",
-    "Australia and New Zealand begin the second Test in Adelaide on Thursday, after Alex Carey and Pat Cummins batted out a draw in Perth."
+    "It is a double-header of a different sort on Wednesday: a player auction in the morning and a must-win one-dayer in the afternoon.",
+    "## The IPL 2027 auction",
+    "Khel Now reported that the auction starts at 11 am IST at the ITC Grand in Goa. Of 1,220 registrations, 282 players were shortlisted: 208 Indian and 74 overseas, including two from associate nations, plus 41 names recommended by franchises. They are split over 39 sets, with 12 capped Indians, 64 capped overseas players, 196 uncapped Indians and 10 uncapped overseas players. Franchises have 66 places to fill, 25 of them for overseas players.",
+    "Twenty-five players have the highest base price, ₹2 crore: Bevon Jacobs, Daryl Mitchell, Jake Fraser-McGurk, Shimron Hetmyer, Ben Stokes, Rachin Ravindra, Wanindu Hasaranga, Shai Hope, Anrich Nortje, Avesh Khan, Deepak Chahar, Matheesha Pathirana, Trent Boult, Mujeeb Ur Rahman, Dan Lawrence, Michael Bracewell, Tom Curran, Wiaan Mulder, Mahli Beardman, Sonny Baker, Spencer Johnson, Adam Milne, Fazalhaq Farooqi, Gerald Coetzee and Will O’Rourke.",
+    "## India v Sri Lanka, second ODI",
+    "The match is at the M. Chinnaswamy Stadium in Bengaluru, starting at 2 pm IST. Sri Lanka won the first ODI by six wickets on 13 December, so they lead the series 1-0, by the match page’s own records. The page I read did not list a toss, playing XIs or a pitch report.",
+    "## Elsewhere",
+    "Australia and New Zealand begin the second Test at Adelaide Oval on Thursday, after the first Test in Perth was drawn."
    ],
    "sources": [
     {
-     "name": "Khel Now: Changes India could make for the second ODI",
-     "url": "https://khelnow.com/cricket/changes-india-make-2nd-ind-vs-sl-odi-202612"
+     "name": "Khel Now: IPL 2027 auction, full list of players shortlisted",
+     "url": "https://khelnow.com/cricket/ipl-2027-auction-players-shortlisted-202612"
     },
     {
-     "name": "NewsX: IPL 2027 auction, full list and base prices",
-     "url": "https://www.newsx.com/sports/ipl-2027-auction-7-days-to-go-full-282-players-list-base-prices-top-stars-and-all-you-need-to-know-297994/"
-    },
-    {
-     "name": "Yahoo Sports: IPL 2027 auction date and players",
-     "url": "https://sports.yahoo.com/articles/ipl-2027-auction-date-players-124141951.html"
+     "name": "Cricket Addictor: India v Sri Lanka, 2nd ODI, 16 December",
+     "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-2nd-odi-ind-vs-sl-2026/"
     }
    ],
    "alt": "Illustration of a cricket bat and ball."
   },
   {
-   "id": "hull-spurs",
+   "id": "carabao-cup",
    "section": "sports",
-   "rank": 18,
+   "front": false,
+   "rank": 17,
    "art": "football",
-   "at": "2026-12-14",
-   "type": "results",
+   "at": "2026-12-16",
    "geo": {
-    "place": "Hull",
-    "lat": 53.75,
-    "lon": -0.37
+    "place": "Liverpool",
+    "lat": 53.43,
+    "lon": -2.96
    },
    "kicker": "Sport · Football",
-   "headline": "Hull beat Tottenham 2-0 to climb to sixth",
-   "dek": "An own goal and a penalty settled Monday night’s Premier League match, leaving Spurs twelfth and four points behind their hosts.",
-   "body": "Hull City beat Tottenham Hotspur 2-0 on Monday night to move up to sixth in the Premier League.\n\nBoth goals came early. Spurs goalkeeper Antonin Kinsky pushed a weak effort from Matt Crooks into his own net after 10 minutes. On 21 minutes Mohammed Kudus handled at a corner and Oli McBurnie scored the penalty.\n\nTottenham had plenty of the ball but could not find a way back. McBurnie later went off injured.\n\nThe win leaves Hull with 24 points from 15 matches. Tottenham are 12th on 20.\n\nAt the top, Arsenal lead with 34 points, ahead of Manchester City on 28 and Brighton on 27.",
-   "when": "Mon 14 Dec",
-   "why": "A side in sixth and another stuck in mid-table says much about how open the league is below Arsenal.",
+   "headline": "Carabao Cup quarter-finals: Liverpool host Bournemouth and Palace face Sunderland tonight",
+   "dek": "Both ties kick off in the evening in England, in the small hours of Thursday in India; the other two quarter-finals were due earlier this week.",
+   "body": "Two Carabao Cup quarter-finals are played on Wednesday night in England. Crystal Palace meet Sunderland at 7.30 pm UK time (1 am Thursday IST), and Liverpool host AFC Bournemouth at 8 pm (1.30 am IST), according to Football Web Pages.\n\nLiverpool reached the last eight by beating Chelsea 6-5 on penalties, SI reported. The other two quarter-finals, Fleetwood Town against Everton and Manchester City against Bradford City, were also due this week; I did not find their results.",
+   "when": "Wed 16 Dec",
+   "why": "A cup run is the quickest route to a trophy in a season when the league is dominated by the leaders.",
    "keyPoints": [
-    "Hull won 2-0 at home.",
-    "Kinsky’s own goal and McBurnie’s penalty came in the first 21 minutes.",
-    "Hull are sixth; Spurs are 12th.",
-    "Arsenal remain six points clear at the top."
+    "Palace v Sunderland is at 7.30 pm UK time and Liverpool v Bournemouth at 8 pm.",
+    "Liverpool won their fourth-round tie against Chelsea 6-5 on penalties.",
+    "Fleetwood–Everton and Manchester City–Bradford City complete the quarter-finals."
    ],
    "numbers": [
     {
-     "v": "2-0",
-     "l": "Hull v Tottenham"
+     "v": "4",
+     "l": "quarter-finals in all"
     },
     {
-     "v": "24",
-     "l": "Hull’s points from 15 matches"
+     "v": "7.30 pm",
+     "l": "Palace v Sunderland, UK time"
     },
     {
-     "v": "34",
-     "l": "points for leaders Arsenal"
-    }
-   ],
-   "visuals": [
+     "v": "8 pm",
+     "l": "Liverpool v Bournemouth, UK time"
+    },
     {
-     "type": "scores",
-     "title": "Premier League, Monday",
-     "rows": [
-      {
-       "a": "Hull City",
-       "as": 2,
-       "b": "Tottenham",
-       "bs": 0,
-       "meta": "Full time"
-      }
-     ]
+     "v": "6-5",
+     "l": "Liverpool’s penalty win over Chelsea in round four"
     }
    ],
    "tags": [
-    "Premier League",
-    "Football"
+    "Carabao Cup",
+    "Football",
+    "Liverpool"
    ],
    "full": [
-    "Hull turned Monday night at the MKM Stadium into another step up the table.",
-    "## The goals",
-    "The first arrived after 10 minutes, when Kinsky could only push Crooks’s effort over his own line. It was recorded as an own goal. The second followed on 21 minutes, McBurnie converting a penalty given for Kudus’s handball at a corner. McBurnie was returning from a one-match ban.",
-    "## The rest of the match",
-    "Sky Sports put Tottenham’s share of possession at 80%, with 21 shots, but none on target before half-time. Micky van de Ven came close late on and goalkeeper Konstantinos Tzolakis made saves to keep Hull’s clean sheet. McBurnie left the field early in the second half after landing awkwardly and is due to have a scan.",
-    "## The managers",
-    "Hull’s Sergej Jakirovic praised his players and said he wants their ground to be somewhere no team wants to visit. Tottenham’s Roberto De Zerbi said his side had played well but had handed Hull a big Christmas present with their mistakes.",
-    "## The table",
-    "Hull are unbeaten at home this season and are two points behind the top four. Tottenham sit 12th. Arsenal lead on 34 points, with Manchester City second on 28 and Brighton third on 27, as the busy run of holiday fixtures approaches."
+    "The League Cup is down to its last four ties, and two of them are played tonight.",
+    "## Tonight’s ties",
+    "Football Web Pages lists two quarter-finals on 16 December: Crystal Palace v Sunderland at 7.30 pm UK time, shown on Sky, and Liverpool v AFC Bournemouth at 8 pm, on ITV1. In India that is 1 am and 1.30 am on Thursday. The page shows no scores yet.",
+    "## How the draw looked",
+    "SI’s report on the draw listed the quarter-finals as Fleetwood Town v Everton, Manchester City v Bradford City, Crystal Palace v Sunderland and Liverpool v Bournemouth, and said they were set for the week of 14 December. Liverpool had beaten Chelsea 6-5 on penalties in the fourth round.",
+    "## What I could not confirm",
+    "A news item mentioned Bradford City v Manchester City being played on a Tuesday, but I did not find a result for it or for Fleetwood v Everton."
    ],
    "sources": [
     {
-     "name": "The 42: Tottenham’s own goal and handball penalty in Hull defeat",
-     "url": "https://www.the42.ie/hull-city-tottenham-premier-league-7258761-Dec2026/"
+     "name": "Football Web Pages: EFL Cup, 16 December",
+     "url": "https://www.footballwebpages.co.uk/efl-cup/20261216"
     },
     {
-     "name": "Sky Sports: Hull City v Tottenham, match report",
-     "url": "https://skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589"
-    },
-    {
-     "name": "Dongqiudi: Kinsky own goal and Kudus handball",
-     "url": "https://m.dongqiudi.com/en/news/428359"
-    },
-    {
-     "name": "Nigfooty: Premier League results and table",
-     "url": "https://www.nigfooty.com/2026/12/premier-league-matchday-15-results-and.html"
+     "name": "SI: 2026–27 Carabao Cup quarterfinal draw, all fixtures",
+     "url": "https://www.si.com/soccer/2026-27-carabao-cup-quarterfinal-draw-all-fixtures"
     }
    ],
    "alt": "Illustration of a football."
   },
   {
-   "id": "explain-deal",
+   "id": "explain-fta",
    "section": "business",
+   "front": false,
    "rank": 30,
-   "art": "chart",
-   "at": "2026-12-15",
+   "art": "globe",
+   "at": "2026-12-16",
    "type": "explainer",
    "geo": {
-    "place": "New Delhi",
-    "lat": 28.61,
-    "lon": 77.21
+    "place": "Brussels",
+    "lat": 50.85,
+    "lon": 4.35
    },
-   "kicker": "Trade · Explained",
-   "headline": "Explained: what the India–US trade deal does, and what it does not yet do",
-   "dek": "An interim deal announced in Miami still has to be written up and signed, and the tariff on Indian goods is not fixed.",
-   "body": "An interim trade agreement is a first instalment. It settles some issues now and leaves others for a fuller bilateral agreement later.\n\nWhat India and the US announced on Monday is that talks on this first phase are substantially concluded. The text now goes through legal checks, must be signed, and takes effect only after domestic procedures. An official estimated finalising it could take two to three months.\n\nA tariff is a tax on imports, collected from the importer. A higher US tariff makes Indian goods dearer for American buyers, so sellers may lose orders or cut prices.\n\nThat is why the rate matters. Most Indian goods pay an extra 10% today. A pending US investigation has proposed 25%, and suggested 17% if there is a deal.\n\nThe $500 billion figure is a purchase plan spread over five years, not money paid up front.",
-   "when": "Explainer, Tue 15 Dec",
-   "why": "If you work in or invest in an export business, the fine print still to come will matter more than the announcement.",
+   "kicker": "Business · Explained",
+   "headline": "Explained: what the India–EU trade deal changes, and what still has to happen",
+   "dek": "Signing is only the start: tariffs fall on cars, wine and machinery, but the European Parliament must consent and some cuts phase in over years.",
+   "body": "A free trade agreement lowers or removes the duties two sides charge on each other’s goods, and sets rules for services, investment and standards. India and the EU, whose trade was worth about €180 billion in 2025, are due to sign theirs in Brussels on Wednesday evening.\n\nThe EU’s summary says India would cut duties on European cars from as much as 110% to 10% within a quota of 250,000 vehicles, and would fully open 93% of the trade value of EU imports. The EU would fully open 91.4% of what it buys from India.\n\nSigning does not end the process. The European Parliament must consent, and provisional use starts only after both sides say their procedures are complete.",
+   "when": "Explainer, Wed 16 Dec",
+   "why": "It helps you tell what is agreed from what is merely signed, and what to expect on prices and exports.",
    "keyPoints": [
-    "The deal is not yet signed or in force.",
-    "The final US tariff on Indian goods is still open.",
-    "Sensitive farm products are excluded on the Indian side.",
-    "The purchase figure is an intention spread over five years."
+    "Signing is scheduled for 8.30 pm IST on 16 December in Brussels.",
+    "India would cut duties on EU cars, wine, spirits, machinery and medicines, some at once and some over years.",
+    "The EU would fully open 91.4% of imports from India, per the EU.",
+    "The European Parliament must consent before full entry into force."
    ],
    "numbers": [
     {
-     "v": "5 years",
-     "l": "period for the planned purchases"
+     "v": "€180bn",
+     "l": "yearly EU–India trade, goods and services"
     },
     {
-     "v": "10%",
-     "l": "extra duty on most Indian goods now"
+     "v": "250,000",
+     "l": "cars a year at the lower duty"
     },
     {
-     "v": "25 Jan",
-     "l": "US hearing on proposed tariffs"
-    }
-   ],
-   "visuals": [
+     "v": "93%",
+     "l": "of EU goods trade value India fully opens"
+    },
     {
-     "type": "timeline",
-     "title": "From announcement to effect",
-     "items": [
-      {
-       "d": "14 Dec",
-       "t": "Talks declared substantially concluded"
-      },
-      {
-       "d": "Next",
-       "t": "Legal checks on the text"
-      },
-      {
-       "d": "Then",
-       "t": "Signature"
-      },
-      {
-       "d": "Last",
-       "t": "Domestic procedures, then entry into force"
-      }
-     ]
+     "v": "91.4%",
+     "l": "of Indian goods trade value the EU fully opens"
     }
    ],
    "tags": [
-    "Trade",
     "India",
+    "EU",
+    "Trade",
     "Explainer"
    ],
    "related": [
+    "india-eu-fta",
     "india-us-deal"
    ],
    "full": [
-    "## Is it signed and in force?",
-    "No. The two governments issued a joint statement saying negotiations are substantially concluded. The final text is still to be checked and signed, and it applies only once each side completes its legal procedures.",
-    "## What does India give?",
-    "According to the US side, lower or zero tariffs on all American industrial goods and many farm and food products, and purchases of $500 billion over five years. Indian reporting stresses that the purchases are an intention, subject to availability, technical feasibility and commercial terms.",
-    "## What does India keep protected?",
-    "Meat, poultry, dairy, cereals, millets, soy meal, maize, fuel ethanol, certain fruits and genetically modified food get no duty benefit.",
-    "## What tariff will Indian goods pay?",
-    "That is not settled. Today most pay their normal duty plus 10%. Steel and aluminium face 50% and auto components 25%, while smartphones, medicines and energy are exempt from the extra duties. A separate US investigation has proposed 25% for India, with 17% suggested if a deal is reached. Comments close on 5 January and hearings are due on 25 January.",
-    "## Could it change again?",
-    "Yes. A rebalancing clause lets either side adjust its concessions if the other changes its tariffs. There is also an open question about a US law that permits tariffs of up to 100% on major buyers of Russian oil and gas."
+    "## What is being signed tonight?",
+    "A free trade agreement between India and the 27-nation EU that was agreed politically on 27 January 2026 after talks that began in 2007. EU governments cleared the signing and provisional application on 9 December, according to the Tribune and the Brussels Times.",
+    "## What gets cheaper in India?",
+    "According to the EU’s summary, duties on European cars fall from as much as 110% to 10% within a yearly quota of 250,000 vehicles; wine from 150% to 20–30%; spirits to 40%; beer from 110% to 50%; olive oil and processed foods to zero; and machinery, medicines and chemicals to zero. The EU says most cuts apply at once, while some phase in over three, five or seven years.",
+    "## What does India get?",
+    "The EU says it would fully open 91.4% of its imports from India, and almost 99% counting partial cuts. ANI described the agreement as covering nearly two billion people and about a quarter of global output. The reports I read gave no Indian-side list of export gains.",
+    "## Does signing mean it is in force?",
+    "No. The European Parliament must consent, the EU Council must adopt a final decision, and provisional application begins once both sides notify each other that their internal procedures are complete.",
+    "## How does it compare with the US talks?",
+    "India’s commerce secretary says the US deal is “very close” but not being signed now, and the US duty on most Indian goods is 10% today, with 17% suggested if there is a deal. The EU text is further along: it has a signing date and a ratification path."
    ],
    "sources": [
     {
-     "name": "ThePrint: India–US interim trade deal, an explainer",
-     "url": "https://theprint.in/economy/india-us-interim-trade-deal-an-explainer/3126743/"
+     "name": "The Tribune: Cheaper cars, wine and olive oil as EU Council clears signing",
+     "url": "https://www.tribuneindia.com/news/india/cheaper-cars-wine-and-olive-oil-eu-council-clears-signing-of-landmark-free-trade-agreement-with-india/"
     },
     {
-     "name": "Deccan Herald: Tariffs, implementation and the purchase plan",
-     "url": "https://www.deccanherald.com/india/explained-india-us-interim-trade-deal-tariffs-implementation-500-billion-purchase-plan-and-key-provisions-4254508"
+     "name": "Brussels Times: EU Council greenlights signing of €180 billion trade pact with India",
+     "url": "https://www.brusselstimes.com/eu-affairs/2444678/eu-council-greenlights-singing-of-e180-billion-trade-pact-with-india"
     },
     {
-     "name": "US Trade Representative: Ambassador Greer’s statement",
-     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+     "name": "The Tribune (ANI): PM Modi heads to Brussels",
+     "url": "https://www.tribuneindia.com/news/usa-news/pm-modi-heads-to-brussels-for-final-leg-of-four-nation-visit-india-eu-fta-on-agenda"
+    },
+    {
+     "name": "Business Standard: Very close to India–US trade deal, but not signing now",
+     "url": "https://www.business-standard.com/economy/news/very-close-to-india-us-trade-deal-but-not-signing-now-commerce-secretary-126121400855_1.html"
     }
    ],
-   "alt": "Illustration of a rising chart line."
+   "alt": "Illustration of a globe with a route marked across it."
   },
   {
-   "id": "explain-truce",
+   "id": "explain-swap",
    "section": "world",
+   "front": false,
    "rank": 31,
    "art": "olive",
-   "at": "2026-12-15",
+   "at": "2026-12-16",
    "type": "explainer",
    "geo": {
     "place": "Kyiv",
@@ -2108,144 +1982,150 @@
     "lon": 30.52
    },
    "kicker": "World · Explained",
-   "headline": "Explained: what the Ukraine holiday pauses cover, and why they might not hold",
-   "dek": "Three short breaks are planned around Christmas, New Year and Orthodox Christmas; none is a peace deal.",
-   "body": "A holiday pause is a promise to hold fire for a set number of hours. It is not a ceasefire with monitors and a path to a settlement.\n\nThree are planned: around Western Christmas, New Year and Orthodox Christmas, which Russia marks on 7 January. Russia’s defence ministry has set out windows of about 48 hours each and says they cover artillery, missiles, aircraft and long-range and drone strikes. Trump has described longer spans of three days.\n\nPast attempts have been fragile. After a short Easter truce in April, each side accused the other of thousands of violations.\n\nThe prisoner exchange is separate and more tangible: about 1,700 people from each side are due to go home.\n\nOn the larger questions, including territory and security, the two governments remain far apart.",
-   "when": "Explainer, Tue 15 Dec",
-   "why": "It helps you tell a real step towards peace from a short break in the fighting.",
+   "headline": "Explained: how the prisoner swap and the holiday pauses fit together, and what they do not change",
+   "dek": "A large exchange and three short pauses are under way or planned; neither is a peace deal, and the sides’ public positions have not moved.",
+   "body": "A prisoner swap returns captured soldiers and civilians to their own side. A holiday pause is a promise to hold fire for a set time. Neither is a ceasefire with monitors, or a route to a settlement.\n\nThis week Russia and Ukraine began their largest swap of the war: 500 prisoners each on Tuesday, with a second day due today. Three pauses are planned around Western Christmas, New Year and Orthodox Christmas, with Russia’s windows of about 48 hours starting on 23 December.\n\nKyiv was struck by ballistic missiles during the swap, European leaders and the Kremlin traded accusations at the G20, and a Ukrainian official said no breakthrough in talks is expected soon.",
+   "when": "Explainer, Wed 16 Dec",
+   "why": "It separates the humanitarian steps that are happening from the political ones that are not.",
    "keyPoints": [
-    "The pauses are temporary and limited.",
-    "Russia’s published windows are shorter than Trump’s dates.",
-    "An April truce was marred by many reported violations.",
-    "A prisoner swap is due alongside."
+    "The swap is the largest of the war; 500 prisoners each moved on Tuesday.",
+    "Russia’s three holiday windows are about 48 hours each; Trump has described different dates.",
+    "Russian missiles struck Kyiv during the exchange.",
+    "A Ukrainian official, unnamed, expects no negotiating breakthrough soon."
    ],
    "numbers": [
     {
+     "v": "500",
+     "l": "prisoners each way on Tuesday"
+    },
+    {
+     "v": "1,702",
+     "l": "per side in Trump’s total"
+    },
+    {
      "v": "3",
-     "l": "pauses planned"
+     "l": "holiday pauses planned"
     },
     {
-     "v": "7 Jan",
-     "l": "Russia’s Orthodox Christmas Day"
-    },
-    {
-     "v": "~1,700",
-     "l": "prisoners from each side"
+     "v": "23 Dec",
+     "l": "first Russian window begins, 11.01 pm Kyiv time"
     }
    ],
    "tags": [
-    "Ukraine",
+    "Ukraine war",
+    "Prisoners",
     "Ceasefire",
     "Explainer"
    ],
    "related": [
-    "ukraine-holiday-truce",
-    "g20-putin"
+    "ukraine-swap",
+    "kremlin-g20",
+    "g20-doral"
    ],
    "full": [
-    "## When would the guns stop?",
-    "Russia’s windows begin at 11.01pm Kyiv time on 23 December, 30 December and 5 January, and each ends two days later. Trump has spoken of 24–26 December, 31 December to 2 January and 6–8 January.",
-    "## What exactly stops?",
-    "According to the Russian ministry, artillery fire, missile strikes, air attacks and long-range and drone strikes. How this would be checked has not been spelled out in the accounts we have read.",
-    "## Who agreed to it?",
-    "Trump announced the pauses after talking with Putin, and Zelensky has said Ukraine supports them. Russia’s defence ministry has confirmed its own version.",
-    "## Have truces held before?",
-    "Mostly not for long. The April Easter pause brought accusations of thousands of breaches from each side. A pause that is mostly observed would still spare lives, especially if strikes on power and heating stop in midwinter.",
-    "## Does this end the war?",
-    "No. Putin used the G20 to restate his conditions and question the legitimacy of Ukraine’s leaders, and Kyiv rejected his account.",
-    "## What about the prisoners?",
-    "The exchange is a separate step, due this week. Trump put the total at more than 3,400, about 1,700 from each side, and a Kremlin aide named Tuesday and Wednesday as the days. Swaps have gone ahead at other points in the war even when fighting continued."
+    "## What is happening this week?",
+    "Russia and Ukraine began a two-day prisoner exchange on Tuesday. Each side returned 500 people, per Zelensky and Russia’s defence ministry, which said the UAE and the United States mediated. A second day is due today, and Zelensky said further stages would follow.",
+    "## How many prisoners will go home in all?",
+    "That is not settled. Trump said 1,702 prisoners would be freed from each side. Reuters, via The Moscow Times, expected more than 3,000 in all across Tuesday and Wednesday, and said Russia’s human rights commissioner would announce the final number today.",
+    "## What are the holiday pauses?",
+    "Three short breaks in fighting are planned. Russia’s defence ministry has set out windows of about 48 hours beginning at 11.01 pm Kyiv time on 23 December, 30 December and 5 January. Trump has described different, longer spans. A short Easter truce in April was followed by thousands of reported violations, as we reported yesterday.",
+    "## Does this mean peace talks are moving?",
+    "There is little sign of it. While the swap was under way, Russian ballistic missiles struck Kyiv. At the G20 the Kremlin said Europe’s criticism showed its refusal to compromise, and European leaders said the same of Russia. A Ukrainian official, speaking anonymously, told the Kyiv Independent a negotiating breakthrough is not expected soon."
    ],
    "sources": [
     {
-     "name": "Kyiv Independent: Russia confirms ceasefire for the holidays",
+     "name": "The Kyiv Independent: 500 Ukrainian POWs returned as multiple-stage swap starts",
+     "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+    },
+    {
+     "name": "The Moscow Times (Reuters): Russia and Ukraine begin major prisoner exchange",
+     "url": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524"
+    },
+    {
+     "name": "The Kyiv Independent: Russia confirms ceasefire for the holidays",
      "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
     },
     {
-     "name": "Al Jazeera: Russia and Ukraine agree holiday ceasefire, will it hold?",
-     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
-    },
-    {
-     "name": "Kyiv Post: Holiday ceasefire",
-     "url": "https://www.kyivpost.com/post/92950"
+     "name": "The Moscow Times (Reuters): Kremlin says Europe’s criticism of Putin shows its refusal to compromise",
+     "url": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528"
     }
    ],
    "alt": "Illustration of an olive branch."
   }
  ],
  "picks": [
-  "explain-deal",
-  "explain-truce",
+  "explain-fta",
+  "explain-swap",
+  "india-trade-gap",
   "israel-inquiry",
-  "ai-selloff",
-  "starship-florida"
+  "delhi-air"
  ],
  "quiz": [
   {
-   "q": "What tariff has a US investigation suggested for India if there is a trade deal?",
+   "q": "At what time is the India–EU trade agreement scheduled to be signed in Brussels today?",
    "o": [
-    "10%",
-    "17%",
-    "25%"
+    "8.30 pm IST",
+    "Noon IST",
+    "8.30 am IST"
+   ],
+   "a": 0,
+   "why": "ANI reports 8.30 pm IST; it is scheduled, and the signing had not been reported when we went to press.",
+   "id": "india-eu-fta"
+  },
+  {
+   "q": "What did India’s commerce secretary say about the US trade deal?",
+   "o": [
+    "It was signed in Miami",
+    "Very close, but not signing now",
+    "Talks have collapsed"
    ],
    "a": 1,
-   "why": "It proposed 25%, and suggested 17% with a deal. Neither is final.",
+   "why": "Rajesh Agrawal said “very close”, but “not signing now”.",
    "id": "india-us-deal"
   },
   {
-   "q": "What was India’s consumer inflation in November?",
+   "q": "What was India’s merchandise trade deficit in November?",
    "o": [
-    "6.17%",
-    "5.17%",
-    "9.04%"
-   ],
-   "a": 0,
-   "why": "Consumer inflation was 6.17%; 9.04% was food inflation.",
-   "id": "inflation-nov"
-  },
-  {
-   "q": "Which Chinese province was hit hardest by Monday’s earthquake?",
-   "o": [
-    "Sichuan",
-    "Yunnan",
-    "Gansu"
+    "$25.0 billion",
+    "$39.9 billion",
+    "$49.6 billion"
    ],
    "a": 2,
-   "why": "Sixty of the deaths were in Gansu.",
-   "id": "gansu-quake"
+   "why": "A record $49.6 billion; $25 billion was a year earlier and $39.9 billion October’s.",
+   "id": "india-trade-gap"
   },
   {
-   "q": "Who appoints the members of Israel’s new state commission?",
+   "q": "How many prisoners did each side return on the first day of the Russia–Ukraine swap?",
    "o": [
-    "The Supreme Court president",
-    "The prime minister",
-    "The Knesset speaker"
-   ],
-   "a": 0,
-   "why": "That keeps the choice out of politicians’ hands.",
-   "id": "israel-inquiry"
-  },
-  {
-   "q": "How long is each truce window set out by Russia’s defence ministry?",
-   "o": [
-    "24 hours",
-    "About 48 hours",
-    "Nine days"
+    "170",
+    "500",
+    "1,702"
    ],
    "a": 1,
-   "why": "Each runs from 11.01pm to 11.01pm two days later.",
-   "id": "ukraine-holiday-truce"
+   "why": "500 each; 1,702 per side is the total Trump described.",
+   "id": "ukraine-swap"
   },
   {
-   "q": "Where is the IPL 2027 auction being held?",
+   "q": "Which subject does Al Jazeera say the G20’s Doral Declaration does mention?",
    "o": [
-    "Mumbai",
-    "Jeddah",
-    "Goa"
+    "Climate change",
+    "Navigation through Hormuz and other sea routes",
+    "Tariffs"
    ],
-   "a": 2,
-   "why": "It starts at 11am IST on Wednesday at the ITC Grand in Goa.",
-   "id": "cricket-week"
+   "a": 1,
+   "why": "It leaves out climate change, Ukraine, the Iran war and tariffs, but calls free navigation essential.",
+   "id": "g20-doral"
+  },
+  {
+   "q": "What was Delhi’s air quality index on Tuesday morning?",
+   "o": [
+    "182",
+    "282",
+    "382"
+   ],
+   "a": 0,
+   "why": "182, “moderate”; 282 was the worst station reading listed, at Nehru Nagar.",
+   "id": "delhi-air"
   }
  ]
 }

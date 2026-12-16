@@ -1873,57 +1873,127 @@
      }
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "sec": "india",
+     "t": "India and the EU are due to sign their trade deal in Brussels tonight",
+     "x": "Signing is scheduled for 8.30 pm IST. EU governments cleared it on 9 December; the European Parliament must still consent.",
+     "id": "india-eu-fta",
+     "s": {
+      "n": "The Tribune (ANI)",
+      "u": "https://www.tribuneindia.com/news/usa-news/pm-modi-heads-to-brussels-for-final-leg-of-four-nation-visit-india-eu-fta-on-agenda"
+     }
+    },
+    {
+     "sec": "india",
+     "t": "Rescuers push deeper into the Asansol mine; more than 50 miners still trapped",
+     "x": "Ventilation reaches the 27th of 32 levels and the Army is being called in. Counts of the trapped and the dead differ; two people have been arrested.",
+     "id": "asansol-mine",
+     "s": {
+      "n": "Al Jazeera",
+      "u": "https://aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "Russia and Ukraine begin their largest prisoner swap",
+     "x": "Each side returned 500 prisoners on Tuesday; a second day is due today. Russian missiles hit Kyiv late on Tuesday.",
+     "id": "ukraine-swap",
+     "s": {
+      "n": "The Kyiv Independent",
+      "u": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "G20 ends in Miami with a declaration that omits Ukraine, climate and tariffs",
+     "x": "Brazil declined to sign. Trump hosted Xi for a private dinner on Tuesday night; no announcement was reported.",
+     "id": "g20-doral",
+     "s": {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "LNG tanker hit by an unidentified projectile in Hormuz; Iran and US trade mine claims",
+     "x": "Iran’s Guards say five tankers hit mines; US Central Command calls that false, and a maritime watchdog says Iran’s account is unconfirmed.",
+     "id": "hormuz-mines",
+     "s": {
+      "n": "Arab News (Reuters)",
+      "u": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500"
+     }
+    },
+    {
+     "sec": "business",
+     "t": "India’s November trade deficit hits a record $49.6 billion",
+     "x": "Imports rose 45% to $91.7 billion on oil, gold and silver; exports rose 11.2% to $42.1 billion.",
+     "id": "india-trade-gap",
+     "s": {
+      "n": "Business Standard",
+      "u": "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html"
+     }
+    },
+    {
+     "sec": "india",
+     "t": "Commerce secretary: US trade deal “very close” but not signing now",
+     "x": "Rajesh Agrawal named the US Section 301 investigation as one factor; reports differ on whether anything was signed in Miami.",
+     "id": "india-us-deal",
+     "s": {
+      "n": "Business Standard",
+      "u": "https://www.business-standard.com/economy/news/very-close-to-india-us-trade-deal-but-not-signing-now-commerce-secretary-126121400855_1.html"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "Israel’s Knesset repeals the attorney-general law, 59 to 40",
+     "x": "The government plans to repeal more Netanyahu-era laws; the Supreme Court president is to choose the five members of the 7 October commission.",
+     "id": "israel-inquiry",
+     "s": {
+      "n": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog-december-15-2026/"
+     }
+    },
+    {
+     "sec": "markets",
+     "t": "Indian shares end slightly lower and the rupee firms to 91.99",
+     "x": "The Nifty fell 0.12% to 25,900.60 and the Sensex 0.17% to 84,459.91; Wall Street lost more ground overnight.",
+     "id": "india-markets",
+     "s": {
+      "n": "ABC News",
+      "u": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+     }
+    },
+    {
+     "sec": "health",
+     "t": "Delhi’s air is “moderate” at 182 but forecast to turn poor from 16 December",
+     "x": "The weather office’s early-warning system expects a poor spell on 16–18 December and six more poor days after that.",
+     "id": "delhi-air",
+     "s": {
+      "n": "News24",
+      "u": "https://news24online.com/india/delhi-aqi-today-air-quality-remains-moderate-at-182-for-third-day-pollution-may-rise-from-december-16-check-imd-forecast/963214/"
+     }
+    }
+   ]
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-15",
-   "t": "Brazil’s Supreme Court final votes on the Dosimetry Law",
-   "x": "Six of 10 justices have backed the law; final decisions are due by 15 December. It is unclear whether it would shorten Bolsonaro’s 27-year sentence.",
-   "sec": "world",
-   "id": "brazil-sentences"
-  },
-  {
-   "date": "2026-12-15",
-   "t": "Trump hosts Xi for dinner in Miami",
-   "x": "Tuesday night local time (Wednesday morning IST). A US official expects no announcements.",
-   "sec": "world",
-   "id": "g20-xi"
-  },
-  {
-   "date": "2026-12-15",
-   "t": "Russia–Ukraine prisoner exchange, tentatively 15–16 December",
-   "x": "1,702 prisoners from each side, the Kremlin said.",
-   "sec": "world",
-   "id": "ukraine-holiday-truce"
-  },
-  {
-   "date": "2026-12-15",
-   "t": "India’s November trade figures",
-   "x": "Due a day after Monday’s inflation data.",
-   "sec": "business",
-   "id": "india-markets"
-  },
-  {
-   "date": "2026-12-15",
-   "t": "Delhi’s air forecast to turn poor",
-   "x": "The India Meteorological Department expects poor air quality from Tuesday, likely for several days.",
-   "sec": "health",
-   "id": "delhi-air"
-  },
   {
    "date": "2026-12-16",
    "t": "India v Sri Lanka, second ODI",
    "x": "At Bengaluru, 2 pm IST. Sri Lanka lead the series 1-0.",
    "sec": "sports",
-   "id": "cricket-week"
+   "id": "cricket-wednesday"
   },
   {
    "date": "2026-12-16",
-   "t": "Modi in Brussels, 16–17 December",
-   "x": "The itinerary lists a joint meeting with Costa and von der Leyen to review India–EU ties. Earlier reports said the India–EU trade agreement would be signed on 16 December; not confirmed today.",
-   "sec": "business",
-   "id": "modi-g20"
+   "t": "India–EU trade agreement due to be signed in Brussels",
+   "x": "Signing is scheduled for 8.30 pm IST on 16 December, during Modi’s two-day visit to Brussels.",
+   "sec": "india",
+   "id": "india-eu-fta"
   },
   {
    "date": "2026-12-16",
@@ -1936,7 +2006,28 @@
    "sec": "sports",
    "t": "IPL 2027 auction in Goa",
    "x": "Bidding starts at 11am IST, with 282 players shortlisted for 66 places.",
-   "id": "cricket-week"
+   "id": "cricket-wednesday"
+  },
+  {
+   "date": "2026-12-16",
+   "t": "Russia–Ukraine prisoner swap, second day",
+   "x": "Russia’s human rights commissioner is due to announce the final number; US envoys reportedly plan to attend, per anonymous sources.",
+   "sec": "world",
+   "id": "ukraine-swap"
+  },
+  {
+   "date": "2026-12-16",
+   "t": "Carabao Cup quarter-finals: Palace v Sunderland, Liverpool v Bournemouth",
+   "x": "7.30 pm and 8 pm UK time, which is 1 am and 1.30 am on Thursday in India.",
+   "sec": "sports",
+   "id": "carabao-cup"
+  },
+  {
+   "date": "2026-12-16",
+   "t": "Delhi’s air forecast to turn poor, 16–18 December",
+   "x": "The weather office expects a poor spell, likely lasting about six more days.",
+   "sec": "health",
+   "id": "delhi-air"
   },
   {
    "date": "2026-12-17",
@@ -1962,7 +2053,7 @@
    "t": "Australia v New Zealand, second Test begins",
    "x": "At Adelaide Oval, 17–21 December, after the drawn first Test.",
    "sec": "sports",
-   "id": "cricket-week"
+   "id": "cricket-wednesday"
   },
   {
    "date": "2026-12-18",
@@ -1982,15 +2073,14 @@
    "date": "2026-12-18",
    "t": "Royal commission reports after the Bondi attack",
    "x": "The Royal Commission into Antisemitism and Social Cohesion is due to report.",
-   "sec": "world",
-   "id": "bondi-anniversary"
+   "sec": "world"
   },
   {
    "date": "2026-12-19",
    "t": "India v Sri Lanka, third ODI",
    "x": "At Ahmedabad.",
    "sec": "sports",
-   "id": "cricket-week"
+   "id": "cricket-wednesday"
   },
   {
    "date": "2026-12-21",
@@ -2021,14 +2111,14 @@
    "t": "Christmas pause in Ukraine due to begin",
    "x": "Russia’s window runs from 11.01pm Kyiv time on 23 December to the same time on 25 December; Trump has described 24–26 December.",
    "sec": "world",
-   "id": "ukraine-holiday-truce"
+   "id": "ukraine-swap"
   },
   {
    "date": "2026-12-31",
    "t": "New Year pause in Ukraine, 31 December–2 January",
    "x": "Russia’s window runs from 11.01pm on 30 December to 11.01pm on 1 January.",
    "sec": "world",
-   "id": "ukraine-holiday-truce"
+   "id": "ukraine-swap"
   },
   {
    "date": "2026-12-31",
@@ -2060,21 +2150,20 @@
    "t": "Orthodox Christmas pause in Ukraine, 6–8 January",
    "x": "Russia’s window begins at 11.01pm on 5 January; Trump describes 6–8 January.",
    "sec": "world",
-   "id": "ukraine-holiday-truce"
+   "id": "ukraine-swap"
   },
   {
    "date": "2027-01-10",
    "t": "US–China trade truce expires",
    "x": "Trump said last week that an extension was likely. He and Xi dine in Miami on Tuesday.",
    "sec": "world",
-   "id": "g20-xi"
+   "id": "g20-doral"
   },
   {
    "date": "2027-01-12",
    "sec": "business",
    "t": "India’s December inflation figure",
-   "x": "The next consumer price reading after November’s 6.17%.",
-   "id": "inflation-nov"
+   "x": "The next consumer price reading after November’s 6.17%."
   },
   {
    "date": "2027-01-19",

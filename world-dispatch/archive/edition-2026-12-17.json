@@ -1,0 +1,2216 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-17T01:35:57Z",
+  "editionLabel": "Vol. I · No. 17 · Thursday, 17 December 2026",
+  "stampLabel": "Morning edition · compiled Thu 17 Dec 2026, 7:05 am IST · markets as of the 16 Dec close; AP election counts not refreshed for this edition, so it carries no AP vote counts",
+  "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
+  "config": {
+    "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
+  },
+  "ticker": [
+    {
+      "l": "NIFTY",
+      "v": "25,666.70",
+      "c": -0.9
+    },
+    {
+      "l": "SENSEX",
+      "v": "83,528.36",
+      "c": -1.1
+    },
+    {
+      "l": "BANK NIFTY",
+      "v": "63,250.95",
+      "c": -1.3
+    },
+    {
+      "l": "GOLD",
+      "v": "$3,675.50",
+      "c": -1.33
+    },
+    {
+      "l": "CRUDE",
+      "v": "$76.34",
+      "c": 0.77
+    },
+    {
+      "l": "USD/INR",
+      "v": "92.08",
+      "c": 0.11
+    }
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "value": 25666.7,
+        "change_percent": -0.9,
+        "points_change": -233.9,
+        "open": 25791.15,
+        "day_high": 25880.4,
+        "day_low": 25637,
+        "previous_close": 25900.6
+      },
+      {
+        "name": "SENSEX",
+        "value": 83528.36,
+        "change_percent": -1.1,
+        "points_change": -931.55,
+        "open": 84124.57,
+        "day_high": 84334.64,
+        "day_low": 83449.81,
+        "previous_close": 84459.91
+      },
+      {
+        "name": "BANK NIFTY",
+        "value": 63250.95,
+        "change_percent": -1.3,
+        "points_change": -830.8,
+        "open": 63753,
+        "day_high": 64008.95,
+        "day_low": 63070.8,
+        "previous_close": 64081.75
+      }
+    ],
+    "psychology": {
+      "bull_pct": 38.8,
+      "bear_pct": 61.2,
+      "score": 52.8,
+      "label": "Neutral"
+    },
+    "movers": {
+      "gainers": [
+        {
+          "name": "Data Patterns",
+          "price": 5049,
+          "change": 8.7
+        },
+        {
+          "name": "Kirloskar (KIRLOSENG)",
+          "price": 1674,
+          "change": 7.82
+        },
+        {
+          "name": "BLS International",
+          "price": 248.29,
+          "change": 5.18
+        },
+        {
+          "name": "Rubicon Research",
+          "price": 2148,
+          "change": 4.72
+        },
+        {
+          "name": "Allied Blenders & Distillers",
+          "price": 834,
+          "change": 4.46
+        }
+      ],
+      "losers": [
+        {
+          "name": "Bank of Maharashtra",
+          "price": 94.85,
+          "change": -9.03
+        },
+        {
+          "name": "Syngene International",
+          "price": 418,
+          "change": -7.85
+        },
+        {
+          "name": "Bank of India",
+          "price": 163.3,
+          "change": -6.36
+        },
+        {
+          "name": "Shipping Corporation of India",
+          "price": 220.9,
+          "change": -6.3
+        },
+        {
+          "name": "Laurus Labs",
+          "price": 2662,
+          "change": -5.82
+        }
+      ]
+    },
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "per ounce",
+        "prefix": "$",
+        "price": 3675.5,
+        "change": -1.33
+      },
+      {
+        "name": "Silver",
+        "unit": "per ounce",
+        "prefix": "$",
+        "price": 42.06,
+        "change": -2.12
+      },
+      {
+        "name": "Crude oil",
+        "unit": "per barrel",
+        "prefix": "$",
+        "price": 76.34,
+        "change": 0.77
+      },
+      {
+        "name": "Natural gas",
+        "unit": "per MMBtu",
+        "prefix": "$",
+        "price": 3.94,
+        "change": 1.57
+      },
+      {
+        "name": "Copper",
+        "unit": "per lb",
+        "prefix": "$",
+        "price": 5.3,
+        "change": -0.4
+      },
+      {
+        "name": "USD/INR",
+        "unit": "rupees per dollar",
+        "prefix": "₹",
+        "price": 92.08,
+        "change": 0.11
+      }
+    ],
+    "note": "Source: InvestSights data feed, Wednesday 16 December close, read Thursday 17 December before the market opened. Commodity readings are that feed’s and can differ from official settlements and from Thursday’s early trade. Descriptive data, not investment advice."
+  },
+  "scoreboard": {
+    "leagues": [
+      {
+        "name": "Cricket",
+        "lines": [
+          {
+            "head": "India v Sri Lanka, 2nd ODI, Bengaluru",
+            "sub": "India won by 96 runs · series level 1-1 · 3rd ODI Sat 19 Dec, Ahmedabad, 2 pm IST"
+          },
+          {
+            "head": "IPL 2027 auction, Goa",
+            "sub": "Matheesha Pathirana to Mumbai Indians for ₹28 crore, an auction record · Ben Stokes to Kolkata for ₹14 crore"
+          },
+          {
+            "head": "Australia v New Zealand, 2nd Test, Adelaide",
+            "sub": "From Thu 17 Dec · the 1st Test in Perth was drawn"
+          }
+        ]
+      },
+      {
+        "name": "Carabao Cup",
+        "rows": [
+          {
+            "a": "Liverpool",
+            "as": 4,
+            "b": "Bournemouth",
+            "bs": 2,
+            "meta": "Quarter-final · full time · Wed 16 Dec"
+          },
+          {
+            "a": "Crystal Palace",
+            "as": 1,
+            "b": "Sunderland",
+            "bs": 0,
+            "meta": "Quarter-final · full time · Wed 16 Dec"
+          }
+        ],
+        "lines": [
+          {
+            "head": "Semi-final opponents",
+            "sub": "Palace were due to learn theirs on Thu 17 Dec; I did not find the other two quarter-final results"
+          }
+        ]
+      }
+    ],
+    "note": "Football lists the home side first. Scores come from web sources and may be revised. All times IST unless marked."
+  },
+  "stories": [
+    {
+      "id": "india-eu-fta",
+      "section": "india",
+      "front": true,
+      "rank": 1,
+      "art": "globe",
+      "at": "2026-12-16",
+      "geo": {
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35
+      },
+      "kicker": "India · Trade",
+      "headline": "India and the EU sign their free trade agreement in Brussels, ending nearly two decades of talks",
+      "dek": "Piyush Goyal and Maroš Šefčovič signed the deal on Wednesday with Modi present; the European Parliament still has to approve it, and both sides aim for it to take effect by mid-2027.",
+      "body": "India and the European Union signed their free trade agreement in Brussels on Wednesday, ending nearly two decades of talks, AP reported. Commerce Minister Piyush Goyal and EU trade commissioner Maroš Šefčovič signed it, with Prime Minister Narendra Modi, European Council President António Costa and Commission President Ursula von der Leyen present.\n\nThe Daily Pioneer reported tariff cuts on 99% of Indian exports to the EU and more than 97% of EU exports to India. Modi said the deal aims to double bilateral trade in five years; AP said EU exporters are expected to save about $4.3 billion a year.\n\nThe European Parliament must still approve it, which AP says lawmakers expect in the first half of 2027. Both sides aim for it to take effect by mid-2027.",
+      "when": "Wed 16 Dec, Brussels",
+      "why": "A signed deal opens a market of 27 countries to Indian exporters just as US tariffs are being rewritten, but the gains arrive only after approvals and phase-ins.",
+      "keyPoints": [
+        "Goyal and Šefčovič signed the agreement in Brussels on Wednesday 16 December, with Modi, Costa and von der Leyen present.",
+        "Tariffs would fall on 99% of Indian exports to the EU and over 97% of EU exports to India, the Daily Pioneer reported.",
+        "The European Parliament must approve the deal; AP says lawmakers expect that in the first half of 2027.",
+        "Three other accords were signed on maritime security, climate finance, and research and innovation."
+      ],
+      "numbers": [
+        {
+          "v": "99%",
+          "l": "of Indian exports to the EU face tariff cuts"
+        },
+        {
+          "v": "$4.3bn",
+          "l": "yearly saving for EU exporters, per AP"
+        },
+        {
+          "v": "+54%",
+          "l": "rise the EU expects in its exports to India by 2037"
+        },
+        {
+          "v": "Mid-2027",
+          "l": "both sides’ target for entry into force"
+        }
+      ],
+      "developing": true,
+      "short": "Signed; Parliament next",
+      "know": [
+        "Goyal and Šefčovič signed the text in Brussels on Wednesday.",
+        "The European Parliament must approve it; AP says that vote is expected in the first half of 2027.",
+        "Both sides aim for the deal to take effect by mid-2027."
+      ],
+      "unknown": [
+        "When provisional application, if used, would start; the reports I read give no date.",
+        "How Indian industry and farm groups will react; the reports carry no reaction.",
+        "The full legal text and India’s tariff schedule, which I did not find."
+      ],
+      "next": [
+        {
+          "d": "H1 2027",
+          "t": "European Parliament vote expected, per AP"
+        },
+        {
+          "d": "Mid-2027",
+          "t": "Both sides’ target for the deal to take effect"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "How the deal got here",
+          "items": [
+            {
+              "d": "2007",
+              "t": "Talks begin"
+            },
+            {
+              "d": "2013",
+              "t": "Talks suspended"
+            },
+            {
+              "d": "Jun 2022",
+              "t": "Talks relaunched"
+            },
+            {
+              "d": "27 Jan 2026",
+              "t": "Political agreement at the 16th EU–India summit"
+            },
+            {
+              "d": "9 Dec",
+              "t": "EU governments clear signing and provisional use"
+            },
+            {
+              "d": "16 Dec",
+              "t": "Signed in Brussels"
+            },
+            {
+              "d": "H1 2027",
+              "t": "European Parliament vote expected"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "India",
+        "EU",
+        "Trade",
+        "Modi"
+      ],
+      "related": [
+        "explain-fta",
+        "india-us-deal",
+        "india-markets"
+      ],
+      "full": [
+        "India and the European Union have put their names to a free trade agreement first discussed in 2007. The signing took place at EU headquarters in Brussels on Wednesday, with leaders from both sides present.",
+        "## What happened",
+        "AP reported that Commerce Minister Piyush Goyal and EU Trade Commissioner Maroš Šefčovič signed the text. The Daily Pioneer added that Prime Minister Modi, European Council President António Costa and Commission President Ursula von der Leyen attended. Three other agreements were signed at the same event, on maritime security, climate finance, and research and innovation, and the EU–India Trade and Technology Council was upgraded, according to the Pioneer.",
+        "## What the leaders said",
+        "- Modi called it “the beginning of a new golden chapter” in relations and said it aims to double bilateral trade within five years, as the Pioneer reported.",
+        "- Von der Leyen called it the “mother of all trade deals” and urged that it enter into force soon.",
+        "- Costa said the two sides need “more cooperation, not less” in a multipolar world.",
+        "## What it does to tariffs",
+        "The Pioneer reported cuts on 99% of Indian exports to the EU and on more than 97% of EU exports to India, in a market of about two billion people. AP said the deal removes tariffs on almost all goods, including textiles and medicines, and lowers high Indian taxes on European wine and cars. EU summaries published before the signing put the Indian duty on European cars falling from as much as 110% to 10% within a quota of 250,000 vehicles a year.",
+        "## The numbers",
+        "The EU expects its exporters to save about $4.3 billion a year and its exports to India to rise 54% by 2037, AP reported. India–EU goods trade in 2024–25 was about $136 billion, the Pioneer said. These are the EU’s and the press’s projections, not outcomes.",
+        "## What comes next",
+        "The Tribune’s headline on the day’s outcomes listed six, including the trade agreement, India’s joining the EU’s Horizon Europe research programme, a climate package and maritime-security cooperation.",
+        "The European Parliament must approve the agreement, which AP says lawmakers expect in the first half of 2027. The Pioneer reported that both sides aim for it to take effect by mid-2027, subject to ratification. AP noted that the signing came a day after India and the United States signed an interim trade agreement, and that the US administration has recently proposed broad new tariffs on the EU, India, China and other economies. The reports I read carry no Indian industry reaction."
+      ],
+      "sources": [
+        {
+          "name": "AP (via News4Jax): India and the EU sign ‘mother of all deals’",
+          "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+        },
+        {
+          "name": "Daily Pioneer: India and EU ink ‘mother of all trade deals’ in Brussels",
+          "url": "https://www.dailypioneer.com/world/india-european-union-ink-mother-of-all-trade-deals-in-brussels"
+        },
+        {
+          "name": "European Commission: EU and India sign landmark Free Trade Agreement",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+        },
+        {
+          "name": "The Tribune: Cheaper cars, wine and olive oil as EU Council clears signing",
+          "url": "https://www.tribuneindia.com/news/india/cheaper-cars-wine-and-olive-oil-eu-council-clears-signing-of-landmark-free-trade-agreement-with-india/"
+        },
+        {
+          "name": "The Tribune: India-EU announce six key outcomes, including landmark FTA and Horizon Europe",
+          "url": "https://www.tribuneindia.com/news/world/india-eu-announce-six-key-outcomes-including-landmark-fta-horizon-europe-climate-package-maritime-security-cooperation"
+        }
+      ],
+      "alt": "Illustration of a globe with a route marked between India and Europe."
+    },
+    {
+      "id": "asansol-mine",
+      "section": "india",
+      "front": true,
+      "rank": 2,
+      "art": "ribbon",
+      "at": "2026-12-16",
+      "geo": {
+        "place": "Asansol",
+        "lat": 23.68,
+        "lon": 86.98
+      },
+      "kicker": "India · West Bengal",
+      "headline": "Asansol mine blast: 18 dead and about 40 still missing as the Army and an Australian expert join the rescue",
+      "dek": "Rescuers are working through heat, methane and debris four days after the blast at Chinakuri No. 3; compensation is announced, and Bengal says it would accept a CBI probe.",
+      "body": "The death toll from the 13 December explosion at Eastern Coalfields’ Chinakuri No. 3 colliery in Kulti, near Asansol, stands at 18, ETV Bharat and Open magazine reported, with about 40 workers still missing. Estimates of the number trapped have ranged from about 40 to 60, and no reconciled figure has been published.\n\nRescue teams have advanced about 1,350 metres from the incline mouth, Deccan Herald reported, with ventilation set up to 1,300 metres. The Army has sent engineering and medical teams, and Australian underground rescue expert Arnold Dix has joined, ECL said. Dix has warned that methane and coal dust could cause a second explosion.\n\nCoal India will pay ₹77 lakh to each victim’s family, with ₹20 lakh more from the state, Deccan Herald reported.",
+      "when": "Day 4 · Thu 17 Dec, Kulti, near Asansol",
+      "why": "Every hour underground lowers the chance of finding anyone alive, and the dispute over a private operator’s role will decide who is held accountable.",
+      "keyPoints": [
+        "At least 18 workers are dead; about 40 are missing, though estimates of the number trapped run from 40 to 60.",
+        "Rescuers have reached about 1,350 metres in, with ventilation to 1,300 metres, as methane, heat and debris slow the work.",
+        "Army teams and Australian expert Arnold Dix have joined; Dix warns coal dust and methane could cause another explosion.",
+        "Coal India will pay ₹77 lakh per victim’s family, plus ₹20 lakh from West Bengal and a job for one relative."
+      ],
+      "numbers": [
+        {
+          "v": "18",
+          "l": "workers confirmed dead, per ECL’s bulletin"
+        },
+        {
+          "v": "~40",
+          "l": "still missing; counts vary"
+        },
+        {
+          "v": "1,350 m",
+          "l": "rescue teams’ advance from the incline mouth"
+        },
+        {
+          "v": "₹77 lakh",
+          "l": "Coal India payment per victim’s family, plus ₹20 lakh from the state"
+        }
+      ],
+      "developing": true,
+      "short": "Toll 18, ~40 missing",
+      "know": [
+        "An explosion at about 7 pm on 13 December damaged ventilation at the colliery.",
+        "ECL’s bulletin puts the dead at 18.",
+        "About 40 workers are still missing, and rescue teams are still advancing."
+      ],
+      "unknown": [
+        "How many people were underground; estimates run from 57 to 60 or more.",
+        "The cause of the blast and whether safety rules were broken; allegations against a private operator are unproven.",
+        "Whether the CBI will take over; Bengal says it would agree if the Union Ministry of Mines hands it over."
+      ],
+      "next": [
+        {
+          "d": "Thu 17 Dec",
+          "t": "Search continues; a borehole for gas sampling is being considered"
+        },
+        {
+          "d": "Pending",
+          "t": "DNA tests where needed to identify bodies, at Bardhaman Medical College"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "The first four days",
+          "items": [
+            {
+              "d": "Sun 13 Dec",
+              "t": "Explosion at about 7 pm at Chinakuri No. 3"
+            },
+            {
+              "d": "Mon 14 Dec",
+              "t": "Rescue begins; prohibitory orders after disturbances"
+            },
+            {
+              "d": "Tue 15 Dec",
+              "t": "Five rescuers overcome by gas; ventilation reaches the 27th level"
+            },
+            {
+              "d": "Wed 16 Dec",
+              "t": "Toll reported at 18; Army and Arnold Dix join the search"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Asansol",
+        "Coal mining",
+        "West Bengal",
+        "Rescue"
+      ],
+      "related": [
+        "india-markets"
+      ],
+      "full": [
+        "The rescue at Chinakuri No. 3 colliery has entered its fourth day with no survivors reported and a toll that has climbed to 18.",
+        "## What happened",
+        "An explosion at about 7 pm on 13 December at the Eastern Coalfields Limited colliery in Kulti, near Asansol, damaged the main ventilation fan and let hazardous gases build up, ETV Bharat reported. At least 58 to 60 workers were underground, Deccan Herald said. Open magazine, citing an ECL bulletin, put the dead at 18.",
+        "## The rescue",
+        "- Teams have reached about 1,350 metres from the incline mouth, and ventilation is established to about 1,300 metres, Deccan Herald reported. Workers are believed to be about 3,000 metres from the entrance, according to Open.",
+        "- Five rescuers lost consciousness on 15 December, halting work for two to four hours. Temperatures in parts of the mine reportedly reach 60–70°C.",
+        "- The Army has sent engineering and medical teams; Open counted 85 Army personnel, 11 mine-rescue teams and four NDRF teams. Deccan Herald also reported a six-member Para Special Forces team.",
+        "- Coal India is considering a borehole for gas sampling and for pumping in inert gas.",
+        "## The expert’s warning",
+        "Arnold Dix, the Australian underground rescue specialist who joined the operation, told Open the area is known for heavy methane and that coal dust stirred up by a blast can itself become explosive. He said the mine may have had one or two explosions and that he must first examine the mine’s structure and airflow before judging survival chances.",
+        "## Money, arrests and blame",
+        "Coal India will pay ₹77 lakh to each deceased worker’s family and the state ₹20 lakh, with one family member to get a job at a nearby mine, Deccan Herald reported. West Bengal’s chief minister, Suvendu Adhikari, said an FIR had been registered and two people, including a director, arrested, according to ETV Bharat’s live blog on Tuesday night; Deccan Herald’s later report mentions no arrests. He said the state would agree to a CBI probe if the Union Ministry of Mines hands over the case.",
+        "Workers alleged that blasting rose sharply under a private operator, and a Jharkhand minister and a Dhanbad MP blamed outsourcing. Those are allegations; no finding has been published. Union Coal Minister G Kishan Reddy said “appropriate action will be taken.”",
+        "## What is unclear",
+        "Counts of the trapped have ranged from 40 to 60, and one Congress leader’s claim of up to 200 is unverified. Reports also differ on how many bodies have reached the surface."
+      ],
+      "sources": [
+        {
+          "name": "ETV Bharat: Asansol coal mine blast, death toll mounts to 18",
+          "url": "https://www.etvbharat.com/en/state/asansol-coal-mine-blast-rescue-operation-latest-updates-casualties-enn26121600820"
+        },
+        {
+          "name": "Deccan Herald: Hope fades as 18 bodies recovered from Chinakuri mine, 40 still missing",
+          "url": "https://www.deccanherald.com/india/west-bengal/hope-fades-anguish-mounts-as-18-bodies-recovered-from-chinakuri-mine-40-still-missing-4257257"
+        },
+        {
+          "name": "Open: Why does Arnold Dix fear another explosion?",
+          "url": "https://openthemagazine.com/india/asansol-coal-mine-blast-kills-18-why-does-arnold-dix-fear-another-explosion"
+        },
+        {
+          "name": "ETV Bharat live blog: Asansol mine blast rescue, day 3",
+          "url": "https://www.etvbharat.com/en/state/live-blog--asansol-mine-blast-rescue-day-3-live-updates-workers-trapped-rescuers-injured-toxic-gases-hamper-operations-west-bengal-suvendu-adhikari-enn26121501420"
+        },
+        {
+          "name": "ThePrint: Arnold Dix joins rescue operations at Chinakuri mine, ECL says",
+          "url": "https://theprint.in/india/australian-expert-arnold-dix-joins-rescue-operations-at-chinakuri-mine-ecl/3128735"
+        }
+      ],
+      "alt": "Illustration of a ribbon of remembrance."
+    },
+    {
+      "id": "syria-peacekeepers",
+      "section": "world",
+      "front": true,
+      "rank": 3,
+      "art": "dome",
+      "at": "2026-12-16",
+      "geo": {
+        "place": "Golan, southern Syria",
+        "lat": 33.12,
+        "lon": 35.85
+      },
+      "kicker": "World · Syria",
+      "headline": "An Israeli shell kills four Nepalese UN peacekeepers in southern Syria",
+      "dek": "Israel calls the strike on a UN position inadvertent and has ordered an inquiry; Syria condemns it, and the Security Council is due to vote today on the force’s mandate.",
+      "body": "Four Nepalese peacekeepers were killed and 15 wounded on Wednesday when an Israeli artillery shell hit a UN position in southern Syria, Al Jazeera reported. The base, known as Alpha 12, belongs to UNDOF, the force that monitors the Israeli–Syrian ceasefire line. UN Secretary-General António Guterres first reported two dead and 12 wounded; the toll later rose.\n\nThe Israeli military said a shell fired during operations in its self-declared security zone “inadvertently” struck the facility. A preliminary inquiry found a reserve unit’s shell veered off target, and army chief Eyal Zamir ordered an investigating committee. Prime Minister Gadi Eisenkot expressed “deep regret”. Syria’s foreign ministry condemned the strike as a violation of international law.\n\nThe Security Council is due to vote today on extending UNDOF’s mandate to 30 June 2027.",
+      "when": "Wed 16 Dec, southern Syria",
+      "why": "Attacks on UN troops test whether peacekeeping missions on contested ground can continue, and Nepal supplies more troops to this one than any other country.",
+      "keyPoints": [
+        "Four Nepalese peacekeepers died and 15 were wounded when a shell hit UNDOF’s Alpha 12 position, Al Jazeera reported.",
+        "Israel’s military says the shell was fired inadvertently and a reserve unit’s round veered off target; an inquiry committee has been ordered.",
+        "Syria called the strike a “flagrant violation of international law”; US envoy Thomas Barrack praised Damascus’s restraint.",
+        "The Security Council is due to vote on Thursday on extending UNDOF’s mandate to 30 June 2027."
+      ],
+      "numbers": [
+        {
+          "v": "4",
+          "l": "Nepalese peacekeepers killed"
+        },
+        {
+          "v": "15",
+          "l": "wounded, per Al Jazeera"
+        },
+        {
+          "v": "30 Jun 2027",
+          "l": "mandate end date in the vote due today"
+        },
+        {
+          "v": "Alpha 12",
+          "l": "the UNDOF position that was hit"
+        }
+      ],
+      "developing": true,
+      "short": "Four peacekeepers killed",
+      "know": [
+        "A shell hit a UNDOF position on Wednesday; four Nepalese peacekeepers died.",
+        "Israel’s military says it was inadvertent and a preliminary inquiry found a shell veered off target.",
+        "A formal inquiry committee has been ordered."
+      ],
+      "unknown": [
+        "The inquiry’s outcome; it has only just been ordered.",
+        "An anonymous Israeli source told Haaretz the shelling aimed to assert a presence; Al Jazeera did not verify this.",
+        "Whether Syrian state media’s claim that ambulances were blocked is true; it is not independently confirmed."
+      ],
+      "next": [
+        {
+          "d": "Thu 17 Dec",
+          "t": "UN Security Council vote on extending UNDOF’s mandate to 30 June 2027"
+        },
+        {
+          "d": "Pending",
+          "t": "Israeli inquiry committee led by a brigadier general reports"
+        }
+      ],
+      "tags": [
+        "Syria",
+        "Israel",
+        "UN",
+        "Peacekeeping"
+      ],
+      "related": [
+        "iran-war-tankers"
+      ],
+      "full": [
+        "Four UN peacekeepers from Nepal were killed on Wednesday when an Israeli artillery shell landed on their position in southern Syria, in what Israel’s military calls an accident.",
+        "## What happened",
+        "Al Jazeera reported that the shell hit Alpha 12, a permanent position of the UN Disengagement Observer Force (UNDOF), in an area the Israeli military calls its security zone. Guterres first said two peacekeepers had died and 12 were wounded. A third died during medical evacuation and the toll later reached four, with 15 wounded. Nepal is UNDOF’s largest contributor.",
+        "## What Israel says",
+        "The military said a shell fired during operations in its security zone “inadvertently” struck the UN facility. A preliminary investigation found a reserve unit’s shell veered off target, and army chief Eyal Zamir ordered a committee of inquiry led by a brigadier general. Prime Minister Gadi Eisenkot expressed “deep regret”, ordered an investigation and promised medical and evacuation help. UN ambassador Danny Danon said Israel was coordinating with UN officials.",
+        "## Reactions",
+        "- Guterres confirmed the deaths and expressed his “deepest sadness” to families and colleagues.",
+        "- Syria’s foreign ministry condemned the strike “in the strongest terms” and called it a “flagrant violation of international law”.",
+        "- US envoy Thomas Barrack praised Damascus’s restraint and urged that investigations be allowed to finish.",
+        "## What is not settled",
+        "The inquiry has not reported. A Times of Israel headline said the initial military probe found the shell deviated almost a mile from its target, with the reason unclear. An anonymous Israeli military source told Haaretz the shelling was meant to assert a military presence; Al Jazeera did not verify that. Syrian state media SANA said Israeli forces blocked ambulances and civil-defence crews, which is not independently confirmed. A report of an Israeli plan to expand UNDOF has not been announced as government policy.",
+        "## What is next",
+        "The Security Council vote on extending UNDOF’s mandate to 30 June 2027 was scheduled for Thursday; the pages I read do not give the result."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Israeli strike kills four UN peacekeepers in Syria, what we know",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
+        },
+        {
+          "name": "Al Jazeera: Israeli fire kills at least four UN peacekeepers in southern Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+        },
+        {
+          "name": "The Times of Israel: Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers",
+          "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
+        }
+      ],
+      "alt": "Illustration of a dome with a tower, marking the Middle East."
+    },
+    {
+      "id": "iran-war-tankers",
+      "section": "world",
+      "front": true,
+      "rank": 4,
+      "art": "strait",
+      "at": "2026-12-17",
+      "geo": {
+        "place": "Gulf of Aden, off Djibouti",
+        "lat": 11.9,
+        "lon": 43.6
+      },
+      "kicker": "World · Gulf",
+      "headline": "A tanker sinks off Djibouti and a Saudi power plant is hit as attacks on Gulf shipping continue",
+      "dek": "Four crew are missing after a projectile sank a tanker near the Bab al-Mandeb strait; no group has claimed it, and Iran has threatened “preemptive operations against US vessels” in Hormuz.",
+      "body": "A tanker hit by an unknown projectile sank on Wednesday about 33 nautical miles north-east of Djibouti, near the Bab al-Mandeb strait, the UK Maritime Trade Operations centre said, Al Jazeera reported. Analyst firm Vanguard said 23 crew were aboard; a sailing yacht rescued 19 and four are missing. No group has claimed the attack. Analysts told Al Jazeera and AFP the Houthis were the likely culprits, which is an assessment, not a finding.\n\nA separate tanker was attacked near Iraq’s Basra port, UKMTO said. Saudi Arabia’s energy ministry said a Houthi attack on the Jazan power plant disrupted power to a limited number of customers, with no casualties.\n\nIran has threatened “preemptive operations against US vessels” in Hormuz and says four tankers exploded there; that claim is unverified.",
+      "when": "Wed 16 – Thu 17 Dec, Gulf and Red Sea",
+      "why": "Attacks at both ends of the Red Sea–Gulf corridor raise the risk to oil and gas shipping that India depends on.",
+      "keyPoints": [
+        "A tanker sank on Wednesday off Djibouti; four of 23 crew are missing, per Vanguard, and a yacht rescued 19.",
+        "No group has claimed it; analysts say the Houthis are the likely attackers, which is an assessment rather than a finding.",
+        "Saudi Arabia says a Houthi attack on the Jazan power plant caused a limited outage and no casualties.",
+        "Iran claims four tankers exploded in Hormuz and threatens US vessels; neither claim is independently verified."
+      ],
+      "numbers": [
+        {
+          "v": "4",
+          "l": "crew missing of 23 aboard, per Vanguard"
+        },
+        {
+          "v": "33 nm",
+          "l": "north-east of Djibouti where the tanker sank"
+        },
+        {
+          "v": "19",
+          "l": "crew rescued by a sailing yacht"
+        },
+        {
+          "v": "$83.79",
+          "l": "Brent crude on Wednesday, per HDFC Sky"
+        }
+      ],
+      "developing": true,
+      "short": "Tanker sunk off Djibouti",
+      "know": [
+        "UKMTO says a tanker hit by an unknown projectile sank off Djibouti on Wednesday.",
+        "Four crew are missing and the Djibouti Coast Guard is coordinating the search.",
+        "Saudi Arabia says a Houthi attack caused a limited outage at its Jazan power plant."
+      ],
+      "unknown": [
+        "The ship’s identity: an analyst said it was “likely” the Lilac, which officials have not confirmed.",
+        "Who attacked it; no group has claimed responsibility.",
+        "Whether Iran’s claim that four tankers exploded in Hormuz is true."
+      ],
+      "next": [
+        {
+          "d": "Ongoing",
+          "t": "Djibouti Coast Guard search for four missing crew"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "timeline",
+          "title": "Four days of attacks reported",
+          "items": [
+            {
+              "d": "Mon 14 Dec",
+              "t": "UKMTO: a projectile hits an LNG tanker west of Khasab; crew safe. Iran says tankers hit mines"
+            },
+            {
+              "d": "Tue 15 Dec",
+              "t": "Gulf News: Trump defends the Iran campaign at the G20, calling higher oil prices a small cost"
+            },
+            {
+              "d": "Wed 16 Dec",
+              "t": "Tanker sinks off Djibouti; another is attacked near Basra"
+            },
+            {
+              "d": "Thu 17 Dec",
+              "t": "Saudi Arabia reports a Houthi attack on the Jazan power plant"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Iran war",
+        "Houthis",
+        "Shipping",
+        "Hormuz"
+      ],
+      "related": [
+        "syria-peacekeepers",
+        "india-markets"
+      ],
+      "full": [
+        "Ships and power infrastructure on both sides of the Arabian Peninsula were hit this week, with Iran and the United States still trading claims about who controls the Strait of Hormuz.",
+        "## The tanker off Djibouti",
+        "The UK Maritime Trade Operations centre (UKMTO) said a tanker struck by an “unknown projectile” on Wednesday sank in the Gulf of Aden, about 33 nautical miles north-east of Djibouti. It did not name the ship, its flag or its cargo. Martin Kelly of Orbital Risk Intelligence said it was “likely” the Dominica-flagged Lilac, owned by Saudi Arabia’s Bakri Group; that is his assessment, not an official identification. Vanguard said 23 crew were aboard, a sailing yacht rescued 19 and four are missing. The Djibouti Coast Guard is coordinating the search.",
+        "## Who did it",
+        "No group has claimed the attack. Kelly said it fits “the Houthi target profile” and Vanguard’s Ellie Shafik told AFP the Houthis were likely behind it. Both are assessments.",
+        "## Other incidents",
+        "- UKMTO reported a tanker attacked near Basra, Iraq, with no time, location or crew status given. Iraq separately reported drone strikes on state-contracted tankers in its waters.",
+        "- Saudi Arabia’s energy ministry said a Houthi attack on the Jazan power plant disrupted electricity for a limited number of customers, with no casualties, and that power was being restored.",
+        "- On Monday an unidentified projectile hit an outbound LNG tanker west of Khasab in Oman, starting an engine-room fire; all crew were safe, UKMTO said. Qatar’s Nakilat said its ship Al Kharsaah was damaged. Iran’s Revolutionary Guards said two tankers hit naval mines, which UKMTO has not confirmed.",
+        "## The wider standoff",
+        "Gulf News reported that Iran says it is taking steps to challenge a US naval blockade, while US Energy Secretary Chris Wright claimed Iranian oil exports and revenue have fallen to zero. Al Jazeera reported that the head of Iran’s army strategic studies centre threatened “preemptive operations against US vessels” in Hormuz, and that Iran claims four oil tankers exploded there, which is unverified. Trump told Reuters that Xi Jinping would like to see the war end and does not want Tehran to have a nuclear weapon; that is Trump’s account.",
+        "## Why it matters for India",
+        "Brent crude was about $83.79 and WTI $76.49 on Wednesday, HDFC Sky reported, below Brent’s $86 on Monday. The pages I read give no price move tied directly to the Djibouti sinking."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Oil tanker sunk, four crew missing after attack off Djibouti",
+          "url": "https://aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+        },
+        {
+          "name": "Al Jazeera live: Houthi attack on Saudi power plant causes limited outage",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage"
+        },
+        {
+          "name": "Al Jazeera live: Tanker hit, sinks off Djibouti; Saudi power plant struck",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+        },
+        {
+          "name": "Gulf News: Iran warns of pre-emptive strikes on US vessels as tankers are targeted",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+        },
+        {
+          "name": "Asharq Al-Awsat: LNG tanker hit in Strait of Hormuz",
+          "url": "https://english.aawsat.com/world/5352934-lng-tanker-hit-strait-hormuz-iran-says-2-tankers-struck-naval-mines"
+        }
+      ],
+      "alt": "Illustration of a narrow sea strait with a ship."
+    },
+    {
+      "id": "ukraine-swap",
+      "section": "world",
+      "front": true,
+      "rank": 5,
+      "art": "olive",
+      "at": "2026-12-16",
+      "geo": {
+        "place": "Kyiv",
+        "lat": 50.45,
+        "lon": 30.52
+      },
+      "kicker": "World · Ukraine",
+      "headline": "Ukraine gets 502 more prisoners home on day two of its largest swap with Russia, bringing the total to 1,002",
+      "dek": "Russia says it also received 502 on Wednesday; Arakhamia says another exchange of about 700 is provisionally agreed before year-end, a claim I could not confirm elsewhere.",
+      "body": "Ukraine said 502 of its soldiers and state-service personnel came home on Wednesday, the second stage of its largest prisoner exchange with Russia. With 500 returned on Tuesday, 1,002 have now come back, Euromaidan Press reported. Russia’s defence ministry said it received 502 of its own soldiers on Wednesday and named the UAE and the United States as mediators.\n\nThe returnees come from nine services; some had been held since 2022, and some are Mariupol defenders, Ukrinform reported. Zelensky said more stages will follow: “We are working 24/7 to bring all Ukrainians home.”\n\nTrump had spoken of 1,702 prisoners per side, a figure not yet reached. Arakhamia said both sides have provisionally agreed another exchange of about 700 people before year-end; that rests on his statement alone.",
+      "when": "Day 2 · Wed 16 Dec",
+      "why": "Prisoner swaps are the one area where Russia and Ukraine keep delivering agreements, even while peace talks stand still.",
+      "keyPoints": [
+        "Ukraine received 502 people on Wednesday and 500 on Tuesday, 1,002 in all; Russia says it received 502 on Wednesday.",
+        "Returnees came from nine services; some were held since 2022 and some are Mariupol and Azovstal defenders.",
+        "Zelensky says more stages will follow; Arakhamia says a further swap of about 700 is provisionally agreed.",
+        "Trump had spoken of 1,702 prisoners per side, so the swap is not yet at that figure."
+      ],
+      "numbers": [
+        {
+          "v": "502",
+          "l": "Ukrainians returned on Wednesday"
+        },
+        {
+          "v": "1,002",
+          "l": "returned to Ukraine over two days"
+        },
+        {
+          "v": "1,702",
+          "l": "per side in Trump’s earlier description"
+        },
+        {
+          "v": "~700",
+          "l": "further swap provisionally agreed, per Arakhamia"
+        }
+      ],
+      "developing": true,
+      "short": "Day two: 502 home",
+      "know": [
+        "Ukraine received 502 people on Wednesday, after 500 on Tuesday.",
+        "Russia’s defence ministry says it received 502 of its soldiers on Wednesday.",
+        "Both sides say the UAE and the United States mediated."
+      ],
+      "unknown": [
+        "Whether more stages follow soon; Zelensky says they will, with no dates.",
+        "Whether the roughly 700-person swap is agreed; it rests on Arakhamia’s statement alone.",
+        "Whether any civilians were freed; the reports I read mention none."
+      ],
+      "next": [
+        {
+          "d": "Before year-end",
+          "t": "Further exchange of about 700 people, per Arakhamia (unconfirmed elsewhere)"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Prisoners returned to Ukraine",
+          "max": 1800,
+          "items": [
+            {
+              "l": "Tue 15 Dec, day one",
+              "v": 500,
+              "t": "500"
+            },
+            {
+              "l": "Wed 16 Dec, day two",
+              "v": 502,
+              "t": "502"
+            },
+            {
+              "l": "Two-day total",
+              "v": 1002,
+              "t": "1,002"
+            },
+            {
+              "l": "Trump’s figure per side",
+              "v": 1702,
+              "t": "1,702"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Ukraine war",
+        "Prisoners",
+        "Zelensky"
+      ],
+      "related": [
+        "iran-war-tankers"
+      ],
+      "full": [
+        "The second stage of the exchange brought 502 Ukrainians home on Wednesday, after 500 on Tuesday.",
+        "## The numbers",
+        "Ukraine’s headquarters and Russia’s defence ministry each reported 502 people returned on Wednesday, according to Euromaidan Press. That makes 1,002 returned to Ukraine across the two days. Russia’s ministry named the UAE and the United States as mediators; Zelensky thanked the American side. The figures are the two governments’ own and were not independently verified.",
+        "## Who came home",
+        "Ukrinform reported the returnees came from the Land Forces, Air Assault Forces, Territorial Defence Forces, Navy, Unmanned Systems Forces and Air Force, along with the State Special Transport Service, National Guard and border guards. Some had been held since 2022, and some are Mariupol defenders, including people who held the Azovstal steelworks. The soldiers freed included a videographer from the broadcaster Suspilne who had joined the army, Euromaidan Press said.",
+        "## What comes next",
+        "Zelensky wrote on Telegram: “We continue the large-scale prisoner exchange” and said there will be further stages. Arakhamia said both sides reached a preliminary agreement on another large exchange of about 700 people before the year ends, and described this swap as the largest of the war. Those two claims rest on his statement alone. Trump had earlier said 1,702 prisoners would be freed from each side, and the two days so far fall short of that.",
+        "## Context",
+        "The exchange follows talks among Ukraine, the United States and Russia in Abu Dhabi on 10–11 November, Ukrinform reported. The pages I read carry no Russian statement beyond the ministry’s count and give no sign that the exchange changes either side’s stance on a settlement."
+      ],
+      "sources": [
+        {
+          "name": "Ukrinform: Second stage of major swap brings 502 more Ukrainian POWs home",
+          "url": "https://www.ukrinform.net/rubric-society/4195948-second-stage-of-major-swap-brings-502-more-ukrainian-pows-home.html"
+        },
+        {
+          "name": "Euromaidan Press: 502 prisoners returned home in the second stage",
+          "url": "https://euromaidanpress.com/2026/12/16/prisoner-swap-502-returned-home-to-ukraine/"
+        },
+        {
+          "name": "LB.ua: 502 Ukrainian prisoners of war return home in second exchange stage",
+          "url": "https://en.lb.ua/news/2026/12/16/54786_another_502_ukrainian_prisoners.html"
+        }
+      ],
+      "alt": "Illustration of an olive branch."
+    },
+    {
+      "id": "india-us-deal",
+      "section": "india",
+      "front": true,
+      "rank": 6,
+      "art": "globe",
+      "at": "2026-12-15",
+      "geo": {
+        "place": "Miami",
+        "lat": 25.81,
+        "lon": -80.35
+      },
+      "kicker": "India · Trade",
+      "headline": "India and the US sign an interim trade deal on the G20 sidelines, but the final text and the US tariff rate remain open",
+      "dek": "Al Jazeera, The Statesman and AP report a signing on Monday; India’s commerce secretary had said the same day that a full deal was “not signing now”.",
+      "body": "India and the United States signed an interim bilateral trade agreement on Monday on the sidelines of the G20 summit in Miami, Al Jazeera and The Statesman reported. The Statesman said Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed it, with Modi and Trump watching. AP, in its report on the EU deal, also described it as signed.\n\nAl Jazeera, citing Reuters, said India would buy about $500 billion of US goods over five years, though analysts questioned that figure. It said the final text is not yet signed and the deal takes effect only after India completes its legal procedures.\n\nThe US tariff rate is not final. A US Section 301 inquiry proposes 25% on Indian goods, or 17% under a trade agreement. Comments close on 5 January 2027.",
+      "when": "Mon 14 Dec, Miami",
+      "why": "The rate US importers pay on Indian goods decides how much of India’s export advantage survives, and that rate is still being decided in a separate inquiry.",
+      "keyPoints": [
+        "Reports from Al Jazeera, The Statesman and AP say an interim agreement was signed on Monday at the G20 in Miami.",
+        "India’s commerce secretary said that day that India was “very close” but “not signing now”; I could not reconcile this with the signing reports.",
+        "India would buy about $500 billion of US goods over five years, a figure analysts questioned.",
+        "A US Section 301 inquiry proposes 25% on Indian goods, or 17% under an agreement; comments close on 5 January."
+      ],
+      "numbers": [
+        {
+          "v": "$500bn",
+          "l": "US goods India would buy over five years, per US and Reuters accounts"
+        },
+        {
+          "v": "25%",
+          "l": "US rate proposed for India without an agreement"
+        },
+        {
+          "v": "17%",
+          "l": "rate proposed under an agreement; Modi’s statement cited 18%"
+        },
+        {
+          "v": "5 Jan",
+          "l": "comments close in the US inquiry"
+        }
+      ],
+      "developing": true,
+      "short": "Interim deal, details open",
+      "know": [
+        "Several outlets say Goyal and Greer signed an interim agreement on Monday.",
+        "Al Jazeera says the final text is not yet signed and India’s legal procedures must finish first.",
+        "The US Section 301 inquiry’s tariff rates are proposals, not final."
+      ],
+      "unknown": [
+        "Exactly what was signed, given the commerce secretary’s “not signing now” remark the same day.",
+        "The final US tariff rate on Indian goods.",
+        "Whether the $500 billion purchase figure is a commitment; Indian accounts have called it an intention."
+      ],
+      "next": [
+        {
+          "d": "5 Jan 2027",
+          "t": "Comments close in the US Section 301 inquiry"
+        },
+        {
+          "d": "From 25 Jan 2027",
+          "t": "Public hearings begin in Washington"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Proposed US “overcapacity” tariff, % (not final)",
+          "max": 40,
+          "items": [
+            {
+              "l": "India, no agreement",
+              "v": 25,
+              "t": "25"
+            },
+            {
+              "l": "India, with agreement",
+              "v": 17,
+              "t": "17"
+            },
+            {
+              "l": "EU",
+              "v": 15,
+              "t": "15"
+            },
+            {
+              "l": "China (general rate)",
+              "v": 20,
+              "t": "20"
+            },
+            {
+              "l": "Vietnam, no agreement",
+              "v": 35,
+              "t": "35"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "India",
+        "Trade",
+        "US",
+        "Tariffs"
+      ],
+      "related": [
+        "india-eu-fta",
+        "explain-fta"
+      ],
+      "full": [
+        "India and the United States say they have an interim trade agreement. What is still open is the legal text, the final US tariff rate, and how to read a commerce secretary’s remark that India was not signing yet.",
+        "## What was reported",
+        "Al Jazeera reported that on Monday 14 December the two countries signed an interim bilateral trade agreement on the sidelines of the G20 summit. The Statesman said Piyush Goyal and Jamieson Greer signed it, with Trump and Modi witnessing. Modi called it a “new history for India–US relations” and said it addressed the interests of farmers, fishermen, workers and startups. AP’s report on the EU deal also called it signed, a day before the EU signing; Al Jazeera dates it Monday.",
+        "## What the terms are, as reported",
+        "- India would buy about $500 billion of US goods over five years, including energy, aircraft and engines, and data-centre equipment, Al Jazeera said, citing Reuters.",
+        "- Indian toys and leather would get a concessional route into the US, and diamonds and jewellery preferential access.",
+        "- Modi’s statement said Indian goods would face a reduced 18% tariff; an Outlook India headline said 17%. The accounts differ.",
+        "## What is unsettled",
+        "Al Jazeera said the final text has not been signed and that the deal takes effect only after India completes its domestic legal procedures. Business Standard reported on Monday that Commerce Secretary Rajesh Agrawal said India was “very close” but “not signing now”. The most likely reading is that an interim, first-phase agreement was signed while the final legal text is still to come, but I could not confirm that.",
+        "## The tariff inquiry",
+        "Separately, the US Trade Representative found 14 of 16 economies’ policies actionable in a Section 301 inquiry into excess manufacturing capacity, according to law firm Covington. Proposed rates are 15% for the EU, Japan, Korea, Switzerland and Taiwan, 25% for India (17% under a reciprocal trade agreement) and 35% for Vietnam (20% under one), with a general 20% for China. Comments close on 5 January 2027, hearings begin on 25 January, and the tariffs are expected to be finalised in early 2027. Analysts quoted by Al Jazeera questioned the $500 billion figure and said the deal lacks detail so far."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: US and India announce trade deal at G20 summit",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+        },
+        {
+          "name": "The Statesman: India, US sign interim bilateral trade agreement in Miami",
+          "url": "https://www.thestatesman.com/india/india-us-sign-interim-bilateral-trade-agreement-miami-on-g20-sidelines-1503674468.html"
+        },
+        {
+          "name": "Covington: USTR announces findings and calls for comments on new Section 301 tariffs",
+          "url": "https://www.cov.com/news-and-insights/insights/2026/12/ustr-announces-findings-and-calls-for-comments-on-new-tariffs-in-section-301-investigation-on-excess-capacity"
+        },
+        {
+          "name": "AP (via News4Jax): India and the EU sign ‘mother of all deals’",
+          "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+        },
+        {
+          "name": "Business Standard: Very close to India–US trade deal, but not signing now, says commerce secretary",
+          "url": "https://www.business-standard.com/economy/news/very-close-to-india-us-trade-deal-but-not-signing-now-commerce-secretary-126121400855_1.html"
+        }
+      ],
+      "alt": "Illustration of a globe with a route marked across it."
+    },
+    {
+      "id": "india-markets",
+      "section": "markets",
+      "front": true,
+      "rank": 7,
+      "art": "bell",
+      "at": "2026-12-16",
+      "type": "data",
+      "geo": {
+        "place": "Mumbai",
+        "lat": 18.93,
+        "lon": 72.83
+      },
+      "kicker": "Markets · Wednesday’s close",
+      "headline": "Indian shares fall about 1% as banks and IT slide, and the rupee slips to 92.08",
+      "dek": "The Nifty fell 0.90% and the Sensex 1.10% on Wednesday; GIFT Nifty’s early reading pointed to a slightly higher open on Thursday.",
+      "body": "Indian shares fell on Wednesday. The Nifty 50 lost 0.90% to 25,666.70 and the Sensex 1.10% to 83,528.36, while the Bank Nifty dropped 1.30% to 63,250.95, according to InvestSights data.\n\nInvestSights’ digest said banking (down 1.9%), IT and technology (down 1.5%) and automobiles (down 1.3%) lagged, while diversified (up 1.2%) and capital goods (up 0.9%) led. Data Patterns rose 8.7%; Bank of Maharashtra fell 9.0%, Syngene 7.8% and Bank of India 6.4%.\n\nOnly 38.8% of stocks rose. The rupee ended at 92.08 per dollar, 0.1% weaker. Gold fell 1.3% to $3,675.50 an ounce and crude rose 0.8% to $76.34 a barrel in the same feed.\n\nHDFC Sky said GIFT Nifty, at 25,713.50 on Wednesday afternoon, pointed to a gap-up open on Thursday.",
+      "when": "Wed 16 Dec close",
+      "why": "A broad fall led by banks and technology shows nerves about growth and rates, even as individual stocks swing sharply.",
+      "keyPoints": [
+        "The Nifty closed at 25,666.70, down 0.90%; the Sensex at 83,528.36, down 1.10%.",
+        "Bank Nifty fell 1.30% to 63,250.95; banking, IT and autos lagged while diversified and capital goods led.",
+        "The rupee weakened 0.1% to 92.08 per dollar; gold fell 1.3% and crude rose 0.8%.",
+        "GIFT Nifty at 25,713.50 pointed to a slightly higher open on Thursday, HDFC Sky said."
+      ],
+      "numbers": [
+        {
+          "v": "25,666.70",
+          "l": "Nifty 50 close, Wednesday"
+        },
+        {
+          "v": "92.08",
+          "l": "rupees per dollar at close"
+        },
+        {
+          "v": "38.8%",
+          "l": "share of stocks that rose, per InvestSights"
+        },
+        {
+          "v": "52.8",
+          "l": "InvestSights sentiment score, “Neutral”"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "ranges"
+        },
+        {
+          "type": "movers"
+        }
+      ],
+      "tags": [
+        "Markets",
+        "Rupee",
+        "Stocks"
+      ],
+      "related": [
+        "wall-street",
+        "sebi-rules",
+        "iran-war-tankers"
+      ],
+      "next": [
+        {
+          "d": "Thu 17 Dec",
+          "t": "European Central Bank decision; Micron results after the US close"
+        },
+        {
+          "d": "Fri 18 Dec",
+          "t": "Reserve Bank minutes; Bank of Japan decision"
+        }
+      ],
+      "full": [
+        "Indian equities closed sharply lower on Wednesday, led down by banks and technology stocks.",
+        "## Indices and sectors",
+        "The Nifty 50 closed at 25,666.70, down 233.9 points, and the Sensex at 83,528.36, down 931.55 points. The Bank Nifty fell 830.8 points to 63,250.95. InvestSights’ digest named diversified (up 1.2%) and capital goods (up 0.9%) among the stronger sectors, with banking down 1.9%, IT and technology down 1.5% and automobiles down 1.3%. Sector averages in its table use a different classification and show smaller moves.",
+        "## Stocks that moved",
+        "Among the Nifty 500’s biggest gainers were Data Patterns (up 8.7% to ₹5,049), KIRLOSENG (up 7.8%) and BLS International (up 5.2%). The biggest losers were Bank of Maharashtra (down 9.0% to ₹94.85), Syngene (down 7.8%) and Bank of India (down 6.4%).",
+        "## Currency and commodities",
+        "The rupee closed at 92.08 per dollar, 0.1% weaker, in InvestSights’ readings. The same feed has gold down 1.3% at $3,675.50 an ounce, silver down 2.1% at $42.06, crude up 0.8% at $76.34 a barrel and copper down 0.4%. Commodity readings can differ from official settlements.",
+        "## Thursday’s set-up",
+        "HDFC Sky reported GIFT Nifty at 25,713.50, about 47 points above Wednesday’s Nifty close, pointing to a gap-up open. Asian markets were mixed on Wednesday: Taiwan rose 2.12%, South Korea’s Kospi 0.59%, Japan’s Nikkei fell 0.28% and Australia’s ASX 200 fell 1.32%. Wall Street rose overnight (see our Wall Street story). The article gave no FII or DII flow figures."
+      ],
+      "sources": [
+        {
+          "name": "InvestSights: market data and digest for 16 December",
+          "url": "https://investsights.in"
+        },
+        {
+          "name": "HDFC Sky: GIFT Nifty signals gap-up opening; Sensex, Nifty in focus",
+          "url": "https://hdfcsky.com/news/gift-nifty-points-to-higher-open-for-sensex-nifty-on-thursday-2"
+        }
+      ],
+      "alt": "Illustration of a trading-floor bell."
+    },
+    {
+      "id": "wall-street",
+      "section": "business",
+      "front": true,
+      "rank": 8,
+      "art": "chip",
+      "at": "2026-12-16",
+      "geo": {
+        "place": "New York",
+        "lat": 40.71,
+        "lon": -74.01
+      },
+      "kicker": "Business · Global markets",
+      "headline": "Wall Street rebounds as chip stocks recover, with the S&P 500 up 1.17%",
+      "dek": "The Nasdaq gained 1.48% on Wednesday after a sell-off the day before; Micron reports results after the close today, and Yahoo Finance said the Fed raised rates last week.",
+      "body": "US stocks rose on Wednesday. The S&P 500 gained 80.62 points, or 1.17%, to 6,974.08, the Dow Jones Industrial Average added 202.91 points, or 0.43%, to 47,916.42, and the Nasdaq composite rose 1.48% to 23,448.50, according to AP’s daily table of index moves.\n\nYahoo Finance’s live blog said chip stocks led a rebound in the artificial-intelligence trade after Tuesday’s sell-off, after Chinese state media said the US and China agreed to cooperate on chips following a Trump–Xi dinner. Beijing gave few details. Nvidia rose about 3% and Micron 7% to 9%.\n\nThe same blog said the Federal Reserve raised rates by 25 basis points last week and that the 10-year Treasury yield was about 4.90%. Micron reports after the close on Thursday.",
+      "when": "Wed 16 Dec, New York",
+      "why": "Wall Street’s mood spills into Asian and Indian markets, and a chip-led swing shows how much of the market now rides on AI.",
+      "keyPoints": [
+        "The S&P 500 rose 1.17% to 6,974.08, the Dow 0.43% to 47,916.42 and the Nasdaq 1.48% to 23,448.50.",
+        "Chip stocks led the rebound after Chinese state media said the US and China agreed to cooperate on chips; Beijing gave few details.",
+        "Yahoo Finance’s live blog said the Fed raised rates by 25 basis points last week; the 10-year yield was about 4.90%.",
+        "Micron reports results after the close on Thursday."
+      ],
+      "numbers": [
+        {
+          "v": "6,974.08",
+          "l": "S&P 500 close, up 1.17%"
+        },
+        {
+          "v": "+1.48%",
+          "l": "Nasdaq composite gain to 23,448.50"
+        },
+        {
+          "v": "47,916.42",
+          "l": "Dow close, up 0.43%"
+        },
+        {
+          "v": "7–9%",
+          "l": "Micron share rise, per Yahoo Finance"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "US index moves on Wednesday, %",
+          "max": 2,
+          "items": [
+            {
+              "l": "S&P 500",
+              "v": 1.17,
+              "t": "1.17"
+            },
+            {
+              "l": "Nasdaq",
+              "v": 1.48,
+              "t": "1.48"
+            },
+            {
+              "l": "Dow",
+              "v": 0.43,
+              "t": "0.43"
+            },
+            {
+              "l": "Russell 2000",
+              "v": 0.82,
+              "t": "0.82"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Wall Street",
+        "Fed",
+        "AI stocks"
+      ],
+      "related": [
+        "india-markets"
+      ],
+      "full": [
+        "Wall Street bounced back on Wednesday, helped by a recovery in chip stocks.",
+        "## The close",
+        "AP’s table of index moves for Wednesday 16 December shows the S&P 500 at 6,974.08 (up 80.62 points, or 1.17%), the Dow at 47,916.42 (up 202.91, or 0.43%), the Nasdaq composite at 23,448.50 (up 342.07, or 1.48%) and the Russell 2000 at 2,606.77 (up 21.22, or 0.82%).",
+        "## Why stocks rose",
+        "Yahoo Finance’s live blog said the artificial-intelligence trade revived after Tuesday’s sell-off, led by chip stocks after Chinese state media said the two countries agreed to cooperate in the chip sector following a Trump–Xi dinner. The blog said Beijing gave few details. Nvidia rose about 3% after hitting its lowest close since 2025 and is down roughly 50% from its October peak, the blog said. Micron jumped 7% to 9%.",
+        "## Rates and the Fed",
+        "The same blog said the Federal Reserve raised its rate by 25 basis points last week and that its projections point to at least two more increases next year, that the 10-year yield was about 4.90% and that the dollar hit a 21-month high. It said the S&P 500 had lost about $4 trillion of market value in December through Tuesday and closed that day at its lowest since April. I read these figures in a single live blog and did not confirm them elsewhere.",
+        "## Next",
+        "Micron reports quarterly results after the US close on Thursday; the blog said Wall Street expects revenue of roughly $62 billion."
+      ],
+      "sources": [
+        {
+          "name": "AP (via Yahoo Finance): How major US stock indexes fared Wednesday 12/16/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+        },
+        {
+          "name": "Yahoo Finance: Stock market today, Dow, S&P 500 and Nasdaq rebound as Nvidia and Micron lead chips higher",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+        }
+      ],
+      "alt": "Illustration of a computer chip."
+    },
+    {
+      "id": "galleri-fda",
+      "section": "health",
+      "front": true,
+      "rank": 9,
+      "art": "ribbon",
+      "at": "2026-12-15",
+      "kicker": "Health · Cancer screening",
+      "headline": "The FDA approves the first multi-cancer blood test, which found about a third of cancers in its main US study",
+      "dek": "Grail’s Galleri is approved for adults 50 and older at $799 self-pay; insurers have not agreed to pay, and the approval does not show the test saves lives.",
+      "body": "The US Food and Drug Administration on 15 December approved Grail’s Galleri, the first multi-cancer blood test, Medical Daily reported. It is a prescription test for adults 50 and older who are not already being evaluated for suspected cancer.\n\nIn the main US study, PATHFINDER 2, it detected about 35% of cancers diagnosed within 12 months, with a false-positive rate of 0.15%. About 77% of positive results were confirmed as cancer there.\n\nThe price is $799 self-pay; Medicare and private insurers have not agreed to pay. Grail must follow 35,000 patients for three years. A negative result does not rule out cancer, and the approval does not show the test reduces deaths. Grail says it should not replace routine screening.",
+      "when": "Tue 15 Dec, United States",
+      "why": "A single blood draw that screens for many cancers is a milestone, but a test that misses two-thirds of cancers cannot replace the screenings people already use.",
+      "keyPoints": [
+        "The FDA approved Galleri on 15 December for adults 50 and older not being evaluated for suspected cancer.",
+        "It detected about 35% of cancers diagnosed within 12 months in PATHFINDER 2; the false-positive rate was 0.15%.",
+        "It costs $799 self-pay; Medicare and private insurers have not agreed to cover it.",
+        "The approval does not show the test reduces deaths; the FDA requires three years of follow-up of 35,000 patients."
+      ],
+      "numbers": [
+        {
+          "v": "~35%",
+          "l": "of cancers detected in the main US study"
+        },
+        {
+          "v": "0.15%",
+          "l": "false-positive rate in PATHFINDER 2"
+        },
+        {
+          "v": "77%",
+          "l": "of positive results confirmed as cancer in PATHFINDER 2"
+        },
+        {
+          "v": "$799",
+          "l": "self-pay price"
+        }
+      ],
+      "tags": [
+        "Cancer",
+        "FDA",
+        "Screening"
+      ],
+      "related": [
+        "explain-galleri",
+        "ebola-drc"
+      ],
+      "full": [
+        "Grail’s Galleri has become the first blood test approved by the US FDA to screen for several cancers at once.",
+        "## What was approved",
+        "The FDA approved the prescription test on 15 December, Medical Daily and STAT reported. It is for adults 50 and older who are not already being evaluated for suspected cancer. The label lists limits for use in pregnancy and after recent chemotherapy or radiation. Medical Daily did not say how many cancer types the test covers.",
+        "## What the studies showed",
+        "- In PATHFINDER 2, the main US study, the test detected about 35% of cancers diagnosed within 12 months. In the British NHS-Galleri trial it detected 31.6%.",
+        "- The false-positive rate was 0.15% in PATHFINDER 2. About 77% of positive results were confirmed as cancer there and about 66% in the first NHS-Galleri screening round.",
+        "- When the test did find a cancer, it identified the site of origin about 94% of the time.",
+        "- The NHS-Galleri trial missed its main goal of reducing late-stage (III and IV) cancers; a lower stage IV rate was a secondary result near the edge of statistical significance.",
+        "## The caveats",
+        "A negative result does not rule out cancer and the test does not replace routine screening, per the label and Grail. The FDA is requiring Grail to follow 35,000 patients for three years and report on accuracy and false positives. The approval does not show the test lowers deaths. An FDA advisory panel in September voted 7–2, with one abstention, that the benefits outweigh the risks.",
+        "## Reactions and cost",
+        "Diana Zuckerman of the National Center for Health Research said the test is roughly a coin toss for most cancers. Robert Smith of the American Cancer Society said experts were not ready to be either cheerleaders or pessimists. The test costs $799 self-pay, down from nearly $1,000; Medicare and private insurers have not agreed to pay and the timing is unclear."
+      ],
+      "sources": [
+        {
+          "name": "Medical Daily: Galleri becomes the first FDA-approved multi-cancer blood test",
+          "url": "https://www.medicaldaily.com/fda-approves-galleri-multi-cancer-blood-test-482444"
+        },
+        {
+          "name": "STAT: FDA grants broad approval to Grail’s cancer detection blood test",
+          "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/"
+        },
+        {
+          "name": "KFF Health News: Morning briefing, 16 December",
+          "url": "https://kffhealthnews.org/morning-briefing/wednesday-december-16-2026"
+        }
+      ],
+      "alt": "Illustration of a ribbon, the symbol of cancer awareness."
+    },
+    {
+      "id": "ebola-drc",
+      "section": "health",
+      "front": true,
+      "rank": 10,
+      "art": "radar",
+      "at": "2026-12-16",
+      "geo": {
+        "place": "Democratic Republic of the Congo",
+        "lat": -2.5,
+        "lon": 23.6
+      },
+      "kicker": "Health · Ebola",
+      "headline": "Ebola in Congo has passed 13,000 confirmed cases and 6,600 deaths, Africa CDC figures show",
+      "dek": "The Bundibugyo strain has no licensed vaccine or specific treatment; Congo is the only country with active spread, and Nigeria declared its outbreak over on 7 December.",
+      "body": "Africa CDC counted 13,241 confirmed Ebola cases and 6,602 deaths as of 12 December, allAfrica reported on Wednesday, a case fatality rate of 49.9%. About 3,748 patients have recovered. The outbreak is of the Bundibugyo species, which has no licensed vaccine or approved specific treatment; care is supportive.\n\nCongo accounts for 13,210 of the cases and 6,598 of the deaths. Kenya has reported 9 cases and 2 deaths, Uganda 20 and 2, and France and Nigeria one case each with no deaths. Congo is the only country with active transmission, with cases in 69 health zones across eight provinces as of 7 December. Nigeria declared its outbreak over on 7 December.\n\nWHO confirmed the outbreak in Congo and Uganda in May and said candidate vaccines are being tested.",
+      "when": "Figures as of Sat 12 Dec, reported Wed 16 Dec",
+      "why": "An outbreak this large, with no approved vaccine and some exported cases, is a test for health systems far from Congo.",
+      "keyPoints": [
+        "Africa CDC counts 13,241 confirmed cases and 6,602 deaths as of 12 December, a case fatality rate of 49.9%.",
+        "Congo has 13,210 cases and 6,598 deaths; Kenya, Uganda, France and Nigeria have 31 cases and four deaths between them.",
+        "Congo is the only country with active transmission; Nigeria declared its outbreak over on 7 December.",
+        "There is no licensed vaccine or approved specific treatment for Bundibugyo; candidate vaccines are in trials, WHO says."
+      ],
+      "numbers": [
+        {
+          "v": "13,241",
+          "l": "confirmed cases as of 12 Dec, per Africa CDC"
+        },
+        {
+          "v": "6,602",
+          "l": "deaths, a case fatality rate of 49.9%"
+        },
+        {
+          "v": "69",
+          "l": "Congolese health zones with cases as of 7 Dec"
+        },
+        {
+          "v": "3,748",
+          "l": "patients recovered"
+        }
+      ],
+      "tags": [
+        "Ebola",
+        "Congo",
+        "Africa CDC",
+        "Outbreaks"
+      ],
+      "related": [
+        "galleri-fda"
+      ],
+      "unknown": [
+        "Whether weekly cases are rising or falling; the figures I read give no trend.",
+        "When a vaccine could be available; WHO says candidates are in trials.",
+        "The true size of the outbreak; WHO cites insecurity and population movement as complicating the response."
+      ],
+      "full": [
+        "The Ebola outbreak that WHO confirmed in Congo and Uganda in May has grown into one of the largest on record, by the figures now being reported.",
+        "## The latest figures",
+        "allAfrica, citing Africa CDC’s update published on 13 December, reported 13,241 confirmed cases and 6,602 deaths as of 12 December, a case fatality rate of 49.9%, with 3,748 patients recovered. These are confirmed cases only.",
+        "## Where it has spread",
+        "- Congo: 13,210 cases and 6,598 deaths, in 69 health zones across eight provinces as of 7 December, with health workers among those infected.",
+        "- Kenya: 9 cases and 2 deaths, now in the control phase. Uganda: 20 cases and 2 deaths, contained.",
+        "- France and Nigeria: one case each, no deaths. Nigeria declared its outbreak over on 7 December.",
+        "## The virus and the response",
+        "The outbreak is caused by the Bundibugyo species of Ebola. WHO’s outbreak page says no vaccine or specific treatment exists for it, and that candidate vaccines are being tested: two new candidates were to join a trial, per a 4 November WHO release. Ervebo, the only licensed Ebola vaccine, is not established for this strain. Care is supportive, including rehydration and treatment of complications. WHO is supporting surveillance, contact tracing, clinical care and cross-border preparedness, and cites a humanitarian crisis, insecurity and heavy population movement in a remote, densely populated area. Its latest published rapid risk assessment is dated 25 November.",
+        "## What I could not confirm",
+        "The pages I read give no weekly trend in new cases, so I cannot say whether the outbreak is accelerating or slowing."
+      ],
+      "sources": [
+        {
+          "name": "allAfrica: Ebola cases surpass 13,000, deaths hit 6,602 across five countries",
+          "url": "https://allafrica.com/stories/202612160130.html"
+        },
+        {
+          "name": "WHO: Ebola outbreak, DRC 2026",
+          "url": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026"
+        }
+      ],
+      "alt": "Illustration of a radar sweep over a map."
+    },
+    {
+      "id": "delhi-air",
+      "section": "health",
+      "front": false,
+      "rank": 11,
+      "art": "skyline",
+      "at": "2026-12-16",
+      "geo": {
+        "place": "Delhi",
+        "lat": 28.61,
+        "lon": 77.21
+      },
+      "kicker": "Health · Air quality",
+      "headline": "Delhi’s air turns “poor” at 263 on Wednesday, as forecast, with several stations in the “very poor” range",
+      "dek": "The overall AQI jumped from about 185 on Tuesday; Punjabi Bagh read 381, and mist and shallow fog were forecast with minimum temperatures of 6–8°C.",
+      "body": "Delhi’s air quality fell into the “poor” category on Wednesday morning, with an overall AQI of about 263, according to the Delhi Department of Environment as reported by The News Mill. The CPCB’s reading a day earlier was 185, “moderate”. Forecasters had expected the air to turn poor from Wednesday.\n\nSeven stations were in the “very poor” range: Punjabi Bagh (381), Jahangirpuri (355), Ashok Vihar (348), Rohini (343), Wazirpur (340), Jawaharlal Nehru Stadium (309) and Narela (305). Patparganj read 297 and Dwarka Sector 8 read 287.\n\nThe IMD forecast minimum temperatures of 6–8°C, mainly clear skies, and mist or shallow fog at several places. The report did not mention a GRAP stage.",
+      "when": "Wed 16 Dec, Delhi",
+      "why": "Cold, calm mornings trap pollution near the ground, so the readings that matter for health are the station-level ones, not the city average.",
+      "keyPoints": [
+        "Delhi’s overall AQI was about 263, “poor”, on Wednesday morning, up from 185 the day before.",
+        "Seven stations read “very poor”, led by Punjabi Bagh at 381 and Jahangirpuri at 355.",
+        "The IMD forecast minimum temperatures of 6–8°C with mist or shallow fog.",
+        "The report did not say whether any GRAP restrictions are in force."
+      ],
+      "numbers": [
+        {
+          "v": "263",
+          "l": "Delhi’s overall AQI, Wednesday morning"
+        },
+        {
+          "v": "381",
+          "l": "highest station reading listed, Punjabi Bagh"
+        },
+        {
+          "v": "185",
+          "l": "CPCB reading on Tuesday, “moderate”"
+        },
+        {
+          "v": "6–8°C",
+          "l": "forecast minimum temperature"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Highest station readings listed, Wednesday morning (AQI)",
+          "max": 400,
+          "items": [
+            {
+              "l": "Punjabi Bagh",
+              "v": 381,
+              "t": "381"
+            },
+            {
+              "l": "Jahangirpuri",
+              "v": 355,
+              "t": "355"
+            },
+            {
+              "l": "Ashok Vihar",
+              "v": 348,
+              "t": "348"
+            },
+            {
+              "l": "Rohini",
+              "v": 343,
+              "t": "343"
+            },
+            {
+              "l": "Wazirpur",
+              "v": 340,
+              "t": "340"
+            },
+            {
+              "l": "Delhi overall",
+              "v": 263,
+              "t": "263"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Delhi",
+        "Air quality",
+        "Winter"
+      ],
+      "related": [
+        "india-markets"
+      ],
+      "full": [
+        "Delhi’s air has moved from “moderate” to “poor”, as forecasters expected.",
+        "## The readings",
+        "The News Mill, citing the Delhi Department of Environment, reported an overall AQI of about 263 on Wednesday morning. The CPCB’s figure for Tuesday was 185, with humidity of 95% and calm winds of 3.7 km/h.",
+        "## Where it is worst",
+        "- Very poor: Punjabi Bagh 381, Jahangirpuri 355, Ashok Vihar 348, Rohini 343, Wazirpur 340, Jawaharlal Nehru Stadium 309, Narela 305.",
+        "- Poor: Patparganj 297 and Dwarka Sector 8 287. Anand Vihar read 235; the report did not give its category.",
+        "## The weather",
+        "The IMD forecast minimum temperatures of 6–8°C and maximums of 21–23°C, mainly clear skies, and mist or shallow fog at several places, with moderate fog in isolated spots in the morning.",
+        "## What I could not confirm",
+        "The report did not name a GRAP stage or any official statement, and I did not find Thursday morning’s reading."
+      ],
+      "sources": [
+        {
+          "name": "The News Mill: Delhi air quality stays poor with AQI at 263, temperature 6–8°C",
+          "url": "https://thenewsmill.com/2026/12/delhi-air-quality-stays-poor-with-aqi-at-263-temperature-6-8c/"
+        },
+        {
+          "name": "The Tribune: Delhi air quality remains moderate for second day, AQI rises to 183",
+          "url": "https://www.tribuneindia.com/news/delhi/delhi-air-quality-remains-moderate-for-second-day-aqi-rises-to-183/"
+        }
+      ],
+      "alt": "Illustration of a city skyline in haze."
+    },
+    {
+      "id": "india-sl-odi",
+      "section": "sports",
+      "front": false,
+      "rank": 12,
+      "art": "cricket",
+      "at": "2026-12-16",
+      "type": "results",
+      "geo": {
+        "place": "Bengaluru",
+        "lat": 12.98,
+        "lon": 77.6
+      },
+      "kicker": "Sport · Cricket",
+      "headline": "Rohit Sharma’s 179 powers India to a 96-run win over Sri Lanka and a 1-1 series",
+      "dek": "India made 397 for 8 in Bengaluru; Dunith Wellalage’s 94 was not enough for Sri Lanka, and the series is decided in Ahmedabad on Saturday.",
+      "body": "India beat Sri Lanka by 96 runs in the second ODI in Bengaluru on Wednesday to level the series at 1-1, according to match reports from Outlook India, VAVEL and CricketNews.\n\nRohit Sharma scored 179 off 122 balls, with 16 fours and 11 sixes, as India made 397 for 8 in their 50 overs. Dunith Wellalage made 94 in reply, Outlook’s headline said, but Sri Lanka finished 96 runs short.\n\nSri Lanka had won the first ODI in Visakhapatnam by six wickets, chasing 340 after centuries from Virat Kohli and Rohit Sharma. The third and deciding ODI is on Saturday 19 December in Ahmedabad, starting at 2 pm IST.",
+      "when": "Wed 16 Dec, Bengaluru",
+      "why": "The win keeps India from losing the series and sets up a decider in Ahmedabad.",
+      "keyPoints": [
+        "India won by 96 runs and levelled the three-match series 1-1.",
+        "Rohit Sharma scored 179 off 122 balls; India made 397 for 8.",
+        "Dunith Wellalage hit 94 for Sri Lanka, per Outlook India’s headline.",
+        "The decider is Saturday 19 December in Ahmedabad, 2 pm IST."
+      ],
+      "numbers": [
+        {
+          "v": "96",
+          "l": "runs: India’s winning margin"
+        },
+        {
+          "v": "179",
+          "l": "Rohit Sharma’s score, off 122 balls"
+        },
+        {
+          "v": "397/8",
+          "l": "India’s total in 50 overs"
+        },
+        {
+          "v": "19 Dec",
+          "l": "third ODI, Ahmedabad, 2 pm IST"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Rohit Sharma’s 179, in boundaries",
+          "max": 16,
+          "items": [
+            {
+              "l": "Fours",
+              "v": 16,
+              "t": "16"
+            },
+            {
+              "l": "Sixes",
+              "v": 11,
+              "t": "11"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Cricket",
+        "India",
+        "Sri Lanka"
+      ],
+      "related": [
+        "ipl-auction"
+      ],
+      "full": [
+        "India kept the series alive with a big win in Bengaluru.",
+        "## The match",
+        "Batting first at the Chinnaswamy Stadium, India made 397 for 8. CricketNews’ live report had Rohit Sharma scoring 179 off 122 balls, with 16 fours and 11 sixes, before he was out in the 36th over. Jasprit Bumrah’s 7-0-36-1 was the best Indian bowling figure it listed.",
+        "In reply, Dunith Wellalage hit 62 off 33 balls with seven sixes by the 30-over mark, and went on to 94, according to Outlook India’s match headline, but Sri Lanka lost by 96 runs. I did not read the full scorecard, so Sri Lanka’s final total and the player of the match are not confirmed here.",
+        "## The series",
+        "Sri Lanka won the first ODI in Visakhapatnam by six wickets, chasing India’s 340 in 42.1 overs. Kohli and Sharma both made centuries in that game. The series is now level at 1-1.",
+        "## What is next",
+        "The third ODI is on Saturday 19 December in Ahmedabad, starting at 2 pm IST."
+      ],
+      "sources": [
+        {
+          "name": "Outlook India: India v Sri Lanka highlights, 2nd ODI; India level series with 96-run win",
+          "url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-2nd-odi-live-updates-ind-vs-sl-cricket-score-2026-commentary-rohit-kohli-gill-match-updates-live-blog"
+        },
+        {
+          "name": "CricketNews: IND v SL 2nd ODI result and highlights, Rohit Sharma’s century powers India to a 96-run win",
+          "url": "https://www.cricketnews.com/en/cricket/news/ind-vs-sl-2nd-odi-scorecard-result-highlights-bengaluru/b491ce8964329ad1cd80361c"
+        },
+        {
+          "name": "VAVEL: India v Sri Lanka 2nd ODI result, India won by 96 runs",
+          "url": "https://www.vavel.com/en/cricket/2026/12/16/1283936-india-vs-sri-lanka-2nd-odi-cricket-live-latest-score-wickets-and-updates.html"
+        }
+      ],
+      "alt": "Illustration of a cricket bat and ball."
+    },
+    {
+      "id": "ipl-auction",
+      "section": "sports",
+      "front": false,
+      "rank": 13,
+      "art": "cricket",
+      "at": "2026-12-16",
+      "type": "results",
+      "geo": {
+        "place": "Goa",
+        "lat": 15.5,
+        "lon": 73.83
+      },
+      "kicker": "Sport · IPL",
+      "headline": "Matheesha Pathirana becomes the most expensive player in IPL auction history at ₹28 crore",
+      "dek": "Mumbai Indians beat Delhi Capitals for the Sri Lankan pacer; Ben Stokes went to Kolkata for ₹14 crore, and Devon Conway and Rachin Ravindra were unsold in the first round.",
+      "body": "Mumbai Indians bought Matheesha Pathirana for ₹28 crore at the IPL 2027 auction in Goa on Wednesday, the highest price in IPL auction history, The Tribune reported. It is ₹1 crore more than Rishabh Pant’s deal with Lucknow Super Giants. Mumbai beat Delhi Capitals in the bidding.\n\nKolkata Knight Riders bought Ben Stokes for ₹14 crore after beating Royal Challengers Bengaluru. Punjab Kings took Trent Boult for ₹5.20 crore; Sunrisers Hyderabad bought Shai Hope for ₹3.80 crore; Akash Deep (Punjab) and Avesh Khan (Chennai Super Kings) went for ₹3.20 crore each.\n\nMayank Agarwal, Devon Conway and Rachin Ravindra went unsold in the first round. Headlines said Siddharth Joon became the costliest uncapped Indian; I did not find his price.",
+      "when": "Wed 16 Dec, Goa",
+      "why": "Auction prices set the budgets and the star power of every franchise for the next season.",
+      "keyPoints": [
+        "Mumbai Indians paid ₹28 crore for Matheesha Pathirana, a record, beating Delhi Capitals.",
+        "Kolkata Knight Riders bought Ben Stokes for ₹14 crore after beating Royal Challengers Bengaluru.",
+        "Trent Boult went to Punjab Kings for ₹5.20 crore and Shai Hope to Sunrisers Hyderabad for ₹3.80 crore.",
+        "Mayank Agarwal, Devon Conway and Rachin Ravindra were unsold in the first round."
+      ],
+      "numbers": [
+        {
+          "v": "₹28 cr",
+          "l": "Pathirana’s price, an auction record"
+        },
+        {
+          "v": "₹14 cr",
+          "l": "Ben Stokes to Kolkata"
+        },
+        {
+          "v": "₹5.20 cr",
+          "l": "Trent Boult to Punjab Kings"
+        },
+        {
+          "v": "₹3.80 cr",
+          "l": "Shai Hope to Sunrisers Hyderabad"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Biggest prices, ₹ crore",
+          "max": 30,
+          "items": [
+            {
+              "l": "Pathirana (Mumbai)",
+              "v": 28,
+              "t": "28"
+            },
+            {
+              "l": "Stokes (Kolkata)",
+              "v": 14,
+              "t": "14"
+            },
+            {
+              "l": "Boult (Punjab)",
+              "v": 5.2,
+              "t": "5.20"
+            },
+            {
+              "l": "Hope (Hyderabad)",
+              "v": 3.8,
+              "t": "3.80"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "IPL",
+        "Cricket",
+        "Auction"
+      ],
+      "related": [
+        "india-sl-odi"
+      ],
+      "full": [
+        "The IPL 2027 mini-auction produced a new record price.",
+        "## The headline buy",
+        "The Tribune’s live blog said Mumbai Indians bought Matheesha Pathirana for ₹28 crore, ₹1 crore more than Rishabh Pant’s deal with Lucknow Super Giants, after beating Delhi Capitals. It called this the highest price in IPL auction history.",
+        "## Other buys",
+        "- Ben Stokes: Kolkata Knight Riders, ₹14 crore, after beating Royal Challengers Bengaluru.",
+        "- Trent Boult: Punjab Kings, ₹5.20 crore. Shai Hope: Sunrisers Hyderabad, ₹3.80 crore.",
+        "- Akash Deep (Punjab Kings) and Avesh Khan (Chennai Super Kings): ₹3.20 crore each.",
+        "- Nathan Smith: Chennai Super Kings, ₹2 crore. Shimron Hetmyer: Sunrisers Hyderabad, ₹2 crore, his base price.",
+        "## Unsold and unknown",
+        "Mayank Agarwal, Devon Conway and Rachin Ravindra went unsold in the first round. Headlines from The Tribune and Outlook said Siddharth Joon became the costliest uncapped Indian, but the pages I read did not give his price, the total number of players sold or each team’s remaining purse."
+      ],
+      "sources": [
+        {
+          "name": "The Tribune: IPL auction 2027, Pathirana to MI for record ₹28 crore",
+          "url": "https://www.tribuneindia.com/live-blog/cricket/ipl-auction-to-get-under-way-in-goa-shortly"
+        },
+        {
+          "name": "Outlook India: IPL 2027 auction live updates",
+          "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-auction-mini-live-updates-players-list-team-wise-squads-purse-bids-tata-indian-premier-league-csk-rcb-dc-mi-dec-16-2"
+        }
+      ],
+      "alt": "Illustration of a cricket ball and bat."
+    },
+    {
+      "id": "carabao-cup",
+      "section": "sports",
+      "front": false,
+      "rank": 14,
+      "art": "football",
+      "at": "2026-12-16",
+      "type": "results",
+      "geo": {
+        "place": "Liverpool",
+        "lat": 53.43,
+        "lon": -2.96
+      },
+      "kicker": "Sport · Football",
+      "headline": "Liverpool beat Bournemouth 4-2 and Crystal Palace edge Sunderland 1-0 to reach the Carabao Cup semi-finals",
+      "dek": "Víctor Muñoz scored twice for a young Liverpool side at Anfield, and Quinten Timber’s long-range goal settled Palace’s tie at Selhurst Park.",
+      "body": "Liverpool beat AFC Bournemouth 4-2 at Anfield on Wednesday to reach the Carabao Cup semi-finals, The Journal reported. Víctor Muñoz scored twice, his first senior double, and James McConnell and Trey Nyoni also scored. Bafodé Diakité and Amine Adli scored for Bournemouth.\n\nCrystal Palace beat Sunderland 1-0 at Selhurst Park. Quinten Timber scored with a strike from about 30 yards shortly before half-time. The Journal said Palace would learn their semi-final opponent on Thursday.\n\nTwo other quarter-finals were due this week: Fleetwood Town v Everton and Manchester City v Bradford City. I did not find their results, so the other semi-finalists are not confirmed here.",
+      "when": "Wed 16 Dec, England",
+      "why": "A cup run is the quickest route to a trophy, and both winners now sit two games from Wembley.",
+      "keyPoints": [
+        "Liverpool won 4-2 at home; Víctor Muñoz scored twice, with James McConnell and Trey Nyoni also scoring.",
+        "Crystal Palace won 1-0 through Quinten Timber’s goal about three minutes before half-time.",
+        "Palace were due to learn their semi-final opponent on Thursday.",
+        "I did not find results for Fleetwood–Everton or Manchester City–Bradford City."
+      ],
+      "numbers": [
+        {
+          "v": "4-2",
+          "l": "Liverpool v Bournemouth"
+        },
+        {
+          "v": "1-0",
+          "l": "Crystal Palace v Sunderland"
+        },
+        {
+          "v": "2",
+          "l": "goals for Víctor Muñoz, his first senior double"
+        },
+        {
+          "v": "~30 yd",
+          "l": "distance of Timber’s winning strike"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "scores",
+          "title": "Quarter-finals, Wed 16 Dec",
+          "rows": [
+            {
+              "a": "Liverpool",
+              "as": 4,
+              "b": "Bournemouth",
+              "bs": 2,
+              "meta": "Quarter-final · full time · Wed 16 Dec"
+            },
+            {
+              "a": "Crystal Palace",
+              "as": 1,
+              "b": "Sunderland",
+              "bs": 0,
+              "meta": "Quarter-final · full time · Wed 16 Dec"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Carabao Cup",
+        "Football",
+        "Liverpool"
+      ],
+      "related": [
+        "india-sl-odi"
+      ],
+      "full": [
+        "Two more clubs have reached the Carabao Cup semi-finals.",
+        "## Liverpool 4-2 Bournemouth",
+        "The Journal reported that Víctor Muñoz scored twice, his first senior double, and James McConnell scored his first goal and Trey Nyoni scored an individual effort. Bafodé Diakité and Amine Adli scored for Bournemouth. The report gave no goal times and no semi-final opponent. News24 described it as a win for Liverpool’s youngsters.",
+        "## Crystal Palace 1-0 Sunderland",
+        "Quinten Timber scored about three minutes before half-time with a shot from around 30 yards. Palace were due to learn their semi-final opponent on Thursday.",
+        "## What I could not confirm",
+        "The other two quarter-finals, Fleetwood Town v Everton and Manchester City v Bradford City, were due this week. I did not find their results, nor the semi-final dates."
+      ],
+      "sources": [
+        {
+          "name": "The Journal: Muñoz brace helps Liverpool into Carabao Cup semi-finals",
+          "url": "https://www.thejournal.ie/carabao-cup-quarter-final-results-2-7261678-Dec2026/"
+        },
+        {
+          "name": "ESPN: Liverpool 4-2 Bournemouth, game analysis",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401932187"
+        },
+        {
+          "name": "Sky Sports: Crystal Palace 1-0 Sunderland",
+          "url": "https://www.skysports.com/football/live-blog/13624371/crystal-palace-vs-sunderland-live-carabao-cup-quarter-final-match-updates-news-score-and-how-to-stream-and-watch"
+        }
+      ],
+      "alt": "Illustration of a football."
+    },
+    {
+      "id": "roman-telescope",
+      "section": "science",
+      "front": false,
+      "rank": 15,
+      "art": "spacecraft",
+      "at": "2026-12-13",
+      "kicker": "Science · Space",
+      "headline": "NASA’s Roman telescope images more than 10 million stars in the Large Magellanic Cloud as it nears full science work",
+      "dek": "The calibration image of a nearby galaxy’s dense central bar also shows stars that brighten and dim, which astronomers use to measure cosmic distances.",
+      "body": "NASA’s Nancy Grace Roman Space Telescope has imaged more than 10 million orange-hued stars in the dense “bar” of the Large Magellanic Cloud, a dwarf galaxy that orbits the Milky Way, NASA said in a release carried by ScienceDaily on 13 December.\n\nThe image was taken for calibration, and extra observing time was added. Because Roman observed the galaxy repeatedly, the images form a sequence that shows stars brightening and dimming. Eclipsing binaries, Cepheids and RR Lyrae variables there can help measure cosmic distances.\n\nRoman launched on 30 August and is in commissioning. Full science operations are expected to begin by 1 January 2027, NASA said.",
+      "when": "Released Sun 13 Dec",
+      "why": "Roman is built to survey huge areas of sky quickly, and early images show the instrument works before its main surveys begin.",
+      "keyPoints": [
+        "Roman imaged more than 10 million stars in the Large Magellanic Cloud’s central bar.",
+        "Repeated looks show variable stars, including Cepheids and RR Lyrae, that help measure cosmic distances.",
+        "The image was taken for calibration, with extra observing time added.",
+        "Roman launched on 30 August; full science operations are expected by 1 January 2027."
+      ],
+      "numbers": [
+        {
+          "v": "10M+",
+          "l": "stars in the calibration image"
+        },
+        {
+          "v": "30 Aug",
+          "l": "launch date of the telescope"
+        },
+        {
+          "v": "1 Jan 2027",
+          "l": "expected start of full science operations"
+        },
+        {
+          "v": "3",
+          "l": "types of variable stars named: eclipsing binaries, Cepheids, RR Lyrae"
+        }
+      ],
+      "tags": [
+        "NASA",
+        "Astronomy",
+        "Space telescopes"
+      ],
+      "related": [
+        "galleri-fda"
+      ],
+      "full": [
+        "NASA’s newest space telescope has released a test image that shows how many stars it can capture at once.",
+        "## What it captured",
+        "The Roman Space Telescope imaged more than 10 million orange-hued stars in a dense, off-centre bar in the Large Magellanic Cloud, a dwarf galaxy orbiting the Milky Way, according to a NASA release carried by ScienceDaily on 13 December.",
+        "## Why it matters",
+        "The image was taken for calibration, with extra observing time added. Because Roman looked at the galaxy repeatedly, the images form a sequence showing stars that brighten and dim. NASA named eclipsing binaries, Cepheids and RR Lyrae variables, which can help measure distances across the universe.",
+        "## Where the mission stands",
+        "Roman launched on 30 August and is in commissioning. NASA expects full science operations to begin by 1 January 2027. The release names astronomers Rachael Beaton and Karoline Gilbert; I did not read their remarks in full."
+      ],
+      "sources": [
+        {
+          "name": "ScienceDaily (NASA): Roman Space Telescope captures a dazzling sea of 10 million stars",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm"
+        }
+      ],
+      "alt": "Illustration of a space telescope against a field of stars."
+    },
+    {
+      "id": "balochistan-attack",
+      "section": "world",
+      "front": false,
+      "rank": 16,
+      "art": "radar",
+      "at": "2026-12-16",
+      "geo": {
+        "place": "Pasni, Balochistan",
+        "lat": 25.26,
+        "lon": 63.47
+      },
+      "kicker": "World · Pakistan",
+      "headline": "Separatist attack near Pasni in Balochistan kills 10 civilians, Pakistan’s military says",
+      "dek": "The militants’ group describes a different target from the military’s account, and Pakistan’s interior minister blames groups he says India backs, which India denies.",
+      "body": "Separatists opened fire on vehicles on a coastal highway in Pakistan’s Balochistan province, killing at least 10 civilians and wounding three, the military said, according to Al Jazeera. The attack was in or near Pasni, in Gwadar district. The military also reported that one soldier and six separatist fighters, including a woman, were killed.\n\nThe Balochistan Liberation Front said its fighters attacked the navy and coastguard headquarters in Pasni, which differs from the military’s account. Interior Minister Mohsin Naqvi blamed Baloch groups that the government calls “Fitna al Hindustan” and says India backs. India denies supporting the rebellion.\n\nSecurity forces launched a clearance operation. Al Jazeera said the attack came less than two weeks after a separatist raid on the Reko Diq copper-gold mine in which eight hostages were killed.",
+      "when": "Wed 16 Dec, Pasni",
+      "why": "Attacks on highways and mines in Balochistan put pressure on Pakistan’s security forces and on projects in the mineral-rich province.",
+      "keyPoints": [
+        "The military says at least 10 civilians and one soldier were killed and three civilians wounded; six militants were also killed.",
+        "The BLF says it attacked the navy and coastguard headquarters, which differs from the military’s account.",
+        "Pakistan’s interior minister blamed groups he says India backs; India denies it.",
+        "The attack came less than two weeks after an attack on the Reko Diq mine in which eight hostages died."
+      ],
+      "numbers": [
+        {
+          "v": "10",
+          "l": "civilians killed, per the military"
+        },
+        {
+          "v": "3",
+          "l": "civilians wounded"
+        },
+        {
+          "v": "6",
+          "l": "militants killed, including a woman, per the military"
+        },
+        {
+          "v": "<2 weeks",
+          "l": "since the Reko Diq mine attack"
+        }
+      ],
+      "tags": [
+        "Pakistan",
+        "Balochistan",
+        "Security"
+      ],
+      "related": [
+        "syria-peacekeepers"
+      ],
+      "full": [
+        "Pakistan’s military and a separatist group give different accounts of an attack at Pasni on Wednesday.",
+        "## The military’s account",
+        "Al Jazeera reported that separatists opened fire on vehicles on a coastal highway, killing at least 10 civilians and wounding three. The military said the attackers had tried to attack in Pasni and threatened residents and traffic, and that one soldier and six separatist fighters, including a woman, were killed. Security forces began a clearance operation in and around the town.",
+        "## The separatists’ account",
+        "The Balochistan Liberation Front said its fighters attacked the navy and coastguard headquarters in Pasni. This differs from the military’s description and has not been independently verified.",
+        "## Blame",
+        "Interior Minister Mohsin Naqvi blamed Baloch armed groups that the government calls “Fitna al Hindustan” and says India backs. India denies supporting the Baloch rebellion.",
+        "## Context",
+        "The attack followed a separatist assault on the Reko Diq copper-gold mine less than two weeks earlier, in which eight hostages were killed, Al Jazeera said."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+          "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+        }
+      ],
+      "alt": "Illustration of a radar screen over a coastline."
+    },
+    {
+      "id": "sebi-rules",
+      "section": "markets",
+      "front": false,
+      "rank": 17,
+      "art": "bank",
+      "at": "2026-12-16",
+      "kicker": "Markets · Regulation",
+      "headline": "SEBI bars regulated entities from publishing IPO grey-market premiums and tightens rules on bullion-backed products",
+      "dek": "InvestSights’ digest lists several SEBI moves from Wednesday, including mutual-fund pay disclosures and a reported look at private stock-lending to enable short selling.",
+      "body": "InvestSights’ market digest listed several actions by the market regulator SEBI on Wednesday. It said SEBI restricted regulated entities from publishing IPO grey-market premiums, revised the remuneration disclosure requirements for mutual funds, and tightened insurance, custody and tracking rules for bullion-backed instruments.\n\nThe digest also said SEBI reportedly considers private stock-lending deals to facilitate short selling, and that it said transactions structured to bypass minority shareholder votes may face scrutiny. The “reportedly” item is a press report, not a SEBI announcement.\n\nThe digest also listed NSE Clearing’s settlement calendar for offers for sale and NSE’s move of certain securities to GSM Stage II, which requires a 50% additional buyer deposit. I read the digest’s headlines, not the circulars themselves.",
+      "when": "Wed 16 Dec, Mumbai",
+      "why": "Rules on grey-market premiums, short selling and minority votes shape how new issues and investors are treated.",
+      "keyPoints": [
+        "SEBI restricted regulated entities from publishing IPO grey-market premiums, per InvestSights’ digest.",
+        "SEBI tightened insurance, custody and tracking rules for bullion-backed instruments and revised mutual-fund pay disclosures.",
+        "A report says SEBI is considering private stock-lending deals to make short selling easier; that is not confirmed.",
+        "NSE moved certain securities to GSM Stage II with a 50% additional buyer deposit."
+      ],
+      "numbers": [
+        {
+          "v": "3",
+          "l": "SEBI rule changes in the digest: grey-market premiums, mutual-fund pay, bullion products"
+        },
+        {
+          "v": "50%",
+          "l": "additional buyer deposit under GSM Stage II"
+        },
+        {
+          "v": "1",
+          "l": "item reported as under consideration: private stock-lending for short selling"
+        }
+      ],
+      "tags": [
+        "SEBI",
+        "Regulation",
+        "IPOs"
+      ],
+      "related": [
+        "india-markets"
+      ],
+      "full": [
+        "SEBI was active on Wednesday, according to the headlines in InvestSights’ daily digest.",
+        "## What the digest listed",
+        "- SEBI restricted regulated entities from publishing IPO grey-market premiums.",
+        "- SEBI revised mutual-fund remuneration disclosure requirements.",
+        "- SEBI tightened insurance, custody and tracking rules for bullion-backed instruments.",
+        "- SEBI said transactions structured to bypass minority shareholder votes may face scrutiny.",
+        "## Reported, not announced",
+        "The digest said SEBI reportedly considers private stock-lending deals to facilitate short selling. It cited a news report, and I could not confirm it from SEBI.",
+        "## Exchange moves",
+        "NSE Clearing published its offer-for-sale settlement calendar, and NSE moved certain securities to the Graded Surveillance Measure (GSM) Stage II, which requires a 50% additional buyer deposit. BSE admitted Veritas Finance shares to trading from 16 December.",
+        "## What I could not confirm",
+        "I read the digest’s one-line headlines, not the SEBI circulars, so the details and effective dates are not covered here."
+      ],
+      "sources": [
+        {
+          "name": "InvestSights: AI market digest, 17 December",
+          "url": "https://investsights.in"
+        }
+      ],
+      "alt": "Illustration of a bank building."
+    },
+    {
+      "id": "explain-fta",
+      "section": "business",
+      "front": false,
+      "rank": 30,
+      "art": "globe",
+      "at": "2026-12-17",
+      "type": "explainer",
+      "geo": {
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35
+      },
+      "kicker": "Business · Explained",
+      "headline": "Explained: what the India–EU trade deal changes now that it is signed, and what still has to happen",
+      "dek": "Signing is not the finish line: the European Parliament must approve the text, and both sides aim for it to take effect by mid-2027.",
+      "body": "The India–EU agreement was signed in Brussels on Wednesday. Signing commits both governments to the text, but it does not by itself cut any duties. That happens only when the deal enters into force.\n\nThe reports describe tariff cuts on 99% of Indian exports to the EU and more than 97% of EU exports to India, with Indian duties on European cars falling from as much as 110% to 10% inside a yearly quota of 250,000 vehicles.\n\nBefore that, the European Parliament has to approve the deal, which AP says lawmakers expect in the first half of 2027. Both sides aim for entry into force by mid-2027. The deal arrived a day after India and the US signed an interim agreement.",
+      "when": "Explainer, Thu 17 Dec",
+      "why": "It separates what has happened (a signature) from what has not (lower duties), and from the separate US trade track.",
+      "keyPoints": [
+        "Signing happened on 16 December; duties fall only when the deal enters into force.",
+        "The European Parliament must approve it; AP says that vote is expected in the first half of 2027.",
+        "Cuts reported: 99% of Indian exports to the EU and over 97% of EU exports to India.",
+        "The US track is separate: an interim India–US agreement and a proposed 25% US tariff on India."
+      ],
+      "numbers": [
+        {
+          "v": "99%",
+          "l": "of Indian exports to the EU face tariff cuts"
+        },
+        {
+          "v": "110% → 10%",
+          "l": "Indian duty on EU cars, within a 250,000-car yearly quota"
+        },
+        {
+          "v": "H1 2027",
+          "l": "European Parliament vote expected"
+        },
+        {
+          "v": "Mid-2027",
+          "l": "target for entry into force"
+        }
+      ],
+      "tags": [
+        "India",
+        "EU",
+        "Trade",
+        "Explainer"
+      ],
+      "related": [
+        "india-eu-fta",
+        "india-us-deal"
+      ],
+      "full": [
+        "## What was signed on Wednesday?",
+        "Commerce Minister Piyush Goyal and EU trade commissioner Maroš Šefčovič signed the free trade agreement in Brussels, with Modi, Costa and von der Leyen present, AP and the Daily Pioneer reported. Three side agreements on maritime security, climate finance, and research and innovation were also signed.",
+        "## Does it cut any duties yet?",
+        "No. A signature commits the governments to the text; the tariff cuts apply once the deal enters into force. EU summaries issued before the signing said most cuts would apply immediately on entry into force and some would phase in over three, five or seven years.",
+        "## What would change when it does?",
+        "The Daily Pioneer reported cuts on 99% of Indian exports to the EU and over 97% of EU exports to India. AP said tariffs on almost all goods, including textiles and medicines, would be removed, and high Indian taxes on European wine and cars lowered. EU summaries put the Indian duty on European cars falling from as much as 110% to 10% within a quota of 250,000 vehicles a year, and on wine from 150% to 20–30%.",
+        "## What approvals are left?",
+        "The European Parliament must approve the agreement, which AP says lawmakers expect in the first half of 2027. Both sides aim for it to take effect by mid-2027, subject to ratification, the Pioneer said.",
+        "## How is this different from the US track?",
+        "India and the US signed an interim agreement on Monday, but Al Jazeera says its final text is unsigned, and a separate US inquiry proposes a 25% tariff on India, or 17% under an agreement. Those rates are proposals, with comments open until 5 January 2027."
+      ],
+      "sources": [
+        {
+          "name": "AP (via News4Jax): India and the EU sign ‘mother of all deals’",
+          "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+        },
+        {
+          "name": "Daily Pioneer: India and EU ink ‘mother of all trade deals’ in Brussels",
+          "url": "https://www.dailypioneer.com/world/india-european-union-ink-mother-of-all-trade-deals-in-brussels"
+        },
+        {
+          "name": "The Tribune: Cheaper cars, wine and olive oil as EU Council clears signing",
+          "url": "https://www.tribuneindia.com/news/india/cheaper-cars-wine-and-olive-oil-eu-council-clears-signing-of-landmark-free-trade-agreement-with-india/"
+        },
+        {
+          "name": "Al Jazeera: US and India announce trade deal at G20 summit",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+        }
+      ],
+      "alt": "Illustration of a globe with a route marked between India and Europe."
+    },
+    {
+      "id": "explain-galleri",
+      "section": "health",
+      "front": false,
+      "rank": 31,
+      "art": "ribbon",
+      "at": "2026-12-17",
+      "type": "explainer",
+      "kicker": "Health · Explained",
+      "headline": "Explained: what the first multi-cancer blood test can and cannot tell you",
+      "dek": "Galleri can flag a possible cancer from one blood draw, but it missed about two-thirds of cancers in its main US study, and it is not proven to save lives.",
+      "body": "Galleri is a blood test that looks for signals of several cancers at once. The FDA approved it on 15 December for adults 50 and older who are not already being evaluated for suspected cancer.\n\nA positive result is usually right: about 77% of positives were confirmed as cancer in the main US study. A negative result is less reassuring, because the test detected only about 35% of cancers diagnosed within 12 months.\n\nIt is not a replacement for routine screening. The approval does not show it reduces deaths, and the FDA has asked Grail to follow 35,000 patients for three years.",
+      "when": "Explainer, Thu 17 Dec",
+      "why": "It helps readers weigh a headline milestone against what the studies actually showed.",
+      "keyPoints": [
+        "The test is for adults 50 and older who are not being evaluated for suspected cancer; it needs a prescription.",
+        "About 77% of positives were confirmed as cancer in PATHFINDER 2; the false-positive rate was 0.15%.",
+        "It found about 35% of cancers diagnosed within 12 months, so a negative result does not rule out cancer.",
+        "It does not replace routine screening, and the approval does not show it reduces deaths."
+      ],
+      "numbers": [
+        {
+          "v": "~35%",
+          "l": "of cancers detected in PATHFINDER 2"
+        },
+        {
+          "v": "77%",
+          "l": "of positive results confirmed as cancer"
+        },
+        {
+          "v": "0.15%",
+          "l": "false-positive rate"
+        },
+        {
+          "v": "35,000",
+          "l": "patients Grail must follow for three years"
+        }
+      ],
+      "tags": [
+        "Cancer",
+        "FDA",
+        "Screening",
+        "Explainer"
+      ],
+      "related": [
+        "galleri-fda"
+      ],
+      "full": [
+        "## Who is the test for?",
+        "Adults 50 and older who are not already being evaluated for suspected cancer, with a doctor’s prescription, per Medical Daily. The label lists limits for use in pregnancy and after recent chemotherapy or radiation.",
+        "## How often is a positive result right?",
+        "In PATHFINDER 2, about 77% of positive results were confirmed as cancer, and about 66% in the first screening round of the British NHS-Galleri trial. The false-positive rate was 0.15% in PATHFINDER 2, meaning 99.85% of people without cancer got a negative result.",
+        "## How many cancers does it miss?",
+        "Many. It detected about 35% of cancers diagnosed within 12 months in PATHFINDER 2 and 31.6% in NHS-Galleri. A negative result does not rule out cancer, which is why Grail says patients should keep up recommended screening such as for colon and lung cancer.",
+        "## Does it save lives?",
+        "That is not shown. The NHS-Galleri trial missed its main goal of reducing late-stage cancers, and the approval does not show lower deaths. The FDA is requiring Grail to follow 35,000 patients for three years. An FDA advisory panel voted 7–2, with one abstention, that benefits outweigh risks.",
+        "## What does it cost?",
+        "$799 self-pay. Medicare and private insurers have not agreed to pay, and the timing is unclear."
+      ],
+      "sources": [
+        {
+          "name": "Medical Daily: Galleri becomes the first FDA-approved multi-cancer blood test",
+          "url": "https://www.medicaldaily.com/fda-approves-galleri-multi-cancer-blood-test-482444"
+        },
+        {
+          "name": "STAT: FDA grants broad approval to Grail’s cancer detection blood test",
+          "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/"
+        }
+      ],
+      "alt": "Illustration of a ribbon, the symbol of cancer awareness."
+    }
+  ],
+  "picks": [
+    "explain-fta",
+    "explain-galleri",
+    "ebola-drc",
+    "asansol-mine",
+    "syria-peacekeepers"
+  ],
+  "quiz": [
+    {
+      "q": "Who does AP say must still approve the India–EU trade agreement, with a vote expected in the first half of 2027?",
+      "o": [
+        "The European Parliament",
+        "The UN Security Council",
+        "The G20 leaders"
+      ],
+      "a": 0,
+      "why": "Goyal and Šefčovič signed on Wednesday; AP says the European Parliament’s approval is expected in the first half of 2027.",
+      "id": "india-eu-fta"
+    },
+    {
+      "q": "How many Nepalese UN peacekeepers were killed by an Israeli shell in southern Syria on Wednesday?",
+      "o": [
+        "Two",
+        "Four",
+        "Fifteen"
+      ],
+      "a": 1,
+      "why": "Guterres first reported two dead; the toll rose to four, with 15 wounded.",
+      "id": "syria-peacekeepers"
+    },
+    {
+      "q": "How many Ukrainian prisoners came home on the second day of the swap?",
+      "o": [
+        "500",
+        "502",
+        "1,702"
+      ],
+      "a": 1,
+      "why": "502 on Wednesday after 500 on Tuesday; 1,702 per side is the figure Trump described earlier.",
+      "id": "ukraine-swap"
+    },
+    {
+      "q": "What price did Matheesha Pathirana fetch at the IPL 2027 auction?",
+      "o": [
+        "₹14 crore",
+        "₹27 crore",
+        "₹28 crore"
+      ],
+      "a": 2,
+      "why": "₹28 crore from Mumbai Indians, ₹1 crore more than Rishabh Pant’s deal; ₹14 crore was Ben Stokes’s price.",
+      "id": "ipl-auction"
+    },
+    {
+      "q": "What share of cancers did Galleri detect in its main US study?",
+      "o": [
+        "About 35%",
+        "About 77%",
+        "About 99.85%"
+      ],
+      "a": 0,
+      "why": "About 35% of cancers diagnosed within 12 months; 77% is the share of positives confirmed and 99.85% the share of cancer-free people who tested negative.",
+      "id": "galleri-fda"
+    },
+    {
+      "q": "How many workers does ECL’s bulletin put among the dead at the Chinakuri mine?",
+      "o": [
+        "4",
+        "18",
+        "58"
+      ],
+      "a": 1,
+      "why": "Open magazine, citing an ECL bulletin, reported 18 dead; about 40 are missing.",
+      "id": "asansol-mine"
+    }
+  ]
+}

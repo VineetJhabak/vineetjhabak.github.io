@@ -7,6 +7,12 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 17 Dec 2026
+  [/^AP \(via News4Jax\)/, 'News4Jax', 'United States', 'carrying AP'], [/^AP \(via Yahoo Finance\)/, 'Yahoo Finance', 'Aggregators & others', 'carrying AP'], [/^Daily Pioneer/, 'The Pioneer', 'India'],
+  [/^European Commission/, 'European Commission', 'Primary sources and official data'], [/^Open:/, 'Open magazine', 'India'], [/^Asharq Al-Awsat/, 'Asharq Al-Awsat', 'Saudi Arabia', 'Saudi-owned'],
+  [/^Euromaidan Press/, 'Euromaidan Press', 'Ukraine'], [/^Covington/, 'Covington', 'United States'], [/^HDFC Sky/, 'HDFC Sky', 'India'], [/^Medical Daily/, 'Medical Daily', 'United States'],
+  [/^STAT:/, 'STAT', 'United States'], [/^KFF Health News/, 'KFF Health News', 'United States'], [/^allAfrica/, 'allAfrica', 'Aggregators & others'], [/^The News Mill/, 'The News Mill', 'Aggregators & others'],
+  [/^CricketNews/, 'CricketNews', 'Aggregators & others'], [/^The Journal/, 'TheJournal.ie', 'Ireland'], [/^ESPN/, 'ESPN', 'United States'],
   // added 16 Dec 2026
   [/^Brussels Times/, 'Brussels Times', 'Belgium'], [/^Headtopics/, 'Headtopics', 'Aggregators & others'], [/^Federal Reserve/, 'Federal Reserve', 'Primary sources and official data'],
   [/^New Space Economy/, 'New Space Economy', 'Canada'], [/^Cricket Addictor/, 'Cricket Addictor', 'India'], [/^SI:/, 'Sports Illustrated', 'United States'],

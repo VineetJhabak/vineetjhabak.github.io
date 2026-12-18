@@ -215,6 +215,7 @@ module.exports = {
     ]],
     ['New Zealand', 'NZ', 'Oceania & Central Asia', [
       ['NZ Herald', 'https://www.nzherald.co.nz', 'en'],
+      ['1News', 'https://www.1news.co.nz', 'en'],
       ['RNZ', 'https://www.rnz.co.nz', 'en', 'public']
     ]],
     ['Kazakhstan', 'KZ', 'Oceania & Central Asia', [['The Astana Times', 'https://astanatimes.com', 'en']]],

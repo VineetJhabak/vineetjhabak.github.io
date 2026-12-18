@@ -7,6 +7,9 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 18 Dec 2026
+  [/^AP \(via La Nación\)/, 'La Nación', 'Argentina', 'carrying AP'], [/^Reuters World News Summary \(via Devdiscourse\)/, 'Devdiscourse', 'India', 'carrying Reuters'], [/^1News/, '1News', 'New Zealand'],
+  [/^theScore/, 'theScore', 'Canada'], [/^Manchester City:/, 'Manchester City', 'Primary sources and official data'],
   // added 17 Dec 2026
   [/^AP \(via News4Jax\)/, 'News4Jax', 'United States', 'carrying AP'], [/^AP \(via Yahoo Finance\)/, 'Yahoo Finance', 'Aggregators & others', 'carrying AP'], [/^Daily Pioneer/, 'The Pioneer', 'India'],
   [/^European Commission/, 'European Commission', 'Primary sources and official data'], [/^Open:/, 'Open magazine', 'India'], [/^Asharq Al-Awsat/, 'Asharq Al-Awsat', 'Saudi Arabia', 'Saudi-owned'],

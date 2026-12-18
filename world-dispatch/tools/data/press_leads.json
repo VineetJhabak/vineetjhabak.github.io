@@ -1,53 +1,45 @@
 {
-  "read": "2026-12-17",
+  "read": "2026-12-18",
   "leads": [
     {
       "n": "Al Jazeera",
       "c": "Qatar",
       "u": "https://www.aljazeera.com",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
+      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
       "items": [
         {
-          "t": "Iran war live: Houthi attack on a Saudi power plant causes a limited outage",
-          "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+          "t": "Iran attacks the most tankers in a single day since the war began",
+          "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
           "sid": "iran-war-tankers"
         },
         {
-          "t": "Oil tanker sunk and four crew missing after attack off Djibouti",
-          "u": "https://aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+          "t": "Live: eight oil tankers hit in Hormuz in a record single-day toll",
+          "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
           "sid": "iran-war-tankers"
         },
         {
-          "t": "What we know about the Israeli strike that killed four UN peacekeepers in Syria",
-          "u": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+          "t": "US House rejects the $1.15 trillion defence bill for a third time",
+          "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time",
+          "sid": "ndaa-house"
+        },
+        {
+          "t": "Nepal demands a probe after an Israeli attack kills UN peacekeepers in Syria",
+          "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria",
           "sid": "syria-peacekeepers"
         },
         {
-          "t": "Separatists attack a highway in Balochistan, killing 10 civilians",
-          "u": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians",
-          "sid": "balochistan-attack"
+          "t": "UN envoys demand Israel withdraw from Syria after the peacekeepers’ deaths",
+          "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
+          "sid": "syria-peacekeepers"
         },
         {
-          "t": "US to end temporary legal status for Sudan despite humanitarian disaster",
-          "u": "https://aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster"
-        }
-      ]
-    },
-    {
-      "n": "Arab News",
-      "c": "Saudi Arabia",
-      "u": "https://www.arabnews.com",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
-      "items": [
-        {
-          "t": "Tanker sinks off Djibouti in an alleged Houthi attack",
-          "u": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747",
-          "sid": "iran-war-tankers"
+          "t": "Report: US “most likely” broke war laws by housing troops in Gulf hotels",
+          "u": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report",
+          "sid": "amnesty-hotels"
         },
         {
-          "t": "No injuries after Houthis fire a projectile at the Jazan power plant",
-          "u": "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765",
-          "sid": "iran-war-tankers"
+          "t": "India and the EU sign a trade deal covering two billion people",
+          "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people"
         }
       ]
     },
@@ -55,48 +47,72 @@
       "n": "The Times of Israel",
       "c": "Israel",
       "u": "https://www.timesofisrael.com",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
+      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
       "items": [
         {
-          "t": "Errant Israeli shell hits a UN site in Syria, IDF says, killing four Nepalese peacekeepers",
-          "u": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/",
-          "sid": "syria-peacekeepers"
-        },
-        {
-          "t": "Initial IDF probe of the Syria strike finds the shell deviated almost a mile from its target",
-          "u": "https://www.timesofisrael.com/liveblog_entry/initial-idf-probe-of-syria-strike-finds-shell-deviated-almost-a-mile-from-target-reason-unclear/",
-          "sid": "syria-peacekeepers"
-        },
-        {
-          "t": "Four oil tankers on fire in the Strait of Hormuz, Iran’s IRGC says",
-          "u": "https://www.timesofisrael.com/liveblog_entry/four-oil-tankers-on-fire-in-strait-of-hormuz-irans-irgc-says/",
+          "t": "Iran reportedly hits at least eight oil tankers across the region within 24 hours",
+          "u": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/",
           "sid": "iran-war-tankers"
+        },
+        {
+          "t": "Led by Russia and France, UN envoys demand Israel leave Syria after the strike on peacekeepers",
+          "u": "https://www.timesofisrael.com/led-by-russia-and-france-un-envoys-demand-israel-leave-syria-after-deadly-strike-on-peacekeepers/",
+          "sid": "syria-peacekeepers"
+        },
+        {
+          "t": "IDF halts artillery fire in the north until the fatal strike on a UN base is probed",
+          "u": "https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed/",
+          "sid": "syria-peacekeepers"
+        },
+        {
+          "t": "Nepal’s prime minister calls the Israeli strike that killed four peacekeepers “unacceptable”",
+          "u": "https://www.timesofisrael.com/liveblog_entry/nepal-pm-denounces-unacceptable-israeli-strike-that-killed-4-peacekeepers-in-syria",
+          "sid": "syria-peacekeepers"
         }
       ]
     },
     {
-      "n": "The Kyiv Independent",
-      "c": "Ukraine",
-      "u": "https://kyivindependent.com",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
+      "n": "Arab News",
+      "c": "Saudi Arabia",
+      "u": "https://www.arabnews.com",
+      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
       "items": [
         {
-          "t": "Ukraine brings home 502 POWs on the second day of the largest prisoner exchange of the war",
-          "u": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
-          "sid": "ukraine-swap"
+          "t": "Tanker sinks off Djibouti in an alleged Houthi attack",
+          "u": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747",
+          "sid": "iran-war-tankers"
+        },
+        {
+          "t": "Iran hits at least eight oil tankers in a day, sources say",
+          "u": "https://www.arabnews.com/middle-east/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-3016815",
+          "sid": "iran-war-tankers"
+        },
+        {
+          "t": "Seven missing after a ship blaze off Djibouti as India condemns the attack",
+          "u": "https://www.arabnews.com/world/seven-missing-after-ship-blaze-off-djibouti-india-condemns-attack-3016842",
+          "sid": "iran-war-tankers"
+        },
+        {
+          "t": "Coalition says Houthi drones and missiles launched toward Saudi Arabia were intercepted",
+          "u": "https://www.arabnews.com/saudi-arabia/houthi-drones-missiles-launched-toward-saudi-arabia-intercepted-coalition-says-3016877"
         }
       ]
     },
     {
-      "n": "Ukrinform",
-      "c": "Ukraine",
-      "u": "https://www.ukrinform.net",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
+      "n": "Gulf News",
+      "c": "United Arab Emirates",
+      "u": "https://gulfnews.com",
+      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
       "items": [
         {
-          "t": "Second stage of the major swap brings 502 more Ukrainian POWs home",
-          "u": "https://www.ukrinform.net/rubric-society/4195948-second-stage-of-major-swap-brings-502-more-ukrainian-pows-home.html",
-          "sid": "ukraine-swap"
+          "t": "Saudi Arabia intercepts Houthi missiles as drone attacks hit tankers in Iraqi waters",
+          "u": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-drone-attacks-hit-tankers-off-iraq-1.500786798",
+          "sid": "iran-war-tankers"
+        },
+        {
+          "t": "UAE residents’ update: tanker attacks, an Iran warning and the economic impact of the conflict",
+          "u": "https://gulfnews.com/world/mena/uae-residents-update-tanker-attacks-iran-warning-and-economic-impact-of-middle-east-conflict-1.500787780",
+          "sid": "iran-war-tankers"
         }
       ]
     },
@@ -104,11 +120,13 @@
       "n": "The Moscow Times",
       "c": "Russia",
       "u": "https://www.themoscowtimes.com",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
+      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
       "items": [
         {
-          "t": "Russian state TV reporter arrested in the US flies home on Lavrov’s plane",
-          "u": "https://www.themoscowtimes.com/2026/12/16/russian-state-tv-reporter-arrested-in-us-flies-home-on-lavrovs-plane-a812545"
+          "t": "Reversing course, the Kremlin says the holiday ceasefire includes the Black Sea",
+          "u": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
+          "at": "2026-12-17T16:49:00Z",
+          "sid": "ukraine-ceasefire"
         }
       ]
     },
@@ -116,39 +134,11 @@
       "n": "The Tribune",
       "c": "India",
       "u": "https://www.tribuneindia.com",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
+      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
       "items": [
         {
-          "t": "India and the EU announce six key outcomes, including the FTA, Horizon Europe and a climate package",
-          "u": "https://www.tribuneindia.com/news/world/india-eu-announce-six-key-outcomes-including-landmark-fta-horizon-europe-climate-package-maritime-security-cooperation",
-          "sid": "india-eu-fta"
-        },
-        {
-          "t": "Top European leaders hail the “historic” India–EU trade pact",
-          "u": "https://www.tribuneindia.com/news/world/historic-day-top-european-leaders-hail-historic-india-eu-trade-pact",
-          "sid": "india-eu-fta"
-        },
-        {
-          "t": "Modi invites European firms to invest in India and calls for doubling trade in five years",
-          "u": "https://www.tribuneindia.com/news/business/pm-modi-invites-european-firms-to-invest-in-india-calls-for-doubling-bilateral-trade-in-five-years",
-          "sid": "india-eu-fta"
-        },
-        {
-          "t": "Bangladesh expresses condolences to India after the Asansol mine blast",
-          "u": "https://www.tribuneindia.com/news/asansol-mine-blast/bangladesh-expresses-condolences-to-india-after-tragic-asansol-mine-blast",
-          "sid": "asansol-mine"
-        }
-      ]
-    },
-    {
-      "n": "ETV Bharat",
-      "c": "India",
-      "u": "https://www.etvbharat.com",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
-      "items": [
-        {
-          "t": "Asansol coal mine blast: death toll mounts to 18 as rescuers race against time",
-          "u": "https://www.etvbharat.com/en/state/asansol-coal-mine-blast-rescue-operation-latest-updates-casualties-enn26121600820",
+          "t": "Bengal coal mine blast: 15 more bodies found, toll rises to 33 as rescuers advance",
+          "u": "https://www.tribuneindia.com/news/india/bengal-coal-mine-blast-15-more-bodies-found-toll-rises-to-33/",
           "sid": "asansol-mine"
         }
       ]
@@ -157,32 +147,80 @@
       "n": "Deccan Herald",
       "c": "India",
       "u": "https://www.deccanherald.com",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
+      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
       "items": [
         {
-          "t": "Hope fades, anguish mounts as 18 bodies recovered from Chinakuri mine, 40 still missing",
-          "u": "https://www.deccanherald.com/india/west-bengal/hope-fades-anguish-mounts-as-18-bodies-recovered-from-chinakuri-mine-40-still-missing-4257257",
+          "t": "Bengal mine blast: toll 36 as families await DNA results",
+          "u": "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-toll-36-families-await-dna-results-for-identification-4258445",
+          "at": "2026-12-17T23:39:00+05:30",
           "sid": "asansol-mine"
+        },
+        {
+          "t": "India plans a 350 kmph indigenous bullet train as the first 280 kmph sets near completion",
+          "u": "https://deccanherald.com/india/india-plans-350-kmph-indigenous-bullet-train-as-first-280-kmph-sets-near-completion-4258253",
+          "at": "2026-12-17T19:38:00+05:30",
+          "sid": "bullet-train"
+        },
+        {
+          "t": "Evening brief: Rahul Gandhi says the interim US trade deal was signed under pressure",
+          "u": "https://www.deccanherald.com/india/dh-evening-brief-sec-proposes-two-schedules-for-gba-polls-says-68-days-needed-rahul-gandhi-says-trump-has-modis-janampatri-trade-deal-signed-under-pressure-4257994",
+          "at": "2026-12-17T18:14:00+05:30",
+          "sid": "india-us-deal"
         }
       ]
     },
     {
-      "n": "Gulf News",
-      "c": "United Arab Emirates",
-      "u": "https://gulfnews.com",
-      "how": "Headlines from web-search results and pages opened on 17 Dec 2026",
+      "n": "ABC News",
+      "c": "Australia",
+      "u": "https://www.abc.net.au/news",
+      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
       "items": [
         {
-          "t": "Iran warns of pre-emptive strikes on US vessels as oil tankers are targeted off Iraq and Saudi Arabia",
-          "u": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
-          "sid": "iran-war-tankers"
+          "t": "Starc limps through to stumps as New Zealand bat all day at Adelaide Oval",
+          "u": "https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462",
+          "sid": "aus-nz-test"
+        }
+      ]
+    },
+    {
+      "n": "1News",
+      "c": "New Zealand",
+      "u": "https://www.1news.co.nz",
+      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
+      "items": [
+        {
+          "t": "Black Caps make a strong start before an Australian burst jolts day one of the second Test",
+          "u": "https://www.1news.co.nz/2026/12/18/black-caps-make-strong-start-before-aussie-burst-jolts-day-1-of-2nd-test/",
+          "sid": "aus-nz-test"
         }
       ]
     }
   ],
   "coverage": [
     {
-      "t": "Israeli shell kills four UN peacekeepers in Syria",
+      "t": "Iran reportedly hits at least eight tankers in a day",
+      "sid": "iran-war-tankers",
+      "o": [
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        },
+        {
+          "n": "The Times of Israel",
+          "c": "Israel"
+        },
+        {
+          "n": "Arab News",
+          "c": "Saudi Arabia"
+        },
+        {
+          "n": "Gulf News",
+          "c": "United Arab Emirates"
+        }
+      ]
+    },
+    {
+      "t": "UN envoys press Israel to leave southern Syria after the peacekeepers’ deaths",
       "sid": "syria-peacekeepers",
       "o": [
         {
@@ -196,34 +234,16 @@
       ]
     },
     {
-      "t": "Tankers attacked in the Gulf and off Djibouti",
-      "sid": "iran-war-tankers",
+      "t": "New Zealand 240-4 on day one of the Adelaide Test",
+      "sid": "aus-nz-test",
       "o": [
         {
-          "n": "Al Jazeera",
-          "c": "Qatar"
+          "n": "ABC News",
+          "c": "Australia"
         },
         {
-          "n": "Arab News",
-          "c": "Saudi Arabia"
-        },
-        {
-          "n": "Gulf News",
-          "c": "United Arab Emirates"
-        }
-      ]
-    },
-    {
-      "t": "Iran says four tankers are on fire in Hormuz",
-      "sid": "iran-war-tankers",
-      "o": [
-        {
-          "n": "The Times of Israel",
-          "c": "Israel"
-        },
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
+          "n": "1News",
+          "c": "New Zealand"
         }
       ]
     }

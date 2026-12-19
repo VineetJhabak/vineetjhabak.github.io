@@ -1,0 +1,2032 @@
+{
+ "schema": 2,
+ "generatedAt": "2026-12-19T01:42:51Z",
+ "editionLabel": "Vol. I · No. 19 · Saturday, 19 December 2026",
+ "stampLabel": "Morning edition · compiled Sat 19 Dec 2026, 7:12 am IST · markets as of the 18 Dec close; AP election counts not refreshed for this edition, so it carries no AP vote counts",
+ "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
+ "config": {
+  "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
+ },
+ "ticker": [
+  {
+   "l": "NIFTY",
+   "v": "25,728.55",
+   "c": 0.27
+  },
+  {
+   "l": "SENSEX",
+   "v": "83,654.40",
+   "c": 0.08
+  },
+  {
+   "l": "BANK NIFTY",
+   "v": "63,909.60",
+   "c": 0.52
+  },
+  {
+   "l": "GOLD",
+   "v": "$3,663.40",
+   "c": -1.46
+  },
+  {
+   "l": "CRUDE",
+   "v": "$80.39",
+   "c": -0.32
+  },
+  {
+   "l": "USD/INR",
+   "v": "92.31",
+   "c": 0.03
+  }
+ ],
+ "markets": {
+  "indices": [
+   {
+    "name": "NIFTY 50",
+    "value": 25728.55,
+    "change_percent": 0.27,
+    "points_change": 68.3,
+    "open": 25709.6,
+    "day_high": 25819.6,
+    "day_low": 25543.3,
+    "previous_close": 25660.25
+   },
+   {
+    "name": "SENSEX",
+    "value": 83654.4,
+    "change_percent": 0.08,
+    "points_change": 67.85,
+    "open": 83694.27,
+    "day_high": 83987.3,
+    "day_low": 83170.22,
+    "previous_close": 83586.55
+   },
+   {
+    "name": "BANK NIFTY",
+    "value": 63909.6,
+    "change_percent": 0.52,
+    "points_change": 329.85,
+    "open": 63697.2,
+    "day_high": 64037,
+    "day_low": 63229,
+    "previous_close": 63579.75
+   }
+  ],
+  "psychology": {
+   "bull_pct": 47.4,
+   "bear_pct": 52.6,
+   "score": 54.9,
+   "label": "Neutral"
+  },
+  "movers": {
+   "gainers": [
+    {
+     "name": "BSE Ltd",
+     "price": 4317.1,
+     "change": 9.21
+    },
+    {
+     "name": "Urban Company",
+     "price": 207.4,
+     "change": 8.39
+    },
+    {
+     "name": "Graphite India",
+     "price": 868,
+     "change": 8.22
+    },
+    {
+     "name": "Doms Industries",
+     "price": 2560,
+     "change": 7.57
+    },
+    {
+     "name": "City Union Bank",
+     "price": 209,
+     "change": 7.57
+    }
+   ],
+   "losers": [
+    {
+     "name": "Choice International",
+     "price": 389,
+     "change": -49.69
+    },
+    {
+     "name": "Waaree Energies",
+     "price": 2119,
+     "change": -8.28
+    },
+    {
+     "name": "Premier Energies",
+     "price": 730,
+     "change": -7.22
+    },
+    {
+     "name": "Vedanta Oil & Gas",
+     "price": 26.25,
+     "change": -6.42
+    },
+    {
+     "name": "Emmvee Photovoltaic",
+     "price": 227.7,
+     "change": -4.73
+    }
+   ]
+  },
+  "commodities": [
+   {
+    "name": "Gold",
+    "unit": "per ounce",
+    "prefix": "$",
+    "price": 3663.4,
+    "change": -1.46
+   },
+   {
+    "name": "Silver",
+    "unit": "per ounce",
+    "prefix": "$",
+    "price": 42.63,
+    "change": 0.2
+   },
+   {
+    "name": "Crude oil",
+    "unit": "per barrel",
+    "prefix": "$",
+    "price": 80.39,
+    "change": -0.32
+   },
+   {
+    "name": "Natural gas",
+    "unit": "per MMBtu",
+    "prefix": "$",
+    "price": 3.58,
+    "change": -8.91
+   },
+   {
+    "name": "Copper",
+    "unit": "per lb",
+    "prefix": "$",
+    "price": 5.45,
+    "change": -0.57
+   },
+   {
+    "name": "USD/INR",
+    "unit": "rupees per dollar",
+    "prefix": "₹",
+    "price": 92.31,
+    "change": 0.03
+   }
+  ],
+  "note": "Source: InvestSights data feed, Friday 18 December close, read Saturday 19 December. Movers are from the Nifty 500. Commodity readings are that feed’s and can differ from official settlements. Descriptive data, not investment advice."
+ },
+ "scoreboard": {
+  "leagues": [
+   {
+    "name": "Cricket",
+    "lines": [
+     {
+      "head": "Australia v New Zealand, 2nd Test, Adelaide",
+      "sub": "Day 2: New Zealand all out for 384 (Duffy 63, N. Smith 47) · Starc 3-73, Swepson 3-93 · ABC’s ticker showed Australia 2-108 when I read it; the day-two close was not confirmed · scheduled to Mon 21 Dec"
+     },
+     {
+      "head": "India v Sri Lanka, 3rd ODI, Ahmedabad",
+      "sub": "Sat 19 Dec, 2 pm (IST per earlier reports) · series level 1-1 after Sri Lanka won the 1st by 6 wickets and India the 2nd by 96 runs · not started when read"
+     }
+    ]
+   },
+   {
+    "name": "Carabao Cup",
+    "rows": [
+     {
+      "a": "Manchester City",
+      "as": 5,
+      "b": "Bradford City",
+      "bs": 0,
+      "meta": "Quarter-final · full time · Tue 15 Dec"
+     },
+     {
+      "a": "Liverpool",
+      "as": 4,
+      "b": "Bournemouth",
+      "bs": 2,
+      "meta": "Quarter-final · full time · Wed 16 Dec"
+     },
+     {
+      "a": "Crystal Palace",
+      "as": 1,
+      "b": "Sunderland",
+      "bs": 0,
+      "meta": "Quarter-final · full time · Wed 16 Dec"
+     }
+    ],
+    "lines": [
+     {
+      "head": "Semi-finalists",
+      "sub": "City, Liverpool and Palace are through, and Everton beat Fleetwood; theScore says Everton will face City. I did not read that score or find the semi-final dates"
+     }
+    ]
+   }
+  ],
+  "note": "Football lists the home side first. Scores come from web sources and may be revised. All times IST unless marked. The Carabao Cup results are carried over from Thursday’s edition; I found no newer ones."
+ },
+ "stories": [
+  {
+   "id": "iran-blockade",
+   "section": "world",
+   "front": true,
+   "rank": 1,
+   "art": "strait",
+   "at": "2026-12-19",
+   "geo": {
+    "place": "Strait of Hormuz",
+    "lat": 26.57,
+    "lon": 56.25
+   },
+   "kicker": "World · Iran war",
+   "headline": "Iran says it has begun breaking the US blockade as tanker attacks continue; Trump says he is no longer seeking a deal",
+   "dek": "Shipping monitors logged their busiest day this month and one analyst counts at least 15 vessels struck in five days, but the Guards’ own claims and verified figures often differ.",
+   "body": "Iran says it has started to break the US naval blockade of its ports. Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, says forces were ordered to do so in stages on a “predetermined timeline”, Al Jazeera reports. The Revolutionary Guards say they hit eight oil tankers in one day this week.\n\nUKMTO, the shipping-monitoring body, logged four attacks in a single day, its most this month, and 10 attacks since Sunday, eight of them on oil tankers. Analyst Elijah Magnier counts at least 15 vessels apparently struck from 13 to 17 December. The US military disputes some Iranian claims.\n\nDonald Trump calls the blockade “the most effective in history” and says he is no longer seeking a deal. On Saturday Iranian state media said intelligence forces had seized nearly 500 smuggled weapons and accused the US of arming dissidents; that account is unverified.",
+   "when": "Thu 18 – Sat 19 Dec, Gulf region",
+   "why": "The blockade and Iran’s attacks on shipping decide whether the Gulf’s oil keeps flowing and whether any deal is possible.",
+   "keyPoints": [
+    "The Guards say they hit eight oil tankers in a day; UKMTO logged four attacks that day, its highest this month.",
+    "UKMTO counts 10 attacks since Sunday, eight on oil tankers; analyst Elijah Magnier counts at least 15 vessels struck from 13 to 17 December.",
+    "Attacks have spread beyond the strait to ships off Fujairah in the UAE, a hub for ship-to-ship oil transfers.",
+    "Trump calls the blockade “the most effective in history” and says he is no longer seeking a deal, per Al Jazeera.",
+    "Iranian state media’s claim of nearly 500 seized weapons is unverified."
+   ],
+   "numbers": [
+    {
+     "v": "93",
+     "l": "attacks logged by UKMTO in three months, 33 of them in the past month"
+    },
+    {
+     "v": "10",
+     "l": "attacks since Sunday, eight on oil tankers (UKMTO)"
+    },
+    {
+     "v": "15+",
+     "l": "vessels apparently struck 13–17 Dec, per analyst Elijah Magnier"
+    },
+    {
+     "v": "~$1bn",
+     "l": "a month: one former US official’s estimate of the blockade’s cost"
+    }
+   ],
+   "developing": true,
+   "short": "Blockade pushback, attacks go on",
+   "know": [
+    "UKMTO logged four attacks in one day this week, its highest this month.",
+    "Iran’s security council secretary says forces were ordered to break the blockade in stages.",
+    "Trump says he is no longer seeking a deal to end the war."
+   ],
+   "unknown": [
+    "How many ships were actually hit: the Guards’ claims and verified counts often differ, and the US disputes some.",
+    "Who attacked some vessels; shipowners under-report and ships switch off transponders.",
+    "Where the “nearly 500” weapons were seized or who was arrested; state media gave no detail."
+   ],
+   "next": [
+    {
+     "d": "3 Jan",
+     "t": "A new US Congress convenes; analysts quoted by Al Jazeera call January and March critical"
+    },
+    {
+     "d": "19 Mar",
+     "t": "US stopgap funding for most of government runs out"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Attacks logged by UKMTO",
+     "max": 100,
+     "items": [
+      {
+       "l": "Past three months",
+       "v": 93,
+       "t": "93"
+      },
+      {
+       "l": "Past month",
+       "v": 33,
+       "t": "33"
+      },
+      {
+       "l": "Since Sunday",
+       "v": 10,
+       "t": "10"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Iran war",
+    "Shipping",
+    "Hormuz",
+    "US Navy"
+   ],
+   "related": [
+    "explain-blockade",
+    "defence-bill"
+   ],
+   "full": [
+    "Iran says it has begun breaking the US naval blockade around the Strait of Hormuz. Analysts quoted by Al Jazeera say this week’s attacks lend weight to the claim, but they warn against reading too much into one burst of violence.",
+    "## What Iran says",
+    "Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, says forces have been ordered to break the blockade in stages on a “predetermined timeline” and that Iran will strike US vessels that come within an unspecified distance of Iranian ships. The Revolutionary Guards say they struck eight oil tankers in one day, a record. On Saturday, Iranian state media said intelligence forces had seized nearly 500 smuggled weapons over the past month and accused the US of arming dissidents. The page gives no detail on where or from whom, and the figure is Tehran’s own.",
+    "## What the monitors count",
+    "- UKMTO logged four attacks in one day, its highest this month, and 10 attacks across the Gulf, Arabian Sea and Red Sea since Sunday, eight on oil tankers.",
+    "- It has logged 93 attacks over three months, 33 of them in the past month.",
+    "- Analyst Elijah Magnier counts at least 15 vessels apparently struck from 13 to 17 December and says the true figure may be higher, because shipowners under-report and ships turn off transponders.",
+    "- Attacks have spread beyond the strait to ships off Fujairah in the UAE, a hub for ship-to-ship oil transfers.",
+    "## What Washington says",
+    "Trump calls the blockade “the most effective in history” and says he is no longer seeking a deal to end the war. Separately, Al Jazeera’s live blog reports he told reporters he needs Congress to pass a defence bill so his administration can finish the job with Iran. The US military disputes some Iranian claims of sunk or burning tankers.",
+    "## What is not known",
+    "The number of ships actually hit, who attacked some of them, and where the seized weapons were found are all unconfirmed."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade?",
+     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+    },
+    {
+     "name": "Al Jazeera: Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+    }
+   ],
+   "alt": "Illustration of a narrow sea strait with ships."
+  },
+  {
+   "id": "unifil-withdrawal",
+   "section": "world",
+   "front": true,
+   "rank": 2,
+   "art": "olive",
+   "at": "2026-12-18",
+   "geo": {
+    "place": "Southern Lebanon",
+    "lat": 33.27,
+    "lon": 35.2
+   },
+   "kicker": "World · Lebanon",
+   "headline": "UN Security Council backs a phased withdrawal of its peacekeepers from Lebanon, with Russia and China abstaining",
+   "dek": "The French-drafted resolution keeps UNIFIL’s troops on limited duties while they leave; Lebanon welcomes it cautiously and Hezbollah says it falls short.",
+   "body": "The UN Security Council on Friday adopted a French-drafted resolution on winding down UNIFIL, the peacekeeping force in south Lebanon. Thirteen members voted in favour; Russia and China abstained, Al Jazeera reports.\n\nWhile the force withdraws it keeps limited duties: helping clear mines and unexploded weapons, assisting Lebanon’s navy, reporting to the Council and helping the Lebanese and Israeli armies communicate to avoid clashes. The Council is to decide on future international support arrangements by the end of March.\n\nAn August 2025 resolution set the mandate to expire at the end of 2026 and the withdrawal to finish by the end of 2027. UNIFIL has about 7,500 personnel from 45 countries.\n\nPrime Minister Nawaf Salam welcomed the text but said it did not achieve everything Lebanon had hoped. Hezbollah criticised it.",
+   "when": "Fri 18 Dec, New York and Beirut",
+   "why": "It sets how and when a force that has stood between Israel and Lebanon for decades leaves, and who might replace it.",
+   "keyPoints": [
+    "Thirteen Council members voted for the French-drafted text; Russia and China abstained.",
+    "During the withdrawal UNIFIL keeps limited tasks: mine clearance, helping Lebanon’s navy, reporting, and army-to-army communication.",
+    "The Council will decide on future international support by the end of March; the withdrawal is due to finish by the end of 2027.",
+    "Hezbollah says any non-UN force deployed without Lebanon’s consent would be treated as an occupying force."
+   ],
+   "numbers": [
+    {
+     "v": "13",
+     "l": "Council members voted in favour; Russia and China abstained"
+    },
+    {
+     "v": "~7,500",
+     "l": "UNIFIL personnel, from 45 countries"
+    },
+    {
+     "v": "End of March",
+     "l": "deadline for the Council to decide on future support"
+    },
+    {
+     "v": "End of 2027",
+     "l": "date the withdrawal is due to finish"
+    }
+   ],
+   "tags": [
+    "Lebanon",
+    "UN",
+    "Hezbollah",
+    "Peacekeeping"
+   ],
+   "visuals": [
+    {
+     "type": "timeline",
+     "title": "The road to withdrawal",
+     "items": [
+      {
+       "d": "Aug 2025",
+       "t": "A Council resolution sets UNIFIL’s mandate to expire at the end of 2026"
+      },
+      {
+       "d": "Fri 18 Dec 2026",
+       "t": "Council adopts the French text on a phased withdrawal, 13 in favour"
+      },
+      {
+       "d": "End Mar 2027",
+       "t": "Council to decide on future international support arrangements"
+      },
+      {
+       "d": "End 2027",
+       "t": "Withdrawal due to be complete"
+      }
+     ]
+    }
+   ],
+   "know": [
+    "The resolution passed with 13 votes in favour and two abstentions.",
+    "UNIFIL keeps limited tasks during the withdrawal.",
+    "Lebanon’s prime minister and president reacted cautiously; Hezbollah criticised the text."
+   ],
+   "unknown": [
+    "Who, if anyone, will replace UNIFIL: the president hopes for another multinational force.",
+    "Whether Hezbollah would accept a non-UN force: it says it would treat one as an occupier."
+   ],
+   "next": [
+    {
+     "d": "End Mar 2027",
+     "t": "Security Council decision on future support arrangements"
+    }
+   ],
+   "developing": true,
+   "short": "UNIFIL withdrawal approved",
+   "related": [],
+   "full": [
+    "The UN Security Council on Friday adopted a French-proposed resolution that lets UNIFIL peacekeepers in south Lebanon keep limited duties during a planned withdrawal. Thirteen members supported it; Russia and China abstained.",
+    "## What the resolution does",
+    "During the withdrawal UNIFIL would help clear mines and unexploded weapons, assist Lebanon’s navy, report to the Council, and help the Lebanese and Israeli militaries communicate so as to prevent clashes. The Council will decide on future international support arrangements by the end of March.",
+    "## The timetable",
+    "An August 2025 resolution set UNIFIL’s mandate to expire at the end of 2026, with the withdrawal concluding by the end of 2027. The force has about 7,500 personnel from 45 countries.",
+    "## Reactions",
+    "- Prime Minister Nawaf Salam welcomed it, saying it did not achieve everything hoped for. He said it helps prevent a security vacuum but regretted that it did not secure a permanent ceasefire.",
+    "- President Joseph Aoun hoped another multinational force could replace UNIFIL, giving the Lebanese army time to deploy.",
+    "- Hezbollah criticised the text for not demanding an Israeli withdrawal or an end to Israeli attacks, and warned that any non-UN-mandated force deployed without Lebanon’s consent would be treated as an occupying force.",
+    "## What is not known",
+    "Al Jazeera’s page does not say who might form a follow-on force or when the Council will meet to decide."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+     "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal"
+    }
+   ],
+   "alt": "Illustration of an olive branch."
+  },
+  {
+   "id": "asansol-mine",
+   "section": "india",
+   "front": true,
+   "rank": 3,
+   "art": "ribbon",
+   "at": "2026-12-18",
+   "geo": {
+    "place": "Kulti, near Asansol",
+    "lat": 23.73,
+    "lon": 86.85
+   },
+   "kicker": "India · Mine disaster",
+   "headline": "Asansol mine blast: a government bulletin puts the toll at 42 as rescue enters its sixth day",
+   "dek": "Six more bodies were reported on Friday morning, but I found only one report of the new figure; earlier reports gave 36, and the cause is still preliminary.",
+   "body": "Rescue work at the Chinakuri No. 3 colliery in Kulti, West Bengal, entered its sixth day on Friday. Bangladesh’s Ajker Patrika, citing a government bulletin issued at 9:30 am as reported by NDTV, says six more bodies were found and the death toll is 42. Until Thursday, ECL and Deccan Herald had put it at 36. I found no second report of 42.\n\nThe report says 13 of Thursday’s 18 bodies were still inside at the time, along with the six found on Friday. Eight rescue teams were working inside, four more were on search and body recovery, and a team of experts from Australia has joined. Gas, debris and poor ventilation are slowing the work.\n\nPreliminary assessments suggest methane may have triggered the explosion, about 1,500 feet underground on Sunday evening.",
+   "when": "Sun 13 – Fri 18 Dec, Kulti, West Bengal",
+   "why": "It is one of India’s worst mine accidents in years, and outsourced mine operation is under scrutiny.",
+   "keyPoints": [
+    "A government bulletin at 9:30 am Friday, as reported by NDTV via Ajker Patrika, puts the toll at 42 after six more bodies.",
+    "ECL and Deccan Herald had the toll at 36 on Thursday; I found no second report of 42.",
+    "Rescue is on its sixth day, with Australian experts helping; gas, debris and ventilation problems slow it.",
+    "Preliminary assessments point to methane as the trigger; no official finding has been reported.",
+    "Three people tied to the contractor were arrested by Thursday, per Deccan Herald."
+   ],
+   "numbers": [
+    {
+     "v": "42",
+     "l": "dead, per a government bulletin as reported by Ajker Patrika"
+    },
+    {
+     "v": "6",
+     "l": "more bodies reported on Friday morning"
+    },
+    {
+     "v": "Day 6",
+     "l": "of the rescue operation"
+    },
+    {
+     "v": "~1,500 ft",
+     "l": "depth of the blast, per preliminary reports"
+    }
+   ],
+   "developing": true,
+   "short": "Toll reported at 42, unconfirmed",
+   "know": [
+    "Rescue was in its sixth day on Friday, with Australian experts helping.",
+    "A government bulletin reported by Ajker Patrika gives 42 dead; Thursday’s ECL figure was 36.",
+    "Three people linked to the contractor had been arrested by Thursday."
+   ],
+   "unknown": [
+    "Whether 42 is confirmed: I found only one report of it.",
+    "How many workers are still missing: Friday’s report gives no number.",
+    "The official cause: methane is a preliminary assessment only."
+   ],
+   "next": [
+    {
+     "d": "Ongoing",
+     "t": "Rescue and body recovery through the gas-filled workings"
+    },
+    {
+     "d": "By Sunday",
+     "t": "DNA results were due, per Thursday’s reports"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Reported death toll",
+     "max": 45,
+     "items": [
+      {
+       "l": "Sun 13 Dec",
+       "v": 1,
+       "t": "1"
+      },
+      {
+       "l": "End of Wed 16 Dec",
+       "v": 18,
+       "t": "18"
+      },
+      {
+       "l": "End of Thu 17 Dec",
+       "v": 36,
+       "t": "36"
+      },
+      {
+       "l": "Fri 18 Dec, one report",
+       "v": 42,
+       "t": "42"
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "Six days at Chinakuri",
+     "items": [
+      {
+       "d": "Sun 13 Dec",
+       "t": "Explosion in the evening; one body found"
+      },
+      {
+       "d": "Wed 16 Dec",
+       "t": "17 more bodies brought out; toll 18"
+      },
+      {
+       "d": "Thu 17 Dec",
+       "t": "18 more bodies found; toll 36 per ECL and Deccan Herald"
+      },
+      {
+       "d": "Fri 18 Dec",
+       "t": "Six more bodies; bulletin puts toll at 42"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Asansol",
+    "Mine safety",
+    "West Bengal",
+    "Coal India"
+   ],
+   "full": [
+    "Rescuers at Chinakuri No. 3 colliery in Kulti were in the sixth day of their work on Friday, and a government bulletin reported by one outlet raised the toll to 42. The figure has not been confirmed by a second source I could read.",
+    "## The toll",
+    "Ajker Patrika, citing a government bulletin issued at 9:30 am on Friday as reported by NDTV, says rescuers found six more bodies that morning. Until Thursday evening, an ECL official and Deccan Herald had put the toll at 36. The Bangladeshi report says that of the 18 bodies found on Thursday, five were brought out that night and 13 were still inside, along with the six found on Friday. It gives no number for workers still missing; earlier estimates ranged widely and were never reconciled.",
+    "## The rescue",
+    "- Eight rescue teams were working inside, with four more on search and body recovery; 72 rescue personnel have taken part in all.",
+    "- Four carpenter teams were reinforcing unstable sections, and a team of experts from Australia has joined.",
+    "- Accumulated gas, debris and ventilation problems have slowed the work.",
+    "## The cause and the contractor",
+    "Preliminary assessments suggest methane may have set off the explosion, which happened on Sunday evening about 1,500 feet underground, the same report says. Deccan Herald reported on Thursday that three people linked to the private contractor had been arrested. Those are charges, not findings of guilt.",
+    "## What is not known",
+    "There is no confirmed second source for the 42 figure, no reconciled count of the missing, and no official cause."
+   ],
+   "sources": [
+    {
+     "name": "Ajker Patrika: West Bengal coal mine explosion death toll rises to 42 as rescue continues",
+     "url": "https://www.ajkerpatrika.com/en/world/india/ajp26ngb510jo"
+    },
+    {
+     "name": "Deccan Herald: Bengal mine blast: Toll 36; families await DNA results for identification",
+     "url": "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-toll-36-families-await-dna-results-for-identification-4258445"
+    }
+   ],
+   "alt": "Illustration of a ribbon of mourning."
+  },
+  {
+   "id": "defence-bill",
+   "section": "world",
+   "front": true,
+   "rank": 4,
+   "art": "capitol",
+   "at": "2026-12-19",
+   "geo": {
+    "place": "Washington, DC",
+    "lat": 38.89,
+    "lon": -77.01
+   },
+   "kicker": "US · Defence bill",
+   "headline": "Trump says Congress must pass a defence bill so he can “finish the job” with Iran, after the House blocked it",
+   "dek": "The compromise bill carries no limits on the Iran war, and Trump has said he would have to veto one that did; the House has already refused to bring it to a vote.",
+   "body": "Donald Trump says he needs Congress to pass a defence bill so his administration can finish the job with Iran, Al Jazeera’s live blog reports.\n\nThe compromise bill for fiscal 2027 would authorise about $1.14 trillion, the Defense Post reports, and contains no limits on the Iran war; it asks only for a report on the war’s cost by 1 April 2027. On 10 December the House rejected, 197 to 224, the procedural rule needed to bring it up, with 14 Republicans joining Democrats.\n\nOn 13 December Trump said he would have to veto the bill if Congress used it to restrict military action on Iran. A veto could be overridden only by two-thirds of both chambers. I found no report of a new House vote on Friday.",
+   "when": "Dec 10 – 19, Washington",
+   "why": "Pay rises, construction and Iran-war oversight are tied up in a bill the House will not take up.",
+   "keyPoints": [
+    "Trump says he needs a defence bill to “finish the job” with Iran, per Al Jazeera’s live blog.",
+    "The compromise bill authorises about $1.14 trillion and omits Iran-war limits, asking only for a cost report by 1 April 2027.",
+    "The House rejected the rule to bring it up 197–224 on 10 December; 14 Republicans joined Democrats.",
+    "Trump said on 13 December he would have to veto a bill that restricts action on Iran; an override needs two-thirds of both chambers."
+   ],
+   "numbers": [
+    {
+     "v": "$1.14tn",
+     "l": "authorised by the compromise bill, per the Defense Post"
+    },
+    {
+     "v": "197–224",
+     "l": "House vote rejecting the rule, 10 December"
+    },
+    {
+     "v": "213–208",
+     "l": "House vote on a non-binding resolution to end the Iran war"
+    },
+    {
+     "v": "3 Jan",
+     "l": "a new Congress convenes"
+    }
+   ],
+   "developing": true,
+   "short": "Defence bill stalled",
+   "know": [
+    "The House rejected the procedural rule 197–224 on 10 December.",
+    "The bill carries no Iran-war limits, only a cost report due 1 April 2027.",
+    "Trump has said he would have to veto a bill that restricts action on Iran."
+   ],
+   "unknown": [
+    "Whether the House has voted again since: I found no report of one on Friday.",
+    "The exact total: one source says about $1.14 trillion, another $1.15 trillion."
+   ],
+   "next": [
+    {
+     "d": "3 Jan",
+     "t": "A new Congress convenes"
+    },
+    {
+     "d": "19 Mar",
+     "t": "Stopgap funding for most of the government runs out, per Al Jazeera"
+    }
+   ],
+   "tags": [
+    "US Congress",
+    "Defence",
+    "Iran war"
+   ],
+   "related": [
+    "iran-blockade"
+   ],
+   "full": [
+    "President Trump says he needs Congress to pass the annual defence bill so his administration can “finish the job” with Iran, Al Jazeera’s live blog reported on Saturday. The bill has been stuck in the House for more than a week.",
+    "## What is in the bill",
+    "The compromise National Defense Authorization Act for fiscal 2027 authorises about $1.141 trillion, according to the Defense Post; the Times of Israel put it at $1.15 trillion. It leaves out limits on the Iran war and requires only a report on the war’s full cost by 1 April 2027.",
+    "## What the House has done",
+    "Al Jazeera reported on Thursday that the House rejected the bill for a third time in under a week, by 216 to 205; I did not re-read that report today. On 10 December the House voted 197 to 224 against the rule that would have advanced the bill, with 14 Republicans joining 210 Democrats. The same day it passed, 213 to 208, a concurrent resolution directing US forces out of the Iran war. That resolution does not go to the president and its legal force is disputed.",
+    "## Trump’s position",
+    "Speaking in Florida on 13 December, Trump said he would “have to” veto the bill if Congress used it to restrict action against Iran, and added that the US “may go offensive”. A veto could be overridden only by two-thirds of the House and Senate.",
+    "## What is not known",
+    "I found no report of a fresh House vote on Friday, and the sources I read do not say when leaders will try again."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+    },
+    {
+     "name": "Al Jazeera: US House rejects $1.15 trillion defence bill for third time",
+     "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time"
+    },
+    {
+     "name": "The Defense Post: Trump signals veto of defense bill",
+     "url": "https://thedefensepost.com/2026/12/14/trump-signals-veto-defense-bill/"
+    },
+    {
+     "name": "The Times of Israel: US House demands end to Iran war in fresh symbolic rebuke to Trump",
+     "url": "https://www.timesofisrael.com/us-house-demands-end-to-iran-war-in-fresh-symbolic-rebuke-to-trump/"
+    }
+   ],
+   "alt": "Illustration of the US Capitol dome."
+  },
+  {
+   "id": "india-markets",
+   "section": "markets",
+   "front": true,
+   "rank": 5,
+   "art": "bell",
+   "at": "2026-12-18",
+   "type": "data",
+   "geo": {
+    "place": "Mumbai",
+    "lat": 18.93,
+    "lon": 72.83
+   },
+   "kicker": "Markets · Friday’s close",
+   "headline": "Indian shares end higher as pharma and banks gain and IT rebounds; gold slips 1.5%",
+   "dek": "The Nifty rose 0.27% and the Bank Nifty 0.52% on Friday, while a feed headline says Nifty IT gained about 1% after six straight falls.",
+   "body": "Indian benchmarks ended modestly higher on Friday. The Nifty 50 rose 0.27% to 25,728.55 and the Sensex 0.08% to 83,654.40, while the Bank Nifty gained 0.52% to 63,909.60, according to InvestSights data.\n\nPharma and healthcare led sectors with a 2.2% average gain, ahead of banking (up 1.6%) and chemicals (up 1.45%); airlines (down 2.2%) and auto components (down 1.6%) lagged. BSE Ltd rose 9.2%, while Choice International fell 49.7%; the feed gives no reason.\n\nA feed headline says Nifty IT rose about 1% after a six-day fall, with TCS and Infosys up and HCLTech and Wipro down, after Accenture reported 5% revenue growth. The rupee ended at 92.31 per dollar. Gold fell 1.46% to $3,663.40.",
+   "when": "Fri 18 Dec close",
+   "why": "Banks and pharma led the day, and the IT slide paused after Accenture’s results.",
+   "keyPoints": [
+    "The Nifty closed at 25,728.55 (up 0.27%) and the Sensex at 83,654.40 (up 0.08%); the Bank Nifty rose 0.52% to 63,909.60.",
+    "Pharma and healthcare led with a 2.2% average gain; airlines fell 2.2% and auto components 1.6% on average.",
+    "A feed headline says Nifty IT gained about 1% after six straight falls, with a mixed read-through from Accenture’s results.",
+    "More stocks fell than rose: breadth was 47.4% up to 52.6% down, and InvestSights labels sentiment “Neutral”."
+   ],
+   "numbers": [
+    {
+     "v": "25,728.55",
+     "l": "Nifty 50 close, Friday"
+    },
+    {
+     "v": "+0.52%",
+     "l": "Bank Nifty, to 63,909.60"
+    },
+    {
+     "v": "92.31",
+     "l": "rupees per dollar at close"
+    },
+    {
+     "v": "54.9",
+     "l": "InvestSights sentiment score, “Neutral”"
+    }
+   ],
+   "tags": [
+    "Markets",
+    "Rupee",
+    "Stocks",
+    "IT"
+   ],
+   "related": [
+    "commodities-fri"
+   ],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Next Indian trading session; Parliament’s winter session opens"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "ranges"
+    },
+    {
+     "type": "movers"
+    }
+   ],
+   "full": [
+    "Indian shares edged up on Friday, led by pharma and banks, in the last session of the week. InvestSights’ data and digest are the source for everything below; I did not read the exchange’s own close report.",
+    "## The indices",
+    "The Nifty 50 rose 68.30 points (0.27%) to 25,728.55, between a low of 25,543.30 and a high of 25,819.60. The Sensex gained 67.85 points (0.08%) to 83,654.40. The Bank Nifty rose 329.85 points (0.52%) to 63,909.60. Breadth was weak: 47.4% of stocks rose and 52.6% fell, and the feed’s sentiment score of 54.9 is labelled “Neutral”.",
+    "## Sectors and stocks",
+    "- By average move, pharma and healthcare gained 2.25%, banking 1.6%, chemicals 1.45%, IT and technology 1.14% and financial services 1.05%. Defence and automobiles each lost less than 0.2%. The digest also lists airlines down 2.2% and auto components down 1.6%.",
+    "- Among Nifty 500 stocks, BSE Ltd rose 9.21%, Urban Company 8.39%, Graphite India 8.22%, Doms Industries 7.57% and City Union Bank 7.57%.",
+    "- The biggest losers were Choice International (down 49.69%), Waaree Energies (8.28%), Premier Energies (7.22%), Vedanta Oil & Gas (6.42%) and Emmvee Photovoltaic (4.73%). I did not find a reason for Choice International’s fall.",
+    "## IT after Accenture",
+    "The feed’s headlines say Accenture reported 5% revenue growth, that brokerages saw a mixed or neutral read-through for Indian IT, and that Nifty IT rose about 1% after a six-day fall. TCS and Infosys gained while HCLTech and Wipro fell. JPMorgan was reported to see cybersecurity spending as a support for IT-services demand, and TCS was named technology partner for a Maharashtra rental-housing portal. I read the headlines, not the articles.",
+    "## What I could not confirm",
+    "The feed did not give Friday’s foreign and domestic institutional flows, so none are reported, and I did not find Friday’s US close."
+   ],
+   "sources": [
+    {
+     "name": "InvestSights: market data and digest for 18 December",
+     "url": "https://investsights.in"
+    }
+   ],
+   "alt": "Illustration of a stock-exchange bell."
+  },
+  {
+   "id": "uk-lords",
+   "section": "world",
+   "front": true,
+   "rank": 6,
+   "art": "dome",
+   "at": "2026-12-18",
+   "geo": {
+    "place": "London",
+    "lat": 51.5,
+    "lon": -0.12
+   },
+   "kicker": "UK · Parliament",
+   "headline": "UK government plans to abolish the House of Lords and replace it with an elected “Senate of the Nations and Regions”",
+   "dek": "About 400 senators would be elected from party lists under the plan, which the Lord Speaker calls a distraction and Buckingham Palace has asked for more detail on.",
+   "body": "Prime Minister Andy Burnham’s government plans to abolish the House of Lords and replace it with a smaller elected chamber, the “Senate of the Nations and Regions”, Al Jazeera reports. The plan is in his 200-page “Hope for Britain” manifesto, published as MPs prepared for the Christmas recess.\n\nAbout 400 senators would be elected from lists drawn up by parties. The Commons would stay the main chamber and the Senate could still revise and amend bills. The government says it will table plans in 2027 and legislate before 2029; Burnham said the Lords cannot continue into the 2030s.\n\nLord Speaker Lord Forsyth called it a distraction. Conservative leader Kemi Badenoch said, “If it ain’t broke, don’t fix it.” Buckingham Palace said it is seeking more detail.",
+   "when": "Fri 18 Dec, London",
+   "why": "It would end a 700-year-old part of Britain’s constitution, and the plan needs a vote in Parliament before it can happen.",
+   "keyPoints": [
+    "The government wants an elected Senate of about 400 members, chosen from party lists, in place of the Lords.",
+    "The Commons would remain the main chamber; the Senate would keep the power to revise and amend bills.",
+    "Plans are due to be tabled in 2027, with legislation promised before the next general election, expected in August 2029.",
+    "Lord Speaker Lord Forsyth called the plan a distraction; Buckingham Palace said it is seeking more detail on practicalities."
+   ],
+   "numbers": [
+    {
+     "v": "~400",
+     "l": "senators in the proposed elected chamber"
+    },
+    {
+     "v": "792",
+     "l": "sitting members of the Lords today, per Al Jazeera"
+    },
+    {
+     "v": "2027",
+     "l": "year the government promises to table its plans"
+    },
+    {
+     "v": "2029",
+     "l": "legislation promised before the expected August election"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "House of Lords: sitting members by group",
+     "max": 260,
+     "items": [
+      {
+       "l": "Conservative",
+       "v": 244,
+       "t": "244"
+      },
+      {
+       "l": "Labour",
+       "v": 232,
+       "t": "232"
+      },
+      {
+       "l": "Crossbench",
+       "v": 154,
+       "t": "154"
+      },
+      {
+       "l": "Liberal Democrat",
+       "v": 77,
+       "t": "77"
+      },
+      {
+       "l": "Unaffiliated",
+       "v": 45,
+       "t": "45"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "UK politics",
+    "House of Lords",
+    "Constitution"
+   ],
+   "related": [
+    "explain-lords"
+   ],
+   "next": [
+    {
+     "d": "2027",
+     "t": "Government to table plans for an elected Senate"
+    }
+   ],
+   "full": [
+    "The UK government plans to abolish the House of Lords and replace it with an elected chamber, Al Jazeera reports. The proposal is part of Prime Minister Andy Burnham’s “Hope for Britain” manifesto, announced as MPs prepared for the Christmas recess.",
+    "## What is proposed",
+    "The new “Senate of the Nations and Regions” would have about 400 senators elected from lists drawn up by political parties. The Commons would remain the primary legislative chamber and the Senate would keep the power to revise and amend bills. The government has promised to table the plans in 2027, and Burnham said it would legislate before 2029; the next general election is expected in August 2029.",
+    "## The Lords today",
+    "This year the government abolished hereditary peerages altogether, so all current members are appointed. Al Jazeera lists 792 sitting members, including 244 Conservative, 232 Labour, 154 crossbench, 77 Liberal Democrat and 45 unaffiliated peers, plus 25 of the Church of England’s 26 reserved bishops’ seats. Reform UK has no peers.",
+    "## Reactions",
+    "- Lord Speaker Lord Forsyth of Drumlean called the plan a “distraction” and warned of a wrecking ball to the constitution, adding that a Senate could cost more and risk gridlock.",
+    "- Conservative leader Kemi Badenoch accused Burnham of running the country on “vibes”.",
+    "- Buckingham Palace issued a rare statement saying it is seeking more detail, including how the Lords’ experience would be protected.",
+    "- Education Secretary Lucy Powell defended the plan and said the government will look at how to keep independent crossbench peers in a Senate.",
+    "## What happens next",
+    "Parliament must pass the legislation and the King must give Royal Assent. Al Jazeera says the issue ranks low among voters’ priorities and that some analysts expect implementation to take time."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: UK plans to abolish 700-year-old House of Lords: What happens next?",
+     "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+    }
+   ],
+   "alt": "Illustration of a parliament dome."
+  },
+  {
+   "id": "mangione",
+   "section": "world",
+   "front": true,
+   "rank": 7,
+   "art": "capitol",
+   "at": "2026-12-18",
+   "geo": {
+    "place": "New York",
+    "lat": 40.71,
+    "lon": -74
+   },
+   "kicker": "US · Courts",
+   "headline": "Luigi Mangione is sentenced to 35 years and four months in prison for the killing of a health-insurance executive",
+   "dek": "Prosecutors had asked for life and his lawyers for no more than 25 years; a separate New York state murder trial is due to start on 9 February.",
+   "body": "Luigi Mangione was sentenced on Friday to 35 years and four months in prison by US District Judge Margaret Garnett in a federal court in New York City, Al Jazeera reports.\n\nHe pleaded guilty in August to two federal charges, interstate stalking resulting in death and stalking through interstate facilities resulting in death. Prosecutors had sought a life sentence; his lawyers asked for no more than 25 years.\n\nIn court Mangione said there was “no one to blame but myself”. The widow of the victim, Paulette Thompson, told the court that her sons had to grieve while others debated their father’s worth, per Associated Press.\n\nHe still faces a separate New York state trial on second-degree murder and weapons charges, set to begin on 9 February. A state judge rejected his double-jeopardy challenge last week, and his lawyers have said they could appeal.",
+   "when": "Fri 18 Dec, New York federal court",
+   "why": "It ends the federal case in one of the most closely watched US killings, but the state murder trial is still to come.",
+   "keyPoints": [
+    "Judge Margaret Garnett sentenced Mangione to 35 years and four months on two federal stalking-related charges.",
+    "Prosecutors sought life; his lawyers asked for no more than 25 years.",
+    "He pleaded guilty in August; in court he said there was “no one to blame but myself”.",
+    "A New York state trial on second-degree murder and weapons charges is set for 9 February."
+   ],
+   "numbers": [
+    {
+     "v": "35 y 4 m",
+     "l": "federal sentence handed down on Friday"
+    },
+    {
+     "v": "Life",
+     "l": "sentence prosecutors sought"
+    },
+    {
+     "v": "25 years",
+     "l": "most his lawyers asked for"
+    },
+    {
+     "v": "9 Feb",
+     "l": "date set for the state murder trial"
+    }
+   ],
+   "tags": [
+    "Mangione",
+    "US courts",
+    "Health insurance"
+   ],
+   "next": [
+    {
+     "d": "9 Feb 2027",
+     "t": "State murder trial due to begin; lawyers say they could appeal the double-jeopardy ruling"
+    }
+   ],
+   "full": [
+    "Luigi Mangione was sentenced to 35 years and four months in prison on Friday over the killing of a health-insurance executive. The federal sentence is shorter than the life term prosecutors wanted and longer than the 25 years his lawyers sought.",
+    "## The federal case",
+    "Judge Margaret Garnett handed down the sentence in a New York City federal court. Mangione had pleaded guilty in August to two federal charges: interstate stalking resulting in death, and stalking through interstate facilities resulting in death.",
+    "## In court",
+    "Mangione addressed the court and, according to Al Jazeera, said there was “no one to blame but myself”. The victim’s widow, Paulette Thompson, told the court her sons had to grieve while others debated their father’s worth; Al Jazeera attributes her account to the Associated Press. The page does not report anything the judge said beyond the sentence.",
+    "## What comes next",
+    "Mangione faces a separate New York state trial on second-degree murder, criminal possession of a weapon and related charges, set to begin on 9 February. Last week a state judge rejected his double-jeopardy challenge, and his lawyers have said they could appeal that ruling."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Luigi Mangione sentenced to over 35 years after health exec killing",
+     "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
+    }
+   ],
+   "alt": "Illustration of a courthouse dome."
+  },
+  {
+   "id": "serbia-blasts",
+   "section": "world",
+   "front": true,
+   "rank": 8,
+   "art": "ribbon",
+   "at": "2026-12-18",
+   "geo": {
+    "place": "Baric, near Belgrade",
+    "lat": 44.65,
+    "lon": 20.42
+   },
+   "kicker": "World · Serbia",
+   "headline": "Serbia raises the toll from the Baric arms-factory explosions to 16; the cause is still unknown",
+   "dek": "About 6,000 residents were evacuated, EU experts are checking for chemical contamination and the European Commission has pledged €60 million.",
+   "body": "Serbia’s Interior Ministry has raised the death toll from the explosions at the state-owned Prva Iskra arms factory in Baric, near Belgrade, to 16, up from 14, Al Jazeera reports. Rescuers have pulled 48 people from the rubble, and the Red Cross says about 6,000 residents were evacuated. An earlier Al Jazeera report said more than 1,800 were injured; the latest page gives no updated figure.\n\nThe cause is unknown. Prosecutors began investigating the site on Thursday and seized security-camera video. The fire was put out on Wednesday.\n\nEuropean Commission President Ursula von der Leyen pledged €60 million for reconstruction and affected families on a visit on Thursday. Serbia has activated the EU Civil Protection Mechanism, and nearly 80 European experts are being deployed to assess possible chemical contamination and whether residents can return safely.",
+   "when": "Reported Fri 18 Dec, Baric near Belgrade",
+   "why": "Thousands of people are out of their homes, and nobody yet knows what caused the blasts or whether the area is safe.",
+   "keyPoints": [
+    "The Interior Ministry says 16 people have died, up from 14; rescuers pulled 48 people from the rubble.",
+    "About 6,000 residents were evacuated, per the Red Cross; an earlier report said more than 1,800 were injured.",
+    "The cause is unknown; prosecutors seized security-camera video on Thursday.",
+    "Nearly 80 European experts are being deployed to check for chemical contamination; the Commission pledged €60 million."
+   ],
+   "numbers": [
+    {
+     "v": "16",
+     "l": "dead, per Serbia’s Interior Ministry"
+    },
+    {
+     "v": "48",
+     "l": "people pulled from the rubble"
+    },
+    {
+     "v": "~6,000",
+     "l": "residents evacuated, per the Red Cross"
+    },
+    {
+     "v": "€60m",
+     "l": "pledged by the European Commission"
+    }
+   ],
+   "developing": true,
+   "short": "Toll 16, cause unknown",
+   "know": [
+    "The Interior Ministry puts the toll at 16.",
+    "Prosecutors are investigating and have seized camera footage.",
+    "EU experts are being sent to check for contamination."
+   ],
+   "unknown": [
+    "The cause of the explosions.",
+    "The current number of injured: the latest report gives none.",
+    "Whether residents can safely return."
+   ],
+   "tags": [
+    "Serbia",
+    "Industrial accident",
+    "EU"
+   ],
+   "full": [
+    "Serbia has raised the death toll from the explosions at the Prva Iskra arms factory in Baric, near Belgrade, to 16. The cause has not been established.",
+    "## The toll and the rescue",
+    "The Interior Ministry announced the rise from 14 to 16 and said priorities now include checking damaged buildings and arranging temporary housing for displaced families. Rescuers have pulled 48 people from the rubble. The Red Cross says about 6,000 residents were evacuated. An earlier Al Jazeera report said more than 1,800 people were injured; the latest page gives no updated injury figure.",
+    "## The investigation",
+    "Prosecutors began investigating the site on Thursday and seized security-camera video. Teams are still searching damaged homes and the factory site, and the fire was put out on Wednesday.",
+    "## International help",
+    "European Commission President Ursula von der Leyen pledged €60 million (about $64 million) for reconstruction and affected families during a visit on Thursday. Serbia activated the EU Civil Protection Mechanism, and nearly 80 European experts are being deployed to assess possible chemical contamination and whether residents can return safely.",
+    "## What is not known",
+    "The cause of the explosions is unknown."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Serbia raises death toll from arms factory explosions to 16 people",
+     "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people"
+    }
+   ],
+   "alt": "Illustration of a ribbon of mourning."
+  },
+  {
+   "id": "gaza-eisenkot",
+   "section": "world",
+   "front": true,
+   "rank": 9,
+   "art": "radar",
+   "at": "2026-12-18",
+   "geo": {
+    "place": "Gaza",
+    "lat": 31.5,
+    "lon": 34.47
+   },
+   "kicker": "World · Israel and Gaza",
+   "headline": "Israel’s new prime minister Gadi Eisenkot says troops will stay in Gaza for “a very long time”",
+   "dek": "Touring the Gaza border, the former army chief said Hamas’s capabilities should be destroyed within 18 months; a strike in Gaza City killed two children, civil defence told AFP.",
+   "body": "Gadi Eisenkot, a former Israeli army chief who became prime minister on 10 December, said on Friday that Israeli troops will remain in Gaza for “a very long time”, Al Jazeera reports. Touring the Gaza border, he said the war’s goal of dismantling Hamas and Islamic Jihad’s military and governing power has not been achieved, and that Hamas’s capabilities should be destroyed within 18 months.\n\nHe said only Israel’s military, not foreign forces or police, will ultimately be responsible for eliminating Hamas, and that the cabinet had approved deploying international troops.\n\nAl Jazeera notes that a US-brokered ceasefire was signed in October 2025 but Israel has kept up strikes. Civil defence spokesman Mahmoud Basal told AFP that a strike near the Shujayea junction in east Gaza City on Friday killed two children.",
+   "when": "Fri 18 Dec, Gaza border",
+   "why": "It signals how long Israel plans to stay in Gaza under its new government, as the ceasefire’s next phase stays unsettled.",
+   "keyPoints": [
+    "Eisenkot, prime minister since 10 December, said Israeli troops will stay in Gaza “a very long time”.",
+    "He said Hamas’s capabilities should be destroyed within 18 months and that nothing short of its elimination would be accepted.",
+    "He said only Israel’s military, not foreign forces or police, would finally be responsible for that.",
+    "Civil defence told AFP a strike near Shujayea junction on Friday killed two children."
+   ],
+   "numbers": [
+    {
+     "v": "18 months",
+     "l": "timeframe Eisenkot gave for destroying Hamas’s capabilities"
+    },
+    {
+     "v": "10 Dec",
+     "l": "date he became prime minister, per Al Jazeera"
+    },
+    {
+     "v": "2",
+     "l": "children killed in a Gaza City strike, per civil defence"
+    },
+    {
+     "v": "~2m",
+     "l": "Gaza residents, most displaced, per Al Jazeera"
+    }
+   ],
+   "tags": [
+    "Gaza",
+    "Israel",
+    "Hamas"
+   ],
+   "developing": true,
+   "short": "Troops to stay in Gaza",
+   "know": [
+    "Eisenkot said Israeli troops will stay in Gaza for a very long time.",
+    "The 18-month target for Hamas’s capabilities is his own."
+   ],
+   "unknown": [
+    "Withdrawal lines and the role of any international force: the page gives no details.",
+    "Gaza’s casualty totals for the day beyond the two children reported."
+   ],
+   "full": [
+    "Israel’s new prime minister, Gadi Eisenkot, said on Friday that Israeli troops will stay in Gaza for “a very long time”, Al Jazeera reports.",
+    "## What he said",
+    "Touring the Gaza border, the former army chief said the war’s goal of dismantling Hamas and Islamic Jihad’s military and governing power has not been achieved and that he does not foresee an end to the deployment. He said Hamas’s capabilities should be destroyed within 18 months, that nothing short of its complete elimination would be accepted, and that only Israel’s military, not foreign forces or police, will ultimately be responsible for that. He added that the cabinet had approved deploying international troops, a key part of the US plan; the page gives no details.",
+    "## Context",
+    "Al Jazeera says Eisenkot became prime minister on 10 December after ousting Netanyahu’s hard-right government with a broad coalition that includes Arab and Orthodox parties. It describes a US-brokered ceasefire with Hamas signed in October 2025 under which Israel has kept up strikes across Gaza, and says most of Gaza’s roughly 2 million people are displaced.",
+    "## Reactions and casualties",
+    "Al Jazeera reports that Netanyahu criticised Eisenkot’s commitment to the US-led peace plan, and that Foreign Minister Yair Lapid promised attention to the “human tragedy” in Gaza. Civil defence spokesman Mahmoud Basal told AFP that a strike near the Shujayea junction in east Gaza City on Friday killed two children and wounded several others.",
+    "## What is not known",
+    "The page does not explain withdrawal lines or which foreign troops might deploy, and I did not read an Israeli account of the strike."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+     "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+    }
+   ],
+   "alt": "Illustration of a radar sweep."
+  },
+  {
+   "id": "peru-mudslide",
+   "section": "world",
+   "front": false,
+   "rank": 10,
+   "art": "globe",
+   "at": "2026-12-19",
+   "geo": {
+    "place": "Huancavelica, Peru",
+    "lat": -12.78,
+    "lon": -74.97
+   },
+   "kicker": "World · Peru",
+   "headline": "Death toll from a mudslide in the Peruvian Andes rises to 21, with 11 people missing",
+   "dek": "A broken water channel after days of heavy rain and hail is blamed; about 350 people are in school shelters and a 2018 report had warned of very high landslide risk.",
+   "body": "The death toll from a mudslide that hit the Ascension district of Huancavelica, in Peru’s Andes, on Wednesday night, according to the report, has risen to 21, Al Jazeera reports. Deputy Defence Minister Edwin Zegarra said 21 bodies have been recovered and 11 people are missing.\n\nA water channel fed by a small stream broke after several days of heavy rain and hail. Regional governor Leoncio Huayllani blamed rainwater collecting in springs at higher elevation that eroded and saturated the ground. A 2018 technical report had warned of a very high landslide risk in the area.\n\nMore than 300 police and an armed forces urban search-and-rescue team are working in unstable terrain and poor visibility. About 40 houses were destroyed, 48 damaged, and roughly 350 people moved to school shelters.",
+   "when": "Reported Sat 19 Dec, Huancavelica",
+   "why": "Search teams are still looking for 11 people, and the risk was flagged years ago.",
+   "keyPoints": [
+    "Deputy Defence Minister Edwin Zegarra says 21 bodies have been recovered and 11 people are missing.",
+    "A water channel broke after days of heavy rain and hail; a 2018 report had warned of very high landslide risk.",
+    "About 40 houses were destroyed and 48 damaged; roughly 350 people are in school shelters.",
+    "Peru is under a nationwide El Niño emergency; authorities have not said whether it contributed."
+   ],
+   "numbers": [
+    {
+     "v": "21",
+     "l": "bodies recovered"
+    },
+    {
+     "v": "11",
+     "l": "people missing"
+    },
+    {
+     "v": "~40",
+     "l": "houses destroyed, 48 more damaged"
+    },
+    {
+     "v": "~350",
+     "l": "people moved to school shelters"
+    }
+   ],
+   "developing": true,
+   "short": "Toll 21, 11 missing",
+   "know": [
+    "Zegarra says 21 bodies were recovered.",
+    "Search crews will continue “until we find all the bodies”."
+   ],
+   "unknown": [
+    "Whether El Niño contributed to the rain; authorities have not said.",
+    "How many of the 11 missing will be found."
+   ],
+   "tags": [
+    "Peru",
+    "Landslide",
+    "Disaster"
+   ],
+   "full": [
+    "The death toll from a mudslide in Peru’s southern Andes has risen to 21, with 11 people missing, Al Jazeera reports.",
+    "## What happened",
+    "The mudslide hit the Ascension district of Huancavelica on Wednesday night. A water channel fed by a small stream broke after several days of heavy rain and hail. Regional governor Leoncio Huayllani blamed rainwater collecting in higher-elevation springs, which eroded and saturated the ground. A 2018 technical report had warned of a very high landslide risk in the area.",
+    "## The response",
+    "Police, firefighters and civil defence workers cleared debris with tools and machinery and searched with dogs, in unstable terrain and poor visibility. More than 300 police and an armed forces urban search-and-rescue team took part. Deputy Defence Minister Edwin Zegarra said crews would keep searching until all the bodies are found. President Keiko Fujimori offered condolences on X and said emergency teams had been mobilised.",
+    "## The damage",
+    "About 40 houses were destroyed and 48 damaged, and roughly 350 people were moved to school shelters. Peru is under a nationwide state of emergency over El Niño; authorities have not said whether it contributed to the Huancavelica rains."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Death toll from mudslide in Peruvian Andes rises to 21",
+     "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+    }
+   ],
+   "alt": "Illustration of the globe."
+  },
+  {
+   "id": "iraq-disarmament",
+   "section": "world",
+   "front": false,
+   "rank": 11,
+   "art": "globe",
+   "at": "2026-12-18",
+   "geo": {
+    "place": "Baghdad",
+    "lat": 33.31,
+    "lon": 44.37
+   },
+   "kicker": "World · Iraq",
+   "headline": "US envoy Tom Barrack backs Iraq’s plan to disarm militias as a deadline for Kataib Hezbollah passes",
+   "dek": "Prime Minister Ali al-Zaidi gave Kataib Hezbollah until Friday to leave Jurf al-Sakhar; Barrack says the standard applies to every armed group and that the US will not dictate policy.",
+   "body": "Tom Barrack, the US special envoy to Iraq and Syria, told Al Jazeera he backs Prime Minister Ali al-Zaidi’s effort to bring Iraq’s armed groups under state control. Barrack calls Kataib Hezbollah’s withdrawal from Jurf al-Sakhar an Iraqi decision and says the standard “applies equally to every armed group outside the authority of the state”.\n\nAl-Zaidi, who took office in October, had given Kataib Hezbollah until Friday, 18 December, to leave Jurf al-Sakhar. Al Jazeera says it is unclear whether Kataib Hezbollah and two other groups will comply fully, which could lead to a violent standoff.\n\nBarrack says the US designation of Kataib Hezbollah as a terrorist organisation “stands”, that al-Zaidi’s offer is a lawful off-ramp for individuals leaving factions, and that Washington has no interest in controlling Iraqi policy. He gave no timeline.",
+   "when": "Fri 18 Dec, Baghdad",
+   "why": "Iraq’s attempt to disarm militias is a test of whether it can keep out of the wider Iran war.",
+   "keyPoints": [
+    "Barrack says the disarmament standard applies equally to every armed group outside state authority.",
+    "Prime Minister Ali al-Zaidi set Kataib Hezbollah a Friday deadline to leave Jurf al-Sakhar.",
+    "Barrack says the US terrorism designation of Kataib Hezbollah stands and that he gave no timeline for disarmament.",
+    "Al Jazeera says it is unclear whether three armed groups will comply fully."
+   ],
+   "numbers": [
+    {
+     "v": "18 Dec",
+     "l": "deadline set for Kataib Hezbollah to leave Jurf al-Sakhar"
+    },
+    {
+     "v": "Oct",
+     "l": "month Prime Minister al-Zaidi took office"
+    },
+    {
+     "v": "Sept",
+     "l": "month the US completed its withdrawal from Iraq, per Al Jazeera"
+    },
+    {
+     "v": "Jun 2027",
+     "l": "deadline for all weapons under state control, per Al Jazeera’s background"
+    }
+   ],
+   "tags": [
+    "Iraq",
+    "Militias",
+    "US policy"
+   ],
+   "full": [
+    "US special envoy Tom Barrack backed Iraq’s plan to disarm militias in an interview with Al Jazeera published on Friday, as a deadline for Kataib Hezbollah to leave a key area came due on Friday.",
+    "## What Barrack said",
+    "He called Kataib Hezbollah’s withdrawal from Jurf al-Sakhar an Iraqi decision and said the standard applies equally to every armed group outside the state’s authority. He named no other groups. He said the US terrorism designation of Kataib Hezbollah “stands” and described Prime Minister Ali al-Zaidi’s offer as a lawful off-ramp for individuals leaving factions. He said the US has no interest in owning, controlling or dictating policies to Iraq, and gave no timeline.",
+    "## The seized weapons",
+    "Barrack said seizures of drones and surface-to-air missiles near Baghdad by Iraq’s Counter-Terrorism Service were in keeping with the plan, and that Iraq should answer questions about who held them.",
+    "## Context",
+    "Al-Zaidi took office in October and the US completed its withdrawal from Iraq in September, per Al Jazeera. The article says a June 2027 deadline exists for all weapons to be under state control. It says it is unclear whether Kataib Hezbollah, Harakat al-Nujaba and Kataeb Sayyid al-Shuhada will fully comply.",
+    "## What is not known",
+    "I did not find a report of what happened at Jurf al-Sakhar when the deadline passed."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera"
+    }
+   ],
+   "alt": "Illustration of the globe."
+  },
+  {
+   "id": "entity-list",
+   "section": "business",
+   "front": false,
+   "rank": 12,
+   "art": "chip",
+   "at": "2026-12-18",
+   "geo": {
+    "place": "Washington, DC",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "kicker": "Business · Chips and trade",
+   "headline": "US adds 47 entities to its trade blacklist, including an Indonesian subsidiary of Megaspeed",
+   "dek": "Commerce flagged a “significant risk” that advanced computing goods could be diverted to users of concern; Megaspeed itself was listed late last month and is under investigation.",
+   "body": "The US Commerce Department’s Bureau of Industry and Security added 47 entities to its Entity List on Friday, Al Jazeera reports, citing Reuters. The page does not name them or their countries, except Megaspeed International Indonesia, a subsidiary of the Singapore cloud-computing firm Megaspeed.\n\nThe bureau flagged a “significant risk” that the subsidiary could divert advanced computing goods to end users of concern. Commerce added Megaspeed itself to the list late last month. The firm is under US and Singapore investigation over alleged smuggling of Nvidia chips into China.\n\nCommerce Secretary Howard Lutnick told the Senate Banking Committee he expects the Justice Department to indict former Megaspeed executive Alice Huang and associate Kang Wei soon. Beijing denies the allegation that Huang spied for China. The page carries no Megaspeed statement.",
+   "when": "Fri 18 Dec, Washington",
+   "why": "It shows the US tightening checks on where advanced AI chips end up.",
+   "keyPoints": [
+    "The Bureau of Industry and Security added 47 entities to the Entity List.",
+    "Only Megaspeed International Indonesia is named in the page; it was flagged for a “significant risk” of diversion.",
+    "Megaspeed itself was listed late last month and is under US and Singapore investigation.",
+    "Lutnick says he expects the Justice Department to indict Alice Huang and Kang Wei; Beijing denies the spying allegation."
+   ],
+   "numbers": [
+    {
+     "v": "47",
+     "l": "entities added to the Entity List on Friday"
+    },
+    {
+     "v": "1",
+     "l": "entity named in the page: Megaspeed International Indonesia"
+    },
+    {
+     "v": "2",
+     "l": "people Lutnick expects to see indicted"
+    },
+    {
+     "v": "Late Nov",
+     "l": "when Megaspeed itself was listed"
+    }
+   ],
+   "tags": [
+    "Chips",
+    "Export controls",
+    "US–China"
+   ],
+   "full": [
+    "The US added 47 entities to its trade blacklist on Friday, including an Indonesian subsidiary of the Singapore-based cloud firm Megaspeed, Al Jazeera reports, citing Reuters.",
+    "## What was done",
+    "The Bureau of Industry and Security, part of the Commerce Department, added the entities to the Entity List, which names organisations seen as threats to US national security or foreign-policy interests. The page does not name the other entities or give their countries. It ties the listing to the diversion of advanced computing and chip exports and does not link it to Iran.",
+    "## Megaspeed",
+    "Megaspeed International Indonesia was flagged for a “significant risk” of diverting advanced computing goods to end users of concern. Commerce had added Megaspeed itself to the list late last month. The company is under US and Singapore investigation over alleged smuggling of Nvidia chips into China.",
+    "## Reactions",
+    "Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects the Justice Department to indict former Megaspeed executive Alice Huang and associate Kang Wei soon. Beijing denies the allegation that Huang spied for China. The article also notes scrutiny of possible conflicts of interest involving Lutnick and his former firm, Cantor Fitzgerald, which has ties to Nvidia. It carries no statement from Megaspeed or the US government on the listing itself."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+     "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
+    }
+   ],
+   "alt": "Illustration of a computer chip."
+  },
+  {
+   "id": "ukraine-ceasefire",
+   "section": "world",
+   "front": false,
+   "rank": 13,
+   "art": "olive",
+   "at": "2026-12-18",
+   "geo": {
+    "place": "Black Sea",
+    "lat": 43.5,
+    "lon": 34
+   },
+   "kicker": "World · Ukraine war",
+   "headline": "Russia says its holiday truces will cover the Black Sea if Ukraine strikes nothing there; the first is due on 24 December",
+   "dek": "The AP reports three 48-hour ceasefires between 24 December and 8 January; its report carried no response from Kyiv and no violations.",
+   "body": "Kremlin spokesman Dmitry Peskov said on Thursday that Russia’s holiday truces in Ukraine will extend to the Black Sea, provided Ukraine carries out no strikes there, the Associated Press reported on Friday, citing Interfax. He said any violation would bring an immediate response from Russian forces.\n\nThe report says Russia and Ukraine are due to observe three separate 48-hour ceasefires between 24 December and 8 January, for Western Christmas, New Year and Orthodox Christmas, after urging from President Trump. Earlier, Peskov had implied the sea was excluded.\n\nThe AP report carried no response from Ukraine and no violations. It says fighting in the Black Sea has escalated since mid-2026, with attacks on commercial vessels and ports. On 11 December Zelenskyy said he backed the truce initiative.",
+   "when": "Thu 17 – Fri 18 Dec, Moscow and Kyiv",
+   "why": "Whether the sea is covered decides if the truces can hold at the front where shipping is being hit.",
+   "keyPoints": [
+    "Peskov said the truces extend to the Black Sea if Ukraine carries out no strikes there, per AP citing Interfax.",
+    "Three 48-hour ceasefires are due between 24 December and 8 January.",
+    "The AP report gave no Ukrainian response and no violations.",
+    "Fighting in the Black Sea has escalated since mid-2026, per the AP."
+   ],
+   "numbers": [
+    {
+     "v": "3",
+     "l": "separate 48-hour ceasefires planned"
+    },
+    {
+     "v": "24 Dec",
+     "l": "earliest window in Russia’s announcement"
+    },
+    {
+     "v": "8 Jan",
+     "l": "end of the last window, Orthodox Christmas"
+    },
+    {
+     "v": "11 Dec",
+     "l": "date Zelenskyy said he backed the initiative"
+    }
+   ],
+   "tags": [
+    "Ukraine war",
+    "Black Sea",
+    "Ceasefire"
+   ],
+   "next": [
+    {
+     "d": "24 Dec",
+     "t": "First Russian holiday pause due"
+    },
+    {
+     "d": "31 Dec",
+     "t": "New Year pause"
+    },
+    {
+     "d": "6 Jan",
+     "t": "Orthodox Christmas pause"
+    }
+   ],
+   "full": [
+    "Russia says its holiday ceasefires in Ukraine will cover the Black Sea, but only if Ukraine does not strike there, the Associated Press reported on Friday.",
+    "## What Russia said",
+    "Kremlin spokesman Dmitry Peskov told Interfax on Thursday that the truces extend to the Black Sea area “provided, of course, that the Ukrainian side does not carry out any strikes there”, and that if the ceasefire were violated, “our military will respond immediately”. Earlier he had implied the sea was excluded.",
+    "## The plan",
+    "The AP says Russia and Ukraine are due to observe three separate 48-hour ceasefires between 24 December and 8 January, marking Western Christmas, New Year and Orthodox Christmas, after urging from President Trump. An earlier report said Trump had said on 11 December that Putin agreed to truces from 31 December to 2 January and from 6 to 8 January, with a 24–26 December truce still under review, and that Zelenskyy backed the initiative after a call with Trump.",
+    "## What is not known",
+    "The AP report carried no response from Ukraine and reported no violations. The exact hours of each pause were not in the pages I read today."
+   ],
+   "sources": [
+    {
+     "name": "AP (via Hawaii Tribune-Herald): Russia says holiday ceasefires with Ukraine will extend to Black Sea",
+     "url": "https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea/"
+    },
+    {
+     "name": "The Moscow Times: Reversing course, Kremlin says holiday ceasefire includes Black Sea",
+     "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
+    }
+   ],
+   "alt": "Illustration of an olive branch."
+  },
+  {
+   "id": "india-us-deal",
+   "section": "india",
+   "front": false,
+   "rank": 14,
+   "art": "chart",
+   "at": "2026-12-15",
+   "geo": {
+    "place": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "kicker": "India · Trade",
+   "headline": "The interim India–US trade pact covers goods but leaves digital rules and most of a full deal for later",
+   "dek": "Business Today says Indian exports would face 17% duty rather than a proposed 25%, but the text is still being legally scrubbed and the full tariff schedule is unpublished.",
+   "body": "The India–US interim trade pact covers trade in goods, plus three annexures on customs and trade facilitation, investment promotion and economic security cooperation, Business Today reported on 15 December.\n\nSources say India made no concessions on dairy, poultry, pulses, grains, oilseeds, sugar, tobacco, ethanol and fruit and vegetables. Indian exports are expected to face 17%, down from a proposed 25% under a US Section 301 investigation, but the exact tariff schedule has not been published.\n\nLeft out are digital provisions and most of a full free-trade deal. India’s proposed $500 billion of purchases over five years is described as not legally binding. The text is under legal scrubbing and unsigned; comments in the US investigation close in late January 2027. I did not find a fresh government statement today.",
+   "when": "Reported Tue 15 Dec, New Delhi",
+   "why": "It sets what Indian exporters can expect from the US and what is still to be negotiated.",
+   "keyPoints": [
+    "The pact covers merchandise trade plus three annexures: customs, investment promotion and economic security.",
+    "Indian exports are expected to face 17%, down from a proposed 25%; the exact tariff schedule is unpublished.",
+    "Digital provisions and most of a full trade agreement are left for later talks.",
+    "India’s proposed $500 billion in US purchases over five years is not legally binding; the text is unsigned."
+   ],
+   "numbers": [
+    {
+     "v": "17%",
+     "l": "tariff Indian exports are expected to face"
+    },
+    {
+     "v": "25%",
+     "l": "proposed duty under the Section 301 investigation"
+    },
+    {
+     "v": "$500bn",
+     "l": "India’s proposed US purchases over five years, non-binding"
+    },
+    {
+     "v": "Late Jan",
+     "l": "close of US Section 301 comments, per Barclays"
+    }
+   ],
+   "tags": [
+    "Trade",
+    "India–US",
+    "Tariffs"
+   ],
+   "developing": true,
+   "short": "Interim pact unsigned",
+   "know": [
+    "The pact covers goods and three annexures.",
+    "India reportedly made no concessions on dairy, grains or oilseeds."
+   ],
+   "unknown": [
+    "The full tariff schedule, which has not been published.",
+    "When the text will be signed and take effect: a headline links it to April 2027."
+   ],
+   "next": [
+    {
+     "d": "Late Jan 2027",
+     "t": "Comments close in the US Section 301 investigation, per Barclays"
+    }
+   ],
+   "full": [
+    "The interim trade pact between India and the US settles the argument over trade in goods but leaves much for later, Business Today reported on 15 December.",
+    "## What it covers",
+    "The pact covers merchandise trade and has three annexures on customs and trade facilitation, investment promotion, and economic security cooperation. Sources say it “settles the debate on trade in goods”. India reportedly made no concessions to the US on dairy, poultry, pulses, grains, oilseeds, sugar, raw honey, tobacco, flowers, ethanol, and fruits and vegetables.",
+    "## The tariff",
+    "Indian exports are expected to face 17%, down from a proposed 25% under a Section 301 investigation into excess manufacturing capacity. The exact tariff schedule has not been published. Barclays notes the final tariff decision may take longer because comments in that investigation are due in late January 2027.",
+    "## What it leaves out",
+    "- Digital cooperation, to be negotiated in a full agreement.",
+    "- Most aspects of a full free-trade agreement.",
+    "- Any binding US commitment on purchases or investment; India’s proposed $500 billion of purchases over five years is not legally binding.",
+    "## Reaction and status",
+    "Aditya Birla Group chairman Kumar Mangalam Birla called it a “pivotal moment”, and equity markets reacted weakly on the day. Headlines I saw in search results show Congress leaders calling the deal opaque; I did not open those articles. The text is being legally scrubbed and is not yet signed."
+   ],
+   "sources": [
+    {
+     "name": "Business Today: India–US trade deal: what the interim pact covers and what it leaves out",
+     "url": "https://www.businesstoday.in/latest/economy/story/india-us-trade-deal-what-the-interim-pact-covers-and-what-it-leaves-out-573512-2026-12-15"
+    }
+   ],
+   "alt": "Illustration of a rising chart."
+  },
+  {
+   "id": "parliament-session",
+   "section": "india",
+   "front": false,
+   "rank": 15,
+   "art": "dome",
+   "at": "2026-12-04",
+   "geo": {
+    "place": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "kicker": "India · Parliament",
+   "headline": "Parliament’s short winter session opens on Monday and runs to 30 December",
+   "dek": "Supplementary demands for grants are part of the reason for the session, and the Congress has already accused the government of a “super-tainted” route to a two-thirds majority.",
+   "body": "Parliament’s winter session is due to run from 21 to 30 December, Parliamentary Affairs Minister Kiren Rijiju announced, Deccan Herald reported on 4 December. It opens on Monday.\n\nThe report says there had been speculation that the session would be skipped, and that it was called partly because supplementary demands for grants must be taken up. It names no bills for the session. It lists bills passed in the monsoon session, including the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill.\n\nCongress’s Jairam Ramesh said the monsoon session was extended to enable a special session, and claimed the government obtained a two-thirds majority in the Lok Sabha for the delimitation bills in a “super-tainted manner”. That is his claim.",
+   "when": "Opens Mon 21 Dec, New Delhi",
+   "why": "The session is short, so what the government lists in its first days will show its priorities.",
+   "keyPoints": [
+    "The winter session is due to run from 21 to 30 December, per a government communication.",
+    "It was called partly to take up supplementary demands for grants.",
+    "No bills for the session were named in the report I read.",
+    "Congress’s Jairam Ramesh made a claim about the monsoon session’s delimitation votes; it is his claim and was not tested in the report."
+   ],
+   "numbers": [
+    {
+     "v": "21 Dec",
+     "l": "first day of the session"
+    },
+    {
+     "v": "30 Dec",
+     "l": "last scheduled day"
+    },
+    {
+     "v": "10",
+     "l": "days from first to last day, inclusive"
+    },
+    {
+     "v": "3",
+     "l": "monsoon-session measures named in the report"
+    }
+   ],
+   "tags": [
+    "Parliament",
+    "India politics"
+   ],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Session opens"
+    },
+    {
+     "d": "Wed 30 Dec",
+     "t": "Scheduled last day"
+    }
+   ],
+   "full": [
+    "Parliament’s winter session opens on Monday 21 December and is due to end on 30 December, according to a Deccan Herald report from 4 December. I did not find a newer report on the agenda.",
+    "## The dates",
+    "Parliamentary Affairs Minister Kiren Rijiju announced the dates, citing a government communication. The report says there had been speculation the winter session would be skipped, and that the government called a short one.",
+    "## The agenda",
+    "The report says the session was called partly because supplementary demands for grants must be taken up. It names no bills for the winter session. It mentions bills passed in the monsoon session: the Public Examinations (Prevention of Unfair Means) Amendment Act, 2026, the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.",
+    "## The opposition",
+    "Congress’s Jairam Ramesh said the monsoon session was extended “to enable a special session” and claimed the government obtained the two-thirds majority in the Lok Sabha needed to pass the delimitation bills in a “super-tainted manner”. These are his claims; the report does not test them."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald: Parliament winter session from December 21 to 30",
+     "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330"
+    }
+   ],
+   "alt": "Illustration of a parliament dome."
+  },
+  {
+   "id": "commodities-fri",
+   "section": "markets",
+   "front": false,
+   "rank": 16,
+   "art": "barrel",
+   "at": "2026-12-18",
+   "type": "data",
+   "geo": {
+    "place": "London",
+    "lat": 51.51,
+    "lon": -0.09
+   },
+   "kicker": "Markets · Commodities",
+   "headline": "Gold falls 1.5% and natural gas drops almost 9% on Friday; crude eases to $80.39",
+   "dek": "InvestSights’ feed shows silver up 0.2%, copper down 0.57% and the rupee 0.03% weaker at 92.31, but no source I read explains the gas fall.",
+   "body": "Commodity prices in InvestSights’ feed on Friday showed gold down 1.46% to $3,663.40 an ounce and natural gas down 8.91% to $3.58 per MMBtu, the biggest move on the board.\n\nCrude oil eased 0.32% to $80.39 a barrel. Silver rose 0.2% to $42.63 an ounce, and copper fell 0.57% to $5.45 a pound. The rupee ended at 92.31 per dollar, 0.03% weaker.\n\nThe feed does not say why gold or natural gas moved, and I did not find a source that does. The readings can differ from official settlements. Crude’s 0.32% dip came in a week when shipping monitors logged 10 attacks on ships across the Gulf region since Sunday, eight on oil tankers, but I did not find a source linking the two.",
+   "when": "Fri 18 Dec",
+   "why": "Gold and gas moved sharply while oil barely changed despite the Gulf attacks.",
+   "keyPoints": [
+    "Gold fell 1.46% to $3,663.40 an ounce.",
+    "Natural gas fell 8.91% to $3.58 per MMBtu, the largest move among the six readings.",
+    "Crude eased 0.32% to $80.39 a barrel; silver rose 0.2% and copper fell 0.57%.",
+    "No source I read explains the gold or gas moves."
+   ],
+   "numbers": [
+    {
+     "v": "$3,663.40",
+     "l": "gold per ounce, down 1.46%"
+    },
+    {
+     "v": "$3.58",
+     "l": "natural gas per MMBtu, down 8.91%"
+    },
+    {
+     "v": "$80.39",
+     "l": "crude per barrel, down 0.32%"
+    },
+    {
+     "v": "92.31",
+     "l": "rupees per dollar, 0.03% weaker"
+    }
+   ],
+   "tags": [
+    "Commodities",
+    "Oil",
+    "Gold"
+   ],
+   "related": [
+    "india-markets",
+    "iran-blockade"
+   ],
+   "full": [
+    "Gold and natural gas fell on Friday while oil barely moved, according to InvestSights’ commodity feed. Readings can differ from official settlements.",
+    "## The readings",
+    "- Gold: $3,663.40 an ounce, down 1.46%.",
+    "- Silver: $42.63 an ounce, up 0.2%.",
+    "- Crude oil: $80.39 a barrel, down 0.32%.",
+    "- Natural gas: $3.58 per MMBtu, down 8.91%.",
+    "- Copper: $5.45 a pound, down 0.57%.",
+    "- USD/INR: 92.31 rupees per dollar, up 0.03%.",
+    "## Why",
+    "The feed gives no reasons for any of these moves, and I did not find a source that explains them. Shipping monitors logged four attacks on ships in one day this week, but I read nothing tying Friday’s crude price to them.",
+    "## What I could not confirm",
+    "I did not read an official settlement price for any of these contracts."
+   ],
+   "sources": [
+    {
+     "name": "InvestSights: commodity prices, 18 December",
+     "url": "https://investsights.in"
+    }
+   ],
+   "alt": "Illustration of an oil barrel."
+  },
+  {
+   "id": "aus-nz-test",
+   "section": "sports",
+   "front": false,
+   "rank": 17,
+   "art": "cricket",
+   "at": "2026-12-18",
+   "type": "results",
+   "geo": {
+    "place": "Adelaide Oval",
+    "lat": -34.92,
+    "lon": 138.6
+   },
+   "kicker": "Sports · Cricket",
+   "headline": "New Zealand are all out for 384 in Adelaide as Starc and Swepson take three wickets each",
+   "dek": "Starc bowled 28 overs a day after collapsing with cramp; ABC’s score ticker later showed Australia on 2-108, though I could not confirm that was the close of day two.",
+   "body": "New Zealand resumed on 240-4 on day two of the second Test at Adelaide Oval and were bowled out for 384, the Associated Press reported. Jacob Duffy made 63 from 102 balls and Nathan Smith 47, adding 83 for the eighth wicket before Cameron Green removed Smith.\n\nMitchell Starc took 3-73 from 28 overs and Mitch Swepson, in his first Test on home soil, 3-93. Steve Smith’s diving one-handed catch at second slip, off Starc in the second over, dismissed Daryl Mitchell. Starc, 36, played his 34th straight Test with Pat Cummins injured and Josh Hazlewood and Nathan Lyon absent.\n\nABC reported that Starc’s scare on day one was cramp, not a lasting injury. Its page ticker showed Australia 2-108 when I read it.",
+   "when": "Fri 18 Dec, Adelaide Oval",
+   "why": "New Zealand’s total sets the benchmark for Australia’s reply, and the Test is scheduled to run to Monday.",
+   "keyPoints": [
+    "New Zealand resumed on 240-4 and were all out for 384; Duffy made 63 and Nathan Smith 47.",
+    "Starc took 3-73 from 28 overs and Swepson 3-93 from 28.5 overs.",
+    "ABC says Starc’s day-one scare was cramp, and he bowled on day two.",
+    "ABC’s ticker showed Australia 2-108 when I read it; I could not confirm it was the day-two close."
+   ],
+   "numbers": [
+    {
+     "v": "384",
+     "l": "New Zealand’s first-innings total"
+    },
+    {
+     "v": "3-73",
+     "l": "Mitchell Starc, 28 overs"
+    },
+    {
+     "v": "3-93",
+     "l": "Mitch Swepson, 28.5 overs"
+    },
+    {
+     "v": "83",
+     "l": "eighth-wicket stand, Duffy and Nathan Smith"
+    }
+   ],
+   "tags": [
+    "Cricket",
+    "Australia",
+    "New Zealand"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "Sat 19 Dec",
+     "t": "Day three at Adelaide Oval"
+    },
+    {
+     "d": "Mon 21 Dec",
+     "t": "Last scheduled day of the Test"
+    }
+   ],
+   "full": [
+    "New Zealand were bowled out for 384 on the second morning of the Adelaide Test, with Mitchell Starc and Mitch Swepson taking three wickets each, the Associated Press reported.",
+    "## The morning",
+    "New Zealand resumed on 240-4. Steve Smith took a diving one-handed catch at second slip in the second over of the day to dismiss Daryl Mitchell off Starc. Australia took three wickets for 70 runs in the morning session. Jacob Duffy and Nathan Smith then added 83 for the eighth wicket after New Zealand slipped to 283-7, and Cameron Green dismissed Smith for 47 at 366-8. Duffy made 63 from 102 balls and was last out, caught in the outfield off Swepson. Tom Blundell was bowled by Michael Neser and Glenn Phillips was caught behind off Scott Boland.",
+    "## The bowlers",
+    "Starc, 36, took 3-73 from 28 overs in his 34th consecutive Test. Swepson took 3-93 from 28.5 overs, in his first Test on home soil. Pat Cummins is injured and Josh Hazlewood and Nathan Lyon are absent.",
+    "## Starc’s scare",
+    "On day one Starc collapsed with cramp in his leg in the final over, ABC reported, and he said he was “alright”. An earlier report called it a leg injury; ABC’s account says cramp.",
+    "## What I could not confirm",
+    "ABC’s page ticker showed Australia on 2-108 and New Zealand on 384 when I read it, but I could not confirm that was the close of day two."
+   ],
+   "sources": [
+    {
+     "name": "AP (via WRAL): Steve Smith takes a diving catch as Starc strikes early on Day 2 against New Zealand",
+     "url": "https://www.wral.com/news/ap/61a1b-steve-smith-takes-a-diving-catch-as-starc-strikes-early-on-day-2-against-new-zealand/"
+    },
+    {
+     "name": "ABC News: Australia backs Mitchell Starc against New Zealand despite injury scare",
+     "url": "https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876"
+    }
+   ],
+   "alt": "Illustration of a cricket bat and ball."
+  },
+  {
+   "id": "india-sl-odi",
+   "section": "sports",
+   "front": false,
+   "rank": 18,
+   "art": "cricket",
+   "at": "2026-12-19",
+   "geo": {
+    "place": "Narendra Modi Stadium, Ahmedabad",
+    "lat": 23.09,
+    "lon": 72.6
+   },
+   "kicker": "Sports · Cricket",
+   "headline": "India and Sri Lanka meet in Ahmedabad today with the ODI series level at 1-1",
+   "dek": "Sri Lanka won the first by six wickets and India the second by 96 runs; the match was listed as scheduled when I read the page, with no toss yet.",
+   "body": "India and Sri Lanka play the third and deciding one-day international at the Narendra Modi Stadium in Ahmedabad today, Saturday 19 December, with the series level at 1-1.\n\nSri Lanka won the first match on 13 December by six wickets, and India won the second on 16 December by 96 runs. Cricket Addictor’s live page showed the match as scheduled for 2 pm, without a time zone; earlier reports gave 2 pm IST. No toss or score was listed when I read it.\n\nThe squad lists on the page include KL Rahul, Rohit Sharma, Virat Kohli and Jasprit Bumrah for India, and Kusal Mendis, Pathum Nissanka and Wanindu Hasaranga for Sri Lanka. A squad list does not show who will play.",
+   "when": "Sat 19 Dec, 2 pm IST, Ahmedabad",
+   "why": "It decides the series.",
+   "keyPoints": [
+    "The series is level at 1-1: Sri Lanka won by six wickets on 13 December, India by 96 runs on 16 December.",
+    "The match is at Narendra Modi Stadium, Ahmedabad, scheduled for 2 pm.",
+    "No toss or live score was listed when I read the page.",
+    "Squad lists are not the playing XI."
+   ],
+   "numbers": [
+    {
+     "v": "1-1",
+     "l": "series score"
+    },
+    {
+     "v": "6 wkts",
+     "l": "Sri Lanka’s win in the 1st ODI"
+    },
+    {
+     "v": "96 runs",
+     "l": "India’s win in the 2nd ODI"
+    },
+    {
+     "v": "2 pm",
+     "l": "scheduled start"
+    }
+   ],
+   "tags": [
+    "Cricket",
+    "India",
+    "Sri Lanka"
+   ],
+   "next": [
+    {
+     "d": "Sat 19 Dec, 2 pm",
+     "t": "Third ODI, Ahmedabad"
+    }
+   ],
+   "full": [
+    "India and Sri Lanka meet in Ahmedabad on Saturday for the third and deciding one-day international. The series is level at 1-1.",
+    "## The series so far",
+    "Sri Lanka won the first match on 13 December by six wickets. India won the second on 16 December by 96 runs.",
+    "## The match",
+    "Cricket Addictor’s live page listed the match as scheduled for 2 pm on Saturday 19 December at Narendra Modi Stadium. The page gave no time zone; earlier reports gave 2 pm IST. When I read it there was no toss and no score.",
+    "## The squads",
+    "The squad lists on the page include KL Rahul, Rohit Sharma, Virat Kohli and Jasprit Bumrah for India, and Kusal Mendis, Pathum Nissanka and Wanindu Hasaranga for Sri Lanka. The page does not say who will play."
+   ],
+   "sources": [
+    {
+     "name": "Cricket Addictor: India vs Sri Lanka live score and commentary, 3rd ODI, 19 December 2026",
+     "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-3rd-odi-ind-vs-sl-2026/"
+    }
+   ],
+   "alt": "Illustration of a cricket bat and ball."
+  },
+  {
+   "id": "explain-blockade",
+   "section": "world",
+   "front": false,
+   "rank": 30,
+   "art": "strait",
+   "at": "2026-12-19",
+   "type": "explainer",
+   "geo": {
+    "place": "Strait of Hormuz",
+    "lat": 26.57,
+    "lon": 56.25
+   },
+   "kicker": "World · Explained",
+   "headline": "Explained: what Iran’s push to break the US blockade means for ships, the US Navy and the war",
+   "dek": "Analysts quoted by Al Jazeera disagree on whether this week’s attacks are a lasting shift; they agree the blockade is costly for both sides and that the US Navy is stretched.",
+   "body": "The US blockade of Iranian ports around the Strait of Hormuz is now the centre of the Iran war. Iran says it has begun breaking it. Shipping monitors logged 10 attacks on ships since Sunday, eight on oil tankers, and one analyst counts at least 15 vessels struck from 13 to 17 December.\n\nAnalysts quoted by Al Jazeera split on what that means. One says Iran needs only a few successful attacks to shake confidence in US shipping guarantees; another says attacks come in surges, with quiet periods between.\n\nThe costs are large on both sides. A former US official estimates the blockade costs about $1 billion a month, while Iran’s seaborne oil exports have fallen from 1.8 million barrels a day to about 300,000.",
+   "when": "Explainer, Sat 19 Dec",
+   "why": "It sorts what is counted and claimed from what is guessed, and shows the strain on each side.",
+   "keyPoints": [
+    "Iran says it has begun breaking the blockade in stages; UKMTO counts 10 attacks since Sunday, eight on oil tankers.",
+    "The USS George H.W. Bush’s deployment has been extended a third time and a December port call was cancelled.",
+    "A former US official estimates the blockade costs about $1 billion a month; Iran’s oil exports fell from 1.8 million to about 300,000 barrels a day.",
+    "Analysts offer four routes: a face-saving deal, a regional monitoring mission, a tacit long-term blockade, or a test of endurance."
+   ],
+   "numbers": [
+    {
+     "v": "260+",
+     "l": "days at sea for the USS George H.W. Bush, per analyst Elijah Magnier"
+    },
+    {
+     "v": "~$1bn",
+     "l": "estimated monthly cost of the blockade"
+    },
+    {
+     "v": "300,000",
+     "l": "barrels a day of Iranian seaborne oil exports, from 1.8 million before the war"
+    },
+    {
+     "v": "80%+",
+     "l": "inflation in Iran for seven straight months, per Al Jazeera"
+    }
+   ],
+   "tags": [
+    "Iran war",
+    "Hormuz",
+    "US Navy",
+    "Oil"
+   ],
+   "related": [
+    "iran-blockade"
+   ],
+   "full": [
+    "## What is the blockade and what is Iran doing about it?",
+    "The US has put a naval blockade on Iran’s ports around the Strait of Hormuz. Iran says it has begun breaking it. Mohsen Rezaei, secretary of its Supreme National Security Council, says forces were ordered to do so in stages on a “predetermined timeline”. Abbas Aslani of a Tehran think tank says Iran is moving to a “new phase” of control that would require vessels to coordinate with Iranian authorities.",
+    "## How many ships have been hit, and how reliable are the counts?",
+    "UKMTO logged four attacks in one day, its most this month, and 10 since Sunday, eight on oil tankers; across three months it has logged 93, 33 in the past month. Analyst Elijah Magnier counts at least 15 vessels apparently struck from 13 to 17 December and says the real figure may be higher because shipowners under-report and ships turn off transponders. The Guards’ claims and verified figures often differ, and the US military disputes some of them.",
+    "## Why does the strain on the US Navy matter?",
+    "The USS George H.W. Bush left Norfolk on 31 March and has made one port call since, in Phuket in October. Its deployment has been extended a third time and a December port call in Thailand was cancelled; carriers normally deploy for six to seven months. Magnier says it has been at sea more than 260 days. US Representative Sara Jacobs has called for it to be brought home.",
+    "## What does the blockade cost each side?",
+    "Former US diplomat Joey Hood estimates about $1 billion a month. Iran’s seaborne oil exports fell from 1.8 million barrels a day before the war to about 300,000, inflation has topped 80% for seven straight months, and the IMF expects its economy to shrink by more than 7% this year. Gulf oil exports are back to roughly 80% of pre-war levels, with about 10 million barrels a day still leaving through the strait, plus pipelines.",
+    "## How could it end?",
+    "- Magnier: a face-saving deal could lift the blockade and Iran’s shipping restrictions together, with a regional maritime security arrangement.",
+    "- Hood: only regional countries can break the deadlock, through monitoring missions that keep shipping safe, plus an end to the blockade.",
+    "- Alexandru Hudisteanu: it is too early to call a lasting shift, and the blockade could become a tacit, sustainable compromise for Washington.",
+    "- Aslani: the war will be decided by who reaches the “threshold of endurance” first.",
+    "A new US Congress convenes on 3 January; Magnier calls January and March critical."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade?",
+     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+    }
+   ],
+   "alt": "Illustration of a narrow sea strait with ships."
+  },
+  {
+   "id": "explain-lords",
+   "section": "world",
+   "front": false,
+   "rank": 31,
+   "art": "dome",
+   "at": "2026-12-18",
+   "type": "explainer",
+   "geo": {
+    "place": "London",
+    "lat": 51.5,
+    "lon": -0.12
+   },
+   "kicker": "UK · Explained",
+   "headline": "Explained: what the UK’s plan to scrap the House of Lords would change, and what must happen first",
+   "dek": "The Lords has had no hereditary members since this year; the plan would swap its appointed members for about 400 elected senators, but Parliament must still vote on it.",
+   "body": "The House of Lords is Parliament’s second chamber, with 792 sitting members, all of them appointed since the government abolished hereditary peerages this year, Al Jazeera reports. Its members include life peers, who were added in 1958, and 25 Church of England bishops.\n\nThe government wants to replace it with an elected Senate of the Nations and Regions of about 400 senators. The Commons would stay the main chamber and the Senate could still revise and amend bills.\n\nNothing changes yet. The government promises to table plans in 2027 and legislate before 2029, and Parliament and the King must both agree. Critics include the Lord Speaker, and Buckingham Palace has asked for more detail.",
+   "when": "Explainer, Fri 18 Dec",
+   "why": "It separates the proposal from the process, and shows who has objected so far.",
+   "keyPoints": [
+    "The Lords has 792 sitting members, all appointed, after hereditary peerages were abolished this year.",
+    "The plan: an elected Senate of about 400, chosen from party lists, with the Commons still the main chamber.",
+    "Plans are due in 2027, with legislation promised before 2029.",
+    "Objections so far come from the Lord Speaker and the Conservatives; Buckingham Palace is seeking more detail."
+   ],
+   "numbers": [
+    {
+     "v": "792",
+     "l": "sitting members of the Lords today"
+    },
+    {
+     "v": "~400",
+     "l": "senators in the proposed chamber"
+    },
+    {
+     "v": "1958",
+     "l": "year life peers were added, per Al Jazeera"
+    },
+    {
+     "v": "25 of 26",
+     "l": "bishops’ seats filled"
+    }
+   ],
+   "tags": [
+    "UK politics",
+    "House of Lords",
+    "Constitution"
+   ],
+   "related": [
+    "uk-lords"
+   ],
+   "full": [
+    "## What does the government propose?",
+    "Prime Minister Andy Burnham’s government wants to abolish the House of Lords and replace it with an elected “Senate of the Nations and Regions”. About 400 senators would be elected from lists drawn up by political parties. The Commons would remain the primary legislative chamber and the Senate would keep the power to revise and amend bills.",
+    "## Who sits in the Lords now?",
+    "There are 792 sitting members. The chamber was once entirely hereditary; life peers were added in 1958, and this year the government abolished hereditary peerages altogether, so all current members are appointed. Al Jazeera lists 244 Conservative, 232 Labour, 154 crossbench, 77 Liberal Democrat and 45 unaffiliated peers; Reform UK has none. The Church of England holds 26 reserved seats, 25 of them filled.",
+    "## Who has objected?",
+    "Lord Speaker Lord Forsyth of Drumlean called the plan a distraction and said a Senate could cost more and risk gridlock. Conservative leader Kemi Badenoch said, “If it ain’t broke, don’t fix it.” Buckingham Palace issued a rare statement saying it is seeking more detail on practicalities, including how the Lords’ experience would be protected.",
+    "## What happens next?",
+    "The government promises to table plans in 2027 and says it will legislate before 2029; the next general election is expected in August 2029. Parliament must pass the law and the King must give Royal Assent. Education Secretary Lucy Powell says the government will examine how to keep independent crossbench peers in a Senate. Al Jazeera says the issue ranks low among voters’ priorities."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: UK plans to abolish 700-year-old House of Lords: What happens next?",
+     "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+    }
+   ],
+   "alt": "Illustration of a parliament dome."
+  }
+ ],
+ "picks": [
+  "explain-blockade",
+  "asansol-mine",
+  "unifil-withdrawal",
+  "explain-lords",
+  "serbia-blasts"
+ ],
+ "quiz": [
+  {
+   "q": "How many UN Security Council members voted for the resolution on a phased UNIFIL withdrawal from Lebanon?",
+   "o": [
+    "13",
+    "15",
+    "9"
+   ],
+   "a": 0,
+   "why": "Thirteen voted in favour; Russia and China abstained, Al Jazeera reported.",
+   "id": "unifil-withdrawal"
+  },
+  {
+   "q": "How long a federal sentence did Luigi Mangione receive on Friday?",
+   "o": [
+    "Life",
+    "35 years and four months",
+    "25 years"
+   ],
+   "a": 1,
+   "why": "Judge Margaret Garnett handed down 35 years and four months; prosecutors had sought life.",
+   "id": "mangione"
+  },
+  {
+   "q": "What does the UK government want to replace the House of Lords with?",
+   "o": [
+    "A smaller elected Senate of the Nations and Regions",
+    "An all-hereditary chamber",
+    "A second House of Commons"
+   ],
+   "a": 0,
+   "why": "About 400 senators would be elected from party lists, Al Jazeera reported.",
+   "id": "uk-lords"
+  },
+  {
+   "q": "What was Serbia’s reported death toll from the Prva Iskra arms-factory explosions on Friday?",
+   "o": [
+    "14",
+    "16",
+    "48"
+   ],
+   "a": 1,
+   "why": "The Interior Ministry raised it from 14 to 16; 48 is the number pulled from the rubble.",
+   "id": "serbia-blasts"
+  },
+  {
+   "q": "What toll did a government bulletin, as reported by Ajker Patrika, give for the Asansol mine blast on Friday?",
+   "o": [
+    "36",
+    "42",
+    "57"
+   ],
+   "a": 1,
+   "why": "It reported six more bodies for a toll of 42; Thursday’s figure was 36, and I found no second report of 42.",
+   "id": "asansol-mine"
+  },
+  {
+   "q": "What did Iran’s Mohsen Rezaei say forces were ordered to do?",
+   "o": [
+    "Break the US blockade in stages",
+    "Reopen Hormuz to all ships",
+    "Withdraw from the Gulf"
+   ],
+   "a": 0,
+   "why": "He said they were to do so on a “predetermined timeline”, per Al Jazeera.",
+   "id": "iran-blockade"
+  }
+ ]
+}

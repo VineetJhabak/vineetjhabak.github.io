@@ -1,171 +1,64 @@
 {
-  "read": "2026-12-18",
+  "read": "2026-12-19",
   "leads": [
     {
       "n": "Al Jazeera",
       "c": "Qatar",
       "u": "https://www.aljazeera.com",
-      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
+      "how": "Front page read on 19 Dec 2026; the outlet’s RSS feed was refused by the fetch tool and not worked around, and item dates come from the article URLs",
       "items": [
         {
-          "t": "Iran attacks the most tankers in a single day since the war began",
-          "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-          "sid": "iran-war-tankers"
+          "t": "Iran says it seized nearly 500 smuggled weapons and accuses the US of arming dissidents",
+          "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+          "sid": "iran-blockade"
         },
         {
-          "t": "Live: eight oil tankers hit in Hormuz in a record single-day toll",
-          "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
-          "sid": "iran-war-tankers"
+          "t": "How long can the US hold out in Hormuz as Iran pushes back against the blockade?",
+          "u": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+          "sid": "explain-blockade"
         },
         {
-          "t": "US House rejects the $1.15 trillion defence bill for a third time",
-          "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time",
-          "sid": "ndaa-house"
+          "t": "Lebanon cautiously welcomes the UN resolution on a phased peacekeeper withdrawal",
+          "u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+          "sid": "unifil-withdrawal"
         },
         {
-          "t": "Nepal demands a probe after an Israeli attack kills UN peacekeepers in Syria",
-          "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria",
-          "sid": "syria-peacekeepers"
+          "t": "UK plans to abolish the 700-year-old House of Lords: what happens next",
+          "u": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
+          "sid": "uk-lords"
         },
         {
-          "t": "UN envoys demand Israel withdraw from Syria after the peacekeepers’ deaths",
-          "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
-          "sid": "syria-peacekeepers"
+          "t": "Luigi Mangione sentenced to more than 35 years",
+          "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing",
+          "sid": "mangione"
         },
         {
-          "t": "Report: US “most likely” broke war laws by housing troops in Gulf hotels",
-          "u": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report",
-          "sid": "amnesty-hotels"
+          "t": "Israel’s prime minister says the military will stay in Gaza ‘a very long time’",
+          "u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+          "sid": "gaza-eisenkot"
         },
         {
-          "t": "India and the EU sign a trade deal covering two billion people",
-          "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people"
+          "t": "Serbia raises the arms-factory explosion toll to 16",
+          "u": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people",
+          "sid": "serbia-blasts"
+        },
+        {
+          "t": "Peru mudslide death toll rises to 21",
+          "u": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
+          "sid": "peru-mudslide"
         }
       ]
     },
     {
-      "n": "The Times of Israel",
-      "c": "Israel",
-      "u": "https://www.timesofisrael.com",
-      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
+      "n": "Ajker Patrika",
+      "c": "Bangladesh",
+      "u": "https://www.ajkerpatrika.com",
+      "how": "One article opened on 19 Dec 2026; the outlet’s front page was not read",
       "items": [
         {
-          "t": "Iran reportedly hits at least eight oil tankers across the region within 24 hours",
-          "u": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/",
-          "sid": "iran-war-tankers"
-        },
-        {
-          "t": "Led by Russia and France, UN envoys demand Israel leave Syria after the strike on peacekeepers",
-          "u": "https://www.timesofisrael.com/led-by-russia-and-france-un-envoys-demand-israel-leave-syria-after-deadly-strike-on-peacekeepers/",
-          "sid": "syria-peacekeepers"
-        },
-        {
-          "t": "IDF halts artillery fire in the north until the fatal strike on a UN base is probed",
-          "u": "https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed/",
-          "sid": "syria-peacekeepers"
-        },
-        {
-          "t": "Nepal’s prime minister calls the Israeli strike that killed four peacekeepers “unacceptable”",
-          "u": "https://www.timesofisrael.com/liveblog_entry/nepal-pm-denounces-unacceptable-israeli-strike-that-killed-4-peacekeepers-in-syria",
-          "sid": "syria-peacekeepers"
-        }
-      ]
-    },
-    {
-      "n": "Arab News",
-      "c": "Saudi Arabia",
-      "u": "https://www.arabnews.com",
-      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
-      "items": [
-        {
-          "t": "Tanker sinks off Djibouti in an alleged Houthi attack",
-          "u": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747",
-          "sid": "iran-war-tankers"
-        },
-        {
-          "t": "Iran hits at least eight oil tankers in a day, sources say",
-          "u": "https://www.arabnews.com/middle-east/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-3016815",
-          "sid": "iran-war-tankers"
-        },
-        {
-          "t": "Seven missing after a ship blaze off Djibouti as India condemns the attack",
-          "u": "https://www.arabnews.com/world/seven-missing-after-ship-blaze-off-djibouti-india-condemns-attack-3016842",
-          "sid": "iran-war-tankers"
-        },
-        {
-          "t": "Coalition says Houthi drones and missiles launched toward Saudi Arabia were intercepted",
-          "u": "https://www.arabnews.com/saudi-arabia/houthi-drones-missiles-launched-toward-saudi-arabia-intercepted-coalition-says-3016877"
-        }
-      ]
-    },
-    {
-      "n": "Gulf News",
-      "c": "United Arab Emirates",
-      "u": "https://gulfnews.com",
-      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
-      "items": [
-        {
-          "t": "Saudi Arabia intercepts Houthi missiles as drone attacks hit tankers in Iraqi waters",
-          "u": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-drone-attacks-hit-tankers-off-iraq-1.500786798",
-          "sid": "iran-war-tankers"
-        },
-        {
-          "t": "UAE residents’ update: tanker attacks, an Iran warning and the economic impact of the conflict",
-          "u": "https://gulfnews.com/world/mena/uae-residents-update-tanker-attacks-iran-warning-and-economic-impact-of-middle-east-conflict-1.500787780",
-          "sid": "iran-war-tankers"
-        }
-      ]
-    },
-    {
-      "n": "The Moscow Times",
-      "c": "Russia",
-      "u": "https://www.themoscowtimes.com",
-      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
-      "items": [
-        {
-          "t": "Reversing course, the Kremlin says the holiday ceasefire includes the Black Sea",
-          "u": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
-          "at": "2026-12-17T16:49:00Z",
-          "sid": "ukraine-ceasefire"
-        }
-      ]
-    },
-    {
-      "n": "The Tribune",
-      "c": "India",
-      "u": "https://www.tribuneindia.com",
-      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
-      "items": [
-        {
-          "t": "Bengal coal mine blast: 15 more bodies found, toll rises to 33 as rescuers advance",
-          "u": "https://www.tribuneindia.com/news/india/bengal-coal-mine-blast-15-more-bodies-found-toll-rises-to-33/",
+          "t": "West Bengal coal mine explosion: toll reported at 42 as rescue continues",
+          "u": "https://www.ajkerpatrika.com/en/world/india/ajp26ngb510jo",
           "sid": "asansol-mine"
-        }
-      ]
-    },
-    {
-      "n": "Deccan Herald",
-      "c": "India",
-      "u": "https://www.deccanherald.com",
-      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
-      "items": [
-        {
-          "t": "Bengal mine blast: toll 36 as families await DNA results",
-          "u": "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-toll-36-families-await-dna-results-for-identification-4258445",
-          "at": "2026-12-17T23:39:00+05:30",
-          "sid": "asansol-mine"
-        },
-        {
-          "t": "India plans a 350 kmph indigenous bullet train as the first 280 kmph sets near completion",
-          "u": "https://deccanherald.com/india/india-plans-350-kmph-indigenous-bullet-train-as-first-280-kmph-sets-near-completion-4258253",
-          "at": "2026-12-17T19:38:00+05:30",
-          "sid": "bullet-train"
-        },
-        {
-          "t": "Evening brief: Rahul Gandhi says the interim US trade deal was signed under pressure",
-          "u": "https://www.deccanherald.com/india/dh-evening-brief-sec-proposes-two-schedules-for-gba-polls-says-68-days-needed-rahul-gandhi-says-trump-has-modis-janampatri-trade-deal-signed-under-pressure-4257994",
-          "at": "2026-12-17T18:14:00+05:30",
-          "sid": "india-us-deal"
         }
       ]
     },
@@ -173,68 +66,107 @@
       "n": "ABC News",
       "c": "Australia",
       "u": "https://www.abc.net.au/news",
-      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
+      "how": "Headlines seen in web-search results and one page opened on 19 Dec 2026 (the outlet’s own front page was not read)",
       "items": [
         {
-          "t": "Starc limps through to stumps as New Zealand bat all day at Adelaide Oval",
-          "u": "https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462",
+          "t": "Australia backs Mitchell Starc despite an injury scare in the second Test at Adelaide Oval",
+          "u": "https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876",
+          "sid": "aus-nz-test"
+        },
+        {
+          "t": "Travis Head paces Australia’s reply as Steve Smith’s catch lights up the second Test",
+          "u": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
           "sid": "aus-nz-test"
         }
       ]
     },
     {
-      "n": "1News",
-      "c": "New Zealand",
-      "u": "https://www.1news.co.nz",
-      "how": "Headlines seen in web-search results and pages opened on 18 Dec 2026 (the outlet’s public feed could not be fetched)",
+      "n": "The Moscow Times",
+      "c": "Russia",
+      "u": "https://www.themoscowtimes.com",
+      "how": "Headline seen in web-search results on 19 Dec 2026 (the outlet’s own pages were not read)",
       "items": [
         {
-          "t": "Black Caps make a strong start before an Australian burst jolts day one of the second Test",
-          "u": "https://www.1news.co.nz/2026/12/18/black-caps-make-strong-start-before-aussie-burst-jolts-day-1-of-2nd-test/",
+          "t": "Reversing course, the Kremlin says the holiday ceasefire includes the Black Sea",
+          "u": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
+          "sid": "ukraine-ceasefire"
+        }
+      ]
+    },
+    {
+      "n": "Ukrainska Pravda",
+      "c": "Ukraine",
+      "u": "https://www.pravda.com.ua",
+      "how": "Headline seen in web-search results on 19 Dec 2026 (the outlet’s own pages were not read)",
+      "items": [
+        {
+          "t": "The Kremlin first says the Christmas and New Year ceasefires do not extend to the Black Sea",
+          "u": "https://www.pravda.com.ua/eng/news/2026/12/17/8068179/",
+          "sid": "ukraine-ceasefire"
+        }
+      ]
+    },
+    {
+      "n": "Hawaii Tribune-Herald (AP)",
+      "c": "United States",
+      "u": "https://www.hawaiitribune-herald.com",
+      "how": "One AP report opened on 19 Dec 2026; the outlet’s front page was not read",
+      "items": [
+        {
+          "t": "Russia says its holiday ceasefires with Ukraine will extend to the Black Sea",
+          "u": "https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea/",
+          "sid": "ukraine-ceasefire"
+        }
+      ]
+    },
+    {
+      "n": "WRAL (AP)",
+      "c": "United States",
+      "u": "https://www.wral.com",
+      "how": "One AP report opened on 19 Dec 2026; the outlet’s front page was not read",
+      "items": [
+        {
+          "t": "Steve Smith takes a diving catch as Starc strikes early on day two against New Zealand",
+          "u": "https://www.wral.com/news/ap/61a1b-steve-smith-takes-a-diving-catch-as-starc-strikes-early-on-day-2-against-new-zealand/",
           "sid": "aus-nz-test"
+        }
+      ]
+    },
+    {
+      "n": "Cricket Addictor",
+      "c": "India",
+      "u": "https://cricketaddictor.com",
+      "how": "One live-score page opened on 19 Dec 2026",
+      "items": [
+        {
+          "t": "Live page for the third India–Sri Lanka ODI, showing the match as scheduled",
+          "u": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-3rd-odi-ind-vs-sl-2026/",
+          "sid": "india-sl-odi"
         }
       ]
     }
   ],
   "coverage": [
     {
-      "t": "Iran reportedly hits at least eight tankers in a day",
-      "sid": "iran-war-tankers",
+      "t": "Kremlin: the holiday ceasefire and the Black Sea",
+      "sid": "ukraine-ceasefire",
       "o": [
         {
-          "n": "Al Jazeera",
-          "c": "Qatar"
+          "n": "The Moscow Times",
+          "c": "Russia"
         },
         {
-          "n": "The Times of Israel",
-          "c": "Israel"
+          "n": "Ukrainska Pravda",
+          "c": "Ukraine"
         },
         {
-          "n": "Arab News",
-          "c": "Saudi Arabia"
-        },
-        {
-          "n": "Gulf News",
-          "c": "United Arab Emirates"
+          "n": "Hawaii Tribune-Herald (AP)",
+          "c": "United States"
         }
       ]
     },
     {
-      "t": "UN envoys press Israel to leave southern Syria after the peacekeepers’ deaths",
-      "sid": "syria-peacekeepers",
-      "o": [
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        },
-        {
-          "n": "The Times of Israel",
-          "c": "Israel"
-        }
-      ]
-    },
-    {
-      "t": "New Zealand 240-4 on day one of the Adelaide Test",
+      "t": "Starc and New Zealand’s innings on day two in Adelaide",
       "sid": "aus-nz-test",
       "o": [
         {
@@ -242,8 +174,8 @@
           "c": "Australia"
         },
         {
-          "n": "1News",
-          "c": "New Zealand"
+          "n": "WRAL (AP)",
+          "c": "United States"
         }
       ]
     }

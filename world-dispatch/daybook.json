@@ -2187,36 +2187,114 @@
      }
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "sec": "world",
+     "t": "Iran says it has begun breaking the US blockade; UKMTO counts 10 attacks on ships since Sunday",
+     "x": "Eight were on oil tankers. Trump calls the blockade the most effective in history and says he is no longer seeking a deal. Iran’s claim of nearly 500 seized weapons is unverified.",
+     "id": "iran-blockade",
+     "s": {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "UN Security Council backs a phased UNIFIL withdrawal from Lebanon, 13 votes in favour",
+     "x": "Russia and China abstained. UNIFIL keeps limited duties while it leaves; the Council is to decide on future support by the end of March. Hezbollah criticised the text.",
+     "id": "unifil-withdrawal",
+     "s": {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal"
+     }
+    },
+    {
+     "sec": "india",
+     "t": "Asansol mine blast: a government bulletin puts the toll at 42 on the sixth day of rescue",
+     "x": "Reported by Ajker Patrika citing NDTV; I found no second report. Thursday’s figure was 36. Preliminary assessments point to methane as the trigger.",
+     "id": "asansol-mine",
+     "s": {
+      "n": "Ajker Patrika",
+      "u": "https://www.ajkerpatrika.com/en/world/india/ajp26ngb510jo"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "Trump says Congress must pass a defence bill so he can “finish the job” with Iran",
+     "x": "The compromise bill carries no Iran-war limits. The House rejected the rule to bring it up 197–224 on 10 December; Trump has said he would have to veto a bill that restricts action on Iran.",
+     "id": "defence-bill",
+     "s": {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "UK government plans to replace the House of Lords with an elected Senate of about 400",
+     "x": "Lord Speaker Lord Forsyth called it a distraction; Buckingham Palace says it is seeking more detail. Plans are due in 2027, with legislation promised before 2029.",
+     "id": "uk-lords",
+     "s": {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "Luigi Mangione sentenced to 35 years and four months on federal charges",
+     "x": "Prosecutors had sought life; his lawyers asked for no more than 25 years. A New York state murder trial is set to begin on 9 February.",
+     "id": "mangione",
+     "s": {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "Serbia raises the arms-factory explosion toll at Baric to 16; cause unknown",
+     "x": "About 6,000 residents were evacuated and nearly 80 European experts are being sent to check for contamination. The Commission pledged €60 million.",
+     "id": "serbia-blasts",
+     "s": {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people"
+     }
+    },
+    {
+     "sec": "world",
+     "t": "Israel’s new prime minister Eisenkot says troops will stay in Gaza “a very long time”",
+     "x": "He said Hamas’s capabilities should be destroyed within 18 months. Civil defence told AFP a strike in Gaza City killed two children on Friday.",
+     "id": "gaza-eisenkot",
+     "s": {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+     }
+    },
+    {
+     "sec": "markets",
+     "t": "Nifty up 0.27% and Sensex 0.08% as pharma and banks gain and Nifty IT rebounds about 1%",
+     "x": "The Bank Nifty rose 0.52% to 63,909.60. Gold fell 1.46% to $3,663.40 and the rupee ended at 92.31 per dollar.",
+     "id": "india-markets",
+     "s": {
+      "n": "InvestSights",
+      "u": "https://investsights.in"
+     }
+    },
+    {
+     "sec": "sports",
+     "t": "New Zealand all out for 384 in Adelaide; Starc 3-73, Swepson 3-93",
+     "x": "Jacob Duffy made 63. Steve Smith’s diving catch removed Daryl Mitchell early on day two. ABC says Starc’s day-one scare was cramp.",
+     "id": "aus-nz-test",
+     "s": {
+      "n": "AP (via WRAL)",
+      "u": "https://www.wral.com/news/ap/61a1b-steve-smith-takes-a-diving-catch-as-starc-strikes-early-on-day-2-against-new-zealand/"
+     }
+    }
+   ]
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-18",
-   "t": "Minutes of the Reserve Bank’s rate meeting",
-   "x": "Minutes of the meeting that ended on 4 December.",
-   "sec": "business",
-   "id": "india-markets"
-  },
-  {
-   "date": "2026-12-18",
-   "t": "Bank of Japan rate decision",
-   "x": "A quarter-point rise is expected.",
-   "sec": "business",
-   "id": "india-markets"
-  },
-  {
-   "date": "2026-12-18",
-   "t": "Royal commission reports after the Bondi attack",
-   "x": "The Royal Commission into Antisemitism and Social Cohesion is due to report.",
-   "sec": "world"
-  },
-  {
-   "date": "2026-12-18",
-   "t": "Australia v New Zealand, second Test, day two",
-   "x": "New Zealand resume at 240-4 at Adelaide Oval; the match is scheduled to run to 21 December.",
-   "sec": "sports",
-   "id": "aus-nz-test"
-  },
   {
    "date": "2026-12-19",
    "t": "India v Sri Lanka, third and deciding ODI",
@@ -2234,7 +2312,8 @@
    "date": "2026-12-21",
    "t": "Parliament’s winter session opens",
    "x": "The session is scheduled to run from 21 to 30 December.",
-   "sec": "india"
+   "sec": "india",
+   "id": "parliament-session"
   },
   {
    "date": "2026-12-21",
@@ -2283,6 +2362,13 @@
    "sec": "world"
   },
   {
+   "date": "2026-12-31",
+   "t": "UNIFIL’s current mandate runs out",
+   "x": "An August 2025 resolution set the end of 2026 as the mandate’s expiry and the end of 2027 for the withdrawal to finish, per Al Jazeera.",
+   "sec": "world",
+   "id": "unifil-withdrawal"
+  },
+  {
    "date": "2027-01-01",
    "t": "Iran’s Hormuz ban on ships calling at Israeli ports would start",
    "x": "Announced for up to 24 months by Iran’s Gulf Strait Authority; the US and Israel had not responded.",
@@ -2292,7 +2378,8 @@
    "date": "2027-01-03",
    "t": "New US Congress convenes",
    "x": "Senate Democratic leader Schumer has said Democrats will act on the Iran war after this date.",
-   "sec": "world"
+   "sec": "world",
+   "id": "defence-bill"
   },
   {
    "date": "2027-01-05",
@@ -2340,10 +2427,24 @@
    "id": "india-us-deal"
   },
   {
+   "date": "2027-02-09",
+   "t": "Mangione’s New York state murder trial due to begin",
+   "x": "His lawyers have said they could appeal a ruling that rejected his double-jeopardy challenge.",
+   "sec": "world",
+   "id": "mangione"
+  },
+  {
    "date": "2027-03-19",
    "t": "US government funding runs out",
    "x": "The deadline set by the stopgap signed on 12 December.",
    "sec": "world"
+  },
+  {
+   "date": "2027-03-31",
+   "t": "Security Council due to decide on future support for Lebanon",
+   "x": "The resolution adopted on 18 December asks for a decision by the end of March on future international support arrangements.",
+   "sec": "world",
+   "id": "unifil-withdrawal"
   }
  ]
 }

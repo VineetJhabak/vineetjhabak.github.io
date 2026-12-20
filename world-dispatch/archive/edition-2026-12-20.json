@@ -1,0 +1,2454 @@
+{
+ "schema": 2,
+ "generatedAt": "2026-12-20T01:45:45Z",
+ "editionLabel": "Vol. I · No. 20 · Sunday, 20 December 2026",
+ "stampLabel": "Morning edition · compiled Sun 20 Dec 2026, 7:15 am IST · markets as of the 18 Dec close (Indian exchanges were shut at the weekend); AP election counts not refreshed for this edition, so it carries no AP vote counts",
+ "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
+ "config": {
+  "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
+ },
+ "ticker": [
+  {
+   "l": "NIFTY",
+   "v": "25,728.55",
+   "c": 0.27
+  },
+  {
+   "l": "SENSEX",
+   "v": "83,654.40",
+   "c": 0.08
+  },
+  {
+   "l": "BANK NIFTY",
+   "v": "63,909.60",
+   "c": 0.52
+  },
+  {
+   "l": "GOLD",
+   "v": "$3,677.90",
+   "c": -1.07
+  },
+  {
+   "l": "CRUDE",
+   "v": "$80.69",
+   "c": 0.05
+  },
+  {
+   "l": "USD/INR",
+   "v": "92.30",
+   "c": 0.01
+  }
+ ],
+ "markets": {
+  "indices": [
+   {
+    "name": "NIFTY 50",
+    "value": 25728.55,
+    "change_percent": 0.27,
+    "points_change": 68.3,
+    "open": 25709.6,
+    "day_high": 25819.6,
+    "day_low": 25543.3,
+    "previous_close": 25660.25
+   },
+   {
+    "name": "SENSEX",
+    "value": 83654.4,
+    "change_percent": 0.08,
+    "points_change": 67.85,
+    "open": 83694.27,
+    "day_high": 83987.3,
+    "day_low": 83170.22,
+    "previous_close": 83586.55
+   },
+   {
+    "name": "BANK NIFTY",
+    "value": 63909.6,
+    "change_percent": 0.52,
+    "points_change": 329.85,
+    "open": 63697.2,
+    "day_high": 64037,
+    "day_low": 63229,
+    "previous_close": 63579.75
+   }
+  ],
+  "psychology": {
+   "bull_pct": 47.4,
+   "bear_pct": 52.6,
+   "score": 54.9,
+   "label": "Neutral"
+  },
+  "movers": {
+   "gainers": [
+    {
+     "name": "BSE Ltd",
+     "price": 4317.1,
+     "change": 9.21
+    },
+    {
+     "name": "Urban Company",
+     "price": 207.4,
+     "change": 8.39
+    },
+    {
+     "name": "Graphite India",
+     "price": 868,
+     "change": 8.22
+    },
+    {
+     "name": "Doms Industries",
+     "price": 2560,
+     "change": 7.57
+    },
+    {
+     "name": "City Union Bank",
+     "price": 209,
+     "change": 7.57
+    }
+   ],
+   "losers": [
+    {
+     "name": "Choice International",
+     "price": 389,
+     "change": -49.69
+    },
+    {
+     "name": "Waaree Energies",
+     "price": 2119,
+     "change": -8.28
+    },
+    {
+     "name": "Premier Energies",
+     "price": 730,
+     "change": -7.22
+    },
+    {
+     "name": "Vedanta Oil & Gas",
+     "price": 26.25,
+     "change": -6.42
+    },
+    {
+     "name": "Emmvee Photovoltaic",
+     "price": 227.7,
+     "change": -4.73
+    }
+   ]
+  },
+  "commodities": [
+   {
+    "name": "Gold",
+    "unit": "per ounce",
+    "prefix": "$",
+    "price": 3677.9,
+    "change": -1.07
+   },
+   {
+    "name": "Silver",
+    "unit": "per ounce",
+    "prefix": "$",
+    "price": 43.14,
+    "change": -1.02
+   },
+   {
+    "name": "Crude oil",
+    "unit": "per barrel",
+    "prefix": "$",
+    "price": 80.69,
+    "change": 0.05
+   },
+   {
+    "name": "Natural gas",
+    "unit": "per MMBtu",
+    "prefix": "$",
+    "price": 3.57,
+    "change": -1.63
+   },
+   {
+    "name": "Copper",
+    "unit": "per lb",
+    "prefix": "$",
+    "price": 5.45,
+    "change": 0
+   },
+   {
+    "name": "USD/INR",
+    "unit": "rupees per dollar",
+    "prefix": "₹",
+    "price": 92.3,
+    "change": 0.01
+   }
+  ],
+  "note": "Source: InvestSights data feed, Friday 18 December close, read Sunday 20 December; Indian exchanges did not trade at the weekend. Movers are from the Nifty 500. Commodity readings are that feed’s, were revised from those in Saturday’s edition, and can differ from official settlements. Descriptive data, not investment advice."
+ },
+ "scoreboard": {
+  "leagues": [
+   {
+    "name": "Cricket",
+    "lines": [
+     {
+      "head": "India v Sri Lanka, 3rd ODI, Ahmedabad",
+      "sub": "India won by 9 wickets with 16 balls left and took the series 2-1 · Sri Lanka 311-5 (Mendis 108, Shanaka 79*) · India 314-1 in 47.2 overs (Gill 172*, Kohli 107*) · Gill player of the match, Rohit Sharma player of the series · one outlet gave India’s total as 312-1"
+     },
+     {
+      "head": "Australia v New Zealand, 2nd Test, Adelaide",
+      "sub": "Day 3, Sat 19 Dec: Australia 363 all out (Head 151, Inglis 99), 21 behind New Zealand’s 384 · Nathan Smith 5-45, Rae 4-64 · New Zealand 25-0 at stumps (Latham 14*, Conway 10*), lead 46 · day 4 is Sun 20 Dec, start time not found · scheduled to Mon 21 Dec"
+     },
+     {
+      "head": "Big Bash League, Sydney Thunder v Sydney Sixers, SCG",
+      "sub": "Sat 19 Dec: rain cut it to 17 overs · Thunder 163-6, Sixers 163-7 chasing 169 (DLS) · Thunder won by 5 runs · Perth Scorchers v Hobart Hurricanes is listed for 4:15 pm local today (about 1:45 pm IST if that is Perth time)"
+     }
+    ]
+   },
+   {
+    "name": "Premier League",
+    "rows": [
+     {
+      "a": "Brentford",
+      "as": 1,
+      "b": "Newcastle United",
+      "bs": 4,
+      "meta": "Result as listed · Sat 19 Dec"
+     },
+     {
+      "a": "Manchester City",
+      "as": 2,
+      "b": "Hull City",
+      "bs": 1,
+      "meta": "Result as listed · Sat 19 Dec"
+     },
+     {
+      "a": "Liverpool",
+      "as": 2,
+      "b": "Tottenham Hotspur",
+      "bs": 1,
+      "meta": "Result as listed · Sat 19 Dec"
+     },
+     {
+      "a": "Leeds United",
+      "as": 3,
+      "b": "Fulham",
+      "bs": 0,
+      "meta": "Result as listed · Sat 19 Dec"
+     },
+     {
+      "a": "AFC Bournemouth",
+      "as": 1,
+      "b": "Coventry City",
+      "bs": 1,
+      "meta": "Result as listed · Sat 19 Dec"
+     }
+    ],
+    "lines": [
+     {
+      "head": "Today (Sun 20 Dec, IST)",
+      "sub": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton 7:30 pm · Arsenal v Manchester United 10 pm · Chelsea v Aston Villa 1:30 am Tue"
+     },
+     {
+      "head": "Table",
+      "sub": "Arsenal 34 pts (15 games), Manchester City 31 (16), Liverpool 29 (16), Brighton 27 (15), Leeds 27 (16), Brentford 25 (16), per a table updated Sat evening"
+     }
+    ]
+   },
+   {
+    "name": "Carabao Cup",
+    "lines": [
+     {
+      "head": "Semi-finals, drawn Thu 17 Dec",
+      "sub": "Everton v Manchester City (City away first) and Liverpool v Crystal Palace · first legs the week of 11 Jan, second legs the week of 1 Feb, exact dates not confirmed · final at Wembley, Sun 21 Mar"
+     }
+    ]
+   },
+   {
+    "name": "Bundesliga",
+    "rows": [
+     {
+      "a": "Bayern Munich",
+      "as": 2,
+      "b": "Werder Bremen",
+      "bs": 0,
+      "meta": "Full time · Fri 18 Dec (Diaz, Upamecano)"
+     }
+    ],
+    "lines": [
+     {
+      "head": "Saturday, scores only from a club-site table with a blank status column",
+      "sub": "Leverkusen 4-1 Frankfurt · Leipzig 2-0 Dortmund · Mainz 2-2 Köln · Augsburg 3-2 Paderborn · Elversberg 1-1 Hamburg"
+     }
+    ]
+   }
+  ],
+  "note": "Football lists the home side first. Scores come from web sources and may be revised. All times IST unless marked. I found no La Liga, Serie A, Ligue 1, NFL or NBA results for 18–19 December, so none are listed."
+ },
+ "stories": [
+  {
+   "art": "strait",
+   "geo": {
+    "place": "Strait of Hormuz",
+    "lat": 26.57,
+    "lon": 56.25
+   },
+   "alt": "Illustration of a narrow sea strait with ships.",
+   "id": "iran-blockade",
+   "section": "world",
+   "front": true,
+   "rank": 1,
+   "at": "2026-12-19",
+   "kicker": "World · Iran war",
+   "headline": "Iran’s Guards claim four more tankers exploded around Hormuz on Saturday; the claims are unverified",
+   "dek": "Reuters counted at least eight tankers hit in one day earlier this week, but nothing independent yet confirms Saturday’s four, and I found no new US military statement.",
+   "body": "Iran’s Revolutionary Guards say four more tankers exploded or caught fire around the Strait of Hormuz on Saturday, two of them after hitting mines, The Defense Post reports. No ships were named and no casualties given, and the report says the claims cannot be independently verified. Iran’s regular navy separately said two tankers hit mines on Friday night after entering a prohibited zone with their navigation systems off.\n\nEarlier in the week Reuters counted at least eight tankers hit in 24 hours, the worst single day of the war, and UKMTO has logged 93 attacks in three months. Iran said it would pause strait shipping from Saturday evening to Sunday morning because of storms.\n\nCorrection: Saturday’s edition presented Donald Trump’s “no deal” remark as new; a report dated 2 December carries it.",
+   "when": "Fri 18 – Sat 19 Dec, Gulf region",
+   "why": "The blockade and the attacks on shipping decide whether Gulf oil keeps flowing and whether any deal is possible.",
+   "keyPoints": [
+    "The Guards claim four tankers exploded or burned around Hormuz on Saturday, two after hitting mines; no ships were named and The Defense Post says the claims cannot be verified.",
+    "Iran’s navy says two tankers hit mines on Friday night after entering a prohibited zone with navigation systems off.",
+    "Reuters counted at least eight tankers hit in 24 hours this week; UKMTO has logged 93 attacks in three months, 33 in the past month.",
+    "The tanker Lilac caught fire off Djibouti: 19 rescued, seven missing; nobody has claimed the attack.",
+    "Trump’s “not looking for an agreement” remark is dated 2 December, not this week."
+   ],
+   "numbers": [
+    {
+     "v": "4",
+     "l": "tankers the Guards say exploded or burned on Saturday (unverified)"
+    },
+    {
+     "v": "8+",
+     "l": "tankers hit in 24 hours earlier this week, per Reuters’ sources"
+    },
+    {
+     "v": "93",
+     "l": "attacks logged by UKMTO in three months, 33 in the past month"
+    },
+    {
+     "v": "7",
+     "l": "people missing from the tanker Lilac off Djibouti"
+    }
+   ],
+   "developing": true,
+   "short": "Four more tankers claimed hit",
+   "know": [
+    "Reuters’ sources counted at least eight tankers hit in one day this week, the most since the war began.",
+    "UKMTO has logged 93 attacks in three months.",
+    "The Guards say four more tankers blew up on Saturday; Iran’s navy says two hit mines on Friday night."
+   ],
+   "unknown": [
+    "Whether Saturday’s explosions happened as the Guards say, and which ships were involved.",
+    "Who attacked the Lilac; the Houthis are suspected but no group has claimed it.",
+    "How much traffic is moving through the strait; the sources I read disagree."
+   ],
+   "next": [
+    {
+     "d": "3 Jan",
+     "t": "A new US Congress convenes"
+    },
+    {
+     "d": "19 Mar",
+     "t": "US stopgap funding for most of government runs out"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Attacks on ships",
+     "max": 100,
+     "items": [
+      {
+       "l": "UKMTO, past three months",
+       "v": 93,
+       "t": "93"
+      },
+      {
+       "l": "UKMTO, past month",
+       "v": 33,
+       "t": "33"
+      },
+      {
+       "l": "Tankers hit in one day (Reuters)",
+       "v": 8,
+       "t": "8+"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Iran war",
+    "Shipping",
+    "Hormuz",
+    "US Navy"
+   ],
+   "related": [
+    "explain-blockade",
+    "defence-bill"
+   ],
+   "full": [
+    "Iran’s Revolutionary Guards say four more tankers exploded or caught fire around the Strait of Hormuz on Saturday. The claim has not been independently verified, and I found no new statement from the US military dated 19 or 20 December.",
+    "## What Iran says",
+    "According to The Defense Post, which relayed the Guards’ account, two tankers hit mines early on Saturday, one north of Ghanam Island and one in the eastern strait, and were abandoned burning. Two more blew up during ship-to-ship transfers east of the strait. The Guards named no vessels and gave no casualty figures, and said their response would have “no geographic limits”. Iran’s regular navy separately said two tankers hit mines on Friday night after entering a prohibited zone with their navigation systems switched off. Anadolu reported that Iran suspended strait shipping from Saturday evening until Sunday morning because of storms.",
+    "## What outside sources count",
+    "- Reuters, citing maritime-security sources, reported on Thursday that Iran hit at least eight oil tankers in 24 hours, the most in a single day since the war began in February. Attacks hit tankers near Basra in Iraq, off Fujairah in the UAE and in the strait.",
+    "- The tanker Lilac caught fire off Djibouti on Wednesday evening. Nineteen people were rescued and seven were missing, out of 26 aboard. Nobody has claimed the attack; a Houthi link is suspicion only.",
+    "- Al Jazeera, citing UKMTO, reports 93 attacks in three months, 33 of them in the past month.",
+    "## The politics",
+    "Trump’s line that the US is “not looking for an agreement in any way, shape, or form” was reported by News of Bahrain on 2 December, so it is not a new development. Saturday’s edition presented it as one, and that was wrong. Two aggregator pages say Iran’s foreign minister, Abbas Araghchi, has said no serious negotiating process is under way; I could not find that on a primary outlet. Gulf News’s live blog reports new US sanctions on Iran’s oil and petrochemical trade on 18 December and a meeting of eight foreign ministers in Berlin about Hormuz that day. It also reports Houthi claims of strikes on Saudi power stations in Jazan, which I could not verify.",
+    "## What is not known",
+    "Whether Saturday’s explosions happened as the Guards say, which ships were involved, who attacked the Lilac, and how much traffic is moving through the strait: the sources I read disagree on how far it has recovered."
+   ],
+   "sources": [
+    {
+     "name": "The Defense Post: Iran’s Guards say four more tankers exploded in Hormuz in one day",
+     "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
+    },
+    {
+     "name": "Ynetnews (Reuters): Iran strikes 8 oil tankers in 24 hours in biggest single-day assault on shipping since war",
+     "url": "https://www.ynetnews.com/article/bytct911b7g"
+    },
+    {
+     "name": "Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade?",
+     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+    },
+    {
+     "name": "News of Bahrain: Trump says US is no longer seeking an agreement with Iran",
+     "url": "https://www.newsofbahrain.com/en/article/trump-says-us-is-no-longer-seeking-an-agreement-with-iran.md"
+    },
+    {
+     "name": "Gulf News: Middle East war live, US tightens sanctions on Iran as Houthis target Saudi energy facilities",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    }
+   ]
+  },
+  {
+   "art": "ribbon",
+   "geo": {
+    "place": "Baric, near Belgrade",
+    "lat": 44.65,
+    "lon": 20.42
+   },
+   "alt": "Illustration of a ribbon of mourning.",
+   "id": "serbia-blasts",
+   "section": "world",
+   "front": true,
+   "rank": 2,
+   "at": "2026-12-20",
+   "kicker": "World · Serbia",
+   "headline": "US intelligence reportedly blames Russia’s GRU for the Serbian arms-factory blasts; Serbia says the cause is still undetermined",
+   "dek": "The New York Times report is unconfirmed by Serbia and called preliminary by two US officials; the death toll stands at 16 and a Eurojust team is due on Monday.",
+   "body": "The New York Times reported on Saturday that US intelligence assesses Russia’s military intelligence service, the GRU, was behind the 12 December explosions at the Prva Iskra arms factory in Baric. Two senior US officials told Radio Free Europe/Radio Liberty the assessment is preliminary and has been shared with European allies.\n\nSerbia has not confirmed it. Officially the cause is undetermined, and the defence minister says sabotage is not ruled out. Moscow’s ambassador earlier called talk of Russian involvement “an absolute lie”.\n\nSerbia’s government puts the death toll at 16, with 48 people pulled from the rubble; N1 reports more than 1,700 injured. Eurojust is due to send its first rapid-response team on Monday. No arrests have been reported.",
+   "when": "Sat 19 – Sun 20 Dec, Baric, Serbia",
+   "why": "If the attribution holds, a deadly explosion at a major explosives plant would be a Russian act against a European country; for now it is an unconfirmed intelligence assessment.",
+   "keyPoints": [
+    "The New York Times reports US intelligence assesses Russia’s GRU was behind the 12 December blasts; two US officials call the assessment preliminary.",
+    "Serbia’s official position is that the cause is undetermined; the defence minister says sabotage is not ruled out.",
+    "The government toll is 16 dead and 48 pulled from the rubble; some outlets still print 14.",
+    "Eurojust’s first rapid-response mission, three prosecutors and two experts, is due on Monday 21 December."
+   ],
+   "numbers": [
+    {
+     "v": "16",
+     "l": "dead, per the Serbian government’s latest count"
+    },
+    {
+     "v": "48",
+     "l": "people pulled from the rubble"
+    },
+    {
+     "v": "1,700+",
+     "l": "injured, per N1"
+    },
+    {
+     "v": "5",
+     "l": "Eurojust staff in the first rapid-response team: three prosecutors, two experts"
+    }
+   ],
+   "developing": true,
+   "short": "US intelligence blames GRU, reportedly",
+   "know": [
+    "Two senior US officials told RFE/RL the GRU assessment exists and is preliminary.",
+    "Serbian authorities have not named a cause; an organised-crime prosecutor opened the investigation on 17 December.",
+    "The toll is 16, with 48 people pulled from the rubble."
+   ],
+   "unknown": [
+    "Whether the GRU assessment is right; the sources are anonymous officials and Serbia has not commented on it.",
+    "The physical cause of the blasts.",
+    "Whether anyone has been arrested; I found no report of one."
+   ],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Eurojust’s first rapid-response mission is due to begin work in Serbia"
+    }
+   ],
+   "tags": [
+    "Serbia",
+    "Russia",
+    "Intelligence",
+    "Explosions"
+   ],
+   "related": [],
+   "full": [
+    "US intelligence reportedly assesses that Russia’s military intelligence service, the GRU, was behind the explosions that destroyed part of the Prva Iskra arms factory in Baric on 12 December. The report is unconfirmed by Serbia, and officially the cause has not been determined.",
+    "## The report",
+    "The New York Times reported on Saturday, citing American and allied intelligence officials, that US intelligence assesses the GRU was responsible. Two senior US officials confirmed to Radio Free Europe/Radio Liberty that the assessment exists, called it preliminary and said it has been shared with European allies. The White House did not immediately respond to the outlet, and Serbia’s foreign ministry had not answered its request for comment. Moscow’s ambassador to Serbia said earlier that talk of Russian involvement was “an absolute lie”; I found no Kremlin response to the New York Times report itself.",
+    "## What Serbia says",
+    "Serbian authorities declined to comment on the report. Defence Minister Gasic says sabotage is not ruled out, and the factory’s director said only lightning or sabotage could explain the blasts, N1 reports. An organised-crime prosecutor opened the investigation on 17 December, according to Vreme.",
+    "## The toll",
+    "A Serbian government release puts the dead at 16, with 48 people pulled from the rubble, Business Standard and N1 report; N1 says more than 1,700 were injured. Some US outlets still print 14 dead, an older figure.",
+    "## Outside help",
+    "Eurojust is sending its first rapid-response mission, three prosecutors and two experts, due on Monday 21 December, N1 reports. The UK and US have offered help, including from the FBI.",
+    "## What is not known",
+    "Whether the GRU assessment is correct, what physically caused the explosions, and whether anyone has been detained."
+   ],
+   "sources": [
+    {
+     "name": "RFE/RL: US intelligence assesses Russia’s GRU behind Serbian explosives plant blasts",
+     "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+    },
+    {
+     "name": "Vreme: New York Times says GRU responsible for explosions in Baric",
+     "url": "https://vreme.com/en/vesti/njujork-tajms-gru-odgovoran-za-eksplozije-u-baricu"
+    },
+    {
+     "name": "N1: Eurojust to assist investigation into deadly factory explosions in Serbia",
+     "url": "https://n1info.rs/english/news/eurojust-to-assist-investigation-into-deadly-factory-explosions-in-serbia"
+    },
+    {
+     "name": "Business Standard (ANI): Serbia factory accident death toll rises to 16, 48 rescued from rubble",
+     "url": "https://www.business-standard.com/world-news/serbia-factory-accident-death-toll-rises-to-16-48-rescued-from-rubble-126121900054_1.html"
+    }
+   ]
+  },
+  {
+   "art": "ribbon",
+   "geo": {
+    "place": "Kulti, near Asansol",
+    "lat": 23.73,
+    "lon": 86.85
+   },
+   "alt": "Illustration of a ribbon of mourning.",
+   "id": "asansol-mine",
+   "section": "india",
+   "front": true,
+   "rank": 3,
+   "at": "2026-12-19",
+   "kicker": "India · West Bengal",
+   "headline": "Chinakuri mine: 42 bodies located, 34 brought up, as flooding slows the search; three company officials surrender",
+   "dek": "The 42 in Saturday’s edition is a count of bodies found, not recovered; estimates of how many workers are still missing range from 15 to more than 60.",
+   "body": "Eastern Coalfields (ECL) said on Saturday morning that 42 bodies had been located in the Chinakuri No. 3 mine near Asansol, West Bengal, 34 of them brought to the surface and eight still inside. Its evening bulletin said no additional body had been located that day. The 42 in Saturday’s edition was the located count, not the recovered one.\n\nWater is now the main obstacle: Army divers entered a flooded section on Saturday evening. Estimates of the missing differ: ECL says 15, PTI at least 18, families at least 20 more, and the state’s chief minister earlier cited 54.\n\nThree officials of the mine’s operator, Innovative Mining Projects, surrendered in an Asansol court on Saturday. The blast was on Sunday 13 December; the cause has not been officially stated.",
+   "when": "Sat 19 Dec, Asansol, West Bengal",
+   "why": "Families are still waiting for the missing, and the case will test who is held responsible for a private operator’s mine on ECL land.",
+   "keyPoints": [
+    "ECL’s Saturday 8 am bulletin: 42 bodies located, 34 brought up, eight still inside; its evening bulletin said none more were located that day.",
+    "Waterlogging now hampers rescue; two Army divers entered the flooded section on Saturday evening.",
+    "Missing-worker estimates conflict: ECL 15, PTI at least 18, families at least 20 more, the chief minister earlier 54.",
+    "Three officials of Innovative Mining Projects surrendered in court; outlets differ on their names, so I do not list them."
+   ],
+   "numbers": [
+    {
+     "v": "42",
+     "l": "bodies located, per ECL’s Saturday morning bulletin"
+    },
+    {
+     "v": "34",
+     "l": "bodies brought to the surface; eight still inside"
+    },
+    {
+     "v": "15–18+",
+     "l": "workers still missing, by ECL and PTI counts; families say more"
+    },
+    {
+     "v": "₹97 lakh",
+     "l": "compensation per victim family announced on 16 December"
+    }
+   ],
+   "developing": true,
+   "short": "Flooding slows the search",
+   "know": [
+    "ECL says 42 bodies are located and 34 recovered, with eight still inside.",
+    "Army divers entered the flooded section on Saturday evening.",
+    "Three company officials surrendered in an Asansol court on Saturday."
+   ],
+   "unknown": [
+    "How many workers are still missing: counts run from 15 to more than 60.",
+    "Whether rescuers have reached the blast’s epicentre; no source I read says so.",
+    "The official cause; methane is suspected and post-mortems showed carbon monoxide."
+   ],
+   "next": [
+    {
+     "d": "Sun 20 Dec",
+     "t": "The chief minister said DNA-matched handovers of bodies could begin, subject to matches"
+    },
+    {
+     "d": "2 Jan",
+     "t": "The Centre’s inquiry committee, formed on 18 December, is due to report in 15 days"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Bodies, ECL bulletin of Saturday 8 am",
+     "max": 50,
+     "items": [
+      {
+       "l": "Located",
+       "v": 42,
+       "t": "42"
+      },
+      {
+       "l": "Brought to the surface",
+       "v": 34,
+       "t": "34"
+      },
+      {
+       "l": "Still inside",
+       "v": 8,
+       "t": "8"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Mine safety",
+    "West Bengal",
+    "Coal"
+   ],
+   "related": [],
+   "full": [
+    "The search at the Chinakuri No. 3 coal mine near Asansol entered its seventh day on Saturday with 42 bodies located, 34 of them brought to the surface, according to Eastern Coalfields (ECL), the lessor of the mine.",
+    "## The count",
+    "ECL’s 8 am bulletin on Saturday said 42 bodies had been located, 34 brought up, 11 of them overnight, and eight were still inside, The Statesman and UNI reported. Its 6:19 pm bulletin said no additional body had been located that day, IANS reported, which countered reports of new finds. So the 42 in Saturday’s edition was the number found, not the number recovered.",
+    "## The missing",
+    "Counts differ by source. ECL says 15 workers are missing and PTI says at least 18; Daily Jagran reported about 20 feared trapped; and residents and families told IANS at least 20 more are unaccounted for. The district magistrate said 58 workers were on shift, and the chief minister said on 17 December that 54 were missing, made up of 51 on ECL’s attendance sheet and three added after police complaints. The numbers have not been reconciled.",
+    "## The rescue",
+    "Flooding is the new hurdle. Two Army divers entered the flooded section on Saturday evening, ECL is seeking more, and a pump is working underground as power is restored in stages, PTI reported through The Pioneer. Chitranjan Kumar, ECL’s director for technical operations, said water was making it “very difficult” to bring bodies out. IANS says three rescue teams were underground and six on standby; PTI’s text says seven were underground.",
+    "## Arrests and inquiry",
+    "Three officials of the mine’s operator, Innovative Mining Projects, surrendered in an Asansol court on Saturday. IANS, NationPress and Dainik Jagran English give one set of names and The Week another, so I do not list them. Earlier, three people were arrested, and look-out notices were issued for company directors. The Centre formed a committee under a former secretary on 18 December, to report in 15 days, and the state has its own three-member expert panel, according to ETV Bharat. The Union coal minister announced a nationwide safety audit of mines on 17 December.",
+    "## Compensation and cause",
+    "The chief minister announced ₹97 lakh for each victim’s family on 16 December: ₹77 lakh from Coal India and ₹20 lakh from the state, Outlook reported. No official cause has been stated. Methane is suspected, and post-mortems have shown carbon monoxide poisoning, PTI reported on 17 December. A figure of 50 dead on a low-quality aggregator is not an official number and I have not used it."
+   ],
+   "sources": [
+    {
+     "name": "The Statesman: Asansol coal mine disaster, 42 bodies located, 34 recovered as search continues",
+     "url": "https://www.thestatesman.com/bengal/asansol-coal-mine-disaster-42-bodies-located-34-recovered-as-search-continues-1503676211.html"
+    },
+    {
+     "name": "IANS (via Punjab Kesari): Kulti mine disaster, expert divers join rescue as ECL rejects reports of additional bodies",
+     "url": "https://english.punjabkesari.com/india/kulti-mine-disaster-now-expert-divers-join-the-rescue-teams-ecl-trashes-information-on-spotting-of-additional-bodies"
+    },
+    {
+     "name": "Daily Pioneer (PTI): Waterlogging hampers Chinakuri mine rescue, Army divers deployed",
+     "url": "https://dailypioneer.com/india/waterlogging-hampers-chinakuri-mine-rescue-army-divers-deployed-to-aid-operation"
+    },
+    {
+     "name": "Siasat (PTI): Bengal mine blast, death toll at 36, rescuers make final push",
+     "url": "https://www.siasat.com/bengal-mine-blast-death-toll-at-36-rescuers-make-final-push-3603335/"
+    },
+    {
+     "name": "Outlook: Suvendu Adhikari announces ₹97 lakh compensation for Chinakuri mine blast victims",
+     "url": "https://www.outlookindia.com/national/suvendu-adhikari-announces-rs-97-lakh-compensation-for-chinakuri-mine-blast-victims"
+    },
+    {
+     "name": "ETV Bharat: Chinakuri coal mine blast, rescue operation updates",
+     "url": "https://www.etvbharat.com/en/state/west-bengal-asansol-chinakuri-coal-mine-blast-rescue-operation-updates-enn26121801898"
+    }
+   ]
+  },
+  {
+   "art": "cricket",
+   "geo": {
+    "place": "Narendra Modi Stadium, Ahmedabad",
+    "lat": 23.09,
+    "lon": 72.6
+   },
+   "alt": "Illustration of a cricket bat and ball.",
+   "id": "india-sl-odi",
+   "section": "sports",
+   "front": true,
+   "rank": 4,
+   "at": "2026-12-19",
+   "type": "results",
+   "kicker": "Sports · Cricket",
+   "headline": "Gill’s unbeaten 172 and Kohli’s 107 give India a nine-wicket win over Sri Lanka and the ODI series 2-1",
+   "dek": "Chasing 312 in Ahmedabad, India finished on 314-1 with 16 balls to spare; Shubman Gill was player of the match and Rohit Sharma player of the series.",
+   "body": "India beat Sri Lanka by nine wickets in Ahmedabad on Saturday to take the three-match ODI series 2-1. Shubman Gill’s India won the toss and bowled; Sri Lanka made 311-5, with Kusal Mendis scoring 108 and Dasun Shanaka 79 not out, and the pair adding 149 for the fifth wicket. Jasprit Bumrah took 2-63.\n\nIndia reached 314-1 in 47.2 overs. Gill made an unbeaten 172 from 157 balls and Virat Kohli an unbeaten 107 from 111, their second-wicket stand of 273 staying unbroken. Gill was player of the match; Rohit Sharma, who made 25 in the chase, was named player of the series. One outlet put India’s total at 312-1.",
+   "when": "Sat 19 Dec, Narendra Modi Stadium, Ahmedabad",
+   "why": "The win settles a series that was level at 1-1 and gives India a record-sized partnership to remember.",
+   "keyPoints": [
+    "India won by nine wickets with 16 balls left and took the series 2-1.",
+    "Gill made an unbeaten 172 from 157 balls with 22 fours and three sixes; Kohli an unbeaten 107 from 111.",
+    "Their unbroken second-wicket stand was worth 273.",
+    "Mendis made 108 and Shanaka 79 not out for Sri Lanka, who scored 311-5; Bumrah took 2-63."
+   ],
+   "numbers": [
+    {
+     "v": "314-1",
+     "l": "India’s total in 47.2 overs; one outlet gave 312-1"
+    },
+    {
+     "v": "273",
+     "l": "unbroken second-wicket stand, Gill and Kohli"
+    },
+    {
+     "v": "172*",
+     "l": "Shubman Gill, from 157 balls"
+    },
+    {
+     "v": "107*",
+     "l": "Virat Kohli, from 111 balls"
+    }
+   ],
+   "tags": [
+    "Cricket",
+    "India",
+    "Sri Lanka"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "Sun 20 Dec",
+     "t": "Fourth day of the Australia v New Zealand Test at Adelaide Oval"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Top scores, 3rd ODI",
+     "max": 180,
+     "items": [
+      {
+       "l": "Shubman Gill (India)",
+       "v": 172,
+       "t": "172*"
+      },
+      {
+       "l": "Kusal Mendis (Sri Lanka)",
+       "v": 108,
+       "t": "108"
+      },
+      {
+       "l": "Virat Kohli (India)",
+       "v": 107,
+       "t": "107*"
+      },
+      {
+       "l": "Dasun Shanaka (Sri Lanka)",
+       "v": 79,
+       "t": "79*"
+      }
+     ]
+    }
+   ],
+   "full": [
+    "India chased down 312 with nine wickets in hand on Saturday, and unbeaten centuries from Shubman Gill and Virat Kohli decided the deciding ODI at Ahmedabad.",
+    "## Sri Lanka’s innings",
+    "India won the toss and bowled. Sri Lanka made 311-5 in their 50 overs. Kusal Mendis scored 108 from 113 balls and Pathum Nissanka 63, and Dasun Shanaka finished with 79 not out from 61 balls. Mendis and Shanaka added 149 for the fifth wicket. Jasprit Bumrah took 2-63, and Ravindra Jadeja, Washington Sundar and Nitish Kumar Reddy one wicket each.",
+    "## India’s chase",
+    "India finished on 314-1 in 47.2 overs, with 16 balls to spare. Rohit Sharma was out for 25, and Gill and Kohli then shared an unbroken stand of 273 for the second wicket. Gill’s 172 not out came from 157 balls with 22 fours and three sixes. Kohli’s 107 not out came from 111 balls and, IANS says, was his 57th ODI hundred. Mykhel gave India’s total as 312-1; ESPN, CricTracker and Cricket Times gave 314-1, which I have used.",
+    "## Awards and the series",
+    "Gill was named player of the match. Rohit Sharma was named player of the series; outlets disagree on his run total, so I do not give one. Sri Lanka won the first ODI at Visakhapatnam on 13 December by six wickets, chasing India’s 340 with 345-4. India won the second at Bengaluru on 16 December by 96 runs, scoring 397-8 and bowling Sri Lanka out for 301."
+   ],
+   "sources": [
+    {
+     "name": "IANS: 3rd ODI, unbeaten tons from Gill and Kohli seal India’s 2-1 series win over Sri Lanka",
+     "url": "https://ianslive.in/3rd-odi-unbeaten-tons-from-gill-and-kohli-seal-indias-2-1-series-win-over-sri-lanka--20261219214803"
+    },
+    {
+     "name": "ESPN: India tour of Sri Lanka, ODI series results",
+     "url": "https://www.espn.com.au/cricket/scores/series/24286?type=odi"
+    }
+   ]
+  },
+  {
+   "art": "capitol",
+   "geo": {
+    "place": "Washington, DC",
+    "lat": 38.89,
+    "lon": -77.01
+   },
+   "alt": "Illustration of the US Capitol dome.",
+   "id": "defence-bill",
+   "section": "world",
+   "front": true,
+   "rank": 5,
+   "at": "2026-12-19",
+   "kicker": "World · US Congress",
+   "headline": "Congress is left without a defence bill; Trump says passing it would help him “finish the job” in Iran",
+   "dek": "The House rejected the $1.15 trillion bill 216-205 on Wednesday, the Senate’s leader sees no deal on Iran limits, and the bill may wait for the new Congress on 3 January.",
+   "body": "The House voted 216-205 on Wednesday 16 December against the $1.15 trillion National Defense Authorization Act, the third failure in a week after two earlier procedural votes. Fifteen Republicans voted no and four Democrats yes, Reuters reported; Democrats object to added spending tied to the Iran war. Senate Majority Leader John Thune sees no path to bipartisan language limiting the war.\n\nSpeaking at Mar-a-Lago on Friday, Donald Trump urged Congress to pass the bill so the US can “finish the job” in Iran, UNI reported. Armed Services chairman Roger Wicker says more than 60 senators back it, though one report says the Senate may not act until after Christmas. The Pentagon would not shut down without the bill, but pay rises and new construction would wait.",
+   "when": "Wed 16 – Fri 18 Dec, Washington",
+   "why": "Without a bill, the Iran-war fight over restrictions moves to a new Congress with Democratic majorities.",
+   "keyPoints": [
+    "The House voted 216-205 against the bill on 16 December; 15 Republicans voted no and four Democrats yes.",
+    "Thune sees no path to bipartisan Iran-limiting language in the Senate; Speaker Johnson told members to be ready to return if the Senate passes its version.",
+    "Trump said on Friday the bill would help him “finish the job” in Iran, and claimed without evidence that Iran will run out of oil in two weeks.",
+    "Without the bill, pay increases, new construction and new policy provisions wait; the Pentagon would not shut down."
+   ],
+   "numbers": [
+    {
+     "v": "216–205",
+     "l": "House vote against the bill on 16 December"
+    },
+    {
+     "v": "15",
+     "l": "Republicans who voted no"
+    },
+    {
+     "v": "$1.15tn",
+     "l": "size of the defence bill"
+    },
+    {
+     "v": "3 Jan",
+     "l": "a new Congress with Democratic majorities convenes"
+    }
+   ],
+   "developing": true,
+   "short": "No defence bill before Christmas?",
+   "know": [
+    "The House voted 216-205 against the bill on 16 December, its third failure in a week.",
+    "Senate leaders see no deal on Iran limits; Speaker Johnson wants House members ready to return.",
+    "Trump says the bill would help finish the job in Iran."
+   ],
+   "unknown": [
+    "Whether the Senate will vote before Christmas; one report says it may wait until afterwards.",
+    "Whether Trump would veto a bill with Iran limits; on 13 December he said “I think you’d have to”, and on Friday he did not repeat it explicitly.",
+    "Whether Congress will pass a stripped-down bill in January."
+   ],
+   "next": [
+    {
+     "d": "3 Jan",
+     "t": "This Congress ends at noon; a new Congress with Democratic majorities convenes"
+    },
+    {
+     "d": "19 Mar",
+     "t": "US stopgap funding for most of government runs out"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "House vote on the bill, 16 December",
+     "max": 230,
+     "items": [
+      {
+       "l": "Against",
+       "v": 216,
+       "t": "216"
+      },
+      {
+       "l": "For",
+       "v": 205,
+       "t": "205"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "US Congress",
+    "Iran war",
+    "Defence"
+   ],
+   "related": [
+    "iran-blockade",
+    "explain-blockade"
+   ],
+   "full": [
+    "Congress has no defence authorisation bill for the year, and its leaders disagree about when or whether one will pass before the new Congress takes over on 3 January.",
+    "## The vote",
+    "The House voted 216-205 on Wednesday 16 December against the National Defense Authorization Act, a $1.15 trillion defence policy bill, Reuters reported. Four Democrats voted for it and 15 Republicans against; Republicans hold a 218-213 majority. Democrats objected mainly to added spending tied to the Iran war, and a handful of fiscal conservatives cited deficits. It was the third failure in a week, after two procedural votes, and Reuters says Congress could fail to pass the bill for the first time since 1961. The bill, as Saturday’s edition reported, carries no Iran-war limits beyond a requested cost report due by 1 April 2027.",
+    "## What happens next",
+    "- Senate Majority Leader John Thune says there is no path to bipartisan language limiting the Iran war, which Senate Democrats want before voting for the bill.",
+    "- Speaker Mike Johnson told House members to be ready to return to Washington if the Senate passes its version; he has said this Congress runs until noon on 3 January.",
+    "- Adam Smith, due to chair House Armed Services in the next Congress, says he would back a “skinny” bill.",
+    "- Roger Wicker, the Senate Armed Services chairman, says more than 60 senators support the bill. Political.org reports he told reporters the Senate might not act until after Christmas.",
+    "## Trump’s remarks",
+    "At Mar-a-Lago on Friday, Trump urged Congress to pass the bill so the US can “finish the job” in Iran, according to UNI. He said Iran has no military, money or oil and would run out of oil in about two weeks; he offered no evidence. On 13 December, asked whether he would veto a bill restricting Iran operations, he said “Well, I think you’d have to.” On Friday he did not repeat the threat explicitly.",
+    "## What it means",
+    "The Pentagon would not shut down without the bill, Reuters notes, but troop pay rises, new construction and new policy provisions would wait, and the bill authorises programmes without funding them. Separately, a stopgap funding law signed on 12 December runs to 19 March; it passed the Senate 82-14 and the House 344-74 and carries no Iran restrictions, Roll Call reported."
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via Investing.com): Lawmakers’ year-end dilemma, how to pass a must-pass US defence bill",
+     "url": "https://www.investing.com/news/stock-market-news/lawmakers-yearend-dilemma-how-to-pass-mustpass-us-defense-bill-5091255"
+    },
+    {
+     "name": "Daily Excelsior (UNI): Will help us finish the job in Iran, Trump urges Congress to pass $1.15 trillion defence bill",
+     "url": "https://www.dailyexcelsior.com/will-help-us-finish-the-job-in-iran-trump-urges-congress-to-pass-1-15-trillion-defence-bill/"
+    },
+    {
+     "name": "political.org: Trump urges Congress to pass defense bill to finish the job with Iran",
+     "url": "https://political.org/2026/12/18/trump-urges-congress-to-pass-defense-bill-to-finish-the-job-with-iran/"
+    },
+    {
+     "name": "National Security Journal: Trump can’t walk this back, asked if he’d veto the defense bill over Iran limits",
+     "url": "https://nationalsecurityjournal.org/donald-trump-cant-walk-this-back-asked-if-hed-veto-the-defense-bill-over-iran-limits-he-said-i-think-youd-have-to/"
+    },
+    {
+     "name": "CBS News: Congress legislation, NDAA, FISA and college sports",
+     "url": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/"
+    },
+    {
+     "name": "Roll Call: Funding extension clears Senate, avoiding risk of shutdown",
+     "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown"
+    }
+   ]
+  },
+  {
+   "art": "radar",
+   "geo": {
+    "place": "Gaza",
+    "lat": 31.5,
+    "lon": 34.47
+   },
+   "alt": "Illustration of a radar sweep.",
+   "id": "gaza-eisenkot",
+   "section": "world",
+   "front": true,
+   "rank": 6,
+   "at": "2026-12-19",
+   "kicker": "World · Israel",
+   "headline": "Tel Aviv protest turns violent as Netanyahu urges supporters to keep demonstrating until Eisenkot’s government falls",
+   "dek": "Reuters reports stones, fireworks and a road fire, with six police officers hurt; Eisenkot, prime minister since 10 December, is due to meet Trump on 22 December, according to reports.",
+   "body": "Thousands of right-wing protesters demonstrated in Tel Aviv on Saturday, and Reuters reported stones and fireworks thrown, a fire lit on a road, water cannon used and six police officers hurt. Knesset Speaker Matan Kahana was blocked from leaving a house, it said. Former prime minister Benjamin Netanyahu, speaking by video, urged supporters to keep protesting until the government falls, calling it “a government of lies, deceit and broken trust”.\n\nPrime minister Gadi Eisenkot, in office since 10 December, said on Friday that Israeli troops would stay in Gaza for “a very long time”, with a goal of destroying Hamas’s capabilities within 18 months, AFP reported. He is due to meet Donald Trump on 22 December, according to reports citing The Times of Israel. On Friday an Israeli drone strike killed two people in southern Lebanon.",
+   "when": "Fri 18 – Sat 19 Dec, Tel Aviv and Gaza",
+   "why": "Israel’s new government faces street opposition from its predecessor’s supporters while committing to a long stay in Gaza.",
+   "keyPoints": [
+    "Reuters reports thousands protested in Tel Aviv on Saturday; stones and fireworks were thrown and six officers were hurt.",
+    "Netanyahu urged supporters by video to keep protesting until the Eisenkot government falls.",
+    "Eisenkot says troops will stay in Gaza for “a very long time”, with a goal of destroying Hamas’s capabilities within 18 months.",
+    "Reports citing The Times of Israel say Trump will meet Eisenkot on 22 December."
+   ],
+   "numbers": [
+    {
+     "v": "6",
+     "l": "police officers hurt on Saturday, per Reuters"
+    },
+    {
+     "v": "18 months",
+     "l": "Eisenkot’s goal for destroying Hamas’s capabilities"
+    },
+    {
+     "v": "22 Dec",
+     "l": "reported date of the Trump–Eisenkot meeting"
+    },
+    {
+     "v": "1,720–1,800",
+     "l": "Palestinians reported killed in Gaza since the October 2025 ceasefire"
+    }
+   ],
+   "developing": true,
+   "short": "Violent protest, Gaza stay",
+   "know": [
+    "Reuters reports a violent protest in Tel Aviv on Saturday with six officers hurt.",
+    "Eisenkot became prime minister on 10 December and says troops will stay in Gaza.",
+    "An Israeli strike killed two people in southern Lebanon on Friday."
+   ],
+   "unknown": [
+    "How large Saturday’s crowd was; I have no reliable count.",
+    "How many have been arrested.",
+    "Whether the 22 December meeting is confirmed by the White House."
+   ],
+   "next": [
+    {
+     "d": "22 Dec",
+     "t": "Trump is due to meet Eisenkot, per reports citing The Times of Israel"
+    }
+   ],
+   "tags": [
+    "Israel",
+    "Gaza",
+    "Netanyahu",
+    "Eisenkot"
+   ],
+   "related": [
+    "unifil-withdrawal"
+   ],
+   "full": [
+    "Israel’s new government faced a violent street protest on Saturday as its predecessor urged supporters to keep demonstrating, while the new prime minister restated that the army will remain in Gaza for a long time.",
+    "## The protest",
+    "Reuters, via The Irish Times, reports that thousands of right-wing protesters rallied in Tel Aviv on Saturday. Protesters threw stones and fireworks, set a fire on a road, and police used water cannon; six officers were hurt. Knesset Speaker Matan Kahana was blocked from leaving a house. Benjamin Netanyahu, speaking by video, urged supporters to keep demonstrating until the government falls, calling it “a government of lies, deceit and broken trust”. A Times of Israel page I read gives much larger crowd and injury figures, but its date label is unreliable and it may describe an earlier rally, so I do not use its numbers.",
+    "## Eisenkot on Gaza",
+    "Gadi Eisenkot became prime minister on 10 December. On Friday he said Israeli troops would stay in Gaza for “a very long time”, calling it “a deployment that will last a very long time”, and set a goal of destroying Hamas’s capabilities within 18 months, AFP reported. The Palestinian death toll since the ceasefire of October 2025 is “more than 1,720” in AFP’s 12 December figure and “nearly 1,800” in Al Jazeera’s on 18 December. Al Jazeera’s front page on Saturday also carried a report of an Israeli air attack on central Gaza that killed a mother and her teenage daughter.",
+    "## Washington and Lebanon",
+    "Political.org and Daily Excelsior, citing The Times of Israel, report that Trump will meet Eisenkot on 22 December. On Friday an Israeli drone strike near Dimashqiyeh in southern Lebanon killed two people; the Israeli army says they were Hezbollah operatives on a motorcycle, while Lebanon’s state news agency says a car was hit. The Times of Israel called it the first fatal Israeli strike in southern Lebanon in several weeks."
+   ],
+   "sources": [
+    {
+     "name": "The Irish Times (Reuters): Netanyahu calls for toppling of Eisenkot’s government as Tel Aviv protests again turn violent",
+     "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent/"
+    },
+    {
+     "name": "Gulf News (AFP): Israel to maintain troops in Gaza for very long time, says PM Gadi Eisenkot",
+     "url": "https://gulfnews.com/world/mena/israel-to-maintain-troops-in-gaza-for-very-long-time-says-pm-gadi-eisenkot-1.500788821"
+    },
+    {
+     "name": "The Times of Israel: IDF says it killed two Hezbollah operatives in south Lebanon strike",
+     "url": "https://www.timesofisrael.com/idf-says-it-killed-two-hezbollah-operatives-in-south-lebanon-strike/"
+    },
+    {
+     "name": "political.org: Trump urges Congress to pass defense bill to finish the job with Iran",
+     "url": "https://political.org/2026/12/18/trump-urges-congress-to-pass-defense-bill-to-finish-the-job-with-iran/"
+    },
+    {
+     "name": "Al Jazeera: Israeli air attack on central Gaza kills mother and her teenage daughter",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+    }
+   ]
+  },
+  {
+   "art": "olive",
+   "geo": {
+    "place": "Black Sea",
+    "lat": 43.5,
+    "lon": 34
+   },
+   "alt": "Illustration of an olive branch.",
+   "id": "ukraine-ceasefire",
+   "section": "world",
+   "front": true,
+   "rank": 7,
+   "at": "2026-12-19",
+   "kicker": "World · Ukraine",
+   "headline": "Russian strikes kill eight across Ukraine in a day as the Kremlin says its holiday truces would cover the Black Sea",
+   "dek": "Peskov says the truces include the Black Sea if Ukraine strikes nothing there; I found no Ukrainian reply, and a further prisoner exchange before year-end is reportedly agreed in outline.",
+   "body": "Russian attacks killed eight people and injured at least 39 across Ukraine over the past day, Ukrainian authorities said, The Kyiv Independent reports: four in Donetsk, two in Sumy, one in Cherkasy and one in Zaporizhzhia. Overnight Russia launched three ballistic missiles and 155 drones, and Ukraine says it downed 126 of the drones.\n\nRussia’s defence ministry has announced truce windows on 24–26 December, 31 December–2 January and 6–8 January. Kremlin spokesman Dmitry Peskov now says the Black Sea is included if Ukraine strikes nothing there, and that Russia would “respond immediately” to violations, The Moscow Times reports. I found no Ukrainian reply. Ukraine’s David Arakhamia said a preliminary deal exists for another large prisoner swap before year-end, after a two-day exchange on 15–16 December.",
+   "when": "Fri 18 – Sat 19 Dec, Ukraine",
+   "why": "The truces are due to begin in four days, and the attacks show how much fighting continues before them.",
+   "keyPoints": [
+    "Eight people were killed and at least 39 injured across Ukraine over the past day, per Ukrainian authorities.",
+    "Overnight Russia launched three ballistic missiles and 155 drones; Ukraine says it downed 126 drones.",
+    "Russia’s announced truce windows are 24–26 December, 31 December–2 January and 6–8 January; Peskov says the Black Sea is included if Ukraine strikes nothing there.",
+    "A two-day prisoner exchange on 15–16 December returned about 500 Ukrainians each day; a further swap is reportedly agreed in outline."
+   ],
+   "numbers": [
+    {
+     "v": "8",
+     "l": "killed across Ukraine over the past day, per Ukrainian authorities"
+    },
+    {
+     "v": "155",
+     "l": "drones launched overnight; Ukraine says it downed 126"
+    },
+    {
+     "v": "24 Dec",
+     "l": "start of the first announced Russian truce window"
+    },
+    {
+     "v": "3",
+     "l": "announced truce windows: 24–26 Dec, 31 Dec–2 Jan, 6–8 Jan"
+    }
+   ],
+   "developing": true,
+   "short": "Strikes continue before the truce",
+   "know": [
+    "Russia launched three ballistic missiles and 155 drones overnight and eight people were killed over the day.",
+    "The Kremlin says the Black Sea is included in its holiday truces if Ukraine strikes nothing there.",
+    "A preliminary deal for another prisoner swap before year-end is reported."
+   ],
+   "unknown": [
+    "Whether Ukraine accepts the truces on Russia’s terms; I found no reply.",
+    "Whether the prisoner-swap deal will be carried out.",
+    "Russia’s own claims of drones downed over Belgorod and the Black Sea are unverified."
+   ],
+   "next": [
+    {
+     "d": "24 Dec",
+     "t": "First announced Russian truce window, to 26 December"
+    },
+    {
+     "d": "31 Dec",
+     "t": "Second window, to 2 January"
+    },
+    {
+     "d": "6 Jan",
+     "t": "Third window, to 8 January"
+    }
+   ],
+   "tags": [
+    "Ukraine war",
+    "Russia",
+    "Ceasefire"
+   ],
+   "related": [],
+   "full": [
+    "Russia kept up its attacks on Ukraine through Saturday as it set out terms for its holiday truces, and a further prisoner exchange is reportedly agreed in outline.",
+    "## The attacks",
+    "Russian attacks killed eight people and injured at least 39 over the past day, Ukrainian authorities said, The Kyiv Independent reports: four in Donetsk, two in Sumy (one of them by a Ka-52 attack helicopter), one in Cherkasy and one in Zaporizhzhia. Overnight Russia launched three ballistic missiles and 155 drones, and Ukraine said 126 of the drones were shot down and 14 locations were hit. On 15 December a Russian missile attack on Kyiv killed at least seven and injured 20, RFE/RL reported.",
+    "## The truce terms",
+    "Russia’s defence ministry has announced three truce windows: 24–26 December, 31 December–2 January and 6–8 January, The Moscow Times reports. Kremlin spokesman Dmitry Peskov reversed an earlier position on Thursday and said the Black Sea is included if Ukraine strikes nothing there, adding that Russia would “respond immediately” to violations. I found no Ukrainian response.",
+    "## Prisoners",
+    "A two-day exchange in Belarus on 15–16 December returned about 500 Ukrainians each day, with comparable Russian numbers, RFE/RL reported. David Arakhamia of Ukraine said a preliminary deal exists for another large swap before the end of the year.",
+    "## What is not known",
+    "Whether the truces will hold, and whether Ukraine has accepted Russia’s conditions. A Russian defence ministry claim of 18 Ukrainian drones downed over Belgorod and the Black Sea on Saturday is Moscow’s own and I could not verify it."
+   ],
+   "sources": [
+    {
+     "name": "The Kyiv Independent: Russian attacks kill 8, injure at least 39 across Ukraine over past day",
+     "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/"
+    },
+    {
+     "name": "The Moscow Times: Reversing course, Kremlin says holiday ceasefire includes Black Sea",
+     "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
+    },
+    {
+     "name": "RFE/RL: Russia strikes Kyiv amid largest Ukraine-Russia prisoner swap",
+     "url": "https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html"
+    }
+   ]
+  },
+  {
+   "art": "chart",
+   "geo": {
+    "place": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "alt": "Illustration of a rising chart.",
+   "id": "india-us-deal",
+   "section": "india",
+   "front": true,
+   "rank": 8,
+   "at": "2026-12-19",
+   "kicker": "India · Trade",
+   "headline": "India’s two trade deals: the US pact is a joint statement with legal checks to come, the EU agreement is signed but not in force",
+   "dek": "Commerce Secretary Rajesh Agrawal puts the legal work on the US text at two to three months; the EU deal still needs European Parliament consent.",
+   "body": "India and the US signed a joint statement at the G20 in Miami on 14 December recording the “substantial conclusion” of talks on an interim trade agreement, AP reported. It is not the legal text and nothing is in force; Commerce Secretary Rajesh Agrawal puts the legal scrubbing at two to three months, and neither side has disclosed a tariff rate. Piyush Goyal says the work on goods is 100% complete.\n\nThe India–EU free trade agreement was signed in Brussels on 16 December, though some reports say 17 December. It needs European Parliament consent and a Council decision, and electrive reports EU electric cars would get no tariff cut for five years, then a 20,000-car quota at 30% duty. A market-feed headline says Tata Motors and Mahindra could gain; I could not confirm that elsewhere.",
+   "when": "Mon 14 – Fri 18 Dec, Miami and Brussels",
+   "why": "Neither deal changes tariffs today; the dates for legal checks and ratification decide when exporters and carmakers feel anything.",
+   "keyPoints": [
+    "The India–US text is a joint statement of “substantial conclusion”, not a signed legal agreement; legal scrubbing is put at two to three months.",
+    "AP says neither side disclosed a tariff rate; the US Section 301 process proposed 25%, and comments close on 5 January.",
+    "The India–EU agreement is signed but needs European Parliament consent and a Council decision; provisional application is possible.",
+    "electrive reports EU electric cars get no tariff cut for five years, then a quota of 20,000 cars at 30% duty."
+   ],
+   "numbers": [
+    {
+     "v": "2–3 months",
+     "l": "legal scrubbing time for the India–US text, per Commerce Secretary Agrawal"
+    },
+    {
+     "v": "100%",
+     "l": "of the work on goods completed, per Piyush Goyal"
+    },
+    {
+     "v": "5 Jan",
+     "l": "comments close in the US Section 301 process on India"
+    },
+    {
+     "v": "20,000",
+     "l": "EU electric cars a year at 30% duty from year five, per electrive"
+    }
+   ],
+   "tags": [
+    "Trade",
+    "India–US",
+    "India–EU",
+    "Tariffs"
+   ],
+   "related": [
+    "explain-trade-deals"
+   ],
+   "next": [
+    {
+     "d": "5 Jan",
+     "t": "Comments close in the US Section 301 process covering India"
+    },
+    {
+     "d": "25 Jan",
+     "t": "US public hearing in that process"
+    }
+   ],
+   "full": [
+    "India has two trade deals on paper and neither is in force. The US pact is an interim agreement recorded in a joint statement; the EU agreement is signed but must be ratified.",
+    "## The India–US interim agreement",
+    "Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement at the G20 in Miami (Doral) on Monday 14 December, recording the “substantial conclusion” of talks on an interim bilateral trade agreement, AP reported. It is not the legal agreement, and Cabinet and US internal processes remain. Goyal estimated legal scrubbing at two to two and a half months and Commerce Secretary Rajesh Agrawal at two to three months, Outlook reported. Goyal said work on goods has been “completed 100%”. AP says neither side disclosed a tariff rate.",
+    "## What is reported about the content",
+    "A US Section 301 investigation proposed a 25% duty on Indian goods; an opinion piece in the Sunday Guardian says it would be 17% with a deal. Comments in that process are due on 5 January and a hearing is on 25 January, Outlook reported. Sources disagree about services: Outlook says the interim pact covers goods and some services, while an opinion piece says digital, intellectual property, services and agriculture are parked for the full deal. Mallikarjun Kharge has asked for a statement from the Prime Minister in Parliament, The Wire reported.",
+    "## The India–EU agreement",
+    "The free trade agreement was signed in Brussels on Wednesday 16 December, according to ANI; one outlet gives 17 December. It is not in force. It needs European Parliament consent, a Council decision and Indian procedures, though provisional application is possible, electrive reports.",
+    "## Cars",
+    "electrive reports that EU battery-electric and plug-in hybrid cars get no tariff cuts until year five, then a quota of 20,000 cars at 30% duty, rising to 90,000 by year 14, with 10% duty from year 10, and a minimum import value of €20,000. For petrol, diesel and non-plug-in hybrid cars, it reports a quota of 100,000 at 30–35% duty, falling to 10% by year five. A market-feed headline says Tata Motors and Mahindra get five-year protection from EV imports; that is a reading of the phase-in, not a government statement."
+   ],
+   "sources": [
+    {
+     "name": "AP (via Yahoo News): India and US ink interim trade agreement",
+     "url": "https://www.yahoo.com/news/politics/articles/india-us-ink-interim-trade-085237760.html"
+    },
+    {
+     "name": "Outlook: India–US trade deal, interim agreement and Section 301 signing delay",
+     "url": "https://www.outlookindia.com/international/india-us-trade-deal-interim-agreement-section-301-signing-delay"
+    },
+    {
+     "name": "electrive: EU and India sign free trade agreement",
+     "url": "https://www.electrive.com/2026/12/17/eu-and-india-sign-free-trade-agreement/"
+    },
+    {
+     "name": "InvestSights: market digest for 18 December",
+     "url": "https://investsights.in"
+    }
+   ]
+  },
+  {
+   "art": "dome",
+   "geo": {
+    "place": "London",
+    "lat": 51.5,
+    "lon": -0.12
+   },
+   "alt": "Illustration of a parliament dome.",
+   "id": "uk-lords",
+   "section": "world",
+   "front": true,
+   "rank": 9,
+   "at": "2026-12-17",
+   "kicker": "World · United Kingdom",
+   "headline": "Buckingham Palace asks how the Lords’ strengths would be protected as Burnham’s plan to scrap the chamber draws fire",
+   "dek": "Prime Minister Andy Burnham says he will “take seriously” the Palace’s questions; the plan’s details, including how senators would be chosen, are still to come.",
+   "body": "Buckingham Palace has asked how the strengths of the House of Lords would be protected under the government’s plan to replace it with an elected Senate, and is discussing practicalities with ministers, the Press Association reported. Prime Minister Andy Burnham told LBC he would “take seriously” the Palace’s points.\n\nConservative leader Kemi Badenoch called the intervention “highly unusual” and the plan “half-baked”; Lord Forsyth warned of “US-style gridlock”. The plan is to legislate before the next election, due by 2029, and abolish the Lords before 2030. Reports differ on the Senate’s design: PA says it would be indirectly elected, with the structure set out later, while Reuters says a proportional list system. A bill would follow the details; if peers resist, the Parliament Acts would delay it.",
+   "when": "Wed 16 – Thu 17 Dec, London",
+   "why": "The plan would end a 700-year-old chamber; the Palace’s rare intervention shows how much still has to be settled.",
+   "keyPoints": [
+    "The Palace has asked how the Lords’ strengths would be protected and is discussing practicalities with ministers.",
+    "Burnham says he will “take seriously” the Palace’s points; Badenoch calls the intervention “highly unusual”.",
+    "The plan: legislate before the next election, due by 2029, and abolish the Lords before 2030.",
+    "Reports differ on the Senate’s design: indirectly elected per PA, a proportional list system per Reuters."
+   ],
+   "numbers": [
+    {
+     "v": "2029",
+     "l": "latest date for the next election, before which the government wants to legislate"
+    },
+    {
+     "v": "2030",
+     "l": "the government wants the Lords abolished before then"
+    },
+    {
+     "v": "202",
+     "l": "pages in the “Hope for Britain” ten-year plan"
+    },
+    {
+     "v": "~400",
+     "l": "senators in the plan, elected from party lists, per Al Jazeera’s earlier report"
+    }
+   ],
+   "tags": [
+    "UK politics",
+    "House of Lords",
+    "Constitution"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "2027",
+     "t": "The government says it will table detailed plans; a bill would follow"
+    }
+   ],
+   "full": [
+    "The government’s plan to abolish the House of Lords drew a rare intervention from Buckingham Palace this week, and its designers have still to say how the replacement Senate would work.",
+    "## The Palace’s question",
+    "Buckingham Palace has asked how the strengths of the Lords would be protected and is discussing practicalities with the government, the Press Association reported on Thursday. Prime Minister Andy Burnham told LBC he would “take seriously” the points the Palace raised. Conservative leader Kemi Badenoch called the intervention “highly unusual” and the plans “half-baked”. Lord Forsyth warned of “US-style gridlock”, and Lord True said the plan was “dropped on Parliament like a bombshell”.",
+    "## The timetable",
+    "The plan sits in a 202-page, ten-year document, “Hope for Britain”. AP reports the government wants to legislate before the next election, which is due by 2029, and to abolish the Lords before 2030.",
+    "## How the Senate would work",
+    "The sources I read differ. PA says the Senate would be “indirectly elected” on votes cast at the general election, with its structure set out later; Reuters says a proportional list system. Saturday’s edition cited Al Jazeera for about 400 senators chosen from party lists.",
+    "## What must happen first",
+    "Details of the Senate’s size, powers and what happens to existing peers come first, and a bill would follow. If the Lords resist, the Parliament Acts would let the Commons proceed but delay the change, bluewin reports. Labour’s 2024 manifesto promised a consultation first. I could not establish whether the plan was unveiled on 16 or 17 December, and found no report dated 19 or 20 December."
+   ],
+   "sources": [
+    {
+     "name": "Irish News (PA): Lords abolition plan draws rare Palace intervention",
+     "url": "https://www.irishnews.com/news/uk/lords-abolition-plan-draws-rare-palace-intervention-TDEH5HNMQNOPVDFV2GUMVZYIPI/"
+    },
+    {
+     "name": "Irish News (PA): Burnham will take seriously Palace comments on plan to scrap House of Lords",
+     "url": "https://www.irishnews.com/news/uk/burnham-will-take-seriously-palace-comments-on-plan-to-scrap-house-of-lords-LQXCGCOUPNMZHIKW5LYYG5HFSY/"
+    },
+    {
+     "name": "AP (via Castanet): UK government plan to abolish the House of Lords",
+     "url": "https://www.castanet.net/edition/news-story-641445-5-.htm"
+    },
+    {
+     "name": "bdnews24 (Reuters): Britain plans to replace the House of Lords with an elected Senate",
+     "url": "https://bdnews24.com/world/uxqn1ubeqh"
+    },
+    {
+     "name": "bluewin: British prime minister Andy Burnham wants to abolish the House of Lords, is he allowed to?",
+     "url": "https://www.bluewin.ch/en/news/international/british-prime-minister-andy-burnham-wants-to-abolish-the-house-of-lords-is-he-allowed-to-do-that-li.3718273"
+    }
+   ]
+  },
+  {
+   "art": "bell",
+   "geo": {
+    "place": "Mumbai",
+    "lat": 18.93,
+    "lon": 72.83
+   },
+   "alt": "Illustration of a stock-exchange bell.",
+   "id": "india-markets",
+   "section": "markets",
+   "front": true,
+   "rank": 10,
+   "at": "2026-12-18",
+   "type": "data",
+   "kicker": "Markets · Week’s close",
+   "headline": "Indian shares end a down week with a Friday rise; foreign investors were net buyers in all five sessions",
+   "dek": "The Nifty rose 0.27% on Friday but fell 0.75% over the week, MarketCalls reports; pharma led and IT fell, and exchanges are shut on Christmas Day.",
+   "body": "Indian shares ended Friday modestly higher but lower for the week. The Nifty 50 rose 0.27% on Friday to 25,728.55 and the Sensex 0.08% to 83,654.40, InvestSights data show; MarketCalls’ weekly roundup puts the week’s falls at 0.75% for the Nifty and 1.12% for the Sensex.\n\nSun Pharma gained 12.65% over the week and Nifty Pharma hit a record, while Infosys fell 8.73% and Nifty IT 4.38%. Foreign investors bought a net ₹10,393.5 crore across all five sessions and domestic funds sold a net ₹890 crore.\n\nNSE and BSE are closed on Friday 25 December and trade normally on 24 December. The rupee ended at 92.30 per dollar.",
+   "when": "Fri 18 Dec close; week ahead 21–25 Dec",
+   "why": "The week’s direction was set by IT’s slide and pharma’s rally, and foreign buying cushioned it.",
+   "keyPoints": [
+    "The Nifty closed at 25,728.55 (up 0.27% on the day, down 0.75% on the week); the Sensex at 83,654.40 (up 0.08%, down 1.12%).",
+    "Over the week Sun Pharma rose 12.65% and Nifty Pharma hit a record; Infosys fell 8.73% and Nifty IT 4.38%.",
+    "Foreign investors were net buyers of ₹10,393.5 crore across all five sessions; domestic funds were net sellers of ₹890 crore.",
+    "Exchanges are closed on Friday 25 December and reopen on Monday 28 December."
+   ],
+   "numbers": [
+    {
+     "v": "25,728.55",
+     "l": "Nifty 50 close, Friday"
+    },
+    {
+     "v": "−0.75%",
+     "l": "Nifty’s move over the week, per MarketCalls"
+    },
+    {
+     "v": "₹10,393.5 cr",
+     "l": "net foreign buying across the week’s five sessions"
+    },
+    {
+     "v": "92.30",
+     "l": "rupees per dollar at Friday’s close"
+    }
+   ],
+   "tags": [
+    "Markets",
+    "Rupee",
+    "Stocks",
+    "IT"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Next Indian trading session; Parliament’s winter session opens"
+    },
+    {
+     "d": "Thu 24 Dec",
+     "t": "Last trading day of the week; four mainboard IPOs are due to list"
+    },
+    {
+     "d": "Fri 25 Dec",
+     "t": "NSE and BSE closed for Christmas"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "ranges"
+    },
+    {
+     "type": "movers"
+    }
+   ],
+   "full": [
+    "Indian benchmarks closed Friday higher but ended the week lower. InvestSights’ data feed gives the Friday figures and MarketCalls’ weekly roundup the week’s; I did not read the exchanges’ own reports, and there was no Indian trading on Saturday or Sunday.",
+    "## The indices",
+    "The Nifty 50 rose 68.30 points (0.27%) on Friday to 25,728.55, between a low of 25,543.30 and a high of 25,819.60. The Sensex gained 67.85 points (0.08%) to 83,654.40 and the Bank Nifty 329.85 points (0.52%) to 63,909.60. Breadth was weak: 47.4% of stocks rose and 52.6% fell, and the feed’s sentiment score is 54.9, labelled “Neutral”. For the week, MarketCalls puts the Nifty down 0.75% and the Sensex down 1.12%; Business Today puts the Bank Nifty down about 1%.",
+    "## Sectors and stocks",
+    "- By Friday’s average move, pharma and healthcare gained 2.25%, banking 1.6%, chemicals 1.45% and IT 1.14%; airlines fell about 2.2%.",
+    "- Over the week Sun Pharma rose 12.65% and Nifty Pharma hit a record; Infosys fell 8.73% and Nifty IT 4.38%.",
+    "- Among Nifty 500 stocks on Friday, BSE Ltd rose 9.21%; Choice International fell 49.69% and I found no reason.",
+    "## Flows and the week ahead",
+    "Foreign institutional investors bought a net ₹10,393.5 crore across all five sessions while domestic institutions sold a net ₹890 crore, per MarketCalls. NSE and BSE are closed for Christmas on Friday 25 December and trade normally on 24 December, Kotak Neo reports. MarketCalls and a listing site name four mainboard IPOs closing on Monday, Ujin Pharma, Hotel Polo Towers, APPL Containers and Carlsberg India, all due to list on Thursday 24 December.",
+    "## Commodities and the dollar",
+    "The feed shows gold at $3,677.90 an ounce (down 1.07%), silver at $43.14, crude at $80.69 a barrel (up 0.05%), natural gas at $3.57 and the rupee at 92.30 per dollar. These readings differ slightly from the ones in Saturday’s edition; the feed’s commodity prices can differ from official settlements. A newsletter put the US benchmark crude settlement at $81.25 on Friday.",
+    "## What I could not confirm",
+    "US stocks closed Friday higher, according to an aggregator that put the S&P 500 at 7,301.33 (up 1.46%), the Nasdaq at 24,888.18 and the Dow at 49,574.63; a second aggregator gave slightly different late figures, so treat these as unconfirmed rather than official closes."
+   ],
+   "sources": [
+    {
+     "name": "InvestSights: market data and digest for 18 December",
+     "url": "https://investsights.in"
+    },
+    {
+     "name": "MarketCalls: weekly market roundup, 19 December 2026",
+     "url": "https://marketcalls.in/futures-and-options/weekly-market-roundup-19-december-2026.html"
+    },
+    {
+     "name": "Company Chronicle: stocks close, Nasdaq up 1.9 percent, December 18 2026",
+     "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    }
+   ]
+  },
+  {
+   "id": "central-banks",
+   "section": "business",
+   "front": false,
+   "rank": 11,
+   "at": "2026-12-18",
+   "type": "data",
+   "art": "bank",
+   "geo": {
+    "place": "Tokyo",
+    "lat": 35.68,
+    "lon": 139.77
+   },
+   "kicker": "Business · Central banks",
+   "headline": "Bank of Japan raises its rate to 1.5%, a 31-year high; the Bank of England holds on a 5-4 vote",
+   "dek": "One report has the European Central Bank raising by a quarter-point to 2.75%, and a Bloomberg headline also mentions an ECB hike; the Fed raised on 9 December and the RBI on 4 December.",
+   "body": "The Bank of Japan raised its policy rate by 25 basis points to 1.5% on Friday, the highest since 1995, on a 7-2 vote, Reuters reported. Governor Kazuo Ueda said the yen is “extremely important” to policy; the currency traded near 161.30 to the dollar.\n\nThe Bank of England held its rate at 4.00% on Thursday on a 5-4 vote, with four members preferring 4.25%, StockAnalysis reported. UK inflation is 3.6%, and a rise in February is “possible”.\n\nbriefs.co says the ECB raised its main rate by 25 basis points to 2.75%; a Bloomberg headline carried by BNN also mentions an ECB hike, but I did not see the new rate there. The Fed raised rates unanimously on 9 December and the RBI its repo rate by 50 basis points to 6.00% on 4 December.",
+   "when": "Thu 17 – Fri 18 Dec, Tokyo, London, Frankfurt",
+   "why": "Three of the world’s big central banks moved or held within a day, and the yen and the dollar felt it.",
+   "keyPoints": [
+    "The Bank of Japan raised its rate 25 basis points to 1.5% on a 7-2 vote, the highest since 1995; the yen traded near 161.30 to the dollar.",
+    "The Bank of England held at 4.00% on a 5-4 vote; four members wanted 4.25%. The next meeting is on 4 February.",
+    "briefs.co says the ECB raised its main rate to 2.75%; a Bloomberg headline also mentions a hike, but I did not see the rate in a second source.",
+    "The Fed raised unanimously on 9 December, and the RBI raised its repo rate by 50 basis points to 6.00% on 4 December."
+   ],
+   "numbers": [
+    {
+     "v": "1.5%",
+     "l": "Bank of Japan policy rate, the highest since 1995"
+    },
+    {
+     "v": "5–4",
+     "l": "Bank of England vote to hold at 4.00%"
+    },
+    {
+     "v": "3.6%",
+     "l": "UK inflation, per StockAnalysis"
+    },
+    {
+     "v": "6.00%",
+     "l": "RBI repo rate after the 4 December hike"
+    }
+   ],
+   "tags": [
+    "Central banks",
+    "Yen",
+    "Interest rates",
+    "RBI"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "4 Feb",
+     "t": "Bank of England’s next meeting"
+    },
+    {
+     "d": "3–5 Feb",
+     "t": "RBI’s next monetary policy meeting"
+    }
+   ],
+   "full": [
+    "The Bank of Japan raised interest rates to their highest level in three decades this week, the Bank of England held after a split vote, and one report says the European Central Bank raised too.",
+    "## Bank of Japan",
+    "The Bank of Japan raised its policy rate by 25 basis points to 1.5% on Friday 18 December, the highest since 1995, Reuters reported through Investing.com. The vote was 7-2, with Asada and Sato dissenting. Governor Kazuo Ueda said the yen is “extremely important” to policy, and the currency traded at about 161.30 to the dollar.",
+    "## Bank of England",
+    "The Bank of England held its rate at 4.00% on Thursday 17 December on a 5-4 vote, with four members voting for 4.25%, StockAnalysis reported. UK inflation is 3.6%. The next meeting is on 4 February, and a February rise is “possible”.",
+    "## European Central Bank",
+    "briefs.co reports that the ECB raised its main rate by 25 basis points to 2.75% from 2.5% on 17 December. It is the only source I found for the 2.75% figure, and its wording, “main rate”, does not say which of the ECB’s rates it means, so treat the number as unconfirmed. A Bloomberg story carried by BNN, headlined “BoE rate pause, ECB hike open door to possible policy divergence from Fed”, supports the hike itself; it quotes ECB President Christine Lagarde on a “cloud of uncertainty”.",
+    "## Fed and RBI",
+    "The Fed raised rates by 25 basis points unanimously on 9 December, with its projections showing two more rises in 2027, Central Banking reported; the target range was not stated in the page I read. The Reserve Bank of India raised its repo rate by 50 basis points to 6.00% on 4 December; five members voted for 50 and one for 25. Its next meeting is on 3–5 February."
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via Investing.com): Bank of Japan to raise rates to 31-year high, signal more hikes",
+     "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498"
+    },
+    {
+     "name": "StockAnalysis: Bank of England holds rates, December 2026",
+     "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+    },
+    {
+     "name": "briefs.co: ECB hikes rates to 2.75% as BoE holds at 4%",
+     "url": "https://www.briefs.co/news/ecb-hikes-rates-to-2-75-as-boe-holds-at-4/"
+    },
+    {
+     "name": "BNN Bloomberg: BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+     "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed/"
+    },
+    {
+     "name": "Central Banking: Fed raises rates, December 2026",
+     "url": "https://www.centralbanking.com/node/7978186"
+    },
+    {
+     "name": "RBI: Monetary policy statement, 4 December 2026",
+     "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+    }
+   ],
+   "alt": "Illustration of a bank building."
+  },
+  {
+   "art": "globe",
+   "geo": {
+    "place": "Baghdad",
+    "lat": 33.31,
+    "lon": 44.37
+   },
+   "alt": "Illustration of the globe.",
+   "id": "iraq-disarmament",
+   "section": "world",
+   "front": false,
+   "rank": 12,
+   "at": "2026-12-19",
+   "kicker": "World · Iraq",
+   "headline": "Kataib Hezbollah refuses Iraq’s disarmament deadline, Reuters reports, as Baghdad says it has seized about 200 drones",
+   "dek": "Accounts differ on whether the militia is complying: Al Jazeera says fighters began leaving Jurf al-Sakhar, while Reuters says Kataib Hezbollah refused.",
+   "body": "A 72-hour order issued on 15 December to Kataib Hezbollah’s brigades 45, 46 and 47 expired on Friday, and Reuters reports the group refused. Its leader, Abu Hussein al-Hamidawi, said the weapons seizures broke an agreement and warned of “serious consequences” if homes or families were raided. Al Jazeera, however, reports fighters began leaving the Jurf al-Sakhar district on 17 December and federal police took the district centre peacefully.\n\nIraqi authorities have seized about 200 drones in a week, Al Jazeera says, including 181 near Baghdad on 17 December. US envoy Tom Barrack told Al Jazeera the US role is to “encourage, assist and usher, not to control”, and the decisions are “totally Iraqi”. The national deadline for disarmament is 30 June 2027.",
+   "when": "Tue 15 – Sat 19 Dec, Iraq",
+   "why": "A violent standoff with Iran-backed militias would widen the war’s risks for Iraq and for US forces in the region.",
+   "keyPoints": [
+    "A 72-hour order to Kataib Hezbollah’s brigades 45–47, issued on 15 December, expired on Friday 18 December.",
+    "Reuters says the group refused; Al Jazeera says fighters began leaving Jurf al-Sakhar on 17 December.",
+    "Authorities seized about 200 drones in a week, 181 of them near Baghdad on 17 December, per Al Jazeera.",
+    "Barrack says the US role is to “encourage, assist and usher, not to control”."
+   ],
+   "numbers": [
+    {
+     "v": "72 hours",
+     "l": "the deadline given to brigades 45–47, issued 15 December"
+    },
+    {
+     "v": "~200",
+     "l": "drones seized in a week, per Al Jazeera"
+    },
+    {
+     "v": "181",
+     "l": "drones seized near Baghdad on 17 December"
+    },
+    {
+     "v": "30 Jun 2027",
+     "l": "the national deadline for disarming armed groups"
+    }
+   ],
+   "tags": [
+    "Iraq",
+    "Militias",
+    "Kataib Hezbollah"
+   ],
+   "related": [
+    "iran-blockade"
+   ],
+   "developing": true,
+   "short": "Disarmament deadline passes",
+   "know": [
+    "The 72-hour order expired on Friday 18 December.",
+    "About 200 drones were seized in a week.",
+    "The US envoy says the plan is “totally Iraqi”."
+   ],
+   "unknown": [
+    "Whether the militia is complying: Reuters says it refused and Al Jazeera says fighters began leaving Jurf al-Sakhar.",
+    "Whether the handover at Jurf al-Sakhar is complete.",
+    "Which groups the seized weapons belonged to; official attribution was not given."
+   ],
+   "full": [
+    "Iraq’s push to disarm armed groups reached a deadline on Friday, and the accounts of what happened do not agree.",
+    "## The deadline",
+    "A 72-hour order issued on Tuesday 15 December to Kataib Hezbollah’s brigades 45, 46 and 47 expired on Friday 18 December. Reuters, via israel.com, reports the group refused. Leader Abu Hussein al-Hamidawi said the seizures broke an agreement and warned of “serious consequences” if homes or families were raided.",
+    "## The other account",
+    "Al Jazeera’s analysis says fighters began leaving the Jurf al-Sakhar district on 17 December and federal police took the district centre peacefully. It reports Iraqi authorities have seized about 200 drones in a week, including 181 near Baghdad on 17 December and six Iranian-made Hadid-110 drones in Muthanna.",
+    "## The US view",
+    "US special envoy Tom Barrack told Al Jazeera on Friday that Washington’s role is “to encourage, assist and usher, not to control”, and that the decisions are “totally Iraqi”. He called Prime Minister Ali al-Zaidi’s visit to Jurf al-Sakhar a sign of “courage”. The national deadline for disarmament is 30 June 2027.",
+    "## What is not known",
+    "Whether the militia is complying, and whether the handover at Jurf al-Sakhar is complete. Official attribution of the seized weapons was not given."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Iraq seizes Kataib Hezbollah weapons, inside the push to disarm groups",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups"
+    },
+    {
+     "name": "Reuters (via Israel.com): Kataib Hezbollah defies Iraqi PM as 72-hour disarmament deadline expires",
+     "url": "https://israel.com/news/kataib-hezbollah-defies-iraqi-pm-as-72-hour-disarmament-deadline-expires"
+    },
+    {
+     "name": "Barlekha Today: US envoy Barrack backs Iraq’s disarmament plan",
+     "url": "https://barlekhatoday.com/en/news/bn-20261218-23792"
+    }
+   ]
+  },
+  {
+   "art": "olive",
+   "geo": {
+    "place": "Southern Lebanon",
+    "lat": 33.27,
+    "lon": 35.2
+   },
+   "alt": "Illustration of an olive branch.",
+   "id": "unifil-withdrawal",
+   "section": "world",
+   "front": false,
+   "rank": 13,
+   "at": "2026-12-19",
+   "kicker": "World · Lebanon",
+   "headline": "Hezbollah rejects the UN resolution on UNIFIL’s withdrawal; Israel says the force failed",
+   "dek": "The French-drafted text ends UNIFIL’s mandate on 31 December, starts a phased withdrawal on 1 January 2027 and asks the Council to revisit support by 31 March.",
+   "body": "The Security Council’s French-drafted resolution, adopted on Friday with 13 votes in favour and Russia and China abstaining, ends UNIFIL’s mandate on 31 December and begins a phased withdrawal on 1 January 2027 that runs about a year. The Council is to revisit support by 31 March 2027. No successor force is created, though some demining and liaison tasks continue, political.org and Daily Beirut report.\n\nLebanese Prime Minister Nawaf Salam welcomed the text but said it fell short on a permanent ceasefire. Israel’s UN envoy Danny Danon said UNIFIL had failed to stop Hezbollah, which rejected the resolution.",
+   "when": "Fri 18 – Sat 19 Dec, UN and southern Lebanon",
+   "why": "About 7,500 peacekeepers from 45 countries are to leave a border zone where Israel still holds ground.",
+   "keyPoints": [
+    "The Council voted 13-0, with Russia and China abstaining; the mandate ends on 31 December.",
+    "Withdrawal starts on 1 January 2027 and runs about a year; the Council revisits support by 31 March.",
+    "There is no successor force; some demining and liaison tasks continue.",
+    "Hezbollah rejected the text, Israel said UNIFIL failed and Lebanon’s prime minister welcomed it with reservations."
+   ],
+   "numbers": [
+    {
+     "v": "13–0",
+     "l": "Council vote, with two abstentions"
+    },
+    {
+     "v": "7,500",
+     "l": "peacekeepers from 45 countries, per AFP’s earlier count"
+    },
+    {
+     "v": "31 Dec",
+     "l": "UNIFIL’s mandate ends"
+    },
+    {
+     "v": "31 Mar",
+     "l": "date by which the Council is to revisit support"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "timeline",
+     "title": "The road to withdrawal",
+     "items": [
+      {
+       "d": "Fri 18 Dec 2026",
+       "t": "Council adopts the French text, 13 in favour, two abstentions"
+      },
+      {
+       "d": "31 Dec 2026",
+       "t": "UNIFIL’s mandate ends"
+      },
+      {
+       "d": "1 Jan 2027",
+       "t": "Phased withdrawal begins, to take about a year"
+      },
+      {
+       "d": "31 Mar 2027",
+       "t": "Council to revisit what support Lebanon needs"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Lebanon",
+    "UN",
+    "Hezbollah",
+    "Israel"
+   ],
+   "related": [
+    "gaza-eisenkot"
+   ],
+   "full": [
+    "The UN Security Council’s plan to withdraw its peacekeepers from Lebanon over 2027 drew a mixed response on Friday and Saturday.",
+    "## What the resolution does",
+    "The French-drafted resolution was adopted on Friday 18 December with 13 votes in favour and Russia and China abstaining. It ends the UNIFIL mandate on 31 December, starts a phased withdrawal on 1 January 2027 that is to take about a year, and asks the Council to revisit what support Lebanon needs by 31 March 2027. It creates no successor force but keeps some demining and liaison tasks, according to political.org, a little-known outlet, and Daily Beirut, which agrees on the 13 votes, the abstentions and the March date.",
+    "## The reactions",
+    "Lebanese Prime Minister Nawaf Salam welcomed the resolution but said it fell short on a permanent ceasefire. Israel’s UN envoy Danny Danon said UNIFIL had failed to stop Hezbollah. Hezbollah rejected the text.",
+    "## Background",
+    "AFP, via Al-Monitor, reported on 15 December that UNIFIL has about 7,500 peacekeepers from 45 countries, that seven have been killed in the current conflict, and that Israel holds a roughly 10 km “security zone” in the south. On Friday an Israeli drone strike near Dimashqiyeh killed two people; the Israeli army says they were Hezbollah operatives, while Lebanon’s state news agency says a car was hit."
+   ],
+   "sources": [
+    {
+     "name": "political.org: UN Security Council adopts French-drafted resolution setting phased UNIFIL withdrawal",
+     "url": "https://political.org/2026/12/18/un-security-council-adopts-french-drafted-resolution-setting-phased-unifil-withdrawal-from-lebanon-during-2027/"
+    },
+    {
+     "name": "Daily Beirut: Security Council adopts resolution to regulate UNIFIL withdrawal from Lebanon",
+     "url": "https://dailybeirut.com/en/lebanon-news/security-council-adopts-resolution-regulate-unifil-withdrawal-lebanon/"
+    },
+    {
+     "name": "The Times of Israel: IDF says it killed two Hezbollah operatives in south Lebanon strike",
+     "url": "https://www.timesofisrael.com/idf-says-it-killed-two-hezbollah-operatives-in-south-lebanon-strike/"
+    }
+   ]
+  },
+  {
+   "id": "duterte-removed",
+   "section": "world",
+   "front": false,
+   "rank": 14,
+   "at": "2026-12-17",
+   "art": "capitol",
+   "geo": {
+    "place": "Manila",
+    "lat": 14.6,
+    "lon": 120.98
+   },
+   "kicker": "World · Philippines",
+   "headline": "Philippine Senate convicts Vice President Sara Duterte and removes her from office",
+   "dek": "She calls the verdict political persecution; President Marcos now nominates a successor, who needs confirmation in both chambers, and the vote count is reported inconsistently.",
+   "body": "The Philippine Senate voted on Thursday 17 December to convict Vice President Sara Duterte at her impeachment trial and remove her from office, Al Jazeera and Gulf News reported. Al Jazeera gives the vote as 15 to convict, four to acquit and one abstention. Only the charge of unexplained wealth, put at about $13 million, was tried.\n\nDuterte called the verdict “political persecution”. President Ferdinand Marcos Jr. nominates a successor, who needs majority confirmation in both chambers of Congress, Gulf News reports. Whether she is barred from public office is unclear: reports say she “could be”. Gulf News lists only 14 senators by name, so I could not reconcile the tally with the conviction threshold it quotes; check official records before relying on the count.",
+   "when": "Thu 17 Dec, Manila",
+   "why": "The removal ends the vice president’s term and effectively ends her 2028 presidential bid.",
+   "keyPoints": [
+    "The Senate convicted and removed Sara Duterte on 17 December on the unexplained-wealth charge.",
+    "Al Jazeera reports 15 to convict, four to acquit and one abstention; Gulf News’s list of names does not match that count.",
+    "She calls the verdict “political persecution”.",
+    "Marcos nominates a successor, who needs confirmation by both chambers."
+   ],
+   "numbers": [
+    {
+     "v": "15–4",
+     "l": "convict–acquit vote per Al Jazeera, with one abstention (unreconciled)"
+    },
+    {
+     "v": "$13m",
+     "l": "approximate unexplained wealth in the charge tried"
+    },
+    {
+     "v": "2028",
+     "l": "the presidential election her bid targeted"
+    }
+   ],
+   "tags": [
+    "Philippines",
+    "Impeachment"
+   ],
+   "related": [],
+   "full": [
+    "The Philippine Senate has convicted Vice President Sara Duterte at her impeachment trial and removed her from office.",
+    "## The verdict",
+    "The vote came on Thursday 17 December. Al Jazeera, citing Reuters, reports 15 senators voted to convict, four to acquit and one abstained. Only one charge, unexplained wealth of about $13 million, was tried. Gulf News says the threshold for conviction was 14 of 20, but lists only 14 senators by name, so the tally and the threshold are not reconciled in what I read.",
+    "## What happens next",
+    "President Ferdinand Marcos Jr. nominates a successor, who needs majority confirmation in both chambers, Gulf News reports. It is unclear whether Duterte is barred from future office; reports say she “could be” barred. She calls the verdict “political persecution”.",
+    "## What is not known",
+    "The exact vote count and the length of any ban from office; check the Senate’s own record."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Philippine Senate votes to convict VP Sara Duterte",
+     "url": "https://aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+    },
+    {
+     "name": "Gulf News: Philippines vice president Sara Duterte convicted in impeachment trial, removed from office",
+     "url": "https://gulfnews.com/world/asia/philippines/philippines-vice-president-sara-duterte-convicted-in-impeachment-trial-removed-from-office-1.500787167"
+    }
+   ],
+   "alt": "Illustration of a legislative building."
+  },
+  {
+   "art": "chip",
+   "geo": {
+    "place": "Washington, DC",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "alt": "Illustration of a computer chip.",
+   "id": "entity-list",
+   "section": "business",
+   "front": false,
+   "rank": 15,
+   "at": "2026-12-19",
+   "kicker": "Business · Trade controls",
+   "headline": "US adds 47 entities to its trade blacklist as an Indonesian Megaspeed unit is accused of AI-chip diversion",
+   "dek": "Shipments already under way can arrive by 19 January under the old terms; two senators have asked Nvidia board members to appear by 29 January.",
+   "body": "The US Commerce Department added 47 entities to its Entity List and revised three entries on Friday 18 December, with the Federal Register notice due on 22 December, according to Latin Times and Quartz. Shipments already under way on 18 December can proceed under the old terms if they arrive by 19 January 2027.\n\nLatin Times, citing TNW, counts 13 of the added entities in Singapore, 12 in Taiwan, nine in Malaysia and three in China. Among them is an Indonesian subsidiary of Megaspeed, accused of diverting AI chips; Indonesian police searched its office last month and found server racks but no Nvidia chips, and Megaspeed says it acts lawfully. Senators Scott and Warren have asked Nvidia board members to appear by 29 January.",
+   "when": "Fri 18 Dec, Washington",
+   "why": "The listing tightens the net around AI-chip smuggling routes while Washington and Beijing negotiate over chip exports.",
+   "keyPoints": [
+    "Commerce added 47 entities and revised three on 18 December; the Federal Register notice is due on 22 December.",
+    "Shipments under way on 18 December can proceed under old terms if they arrive by 19 January 2027.",
+    "Latin Times, citing TNW, counts 13 added entities in Singapore, 12 in Taiwan, nine in Malaysia and three in China.",
+    "Indonesian police found server racks but no Nvidia chips at Megaspeed’s office; the company says it is lawful."
+   ],
+   "numbers": [
+    {
+     "v": "47",
+     "l": "entities added to the Entity List on 18 December"
+    },
+    {
+     "v": "13 / 12 / 9 / 3",
+     "l": "added entities in Singapore / Taiwan / Malaysia / China, per TNW"
+    },
+    {
+     "v": "19 Jan 2027",
+     "l": "arrival date for shipments under way on 18 December"
+    },
+    {
+     "v": "29 Jan",
+     "l": "date senators asked Nvidia board members to appear by"
+    }
+   ],
+   "tags": [
+    "Export controls",
+    "Nvidia",
+    "US–China",
+    "AI chips"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "22 Dec",
+     "t": "Federal Register publishes the Entity List changes"
+    },
+    {
+     "d": "10 Jan",
+     "t": "US–China trade truce is reported to expire, per a low-tier source; no terms published"
+    },
+    {
+     "d": "29 Jan",
+     "t": "Senators asked Nvidia board members to appear by this date"
+    }
+   ],
+   "full": [
+    "The US Commerce Department has added 47 entities to its trade blacklist, including an Indonesian subsidiary of Megaspeed, in a move aimed at AI-chip diversion.",
+    "## The listing",
+    "Commerce added 47 entities and revised three entries to the Entity List on Friday 18 December, with the Federal Register text published on 22 December, Quartz and Latin Times reported. Shipments already under way on 18 December can proceed under the old terms if they arrive by 19 January 2027. Latin Times, citing TNW, says 13 of the added entities are in Singapore, 12 in Taiwan, nine in Malaysia and three in China.",
+    "## Megaspeed",
+    "Megaspeed International Indonesia, a subsidiary of the Singapore cloud-computing firm Megaspeed, was among them. Indonesian police searched Megaspeed’s office last month and found server racks but no Nvidia chips, and Megaspeed says it acts lawfully. Commerce Secretary Howard Lutnick testified to the Senate Banking Committee on 17 December, and Trump said he “did very well”. Senators Scott and Warren have asked Nvidia board members to appear by 29 January.",
+    "## US–China context",
+    "After the G20, Trump and Xi Jinping dined at Doral on 15 December. China’s statement said Trump told Xi the US could export more chips; the White House had not responded, AP reported. Asia Times reports Nvidia is reportedly suspending some China-bound products. A low-tier site says the US–China trade truce expires on 10 January 2027 and that both sides will work on it, but no terms are published and I could not confirm this.",
+    "## Not used",
+    "One aggregator claims Nvidia’s chief executive resigned and was reinstated. It is a single weak source and I could not verify it, so it is not reported."
+   ],
+   "sources": [
+    {
+     "name": "Latin Times: Commerce adds 47 entities, Megaspeed chip diversion",
+     "url": "https://www.latintimes.com/commerce-adds-47-entities-megaspeed-chip-diversion-603099"
+    },
+    {
+     "name": "Quartz: Commerce adds 47 companies to Entity List including Megaspeed Indonesia",
+     "url": "https://qz.com/commerce-adds-47-companies-entity-list-megaspeed-indonesia-121826"
+    },
+    {
+     "name": "PBS NewsHour (AP): China’s Xi says Trump told him the US could export more computing chips to China",
+     "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china"
+    },
+    {
+     "name": "Asia Times: US curbs on Nvidia sales belie Trump’s China chip promise",
+     "url": "https://asiatimes.com/2026/12/us-curbs-on-nvidia-sales-belie-trumps-china-chip-promise/"
+    }
+   ]
+  },
+  {
+   "art": "capitol",
+   "geo": {
+    "place": "New York",
+    "lat": 40.71,
+    "lon": -74
+   },
+   "alt": "Illustration of a courthouse dome.",
+   "id": "mangione",
+   "section": "world",
+   "front": false,
+   "rank": 16,
+   "at": "2026-12-18",
+   "kicker": "World · United States",
+   "headline": "Luigi Mangione gets 425 months in federal prison, a correction to Saturday’s “35 years and four months”",
+   "dek": "Two New York outlets give 425 months, which is 35 years and five months; the state murder trial is set for 9 February, per Fox 5.",
+   "body": "Judge Margaret Garnett sentenced Luigi Mangione on Friday 18 December to 425 months, which is 35 years and five months, in federal prison, Fox 5 New York and ABC7 New York report. Saturday’s edition said 35 years and four months; that was wrong, and other outlets say “35 years” or “more than 35 years”.\n\nThe sentence is a 60-month upward variance from guidelines of 25 to 30 years, per Fox 5. The defence asked for a maximum of 25 years. The judge said the sentence should run concurrently with any state sentence; Garnett said “Assassination for political or ideological reasons cannot be tolerated”, TPR reported. Fox 5 says his state murder trial is set for 9 February.",
+   "when": "Fri 18 Dec, Manhattan federal court",
+   "why": "The federal case is over and the state murder trial is next.",
+   "keyPoints": [
+    "The sentence is 425 months, or 35 years and five months, per Fox 5 and ABC7.",
+    "It is a 60-month upward variance from guidelines of 25–30 years; the defence asked for 25 years at most.",
+    "The judge said it should run concurrently with any state sentence.",
+    "Fox 5 says the state murder trial is set for 9 February."
+   ],
+   "numbers": [
+    {
+     "v": "425",
+     "l": "months in federal prison, which is 35 years and five months"
+    },
+    {
+     "v": "25–30",
+     "l": "years: the guideline range, per Fox 5"
+    },
+    {
+     "v": "60",
+     "l": "months of upward variance above the guideline range"
+    },
+    {
+     "v": "9 Feb",
+     "l": "start of the state murder trial, per Fox 5"
+    }
+   ],
+   "tags": [
+    "Mangione",
+    "Courts",
+    "United States"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "9 Feb",
+     "t": "Mangione’s New York state murder trial is set to begin, per Fox 5"
+    }
+   ],
+   "full": [
+    "Luigi Mangione was sentenced on Friday 18 December to 425 months in federal prison, and this edition corrects the figure Saturday’s edition gave.",
+    "## The correction",
+    "Saturday’s edition said 35 years and four months. Fox 5 New York and ABC7 New York both give 425 months, which is 35 years and five months. Other outlets, including Euronews and TPR, say “35 years” or “more than 35 years”.",
+    "## The sentence",
+    "US District Judge Margaret Garnett imposed 425 months, described by Fox 5 as a 60-month upward variance from guidelines of 25 to 30 years. The defence asked for a maximum of 25 years; ABC7’s coverage says prosecutors sought life. The judge said the sentence should run concurrently with any state sentence and reminded Mangione of his right to appeal. Garnett said “Assassination for political or ideological reasons cannot be tolerated”, TPR reported. The victim’s family said they were “deeply disappointed”, ABC7 reported, and Euronews, via AFP, has Mangione saying the hero narrative about him is “completely backwards”.",
+    "## What is next",
+    "Fox 5 says the state murder trial is set for 9 February; an older report had said it was postponed, so confirm the date. A state judge refused on 10 December to dismiss on double-jeopardy grounds, and the defence says it will appeal that ruling. I found no appeal of the federal sentence yet."
+   ],
+   "sources": [
+    {
+     "name": "Fox 5 New York: Luigi Mangione sentenced, what to know about the state trial",
+     "url": "https://www.fox5ny.com/news/luigi-mangione-sentenced-what-know-state-trial"
+    },
+    {
+     "name": "ABC7 New York: Luigi Mangione sentencing updates",
+     "url": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/"
+    },
+    {
+     "name": "TPR: Federal judge sentences Luigi Mangione to 35 years in prison",
+     "url": "https://www.tpr.org/criminal-justice/2026-12-18/federal-judge-sentences-luigi-mangione-to-35-years-in-prison"
+    },
+    {
+     "name": "Euronews (AFP): Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+     "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive"
+    }
+   ]
+  },
+  {
+   "art": "dome",
+   "geo": {
+    "place": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "alt": "Illustration of a parliament dome.",
+   "id": "parliament-session",
+   "section": "india",
+   "front": false,
+   "rank": 17,
+   "at": "2026-12-20",
+   "kicker": "India · Parliament",
+   "headline": "Parliament’s winter session opens on Monday with six bills listed; the government holds an all-party meeting on Sunday",
+   "dek": "The session runs to 30 December with seven sittings; Congress plans to raise the US trade deal and delimitation while the INDIA bloc is split over the latter.",
+   "body": "Parliament’s winter session opens on Monday 21 December and runs to Wednesday 30 December, with seven sittings, Education Post reports. Parliamentary Affairs Minister Kiren Rijiju has convened an all-party meeting for 10 am on Sunday; its outcome is not yet known.\n\nThe Rajya Sabha bulletin lists six items, including amendments to the CGST, IGST and UTGST Acts, the National Anti-Doping (Amendment) Bill, a Banking Corporate Governance Reforms Bill 2026, an extension of Delhi’s special-provisions law to 31 December 2030, and supplementary demands for grants.\n\nCongress says it will raise the US trade deal, farmers, voter-list manipulation, delimitation, tribal rights and prices, and will protest on 28 December, ETV Bharat reports.",
+   "when": "Sun 20 – Wed 30 Dec, New Delhi",
+   "why": "The session is short, and the GST amendments and the trade-deal debate are its main business.",
+   "keyPoints": [
+    "The session runs from Monday 21 to Wednesday 30 December with seven sittings; an all-party meeting is at 10 am on Sunday.",
+    "The Rajya Sabha bulletin lists the GST amendment bills, an anti-doping bill, a banking governance bill and supplementary demands.",
+    "Congress will raise the US trade deal, farmers, voter lists, delimitation, tribal rights and prices, and will protest on 28 December.",
+    "The INDIA bloc is split over delimitation, since RJD and NCP-SP voted for the bill."
+   ],
+   "numbers": [
+    {
+     "v": "7",
+     "l": "sittings in the session, 21–30 December"
+    },
+    {
+     "v": "6",
+     "l": "items listed in the Rajya Sabha bulletin"
+    },
+    {
+     "v": "28 Dec",
+     "l": "Congress’s planned day of protests"
+    },
+    {
+     "v": "30 Dec",
+     "l": "last scheduled day of the session"
+    }
+   ],
+   "tags": [
+    "Parliament",
+    "GST",
+    "Congress",
+    "BJP"
+   ],
+   "related": [
+    "india-us-deal"
+   ],
+   "next": [
+    {
+     "d": "Sun 20 Dec",
+     "t": "All-party meeting at 10 am, convened by Kiren Rijiju"
+    },
+    {
+     "d": "Mon 21 Dec",
+     "t": "Winter session opens"
+    },
+    {
+     "d": "28 Dec",
+     "t": "Congress’s planned protests"
+    },
+    {
+     "d": "30 Dec",
+     "t": "Last scheduled day of the session"
+    }
+   ],
+   "full": [
+    "Parliament’s short winter session opens on Monday, and the government’s agenda and the opposition’s plans are now both visible.",
+    "## The schedule and the agenda",
+    "The session runs from Monday 21 to Wednesday 30 December, seven sittings in all, Education Post reports. The all-party meeting is on Sunday at 10 am in the Main Committee Room of Parliament House Annexe, convened by Kiren Rijiju; I do not yet know what it decided. The Rajya Sabha bulletin lists the CGST, IGST and UTGST (Amendment) Bills 2026, which implement GST Council recommendations, the National Anti-Doping (Amendment) Bill, a bill extending the NCT of Delhi laws’ special provisions to 31 December 2030, the Banking Corporate Governance Reforms Bill 2026 and the first batch of supplementary demands for grants. In October, Moneylife reported, the GST Council’s 57th meeting proposed dropping arrest powers and raising the prosecution threshold from ₹1 crore to ₹5 crore.",
+    "## What the opposition plans",
+    "Congress will attend the all-party meeting, raise the US trade deal, farmers, voter-list manipulation, delimitation, tribal rights and prices, and hold protests on 28 December, ETV Bharat reports. It calls this the shortest session. The INDIA bloc is split over delimitation since the RJD and NCP-SP voted for the bill; Congress MP Syed Naseer Hussain said “The bloc membership has to be decided by the bloc.” A claim that Congress opposes foreign investment in public-sector banks comes from one source and is unverified.",
+    "## Also in Delhi",
+    "The BJP’s national executive opened on Saturday at GGSIPU in East Delhi with about 361 delegates, Deccan Herald reported. Party president Nitin Nabin called for inducting over a lakh young people within a month and a focus on the 2027 elections in Uttar Pradesh, Uttarakhand, Punjab, Goa and Manipur. Prime Minister Narendra Modi is expected to speak at the close on Sunday evening; that speech had not happened when I read the reports."
+   ],
+   "sources": [
+    {
+     "name": "ETV Bharat: Congress to counter NDA in winter session amid INDIA bloc rift over delimitation",
+     "url": "https://www.etvbharat.com/en/bharat/congress-to-counter-nda-in-winter-session-amid-india-bloc-rift-over-delimitation-enn26121804907"
+    },
+    {
+     "name": "Deccan Herald: BJP national executive meet, saffron party plans expansion in south India, induction of youngsters",
+     "url": "https://www.deccanherald.com/india/bjp-national-executive-meet-saffron-party-plans-expansion-in-south-india-induction-of-youngsters-4260885"
+    }
+   ]
+  },
+  {
+   "art": "cricket",
+   "geo": {
+    "place": "Adelaide Oval",
+    "lat": -34.92,
+    "lon": 138.6
+   },
+   "alt": "Illustration of a cricket bat and ball.",
+   "id": "aus-nz-test",
+   "section": "sports",
+   "front": false,
+   "rank": 18,
+   "at": "2026-12-19",
+   "type": "results",
+   "kicker": "Sports · Cricket",
+   "headline": "Head’s 151 and Inglis’s 99 take Australia to 363, but New Zealand lead by 46 at stumps on day three",
+   "dek": "Nathan Smith took 5-45 as Australia fell 21 behind; New Zealand’s openers ended the day on 25 without loss in Adelaide.",
+   "body": "Australia were bowled out for 363 on day three of the second Test at Adelaide Oval, 21 runs behind New Zealand’s 384, 1News reports. Travis Head made 151, and Josh Inglis was out for 99 after being dropped on 78, per Headtopics. Steve Smith made 42 and Cameron Green 24. Nathan Smith took 5-45, including Alex Carey for a duck, and Michael Rae 4-64.\n\nNew Zealand ended the day on 25-0, Tom Latham 14 and Devon Conway 10, a lead of 46. Day four is on Sunday; I could not find the start time in IST. The Test is scheduled to run to Monday 21 December. Vavel’s live blog had Inglis on 99 not out at the close; the other sources say he was out.",
+   "when": "Sat 19 Dec, Adelaide Oval",
+   "why": "The match is balanced going into day four, with the lead worth 46 and ten New Zealand wickets in hand.",
+   "keyPoints": [
+    "Australia were all out for 363, 21 behind New Zealand’s 384; Head made 151 and Inglis 99.",
+    "Nathan Smith took 5-45 and Michael Rae 4-64.",
+    "New Zealand were 25-0 at stumps, a lead of 46.",
+    "1News calls Head’s hundred his fifth in a row at Adelaide Oval; I found it in only one source."
+   ],
+   "numbers": [
+    {
+     "v": "363",
+     "l": "Australia’s first innings, 21 behind"
+    },
+    {
+     "v": "151",
+     "l": "Travis Head’s score"
+    },
+    {
+     "v": "5-45",
+     "l": "Nathan Smith’s bowling figures"
+    },
+    {
+     "v": "25-0",
+     "l": "New Zealand’s second innings at stumps, a lead of 46"
+    }
+   ],
+   "tags": [
+    "Cricket",
+    "Australia",
+    "New Zealand"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "Sun 20 Dec",
+     "t": "Day four at Adelaide Oval; start time not found"
+    },
+    {
+     "d": "Mon 21 Dec",
+     "t": "Last scheduled day of the Test"
+    }
+   ],
+   "full": [
+    "Australia were bowled out for 363 on the third day at Adelaide Oval, and New Zealand’s openers ended the day with a lead of 46.",
+    "## Australia’s innings",
+    "Australia resumed behind New Zealand’s 384 and were 108-2 overnight with Head on 65. Head went on to 151, which 1News calls his fifth straight hundred at Adelaide Oval. Josh Inglis made 99, caught after being dropped on 78, Headtopics reported. Steve Smith made 42, caught by Alex Carey off Fisher, and Cameron Green 24. Nathan Smith took 5-45, including Carey for a duck, Michael Rae took 4-64 and Fisher 1-97.",
+    "## New Zealand’s second innings",
+    "New Zealand ended the day on 25 without loss, Tom Latham 14 and Devon Conway 10, 46 ahead. On day one Latham and Conway had shared a 134 opening stand, a New Zealand record against Australia, the ICC reported. Pat Cummins is injured and Steve Smith is captaining Australia, 1News says.",
+    "## What I could not confirm",
+    "The start time of day four in IST, and whether Inglis finished the day not out: Vavel’s live blog says 99 not out but the other sources say he was out."
+   ],
+   "sources": [
+    {
+     "name": "1News: Black Caps take slender lead into day four of Adelaide Test",
+     "url": "https://www.1news.co.nz/2026/12/20/black-caps-take-slender-lead-into-day-four-of-adelaide-test/"
+    },
+    {
+     "name": "The Nation: Head hits 151, New Zealand take 46-run lead in Adelaide Test",
+     "url": "https://nation.com.pk/20-Dec-2026/head-hits-151-new-zealand-take-46-run-lead-adelaide-test"
+    },
+    {
+     "name": "cricket.com.au: Match report, Australia v New Zealand, day one, second Test",
+     "url": "https://www.cricket.com.au/news/4625096/match-report-australia-v-new-zealand-day-one-second-test-stats-highlights-latest-news"
+    }
+   ]
+  },
+  {
+   "id": "premier-league",
+   "section": "sports",
+   "front": false,
+   "rank": 19,
+   "at": "2026-12-19",
+   "type": "results",
+   "art": "football",
+   "kicker": "Sports · Football",
+   "headline": "Man City and Liverpool win 2-1 and Newcastle beat Brentford 4-1 in the Premier League; Carabao Cup semi-finals drawn",
+   "dek": "Haaland scored twice for City and Gakpo twice for Liverpool; Everton will face City and Liverpool meet Crystal Palace in the semi-finals.",
+   "body": "In Saturday’s Premier League matches Manchester City beat Hull City 2-1, with Erling Haaland scoring twice; Liverpool beat Tottenham 2-1, Cody Gakpo scoring twice, per a single source; Newcastle won 4-1 at Brentford, Barnes scoring twice; Leeds beat Fulham 3-0 and Bournemouth drew 1-1 with Coventry. A results table updated on Saturday evening shows Arsenal top on 34 points from 15 games, City on 31 and Liverpool on 29.\n\nThe Carabao Cup semi-finals were drawn on Thursday: Everton v Manchester City and Liverpool v Crystal Palace. First legs are in the week of 11 January, second legs in the week of 1 February, and the final is at Wembley on Sunday 21 March. Arsenal host Manchester United today at 10 pm IST.",
+   "when": "Sat 19 Dec; fixtures Sun 20 Dec",
+   "why": "Arsenal’s lead is tested today and the cup semi-final pairings are set.",
+   "keyPoints": [
+    "Man City 2-1 Hull (Haaland twice); Liverpool 2-1 Tottenham (Gakpo twice, single source); Brentford 1-4 Newcastle; Leeds 3-0 Fulham; Bournemouth 1-1 Coventry.",
+    "Arsenal lead with 34 points from 15 games, City have 31 and Liverpool 29, per a table updated on Saturday evening.",
+    "Carabao Cup semi-finals: Everton v Manchester City and Liverpool v Crystal Palace; the final is at Wembley on 21 March.",
+    "Today: Arsenal v Manchester United at 10 pm IST; three other games at 7:30 pm IST."
+   ],
+   "numbers": [
+    {
+     "v": "34",
+     "l": "points for Arsenal from 15 games, top of the table"
+    },
+    {
+     "v": "31",
+     "l": "points for Manchester City from 16 games"
+    },
+    {
+     "v": "29",
+     "l": "points for Liverpool from 16 games"
+    },
+    {
+     "v": "21 Mar",
+     "l": "Carabao Cup final at Wembley"
+    }
+   ],
+   "tags": [
+    "Premier League",
+    "Carabao Cup",
+    "Football"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "Sun 20 Dec, 10 pm IST",
+     "t": "Arsenal v Manchester United"
+    },
+    {
+     "d": "Tue 22 Dec, 1:30 am IST",
+     "t": "Chelsea v Aston Villa"
+    },
+    {
+     "d": "Week of 11 Jan",
+     "t": "Carabao Cup semi-final first legs"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "scores",
+     "title": "Premier League, Saturday 19 December",
+     "rows": [
+      {
+       "a": "Brentford",
+       "as": 1,
+       "b": "Newcastle United",
+       "bs": 4,
+       "meta": "Result as listed · Sat 19 Dec"
+      },
+      {
+       "a": "Manchester City",
+       "as": 2,
+       "b": "Hull City",
+       "bs": 1,
+       "meta": "Result as listed · Sat 19 Dec"
+      },
+      {
+       "a": "Liverpool",
+       "as": 2,
+       "b": "Tottenham Hotspur",
+       "bs": 1,
+       "meta": "Result as listed · Sat 19 Dec"
+      },
+      {
+       "a": "Leeds United",
+       "as": 3,
+       "b": "Fulham",
+       "bs": 0,
+       "meta": "Result as listed · Sat 19 Dec"
+      },
+      {
+       "a": "AFC Bournemouth",
+       "as": 1,
+       "b": "Coventry City",
+       "bs": 1,
+       "meta": "Result as listed · Sat 19 Dec"
+      }
+     ]
+    }
+   ],
+   "full": [
+    "Manchester City and Liverpool both won 2-1 on Saturday, Newcastle won 4-1 at Brentford, and the Carabao Cup semi-finals are set.",
+    "## Saturday’s results",
+    "- Brentford 1-4 Newcastle United: Barnes scored twice, according to a live ticker on t-online.de.",
+    "- Manchester City 2-1 Hull City: Haaland scored twice, according to SportyTrader.",
+    "- Liverpool 2-1 Tottenham: Gakpo scored twice; this comes from a single source and I found no match report.",
+    "- Leeds 3-0 Fulham and Bournemouth 1-1 Coventry: scores only, from Football Web Pages; I found no scorers.",
+    "## The table",
+    "A table on Football Web Pages, updated on Saturday evening, shows Arsenal on 34 points from 15 games, Manchester City on 31 and Liverpool on 29 from 16, Brighton on 27 from 15, Leeds on 27 and Brentford on 25 from 16.",
+    "## Carabao Cup",
+    "The semi-finals were drawn on Thursday 17 December: Everton v Manchester City, with City away in the first leg, and Liverpool v Crystal Palace, the Manchester City website and Sports Illustrated report. First legs fall in the week of 11 January and second legs in the week of 1 February, with exact dates not confirmed; the final is at Wembley on Sunday 21 March. I did not find which leg Liverpool and Palace open at each ground.",
+    "## Elsewhere and today",
+    "Bayern Munich beat Werder Bremen 2-0 on Friday, Diaz and Upamecano scoring. Other Bundesliga scores listed on a club site, whose status column was blank, were Leverkusen 4-1 Frankfurt, Leipzig 2-0 Dortmund, Mainz 2-2 Köln, Augsburg 3-2 Paderborn and Elversberg 1-1 Hamburg. Today in the Premier League, Sunderland v Crystal Palace, Brighton v Ipswich and Nottingham Forest v Everton kick off at 7:30 pm IST and Arsenal v Manchester United at 10 pm IST; Chelsea v Aston Villa is at 1:30 am IST on Tuesday. I did not find Saturday’s La Liga, Serie A or Ligue 1 results, or any NFL or NBA results for 18–19 December."
+   ],
+   "sources": [
+    {
+     "name": "Football Web Pages: Premier League results and table, 19 December 2026",
+     "url": "https://footballwebpages.co.uk/premier-league/20261226"
+    },
+    {
+     "name": "fifplay: Premier League 2026-27 matchday 16 fixtures",
+     "url": "https://fifplay.com/premier-league-2026-2027-matchday-16/"
+    }
+   ],
+   "alt": "Illustration of a football."
+  },
+  {
+   "art": "strait",
+   "geo": {
+    "place": "Strait of Hormuz",
+    "lat": 26.57,
+    "lon": 56.25
+   },
+   "alt": "Illustration of a narrow sea strait with ships.",
+   "id": "explain-blockade",
+   "section": "world",
+   "front": false,
+   "rank": 30,
+   "at": "2026-12-19",
+   "type": "explainer",
+   "kicker": "World · Explained",
+   "headline": "Explained: what Iran’s push to break the US blockade means for ships, the US Navy and the war",
+   "dek": "Analysts quoted by Al Jazeera disagree on whether this week’s attacks are a lasting shift; they agree the blockade is costly for both sides and that the US Navy is stretched.",
+   "body": "The US blockade of Iranian ports around the Strait of Hormuz is the centre of the Iran war. Iran says it has begun breaking it, and shipping monitors logged 10 attacks on ships in a week, eight on oil tankers; Reuters’ sources counted eight tankers hit in one day.\n\nAnalysts quoted by Al Jazeera split on what that means. One says Iran needs only a few successful attacks to shake confidence in US shipping guarantees; another says attacks come in surges with quiet periods between.\n\nThe costs are large on both sides. A former US official estimates the blockade costs about $1 billion a month, while Iran’s seaborne oil exports have fallen from 1.8 million barrels a day to about 300,000.",
+   "when": "Explainer, Sun 20 Dec",
+   "why": "It sorts what is counted and claimed from what is guessed, and shows the strain on each side.",
+   "keyPoints": [
+    "Iran says it has begun breaking the blockade in stages; UKMTO counts 10 attacks in a week, eight on oil tankers, and 93 in three months.",
+    "The USS George H.W. Bush’s deployment has been extended a third time and a December port call was cancelled.",
+    "A former US official estimates the blockade costs about $1 billion a month; Iran’s oil exports fell from 1.8 million to about 300,000 barrels a day.",
+    "Trump’s “no agreement” line is dated 2 December; Iran’s foreign minister is reported, by aggregators only, to say no serious talks are under way."
+   ],
+   "numbers": [
+    {
+     "v": "260+",
+     "l": "days at sea for the USS George H.W. Bush, per analyst Elijah Magnier"
+    },
+    {
+     "v": "~$1bn",
+     "l": "estimated monthly cost of the blockade"
+    },
+    {
+     "v": "300,000",
+     "l": "barrels a day of Iranian seaborne oil exports, from 1.8 million before the war"
+    },
+    {
+     "v": "80%+",
+     "l": "inflation in Iran for seven straight months, per Al Jazeera"
+    }
+   ],
+   "tags": [
+    "Iran war",
+    "Hormuz",
+    "US Navy",
+    "Oil"
+   ],
+   "related": [
+    "iran-blockade"
+   ],
+   "full": [
+    "## What is the blockade and what is Iran doing about it?",
+    "The US has put a naval blockade on Iran’s ports around the Strait of Hormuz. Iran says it has begun breaking it. Mohsen Rezaei, secretary of its Supreme National Security Council, says forces were ordered to do so in stages on a “predetermined timeline”. On Saturday the Revolutionary Guards claimed four more tankers exploded or burned around the strait; The Defense Post says the claims cannot be independently verified. Abbas Aslani of a Tehran think tank says Iran is moving to a “new phase” of control that would require vessels to coordinate with Iranian authorities.",
+    "## How many ships have been hit, and how reliable are the counts?",
+    "UKMTO logged four attacks in one day, its most this month, and 10 in a week, eight on oil tankers; across three months it has logged 93, 33 in the past month. Reuters’ maritime-security sources counted at least eight tankers hit in 24 hours earlier this week, the most in a single day of the war. Analyst Elijah Magnier counts at least 15 vessels apparently struck from 13 to 17 December and says the real figure may be higher because shipowners under-report and ships turn off transponders. The Guards’ claims and verified figures often differ.",
+    "## Why does the strain on the US Navy matter?",
+    "The USS George H.W. Bush left Norfolk on 31 March and has made one port call since, in Phuket in October. Its deployment has been extended a third time and a December port call in Thailand was cancelled; carriers normally deploy for six to seven months. Magnier says it has been at sea more than 260 days. US Representative Sara Jacobs has called for it to be brought home.",
+    "## What does the blockade cost each side?",
+    "Former US diplomat Joey Hood estimates about $1 billion a month. Iran’s seaborne oil exports fell from 1.8 million barrels a day before the war to about 300,000, inflation has topped 80% for seven straight months, and the IMF expects its economy to shrink by more than 7% this year. Al Jazeera says Gulf oil exports are back to roughly 80% of pre-war levels, with about 10 million barrels a day still leaving through the strait, plus pipelines; Gulf News says Hormuz traffic is about 80% below pre-war levels, so the two do not agree.",
+    "## Is a deal on the table?",
+    "Trump’s remark that the US is “not looking for an agreement in any way, shape, or form” was reported by News of Bahrain on 2 December, so it is not new this week. Two aggregators say Iran’s foreign minister Abbas Araghchi says no serious negotiating process is under way, which I could not find on a primary outlet. Eight foreign ministers met in Berlin on 18 December about Hormuz, Gulf News reports. A new US Congress with Democratic majorities convenes on 3 January; Magnier calls January and March critical.",
+    "## How could it end?",
+    "- Magnier: a face-saving deal could lift the blockade and Iran’s shipping restrictions together, with a regional maritime security arrangement.",
+    "- Hood: only regional countries can break the deadlock, through monitoring missions that keep shipping safe, plus an end to the blockade.",
+    "- Alexandru Hudisteanu: it is too early to call a lasting shift, and the blockade could become a tacit, sustainable compromise for Washington.",
+    "- Aslani: the war will be decided by who reaches the “threshold of endurance” first."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade?",
+     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+    },
+    {
+     "name": "The Defense Post: Iran’s Guards say four more tankers exploded in Hormuz in one day",
+     "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
+    },
+    {
+     "name": "Gulf News: Middle East war live, US tightens sanctions on Iran as Houthis target Saudi energy facilities",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    }
+   ]
+  },
+  {
+   "id": "explain-trade-deals",
+   "section": "india",
+   "front": false,
+   "rank": 31,
+   "at": "2026-12-19",
+   "type": "explainer",
+   "art": "globe",
+   "geo": {
+    "place": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "kicker": "India · Explained",
+   "headline": "Explained: what India’s two new trade deals do, and do not yet, change",
+   "dek": "The US pact is a joint statement with legal checks to come and the EU agreement awaits ratification; neither changes a tariff today.",
+   "body": "India has announced an interim trade agreement with the US and signed a free trade agreement with the European Union, and neither is in force. The US pact is a joint statement recording the “substantial conclusion” of talks, with two to three months of legal scrubbing still to go. The EU agreement needs European Parliament consent and a Council decision.\n\nThe tariff numbers are less settled than headlines suggest: AP says neither side disclosed a US rate, and the car terms in the EU deal come from one trade outlet.",
+   "when": "Explainer, Sun 20 Dec",
+   "why": "It separates what has been signed from what has been reported, and gives the dates that matter.",
+   "keyPoints": [
+    "The India–US text is a joint statement of “substantial conclusion”, not the legal agreement; nothing is in force.",
+    "Legal scrubbing is put at two to three months, and a US Section 301 process has comments due on 5 January and a hearing on 25 January.",
+    "The India–EU agreement was signed in Brussels on 16 December, though one outlet says 17 December, and awaits ratification.",
+    "electrive reports no EU electric-car tariff cut for five years, then a 20,000-car quota at 30% duty."
+   ],
+   "numbers": [
+    {
+     "v": "2–3 months",
+     "l": "legal scrubbing time for the India–US text"
+    },
+    {
+     "v": "5 Jan",
+     "l": "comments close in the US Section 301 process"
+    },
+    {
+     "v": "25 Jan",
+     "l": "US public hearing in that process"
+    },
+    {
+     "v": "5 years",
+     "l": "before EU electric cars get a tariff cut, per electrive"
+    }
+   ],
+   "tags": [
+    "Trade",
+    "India–US",
+    "India–EU"
+   ],
+   "related": [
+    "india-us-deal"
+   ],
+   "full": [
+    "## What did India and the US actually sign?",
+    "A joint statement, signed by Piyush Goyal and US Trade Representative Jamieson Greer at the G20 in Miami on 14 December, recording the “substantial conclusion” of talks on an interim bilateral trade agreement, AP reported. It is not the legal agreement. Goyal said the work on goods has been “completed 100%”.",
+    "## When could the US deal take effect?",
+    "Not yet. Goyal put the legal scrubbing at two to two and a half months and Commerce Secretary Rajesh Agrawal at two to three months, Outlook reported, and Cabinet and US internal processes remain. Nothing is in force.",
+    "## What tariff would Indian goods face?",
+    "AP says neither side disclosed a rate. A US Section 301 investigation proposed 25%; an opinion piece in the Sunday Guardian says it would be 17% with a deal. Comments in that process close on 5 January and a US hearing is on 25 January, Outlook reported.",
+    "## What has been left for later?",
+    "Sources disagree. Business Today, cited in Saturday’s edition, said digital provisions and most of a full free trade agreement were left out. An opinion piece says digital, intellectual property, services and agriculture are parked; Outlook says the pact covers goods and some services.",
+    "## Is the India–EU agreement in force?",
+    "No. It was signed in Brussels on 16 December, ANI reported, though one outlet says 17 December, and needs European Parliament consent, a Council decision and Indian procedures. Provisional application is possible, electrive reports.",
+    "## What does it say about cars?",
+    "electrive reports EU electric and plug-in hybrid cars get no tariff cut until year five, then a quota of 20,000 cars at 30% duty, rising to 90,000 by year 14 with 10% duty from year 10, and a minimum import value of €20,000. For petrol, diesel and non-plug-in hybrid cars it reports a quota of 100,000 at 30–35%, falling to 10% by year five. A market-feed headline says Tata Motors and Mahindra get five-year protection; that is a reading of the phase-in, not a government statement.",
+    "## What happens next?",
+    "Legal scrubbing of the US text runs into early 2027, with 5 January and 25 January as dates in the US process. For the EU deal, European Parliament consent and a Council decision come first; one analysis expects provisional application around mid-2027, which I could not confirm."
+   ],
+   "sources": [
+    {
+     "name": "AP (via Yahoo News): India and US ink interim trade agreement",
+     "url": "https://www.yahoo.com/news/politics/articles/india-us-ink-interim-trade-085237760.html"
+    },
+    {
+     "name": "Outlook: India–US trade deal, interim agreement and Section 301 signing delay",
+     "url": "https://www.outlookindia.com/international/india-us-trade-deal-interim-agreement-section-301-signing-delay"
+    },
+    {
+     "name": "electrive: EU and India sign free trade agreement",
+     "url": "https://www.electrive.com/2026/12/17/eu-and-india-sign-free-trade-agreement/"
+    }
+   ],
+   "alt": "Illustration of a globe."
+  }
+ ],
+ "picks": [
+  "explain-blockade",
+  "serbia-blasts",
+  "asansol-mine",
+  "explain-trade-deals",
+  "uk-lords"
+ ],
+ "quiz": [
+  {
+   "q": "Which Russian service do US officials reportedly assess was behind the Baric arms-factory blasts, per the New York Times?",
+   "o": [
+    "The GRU",
+    "The FSB",
+    "The SVR"
+   ],
+   "a": 0,
+   "why": "Two senior US officials told RFE/RL the assessment exists but is preliminary; Serbia says the cause is undetermined.",
+   "id": "serbia-blasts"
+  },
+  {
+   "q": "How many bodies had ECL located in the Chinakuri mine by Saturday morning?",
+   "o": [
+    "36",
+    "42",
+    "58"
+   ],
+   "a": 1,
+   "why": "ECL’s 8 am bulletin: 42 located, 34 brought up, eight still inside. Fifty-eight is the number reported on shift.",
+   "id": "asansol-mine"
+  },
+  {
+   "q": "Who shared the unbeaten 273-run second-wicket stand that won the third ODI for India?",
+   "o": [
+    "Gill and Kohli",
+    "Rohit and Gill",
+    "Kohli and Jadeja"
+   ],
+   "a": 0,
+   "why": "Gill made 172 not out and Kohli 107 not out; India won by nine wickets.",
+   "id": "india-sl-odi"
+  },
+  {
+   "q": "What was the House’s vote against the defence bill on Wednesday 16 December?",
+   "o": [
+    "216-205",
+    "197-224",
+    "344-74"
+   ],
+   "a": 0,
+   "why": "Reuters reported 216-205; 197-224 was an earlier procedural vote and 344-74 was the stopgap funding bill.",
+   "id": "defence-bill"
+  },
+  {
+   "q": "To what level did the Bank of Japan raise its policy rate on Friday?",
+   "o": [
+    "1.0%",
+    "1.5%",
+    "2.75%"
+   ],
+   "a": 1,
+   "why": "A 25-basis-point rise to 1.5%, the highest since 1995, on a 7-2 vote.",
+   "id": "central-banks"
+  },
+  {
+   "q": "Who will Everton face in the Carabao Cup semi-final?",
+   "o": [
+    "Manchester City",
+    "Liverpool",
+    "Crystal Palace"
+   ],
+   "a": 0,
+   "why": "The draw gave Everton v Manchester City and Liverpool v Crystal Palace; the final is at Wembley on 21 March.",
+   "id": "premier-league"
+  }
+ ]
+}

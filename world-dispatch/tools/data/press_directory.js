@@ -53,6 +53,13 @@ module.exports = {
       ['The Irish Times', 'https://www.irishtimes.com', 'en'],
       ['RTÉ News', 'https://www.rte.ie/news', 'en', 'public']
     ]],
+    ['Serbia', 'RS', 'Europe', [
+      ['N1 Serbia', 'https://n1info.rs', 'en'],
+      ['Vreme', 'https://vreme.com', 'en']
+    ]],
+    ['Czechia', 'CZ', 'Europe', [
+      ['Radio Free Europe/Radio Liberty', 'https://www.rferl.org', 'en']
+    ]],
     ['France', 'FR', 'Europe', [
       ['Le Monde', 'https://www.lemonde.fr', 'fr'],
       ['Le Figaro', 'https://www.lefigaro.fr', 'fr'],

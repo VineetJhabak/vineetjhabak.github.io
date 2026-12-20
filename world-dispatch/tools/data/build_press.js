@@ -7,6 +7,15 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 20 Dec 2026
+  [/^News of Bahrain/, 'News of Bahrain', 'Bahrain'], [/^RFE\/RL/, 'Radio Free Europe/Radio Liberty', 'Czechia'], [/^Vreme/, 'Vreme', 'Serbia'], [/^N1/, 'N1 Serbia', 'Serbia'],
+  [/^Siasat/, 'Siasat Daily', 'India'], [/^Reuters \(via Investing\.com\)/, 'Investing.com', 'Aggregators & others', 'carrying Reuters'], [/^National Security Journal/, 'National Security Journal', 'United States'],
+  [/^Roll Call/, 'Roll Call', 'United States'], [/^The Irish Times/, 'The Irish Times', 'Ireland'], [/^MarketCalls/, 'MarketCalls', 'India'], [/^Company Chronicle/, 'Company Chronicle', 'Aggregators & others'],
+  [/^Irish News/, 'The Irish News', 'United Kingdom', 'carrying PA'], [/^AP \(via Castanet\)/, 'Castanet', 'Canada', 'carrying AP'], [/^bdnews24/, 'bdnews24', 'Bangladesh', 'carrying Reuters'],
+  [/^bluewin/, 'bluewin', 'Switzerland'], [/^briefs\.co/, 'briefs.co', 'Aggregators & others'], [/^Central Banking/, 'Central Banking', 'United Kingdom'],
+  [/^Reuters \(via Israel\.com\)/, 'Israel.com', 'Aggregators & others', 'carrying Reuters'], [/^Barlekha Today/, 'Barlekha Today', 'Bangladesh'], [/^Daily Beirut/, 'Daily Beirut', 'Lebanon'],
+  [/^Quartz/, 'Quartz', 'United States'], [/^Asia Times/, 'Asia Times', 'Hong Kong'], [/^Fox 5 New York/, 'Fox 5 New York', 'United States'], [/^ABC7 New York/, 'ABC7 New York', 'United States'],
+  [/^TPR/, 'Texas Public Radio', 'United States'], [/^fifplay/, 'fifplay', 'Aggregators & others'], [/^AP \(via Yahoo News\)/, 'Yahoo News', 'Aggregators & others', 'carrying AP'], [/^electrive/, 'electrive', 'Germany'],
   // added 19 Dec 2026
   [/^Ajker Patrika/, 'Ajker Patrika', 'Bangladesh'], [/^AP \(via WRAL\)/, 'WRAL', 'United States', 'carrying AP'], [/^AP \(via Hawaii Tribune-Herald\)/, 'Hawaii Tribune-Herald', 'United States', 'carrying AP'], [/^Business Today/, 'Business Today', 'India'],
   // added 18 Dec 2026

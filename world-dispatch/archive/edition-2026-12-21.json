@@ -1,0 +1,1886 @@
+{
+ "schema": 2,
+ "generatedAt": "2026-12-21T01:36:16Z",
+ "editionLabel": "Vol. I · No. 21 · Monday, 21 December 2026",
+ "stampLabel": "Morning edition · compiled Mon 21 Dec 2026, 7:06 am IST · markets as of the 18 Dec close (Indian exchanges reopen at 9:15 am today); AP election counts not refreshed for this edition, so it carries no AP vote counts",
+ "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
+ "config": {
+  "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
+ },
+ "ticker": [
+  {
+   "l": "NIFTY",
+   "v": "25,728.55",
+   "c": 0.27
+  },
+  {
+   "l": "SENSEX",
+   "v": "83,654.40",
+   "c": 0.08
+  },
+  {
+   "l": "BANK NIFTY",
+   "v": "63,909.60",
+   "c": 0.52
+  },
+  {
+   "l": "GOLD",
+   "v": "$3,677.90",
+   "c": -1.07
+  },
+  {
+   "l": "CRUDE",
+   "v": "$80.69",
+   "c": 0.05
+  },
+  {
+   "l": "USD/INR",
+   "v": "92.30",
+   "c": 0.01
+  }
+ ],
+ "markets": {
+  "indices": [
+   {
+    "name": "NIFTY 50",
+    "value": 25728.55,
+    "change_percent": 0.27,
+    "points_change": 68.3,
+    "open": 25709.6,
+    "day_high": 25819.6,
+    "day_low": 25543.3,
+    "previous_close": 25660.25
+   },
+   {
+    "name": "SENSEX",
+    "value": 83654.4,
+    "change_percent": 0.08,
+    "points_change": 67.85,
+    "open": 83694.27,
+    "day_high": 83987.3,
+    "day_low": 83170.22,
+    "previous_close": 83586.55
+   },
+   {
+    "name": "BANK NIFTY",
+    "value": 63909.6,
+    "change_percent": 0.52,
+    "points_change": 329.85,
+    "open": 63697.2,
+    "day_high": 64037,
+    "day_low": 63229,
+    "previous_close": 63579.75
+   }
+  ],
+  "psychology": {
+   "bull_pct": 47.4,
+   "bear_pct": 52.6,
+   "score": 54.9,
+   "label": "Neutral"
+  },
+  "movers": {
+   "gainers": [
+    {
+     "name": "BSE Ltd",
+     "price": 4317.1,
+     "change": 9.21
+    },
+    {
+     "name": "Urban Company",
+     "price": 207.4,
+     "change": 8.39
+    },
+    {
+     "name": "Graphite India",
+     "price": 868,
+     "change": 8.22
+    },
+    {
+     "name": "Doms Industries",
+     "price": 2560,
+     "change": 7.57
+    },
+    {
+     "name": "City Union Bank",
+     "price": 209,
+     "change": 7.57
+    }
+   ],
+   "losers": [
+    {
+     "name": "Choice International",
+     "price": 389,
+     "change": -49.69
+    },
+    {
+     "name": "Waaree Energies",
+     "price": 2119,
+     "change": -8.28
+    },
+    {
+     "name": "Premier Energies",
+     "price": 730,
+     "change": -7.22
+    },
+    {
+     "name": "Vedanta Oil & Gas",
+     "price": 26.25,
+     "change": -6.42
+    },
+    {
+     "name": "Emmvee Photovoltaic",
+     "price": 227.7,
+     "change": -4.73
+    }
+   ]
+  },
+  "commodities": [
+   {
+    "name": "Gold",
+    "unit": "per ounce",
+    "prefix": "$",
+    "price": 3677.9,
+    "change": -1.07
+   },
+   {
+    "name": "Silver",
+    "unit": "per ounce",
+    "prefix": "$",
+    "price": 43.14,
+    "change": -1.02
+   },
+   {
+    "name": "Crude oil",
+    "unit": "per barrel",
+    "prefix": "$",
+    "price": 80.69,
+    "change": 0.05
+   },
+   {
+    "name": "Natural gas",
+    "unit": "per MMBtu",
+    "prefix": "$",
+    "price": 3.57,
+    "change": -1.63
+   },
+   {
+    "name": "Copper",
+    "unit": "per lb",
+    "prefix": "$",
+    "price": 5.45,
+    "change": 0
+   },
+   {
+    "name": "USD/INR",
+    "unit": "rupees per dollar",
+    "prefix": "₹",
+    "price": 92.3,
+    "change": 0.01
+   }
+  ],
+  "note": "Source: InvestSights data feed, Friday 18 December close, read Monday 21 December before the Indian market opened; there has been no Indian trading since. Movers are from the Nifty 500. Commodity readings are that feed’s and can differ from official settlements. Descriptive data, not investment advice."
+ },
+ "scoreboard": {
+  "leagues": [
+   {
+    "name": "Cricket",
+    "lines": [
+     {
+      "head": "Australia v New Zealand, 2nd Test, Adelaide",
+      "sub": "Day 4, Sun 20 Dec: New Zealand 384 and 329-8 (Conway 86, Phillips 65), Australia 363 · target 351 · Australia 9-0 at stumps, 342 needed · day 5 began 6:00 am IST (11:00 local); a live-page headline later read 49-0, no result found · Boland and Neser took the early wickets"
+     },
+     {
+      "head": "India women v South Africa women, 2nd ODI, Cape Town",
+      "sub": "India 366-5, South Africa 236 all out in 46 overs, India won by 130 runs and lead the three-match series 2-0, per All India Radio’s 20 Dec bulletin"
+     }
+    ]
+   },
+   {
+    "name": "Premier League",
+    "rows": [
+     {
+      "a": "Brighton",
+      "as": 4,
+      "b": "Ipswich Town",
+      "bs": 0,
+      "meta": "Full time · Sun 20 Dec"
+     },
+     {
+      "a": "Nottingham Forest",
+      "as": 2,
+      "b": "Everton",
+      "bs": 1,
+      "meta": "Full time · Sun 20 Dec"
+     },
+     {
+      "a": "Sunderland",
+      "as": 2,
+      "b": "Crystal Palace",
+      "bs": 2,
+      "meta": "Full time · Sun 20 Dec"
+     },
+     {
+      "a": "Arsenal",
+      "as": 3,
+      "b": "Manchester United",
+      "bs": 2,
+      "meta": "Full time · Sun 20 Dec · 2-1 at half-time"
+     },
+     {
+      "a": "Liverpool",
+      "as": 2,
+      "b": "Tottenham Hotspur",
+      "bs": 1,
+      "meta": "Full time · Sat 19 Dec"
+     },
+     {
+      "a": "Manchester City",
+      "as": 2,
+      "b": "Hull City",
+      "bs": 1,
+      "meta": "Full time · Sat 19 Dec"
+     }
+    ],
+    "lines": [
+     {
+      "head": "Today (Mon 21 Dec)",
+      "sub": "Chelsea v Aston Villa, 8 pm UK, 1:30 am IST on Tuesday"
+     },
+     {
+      "head": "Table",
+      "sub": "Arsenal are six points ahead of second-placed Manchester City after 16 games, per Sports Mole; Opta says it is their first six-point lead on Christmas Day since 1932-33"
+     },
+     {
+      "head": "Also Sat 19 Dec",
+      "sub": "Leeds 3-0 Fulham · Brentford 1-4 Newcastle · Bournemouth 1-1 Coventry"
+     }
+    ]
+   }
+  ],
+  "note": "Football lists the home side first. Scores come from web sources and may be revised. All times IST unless marked. I found no fresh Big Bash, La Liga, Serie A, Bundesliga, NFL or NBA results I could confirm, so none are listed; the sports data feed was not available for this edition."
+ },
+ "stories": [
+  {
+   "id": "iran-blockade",
+   "section": "world",
+   "front": true,
+   "rank": 1,
+   "at": "2026-12-20",
+   "art": "strait",
+   "geo": {
+    "place": "Strait of Hormuz",
+    "lat": 26.57,
+    "lon": 56.25
+   },
+   "alt": "Illustration of a narrow sea strait with ships.",
+   "kicker": "World · Iran war",
+   "headline": "Iran widens its attacks on Gulf shipping as the US blockade holds; Rubio says talks are no closer",
+   "dek": "A Washington Institute count has 14 vessels struck since last Sunday; shipping bodies told AFP they saw drones and missiles, not mines, and the Guards’ claims remain unverified.",
+   "body": "Iran is striking more ships over a wider area while the US naval blockade holds, according to a Washington Post report dated 20 December. A Washington Institute analyst counts 14 vessels hit since last Sunday, with strikes reaching tankers off the UAE and a ship loading fuel in southern Iraq. US Central Command says transits continue; the report says talks to end the war have stalled.\n\nIran’s Revolutionary Guards say tankers hit mines. Shipping bodies including Intertanko and BIMCO told AFP that ships were hit by drones and sometimes missiles, and AFP found no conventional mine strike in about 200 incident reports. The US says it has cleared mines from the main routes.\n\nSecretary of State Marco Rubio said on Saturday that Washington is no closer to resolving the conflict, though he said Hormuz energy flows had largely been restored.",
+   "when": "Sun 20 – Mon 21 Dec, Gulf region",
+   "why": "The blockade and the attacks on ships decide whether Gulf oil keeps flowing and whether any deal is within reach.",
+   "keyPoints": [
+    "A Washington Institute analyst counts 14 vessels struck since last Sunday, in a Washington Post report of 20 December; the tally is one think tank’s count.",
+    "Shipping bodies told AFP that ships were hit by drones and missiles; AFP found no conventional mine strike in about 200 incident reports.",
+    "Rubio said on Saturday the US is no closer to resolving the conflict, but that energy flows through Hormuz have largely been restored.",
+    "Iran faces a winter gas shortfall and has ordered government offices shut on Tuesday 22 December to save energy.",
+    "Two people died in a vehicle blast west of Tehran; Iranian outlets gave conflicting accounts of who they were."
+   ],
+   "numbers": [
+    {
+     "v": "14",
+     "l": "vessels struck since last Sunday, per a Washington Institute count"
+    },
+    {
+     "v": "~200",
+     "l": "ship-attack reports AFP reviewed; none showed a conventional mine strike"
+    },
+    {
+     "v": "23",
+     "l": "strikes so far in December, per the same think tank (37 in October, 33 in November)"
+    },
+    {
+     "v": "$6–10m",
+     "l": "reported insurance cost per transit, per one security firm"
+    }
+   ],
+   "developing": true,
+   "short": "Strikes widen; talks stalled",
+   "know": [
+    "A Washington Institute count has 14 vessels hit since last Sunday, with strikes now reaching tankers off the UAE.",
+    "AFP’s review of about 200 attack reports found none that described a conventional mine strike.",
+    "Rubio says the US is no closer to ending the conflict; the Post says Iran’s crude exports are near zero under the blockade."
+   ],
+   "unknown": [
+    "Whether the Guards’ reports of mine strikes are accurate; shipping bodies say drones and missiles caused the hits.",
+    "What happened to the tanker near Basra, where the oil company said pumping was briefly halted.",
+    "Who killed two men in a blast near Tehran; state-linked outlets disagreed on who they were."
+   ],
+   "next": [
+    {
+     "d": "Tue 22 Dec",
+     "t": "Iran’s government offices close to save energy"
+    },
+    {
+     "d": "3 Jan",
+     "t": "A new US Congress convenes"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Strikes around Hormuz by month (Washington Institute count)",
+     "max": 40,
+     "items": [
+      {
+       "l": "October",
+       "v": 37,
+       "t": "37"
+      },
+      {
+       "l": "November",
+       "v": 33,
+       "t": "33"
+      },
+      {
+       "l": "December, so far",
+       "v": 23,
+       "t": "23"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Iran war",
+    "Shipping",
+    "Hormuz",
+    "US Navy"
+   ],
+   "related": [
+    "explain-iran-gas",
+    "cuba-us"
+   ],
+   "full": [
+    "Iran is hitting more ships over a wider area while the US naval blockade holds, and the claims about how the ships are being hit are now being challenged. This account rests on a Washington Post report relayed by an aggregator, a Gulf News analysis of AFP and Reuters reporting, and Al Jazeera and Iran International coverage.",
+    "## What the Post reports",
+    "- A Washington Institute analyst, Noam Raydan, counts 14 vessels struck since last Sunday. The think tank counted 37 strikes around Hormuz in October, 33 in November and 23 so far in December. These are one group’s tallies, not an independent count.",
+    "- Targets include tankers anchored off the UAE and a ship loading fuel in southern Iraq, more than 500 miles away. Attacks near Fujairah matter because hundreds of ships cluster there.",
+    "- US Central Command’s spokesman said one struck ship was Chinese and another was trying to evade the blockade, and that transits continue. He called the strikes aimed more at frightening shipping than at strategy.",
+    "- The Post says the blockade has cut Iran’s crude exports to nearly zero and that peace talks have stalled. Trump says the US has “essentially won the war”, which is his assertion. Brent was around $89 a barrel.",
+    "## Mines, or not?",
+    "Iran’s Revolutionary Guards blamed mines for attacks in more than 40 statements over three months and said two tankers hit mines on Saturday while using an “unauthorised route”. Gulf News reports that AFP reviewed incident reports on about 200 ship attacks since the war began and found none that identified a conventional naval mine strike. Intertanko, the Lloyd’s Market Association and a seafarers’ union told AFP that vessels reported missile and drone attacks. Experts say mines are probably still present along the main pre-war route, and limpet mines stuck to hulls were used in two attacks. The US military says it has cleared mines from the main shipping routes.",
+    "## Diplomacy and politics",
+    "Secretary of State Marco Rubio told Fox News on Saturday that Washington was no closer to resolving the conflict but that Hormuz energy flows had largely been restored, Iran International reports. Iran’s president told parliament the country would turn to other export routes if shut out of the sea. Al Jazeera’s front page also carried a Basra Oil Company statement that crude pumping was temporarily halted after a tanker was targeted near Iraq; I could not read the detail.",
+    "## Inside Iran",
+    "A vehicle blast in Safadasht, west of Tehran, killed two people. Fars attributed it to a ruptured gas tank, while Tasnim called it a targeted assassination of a technology specialist; the victims and any perpetrators have not been confirmed. The cabinet has ordered government offices shut on Tuesday to conserve energy.",
+    "## What is not known",
+    "Whether the Guards’ mine claims reflect real incidents, what the Basra incident was, and how much traffic is actually moving through the strait: the sources I read describe it differently."
+   ],
+   "sources": [
+    {
+     "name": "News Beep (Washington Post): With little progress breaking U.S. blockade, Iran escalates attacks",
+     "url": "https://www.newsbeep.com/853536/"
+    },
+    {
+     "name": "Gulf News: Hormuz mine claims, is Iran using fear to control global oil shipping?",
+     "url": "https://gulfnews.com/world/mena/hormuz-mine-claims-is-iran-using-fear-to-control-global-oil-shipping-1.500790854"
+    },
+    {
+     "name": "Iran International: live blog for 20 December",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297"
+    },
+    {
+     "name": "Al Jazeera: Iran war live, Tehran warns US of greater risks if fighting resumes",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+    },
+    {
+     "name": "Al Jazeera: How severe is Iran’s energy crisis as winter sets in?",
+     "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in"
+    }
+   ]
+  },
+  {
+   "id": "gaza-eisenkot",
+   "section": "world",
+   "front": true,
+   "rank": 2,
+   "at": "2026-12-20",
+   "art": "dome",
+   "geo": {
+    "place": "Tel Aviv",
+    "lat": 32.08,
+    "lon": 34.78
+   },
+   "alt": "Illustration of a domed government building.",
+   "kicker": "World · Israel and Gaza",
+   "headline": "Eisenkot flies to Mar-a-Lago on Tuesday as Israel’s biggest protest yet against his government turns violent",
+   "dek": "Police say 43 officers were hurt and 45 people arrested at Saturday’s Tel Aviv rally; Netanyahu urged another one, and Israeli officials say troops will stay in Gaza.",
+   "body": "Thousands of Israelis, mostly supporters of opposition leader Benjamin Netanyahu, rallied against Prime Minister Gadi Eisenkot’s government in Tel Aviv on Saturday night, the biggest such protest since he took office on 10 December. AFP put the crowd at 7,000 to 8,000 at the start. Police said 43 officers were hurt and 45 people arrested; hospitals admitted at least 34, 13 of them officers. Netanyahu spoke by livestream and urged supporters to rally again next Saturday.\n\nEisenkot is due to meet Donald Trump at Mar-a-Lago on Tuesday, their first in-person meeting, with Iran and Gaza expected on the agenda. Al Jazeera reports that Eisenkot says troops will not leave the “Yellow Line” in Gaza, and Channel 12 says he plans to give Hamas four months to disarm or face an offensive. Hamas says his remarks disregard what was agreed with the Board of Peace.",
+   "when": "Sat 19 – Tue 22 Dec, Tel Aviv and Florida",
+   "why": "The new government’s first test is whether it can hold Israeli streets and Trump’s support while deciding Gaza and Iran policy.",
+   "keyPoints": [
+    "AFP estimated 7,000–8,000 people at the start of Saturday’s Tel Aviv rally; police reported 43 officers hurt and 45 arrests, and hospitals admitted at least 34 people.",
+    "Netanyahu addressed the crowd by livestream, called the government illegitimate and urged another rally next Saturday; Al Jazeera calls his claims of a stolen vote unfounded.",
+    "Eisenkot meets Trump at Mar-a-Lago on Tuesday, their first in-person meeting, flying out and straight back, Jewish Insider reports.",
+    "Channel 12 reports Eisenkot plans to give Hamas four months to disarm under the Board of Peace or face an offensive; Hamas says he disregards what was agreed.",
+    "Gaza’s health ministry says Israeli attacks have killed at least 47 people since Eisenkot took office ten days ago."
+   ],
+   "numbers": [
+    {
+     "v": "7–8,000",
+     "l": "crowd at the start of Saturday’s rally, AFP estimate"
+    },
+    {
+     "v": "45",
+     "l": "people arrested, per police"
+    },
+    {
+     "v": "43",
+     "l": "police officers hurt, per police"
+    },
+    {
+     "v": "47",
+     "l": "people killed by Israeli attacks in Gaza since 10 Dec, per Gaza’s health ministry"
+    }
+   ],
+   "developing": true,
+   "short": "Eisenkot meets Trump Tuesday",
+   "know": [
+    "Eisenkot took office on 10 December after parliament approved his minority government 58 to 50, Reuters reported.",
+    "Police and AFP figures show the scale of Saturday’s Tel Aviv rally; Netanyahu joined by livestream.",
+    "Eisenkot is due at Mar-a-Lago on Tuesday for his first meeting with Trump."
+   ],
+   "unknown": [
+    "What Eisenkot and Trump will agree on Iran; Trump has said their views on military action are similar, but no joint position is public.",
+    "Whether the four-month Hamas deadline reported by Channel 12 is government policy; I found no confirmation from his office.",
+    "Whether next Saturday’s rally will be larger or calmer."
+   ],
+   "next": [
+    {
+     "d": "Tue 22 Dec",
+     "t": "Eisenkot meets Trump at Mar-a-Lago"
+    },
+    {
+     "d": "Sat 26 Dec",
+     "t": "Netanyahu has asked supporters to rally again"
+    }
+   ],
+   "tags": [
+    "Israel",
+    "Gaza",
+    "Trump",
+    "Netanyahu"
+   ],
+   "related": [
+    "iran-blockade",
+    "lebanon-hezbollah"
+   ],
+   "full": [
+    "Israel’s new government faces a street challenge at home and a first meeting with Donald Trump abroad. Both come ten days after Gadi Eisenkot replaced Benjamin Netanyahu as prime minister.",
+    "## The Tel Aviv protest",
+    "Thousands rallied against Eisenkot’s government in Tel Aviv on Saturday night, the largest protest since he took office, Al Jazeera reports. Demonstrators lit bonfires and spilled onto the main highway, which police had closed; police said hundreds of “rioters” threw stones and they responded with a water cannon and stun grenades. Train services nearby were reported suspended.",
+    "- Crowd: AFP estimated 7,000 to 8,000 at the start.",
+    "- Police: 43 officers hurt and 45 people arrested, figures relayed from the Times of Israel.",
+    "- Hospitals: at least 34 admitted, including 13 officers.",
+    "Netanyahu, now leader of the opposition, had said he would attend but spoke by livestream from a nearby location. He called the government illegitimate for lacking a “Jewish majority”, condemned violence without singling out attacks on Palestinian citizens, and urged supporters to rally again next Saturday. Al Jazeera calls his claims that Arab-led parties stole the vote unfounded. Yair Golan, the national security minister, said there is “a clear line between protest and lynching”. Earlier rallies on 12 and 13 December also blocked the Ayalon Highway, Hürriyet Daily News reported.",
+    "## The meeting with Trump",
+    "Eisenkot’s office has confirmed he will meet Trump at Mar-a-Lago on Tuesday afternoon, Jewish Insider reports, flying on the prime-ministerial plane and returning to Israel right after. Iran is expected to dominate: Trump had said he would not back renewed military action until Israel had a new government, and he has said Eisenkot and Netanyahu share a “military philosophy” on Iran. Trump’s Gaza plan is also expected to come up.",
+    "## Gaza policy",
+    "Al Jazeera’s analysis says Eisenkot has declared that Israeli troops will not withdraw from the “Yellow Line” and will stay “for a very long time”, while saying he will give Trump’s 20-point plan a chance. Channel 12 reported he plans to give Hamas four months to disarm under the Board of Peace or face an offensive that could reoccupy Gaza City; in leaked audio he said targeted killings and strikes would continue. Hamas officials said his comments show a disregard for what was agreed with the Board of Peace. Gaza’s health ministry says at least 47 people, including at least eight children, have been killed since he took office; more than 1,800 have been killed since the October 2025 ceasefire.",
+    "## What is not known",
+    "The agenda and outcome of Tuesday’s meeting, whether the four-month ultimatum is official policy, and how large next week’s rally will be."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Dozens injured at Israel’s biggest protest yet against new government",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    },
+    {
+     "name": "Al Jazeera: Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+     "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
+    },
+    {
+     "name": "Jewish Insider: Eisenkot to meet Trump at Mar-a-Lago",
+     "url": "https://jewishinsider.com/2026/12/gadi-eisenkot-donald-trump-meeting-mar-a-lago/"
+    },
+    {
+     "name": "Hürriyet Daily News: Eisenkot plans US visit as protests continue in Tel Aviv",
+     "url": "https://www.hurriyetdailynews.com/eisenkot-plans-us-visit-as-protests-continue-in-tel-aviv-230512"
+    }
+   ]
+  },
+  {
+   "id": "serbia-blasts",
+   "section": "world",
+   "front": true,
+   "rank": 3,
+   "at": "2026-12-20",
+   "art": "ribbon",
+   "geo": {
+    "place": "Baric, near Belgrade",
+    "lat": 44.65,
+    "lon": 20.42
+   },
+   "alt": "Illustration of a ribbon marking a day of mourning.",
+   "kicker": "World · Serbia",
+   "headline": "US intelligence reportedly blames Russia’s GRU for Serbia’s arms-factory blasts; Moscow calls it malicious",
+   "dek": "The assessment, reported by the New York Times and called preliminary by two US officials, is unconfirmed by Serbia; N1 Belgrade counts 16 dead and more than 1,700 injured.",
+   "body": "The New York Times reported on Saturday that US intelligence assesses Russia’s military intelligence service, the GRU, was behind the 12 December explosions at the Prva Iskra arms factory in Baric, near Belgrade. Two senior US officials told RFE/RL the assessment is preliminary. Russia’s foreign ministry spokeswoman, Maria Zakharova, rejected the allegations as “malicious insinuations”. I found no official Serbian response to the assessment.\n\nN1 Belgrade puts the death toll at 16 and the injured at more than 1,700. A Eurojust rapid-response team is due in Serbia today. No arrests in the Baric case have been reported.\n\nSeparately, Reuters reported on 8 December that Serbian prosecutors indicted seven people for smuggling Russian explosives and FPV drones through Serbia into the EU; that case is not linked to Baric in anything I read.",
+   "when": "Sat 12 – Mon 21 Dec, Baric, Serbia",
+   "why": "If sabotage by Russia is confirmed, it would be an attack on a nominal Kremlin ally and would change Europe’s reading of the Balkans.",
+   "keyPoints": [
+    "The New York Times reports US intelligence assesses the GRU was behind the 12 December blasts; two senior US officials told RFE/RL it is preliminary.",
+    "Russia’s foreign ministry spokeswoman rejected the allegations as “malicious insinuations”; I found no official Serbian response to the assessment.",
+    "N1 Belgrade puts the toll at 16 dead and more than 1,700 injured; no arrests in the Baric case are reported.",
+    "A Eurojust rapid-response team is due in Serbia today to assist the investigation.",
+    "A separate case: seven people indicted in Serbia over smuggling Russian explosives and drones to the EU; no Baric link reported."
+   ],
+   "numbers": [
+    {
+     "v": "16",
+     "l": "people killed, per N1 Belgrade"
+    },
+    {
+     "v": "1,700+",
+     "l": "people injured, per N1 Belgrade"
+    },
+    {
+     "v": "0",
+     "l": "arrests in the Baric case in the sources I read"
+    },
+    {
+     "v": "7",
+     "l": "people indicted in a separate smuggling case reported on 8 December"
+    }
+   ],
+   "developing": true,
+   "short": "GRU blamed; Serbia silent",
+   "know": [
+    "The NYT reports a US intelligence assessment pointing at the GRU; two senior officials call it preliminary.",
+    "Russia’s foreign ministry rejects the claim; N1 reports 16 dead and more than 1,700 injured.",
+    "A Eurojust rapid-response team is due in Serbia today."
+   ],
+   "unknown": [
+    "What the evidence behind the US assessment is; none of it has been published.",
+    "Serbia’s official position: I found no government response to the NYT report.",
+    "Whether the blasts were sabotage or an accident; the cause has not been officially stated."
+   ],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Eurojust’s first rapid-response team due in Serbia"
+    }
+   ],
+   "tags": [
+    "Serbia",
+    "Russia",
+    "Intelligence",
+    "Explosions"
+   ],
+   "related": [
+    "ukraine-ceasefire"
+   ],
+   "full": [
+    "US intelligence has reportedly concluded that Russia’s military intelligence service was behind the blasts at Serbia’s Prva Iskra arms factory, but the assessment is preliminary and Serbia has not confirmed it.",
+    "## What has been reported",
+    "The New York Times reported on Saturday that the US intelligence community assessed the GRU was responsible for the 12 December explosions at the factory in Baric, near Belgrade. Two senior US intelligence officials confirmed the assessment to RFE/RL and called it preliminary. The Times said that if Russian sabotage is confirmed it would be an attack on a nominal Kremlin ally. US Congressman Joe Wilson called it “the largest hybrid attack ever against the Serbian people”. Russia’s foreign ministry spokeswoman, Maria Zakharova, rejected the allegations as “malicious insinuations”.",
+    "## The toll and the investigation",
+    "N1 Belgrade puts the death toll at 16 and the number of injured at more than 1,700. Serbia’s organised-crime prosecutors were on site from the first morning, and N1 reported that hospitals in Belgrade were still treating 118 patients that day. A Eurojust rapid-response team is due in Serbia today. The sources I read report no arrests in the Baric case.",
+    "## A separate smuggling case",
+    "Reuters reported on 8 December that Serbian prosecutors indicted seven people over smuggling high explosives and combat FPV drones from Russia through Serbia into EU countries between December 2025 and October 2026; two were arrested in June and one suspect remains at large. The article does not mention Baric, and I did not find a link between the two.",
+    "## What is not known",
+    "The evidence behind the US assessment, Serbia’s official view of it, and whether the explosions were sabotage or an accident."
+   ],
+   "sources": [
+    {
+     "name": "N1: US intelligence believes Russia was behind Baric explosions",
+     "url": "https://n1info.rs/english/news/us-intelligence-believes-russia-was-behind-baric-explosions"
+    },
+    {
+     "name": "N1: Prosecutors secure Baric blast site as 118 remain hospitalised across Belgrade",
+     "url": "https://n1info.rs/english/news/prosecutors-secure-baric-blast-site-as-118-remain-hospitalised-across-belgrade"
+    },
+    {
+     "name": "RFE/RL: US intelligence assesses Russia’s GRU behind Serbian explosives plant blasts",
+     "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+    },
+    {
+     "name": "ThePrint (Reuters): Serbia indicts seven for smuggling Russian explosives and drones to EU",
+     "url": "https://theprint.in/world/serbia-indicts-seven-for-smuggling-russian-explosives-and-drones-to-eu/3120934/"
+    }
+   ]
+  },
+  {
+   "id": "asansol-mine",
+   "section": "india",
+   "front": true,
+   "rank": 4,
+   "at": "2026-12-20",
+   "art": "ribbon",
+   "geo": {
+    "place": "Kulti, near Asansol",
+    "lat": 23.73,
+    "lon": 86.85
+   },
+   "alt": "Illustration of a ribbon marking a day of mourning.",
+   "kicker": "India · Mine disaster",
+   "headline": "Chinakuri mine: six of ten accused arrested; 42 bodies located, 34 brought up and eight still inside",
+   "dek": "West Bengal’s chief minister says bodies could be handed to families from Monday after DNA matching; flooding is slowing the search and estimates of how many were underground still differ.",
+   "body": "Six of the ten people accused over the Chinakuri No. 3 mine blast near Asansol have been arrested, West Bengal Chief Minister Suvendu Adhikari said on Saturday. Millennium Post names one as Abodh Thakur, managing director of the operator, Innovative Mining Projects; the Tribune gives a differently named man a different title, so treat the identification with care. Police are searching for four more, including company director Alok Agarwal.\n\nEastern Coalfields’ count is 42 bodies located, 34 brought up and eight still inside. Water reaches the ceiling in places and Army divers have been called in. DNA samples from 23 of the dead have gone for testing; matching could start on Sunday and bodies be released from Monday. The blast was on 13 December. How many workers were underground is still disputed.",
+   "when": "Sat 19 – Mon 21 Dec, Paschim Bardhaman, West Bengal",
+   "why": "The arrests and the Coal Ministry inquiry will test who answers for the disaster, and the headcount dispute leaves families without a firm number.",
+   "keyPoints": [
+    "Six of ten accused are arrested, Chief Minister Suvendu Adhikari said on Saturday; police teams are searching other states for four more.",
+    "Eastern Coalfields’ count: 42 bodies located, 34 brought up (11 overnight into Saturday) and eight still inside the flooded mine.",
+    "DNA samples from 23 of the dead went to a forensic lab; bodies may be released from Monday where matched.",
+    "Water reaches the ceiling in sections; Army divers were called in and teams are restoring power to restart pumps.",
+    "The number underground is disputed: an ECL list covered 51 of 54 missing workers, and unions say at least 23 were not registered."
+   ],
+   "numbers": [
+    {
+     "v": "42",
+     "l": "bodies located, per Eastern Coalfields"
+    },
+    {
+     "v": "34",
+     "l": "bodies brought to the surface"
+    },
+    {
+     "v": "8",
+     "l": "bodies still inside the flooded mine"
+    },
+    {
+     "v": "6 of 10",
+     "l": "accused arrested, per West Bengal’s chief minister"
+    }
+   ],
+   "developing": true,
+   "short": "Six arrested; eight bodies inside",
+   "know": [
+    "Six of ten accused are in custody and four teams are looking for the other four.",
+    "ECL’s count stands at 42 located, 34 recovered and eight inside; DNA matching could start on Sunday.",
+    "The Coal Ministry has set up a high-level committee to report within 15 days of its formation."
+   ],
+   "unknown": [
+    "How many workers were underground; an ECL list, trade unions and the state’s chief minister gave different figures.",
+    "The cause of the blast; I found no official statement.",
+    "The identity and title of the managing director arrested; two outlets named him differently."
+   ],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Bodies may be released to families after DNA matching"
+    },
+    {
+     "d": "Within 15 days",
+     "t": "Coal Ministry’s high-level committee is due to report"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Chinakuri mine: bodies, per Eastern Coalfields",
+     "max": 45,
+     "items": [
+      {
+       "l": "Located",
+       "v": 42,
+       "t": "42"
+      },
+      {
+       "l": "Brought up",
+       "v": 34,
+       "t": "34"
+      },
+      {
+       "l": "Still inside",
+       "v": 8,
+       "t": "8"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Mine safety",
+    "West Bengal",
+    "Coal"
+   ],
+   "related": [],
+   "full": [
+    "The search for the dead at the Chinakuri No. 3 colliery, near Asansol in West Bengal, continues in flooded workings while police arrest the people accused over the blast on 13 December.",
+    "## Arrests",
+    "Chief Minister Suvendu Adhikari said on Saturday that six of the ten accused have been arrested. The FIR first named seven people and warrants were later issued against three more. Millennium Post reports that those arrested include Abodh Thakur, managing director of Innovative Mining Projects Private Limited, which ran the mine; the Tribune gives the managing director a different name and title, so the identification is uncertain. Police teams have been sent to other states to look for four more, including director Alok Agarwal and labour contractor Wajid Ali, and a relative of Agarwal was detained in Odisha for allegedly helping him flee. Adhikari said the original attendance register and missing CCTV footage from the entry point have been traced.",
+    "## The search and the dead",
+    "- Eastern Coalfields’ officials said 11 more bodies were brought up overnight, taking the recovered total from 23 to 34. Eight more are located inside, making 42.",
+    "- Passages are submerged to the roof in places. Army divers were brought in, and teams are working to restore power and restart pumps.",
+    "- DNA samples have been collected from 62 of 68 family members of missing workers and samples from 23 of the dead have gone to the Central Forensic Science Laboratory. Matching may start on Sunday, with bodies released from Monday.",
+    "- The Coal Ministry has set up a high-level committee to look for lapses by mine management, contractors or supervisors; it is to report within 15 days.",
+    "## Politics and the headcount",
+    "TMC MLA Kunal Ghosh blamed the Union Coal Ministry and ECL and said authorities had not established how many people were inside. An earlier report said ECL’s attendance sheet accounted for 51 of 54 missing workers while unions said at least 23 were unregistered. All India Radio’s Sunday bulletin gives the same located and recovered counts and says four special investigation teams have gone to other states.",
+    "## What is not known",
+    "The cause of the blast, how many workers were underground, and whether all eight remaining bodies can be recovered through the flooded passages."
+   ],
+   "sources": [
+    {
+     "name": "Millennium Post: Six arrested in Chinakuri mine blast case, hunt on for four more accused",
+     "url": "https://www.millenniumpost.in/bengal/six-arrested-in-chinakuri-mine-blast-case-hunt-on-for-four-more-accused-suvendu-687579"
+    },
+    {
+     "name": "The Tribune: Bengal mining firm MD among 6 held as waterlogging hampers rescue",
+     "url": "https://www.tribuneindia.com/news/india/bengal-mining-firm-md-among-6-held-as-waterlogging-hampers-rescue/"
+    },
+    {
+     "name": "News On AIR: Morning news bulletin, 20 December 2026",
+     "url": "https://newsonair.gov.in/bulletins-detail-category/morning-news/"
+    },
+    {
+     "name": "News On AIR: Asansol coal mine blast, death toll rises to 42",
+     "url": "https://newsonair.gov.in/asansol-coal-mine-blast-death-toll-rises-to-42-rescue-operations-underway-2/"
+    }
+   ]
+  },
+  {
+   "id": "parliament-session",
+   "section": "india",
+   "front": true,
+   "rank": 5,
+   "at": "2026-12-21",
+   "art": "dome",
+   "geo": {
+    "place": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "alt": "Illustration of a domed government building.",
+   "kicker": "India · Parliament",
+   "headline": "Parliament’s short winter session opens today with six bills listed; opposition MPs called the schedule a farce",
+   "dek": "The session runs to 30 December with seven sittings; the list includes three GST amendment bills, an anti-doping bill and a banking governance bill.",
+   "body": "Parliament’s winter session opens today and runs to 30 December, with seven sittings and six new bills listed, All India Radio reported after Saturday’s all-party meeting. They include the National Anti-Doping (Amendment) Bill 2026, the Banking Corporate Governance Reforms Bill and three GST amendment bills that follow the 57th GST Council meeting of 8 October. The government asked opposition parties to help the House run smoothly.\n\nThe session is short because supplementary demands for grants for 2026–27 have to be taken up, Deccan Herald reported earlier this month. Opposition MPs from the CPI(M) and the TMC criticised the schedule then: John Brittas said “A farce is being played out”, and Sagarika Ghose pointed to the seven sittings. The previous session ran 137 days, the longest in India’s parliamentary history, the same report said.",
+   "when": "Mon 21 – Wed 30 Dec, New Delhi",
+   "why": "A ten-day session with a thin agenda sets the tone for how much the opposition and government can cooperate before the budget.",
+   "keyPoints": [
+    "The winter session runs from 21 to 30 December with seven sittings and six new bills, All India Radio reported.",
+    "The list includes the National Anti-Doping (Amendment) Bill 2026, the Banking Corporate Governance Reforms Bill and three GST amendment bills.",
+    "The GST bills follow recommendations of the 57th GST Council meeting on 8 October.",
+    "Opposition MPs from the CPI(M) and TMC criticised the short schedule earlier this month; the government asked for cooperation at Saturday’s all-party meeting.",
+    "The government needs the House to take up supplementary demands for grants for 2026–27, Deccan Herald reported."
+   ],
+   "numbers": [
+    {
+     "v": "7",
+     "l": "sittings listed in the session, 21–30 December"
+    },
+    {
+     "v": "6",
+     "l": "new bills listed, per All India Radio"
+    },
+    {
+     "v": "3",
+     "l": "of the six are GST amendment bills"
+    },
+    {
+     "v": "137",
+     "l": "days the previous session ran, the longest on record per Deccan Herald"
+    }
+   ],
+   "tags": [
+    "Parliament",
+    "GST",
+    "Opposition"
+   ],
+   "related": [
+    "explain-winter-session"
+   ],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Session opens"
+    },
+    {
+     "d": "Wed 30 Dec",
+     "t": "Session scheduled to end"
+    }
+   ],
+   "full": [
+    "Parliament’s winter session begins today with a short, thinly packed schedule that opposition MPs have already attacked.",
+    "## The agenda",
+    "After Saturday’s all-party meeting, All India Radio reported that the session runs from 21 to 30 December with seven sittings and six new bills. Named in the report are the National Anti-Doping (Amendment) Bill 2026, the Banking Corporate Governance Reforms Bill and three GST amendment bills that follow the 57th GST Council meeting on 8 October. The government asked opposition parties for cooperation so the House can function smoothly. Deccan Herald reported earlier this month that the government called the session because supplementary demands for grants for 2026–27 must be taken up.",
+    "## Opposition objections",
+    "Opposition MPs criticised the session when the dates were announced on 4 December. CPI(M)’s John Brittas said “A farce is being played out” and that he expected hardly six working days because of Christmas. TMC’s Sagarika Ghose noted that seven sittings had been announced, and TMC’s Saket Gokhale said Parliament had been made “more irrelevant” than a rubber stamp. Their objections include the session’s length, the expansion of the Lok Sabha and the handling of the previous session.",
+    "## The last session",
+    "The Monsoon Session was prorogued on 4 December after running 137 days, the longest in Indian parliamentary history, Deccan Herald reported. In the Lok Sabha it held 22 sittings, was the third least productive of the 18th Lok Sabha by hours, and lost about 81 hours to interruptions; 14 of 15 bills introduced passed.",
+    "## What is not known",
+    "Whether the opposition will disrupt proceedings, and whether the government will add business beyond the six bills listed."
+   ],
+   "sources": [
+    {
+     "name": "News On AIR: Morning news bulletin, 20 December 2026",
+     "url": "https://newsonair.gov.in/bulletins-detail-category/morning-news/"
+    },
+    {
+     "name": "News On AIR: national headlines for 20 December 2026",
+     "url": "https://newsonair.gov.in/category/national/"
+    },
+    {
+     "name": "Deccan Herald: Parliament winter session from December 21 to 30",
+     "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330"
+    },
+    {
+     "name": "Deccan Herald: Opposition slams short winter session",
+     "url": "https://deccanherald.com/india/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant-4243101"
+    }
+   ]
+  },
+  {
+   "id": "pak-india-border",
+   "section": "india",
+   "front": true,
+   "rank": 6,
+   "at": "2026-12-20",
+   "art": "globe",
+   "geo": {
+    "place": "Kasur–Punjab border",
+    "lat": 31.12,
+    "lon": 74.45
+   },
+   "alt": "Illustration of a globe.",
+   "kicker": "India · Pakistan border",
+   "headline": "India and Pakistan summon each other’s diplomats over a fatal firing on the Punjab border",
+   "dek": "Pakistan says the BSF shot an unarmed farmer near Kasur on 17 December; India says an armed intruder was shot and that heroin and a pistol were recovered.",
+   "body": "India and Pakistan have each summoned the other’s diplomats over a shooting on the Punjab border on 17 December. Pakistan’s foreign ministry summoned India’s deputy high commissioner, calling the Border Security Force firing near Kasur unprovoked and saying the dead man was an unarmed local farmer, Al Jazeera reports. India’s foreign ministry summoned a senior Pakistani diplomat in New Delhi and protested what it called repeated cross-border infiltration.\n\nThe BSF rejected Pakistan’s account. In a statement reported by All India Radio, it said an armed intruder was shot at about 4 am on 17 December and that 4 kg of heroin, a pistol, 16,650 Pakistani rupees and a Pakistani ID card were recovered. The two accounts cannot both be right, and I found no independent confirmation of either.",
+   "when": "Thu 17 – Sun 20 Dec, Punjab border",
+   "why": "A death on the border, with each side telling a different story, adds to a tense stretch in India–Pakistan relations.",
+   "keyPoints": [
+    "One Pakistani civilian was killed in BSF firing on 17 December, Al Jazeera reports; Pakistan says he was an unarmed local farmer.",
+    "India summoned a senior Pakistani diplomat and protested repeated infiltration attempts; Pakistan summoned India’s deputy high commissioner.",
+    "The BSF says an armed intruder was shot around 4 am and that 4 kg of heroin, a pistol and a Pakistani ID card were recovered.",
+    "Neither version has been independently confirmed in anything I read."
+   ],
+   "numbers": [
+    {
+     "v": "1",
+     "l": "Pakistani civilian killed on 17 December"
+    },
+    {
+     "v": "4 kg",
+     "l": "heroin the BSF says it recovered"
+    },
+    {
+     "v": "16,650",
+     "l": "Pakistani rupees the BSF says it recovered"
+    }
+   ],
+   "developing": true,
+   "short": "Rival accounts of border shooting",
+   "know": [
+    "A man was shot and killed by BSF fire on the Punjab border on 17 December.",
+    "Both governments have summoned the other’s diplomats."
+   ],
+   "unknown": [
+    "Whether the man crossed the border and whether he was armed; the two governments disagree.",
+    "Any independent evidence either way; I found none."
+   ],
+   "tags": [
+    "India–Pakistan",
+    "BSF",
+    "Border"
+   ],
+   "related": [],
+   "full": [
+    "India and Pakistan are trading protests over a shooting on the Punjab border in which one man was killed, and their accounts of what happened do not match.",
+    "## Pakistan’s account",
+    "Al Jazeera reports that on 17 December Indian Border Security Force personnel fired along the international border near Kasur and killed a Pakistani civilian. Pakistan’s foreign ministry summoned India’s deputy high commissioner to protest what it called unprovoked firing. It said the dead man was a local farmer, unarmed and posing no imminent threat, and that he had not crossed the border.",
+    "## India’s account",
+    "India’s foreign ministry summoned a senior Pakistani diplomat in New Delhi and delivered a strong demarche over what it called cross-border infiltration, urging Pakistan to investigate infiltration attempts and smuggling networks. All India Radio reports that the BSF rejected Pakistan’s claims, saying an armed intruder was shot at about 4 am on 17 December. It listed 4 kg of heroin, a pistol, 16,650 Pakistani rupees and a Pakistani ID card as recovered items.",
+    "## Background and what is not known",
+    "Al Jazeera notes that earlier this month Pakistan’s interior minister blamed India’s spy agency for a car-bomb attack in Balochistan; India called the allegation baseless. I could not verify whether the man crossed, whether he was armed, or the origin of the items the BSF listed."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Pakistan and India summon diplomats over border incident",
+     "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
+    },
+    {
+     "name": "News On AIR: Morning news bulletin, 20 December 2026",
+     "url": "https://newsonair.gov.in/bulletins-detail-category/morning-news/"
+    },
+    {
+     "name": "News On AIR: national headlines for 20 December 2026",
+     "url": "https://newsonair.gov.in/category/national/"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-ceasefire",
+   "section": "world",
+   "front": true,
+   "rank": 7,
+   "at": "2026-12-20",
+   "art": "olive",
+   "geo": {
+    "place": "Zaporizhzhia",
+    "lat": 47.84,
+    "lon": 35.14
+   },
+   "alt": "Illustration of an olive branch.",
+   "kicker": "World · Ukraine war",
+   "headline": "Russian strikes kill seven across Ukraine and Ukraine hits the Kerch Bridge again, days before the holiday truce",
+   "dek": "Zaporizhzhia took most of the casualties as Russia launched 311 drones overnight; the Christmas pause is due from 24 December, and Zelensky wants it extended.",
+   "body": "Russian attacks killed at least seven people and injured at least 88 across Ukraine over the past day, the Kyiv Independent reported on Sunday, citing regional officials; 65 of the injured were in Zaporizhzhia Oblast. Ukraine’s air force said Russia launched 311 long-range drones overnight and that 230 were shot down. Zelensky said strikes hit seven regions, including a railway in Nikopol and a substation in Zaporizhzhia.\n\nUkraine attacked the Kerch Bridge to Crimea on Sunday, the second strike in days. Russian-installed official Sergei Aksyonov said Ukraine fired more than 200 drones and missiles and that traffic was suspended; his figure is unconfirmed.\n\nRussia and Ukraine have agreed holiday ceasefires after US-mediated talks. Al Jazeera gives 24 to 26 December and 6 to 8 January; the Kyiv Independent lists slightly different windows. Zelensky wants the pause extended; Russia’s answer is unclear.",
+   "when": "Sat 19 – Sun 20 Dec, Ukraine",
+   "why": "The strikes continue until the truce starts, and whether the pause is extended decides if the war resumes after the holidays.",
+   "keyPoints": [
+    "At least seven people were killed and 88 injured across Ukraine over the past day, per regional officials cited by the Kyiv Independent.",
+    "Ukraine’s air force says Russia launched 311 long-range drones overnight and 230 were shot down.",
+    "Ukraine struck the Kerch Bridge for the second time in days; Russian-installed official Aksyonov claims more than 200 drones and missiles, unconfirmed.",
+    "Holiday ceasefires are agreed from 24 December; sources differ on the exact windows.",
+    "Zelensky wants the truce extended so the war does not resume; it is unclear whether Russia will agree."
+   ],
+   "numbers": [
+    {
+     "v": "7",
+     "l": "people killed across Ukraine over the past day, per regional officials"
+    },
+    {
+     "v": "88",
+     "l": "people injured, 65 of them in Zaporizhzhia Oblast"
+    },
+    {
+     "v": "311",
+     "l": "long-range drones launched overnight, per Ukraine’s air force; 230 shot down"
+    },
+    {
+     "v": "200+",
+     "l": "drones and missiles Russia’s Crimea official says hit the Kerch Bridge area (unconfirmed)"
+    }
+   ],
+   "developing": true,
+   "short": "Strikes continue before truce",
+   "know": [
+    "Regional officials reported seven killed and at least 88 injured, most in Zaporizhzhia Oblast.",
+    "Ukraine’s air force reported 311 drones overnight, 230 shot down.",
+    "Holiday ceasefires are agreed from 24 December after US-mediated talks."
+   ],
+   "unknown": [
+    "Whether Russia will accept Zelensky’s request to extend the truce.",
+    "The exact windows: Al Jazeera and the Kyiv Independent differ.",
+    "The damage to the Kerch Bridge; the claims come from Russia’s Crimea official."
+   ],
+   "next": [
+    {
+     "d": "Thu 24 Dec",
+     "t": "Christmas ceasefire due to begin"
+    },
+    {
+     "d": "31 Dec",
+     "t": "New Year pause due"
+    },
+    {
+     "d": "6–8 Jan",
+     "t": "Orthodox Christmas pause"
+    }
+   ],
+   "tags": [
+    "Ukraine war",
+    "Ceasefire",
+    "Zaporizhzhia"
+   ],
+   "related": [
+    "serbia-blasts"
+   ],
+   "full": [
+    "Russia kept up its daily strikes on Ukraine this weekend, and Ukraine hit the Kerch Bridge again, as both sides prepare for a holiday truce.",
+    "## The past day",
+    "The Kyiv Independent, citing regional officials, reported on Sunday that Russian attacks killed at least seven people and injured at least 88 across Ukraine, including four children among the injured.",
+    "- Zaporizhzhia Oblast: four killed and 65 injured; governor Ivan Fedorov said some residents lost power.",
+    "- Donetsk Oblast: two killed and five injured. Kherson Oblast: one killed and a gas pipeline damaged. Kharkiv Oblast: 14 injured.",
+    "- Ukraine’s air force said Russia launched 311 long-range drones overnight, 125 of them jet-powered; 230 were shot down, including 110 jet-powered.",
+    "President Zelensky wrote that strikes hit seven regions, including a railway in Nikopol, mobile communications in Rivne and a substation in Zaporizhzhia.",
+    "## The Kerch Bridge",
+    "Al Jazeera, citing AFP and Reuters, reports that Ukraine attacked the Kerch Bridge to Crimea on Sunday, the second strike in days; a Friday strike halted rail crossings for several hours. Sergei Aksyonov, the Russian-installed head of Crimea, said on a messenger app that Ukraine fired more than 200 drones and missiles and that traffic was suspended. The figure is his own and has not been independently confirmed.",
+    "## The truce",
+    "After US-mediated talks, Russia and Ukraine agreed holiday ceasefires. Al Jazeera gives three-day windows of 24 to 26 December and 6 to 8 January; the Kyiv Independent, in a report dated 18 December, listed 24–25 December, 31 December to 1 January and 5–7 January. Zelensky has asked to extend the pause past 8 January so the war does not resume. Russia has repeatedly said temporary truces do not address the war’s root causes and has demanded that Ukraine give up parts of Donetsk and Luhansk; Ukraine’s General Staff says Russia violated the Orthodox Easter truce 10,721 times. The mayor of Sloviansk urged families with children to leave during the truce.",
+    "## What is not known",
+    "Whether Russia will extend the pause, which dates will hold, and how badly the Kerch Bridge was hit."
+   ],
+   "sources": [
+    {
+     "name": "The Kyiv Independent: Russian attacks kill seven, injure at least 88 across Ukraine",
+     "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/"
+    },
+    {
+     "name": "Al Jazeera: Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+    },
+    {
+     "name": "The Kyiv Independent: Ukraine proposes extending holiday ceasefires with Russia",
+     "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+    }
+   ]
+  },
+  {
+   "id": "aus-nz-test",
+   "section": "sports",
+   "front": true,
+   "rank": 8,
+   "type": "results",
+   "at": "2026-12-21",
+   "art": "cricket",
+   "geo": {
+    "place": "Adelaide Oval",
+    "lat": -34.91,
+    "lon": 138.6
+   },
+   "alt": "Illustration of a cricket bat and ball.",
+   "kicker": "Cricket · Adelaide Test",
+   "headline": "Australia need 342 more to win the Adelaide Test as day five begins; the result is still pending",
+   "dek": "New Zealand’s 329-8 set a target of 351, and Australia ended day four on 9 without loss; play resumed at 6 am IST and I found no result.",
+   "body": "New Zealand set Australia 351 to win the second Test at Adelaide Oval, closing their second innings on 329-8 after Devon Conway made 86 and Glenn Phillips 65. Scott Boland and Michael Neser did most of the early damage, with Boland taking three wickets by lunch, a live-match page reports. Australia ended day four on 9 without loss after three overs, with Matt Renshaw and Travis Head at the crease.\n\nDay five began at 11:00 local time, 6:00 am IST. A headline on the same live page later read 49-0, but I found no result when this edition was compiled. First-innings totals were New Zealand 384 and Australia 363. The first Test in Perth was drawn, according to a Kuwait Times headline.",
+   "when": "Sun 20 – Mon 21 Dec, Adelaide",
+   "why": "A win would give either side the lead in a series that began with a Perth draw.",
+   "keyPoints": [
+    "New Zealand set Australia 351, closing their second innings on 329-8; Conway made 86 and Phillips 65.",
+    "Australia were 9 without loss at stumps on day four, needing 342 more.",
+    "Day five started at 11:00 local time (6:00 am IST); a later headline on a live page read 49-0, with no result found.",
+    "First-innings totals: New Zealand 384, Australia 363, a 21-run New Zealand lead."
+   ],
+   "numbers": [
+    {
+     "v": "351",
+     "l": "target New Zealand set Australia"
+    },
+    {
+     "v": "342",
+     "l": "runs Australia needed after day four, at 9-0"
+    },
+    {
+     "v": "86",
+     "l": "Devon Conway’s second-innings runs"
+    },
+    {
+     "v": "65",
+     "l": "Glenn Phillips’s second-innings runs"
+    }
+   ],
+   "tags": [
+    "Cricket",
+    "Australia",
+    "New Zealand"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Day five: Australia chase 351; play began 6:00 am IST"
+    }
+   ],
+   "full": [
+    "The second Test between Australia and New Zealand at Adelaide Oval is heading for a final-day chase of 351. I found no result when this edition was compiled, so it is treated as pending.",
+    "## Day four",
+    "New Zealand, who won the toss and batted, finished their second innings on 329-8 after 90.5 overs, a lead of 350 on top of their first-innings 384 to Australia’s 363. Devon Conway made 86 off 174 balls before being caught off Cameron Green, and Glenn Phillips made 65 off 99 balls before being caught off Michael Neser. Scott Boland (three wickets by lunch) and Neser did most of the damage, while Mitchell Swepson went wicketless in 24.3 overs. Australia opened with Matt Renshaw and Travis Head and were 9 without loss after three overs at stumps.",
+    "## Day five",
+    "Play began at 11:00 local time (00:30 GMT, 6:00 am IST), with lunch at 13:00 and close at 18:00. A headline on the VAVEL live page later showed Australia at 49-0, but that figure is a search-result headline and I could not read the match state behind it.",
+    "## What is not known",
+    "The result, and whether play is affected by weather; I found no report of either. A Kuwait Times headline says the first Test in Perth was drawn, but I did not read that article."
+   ],
+   "sources": [
+    {
+     "name": "VAVEL: Australia vs New Zealand 2nd Test day 4 stumps",
+     "url": "https://www.vavel.com/en/cricket/2026/12/20/1284507-australia-vs-new-zealand-2nd-test-day-4-live-black-caps-cricket-scorecard-wickets-and-updates.html"
+    },
+    {
+     "name": "VAVEL: Australia vs New Zealand 2nd Test day 5 live",
+     "url": "https://www.vavel.com/en/cricket/2026/12/21/1284659-australia-vs-new-zealand-2nd-test-day-5-live-black-caps-cricket-score.html"
+    },
+    {
+     "name": "Kuwait Times: Australia, NZ seek breakthrough in Adelaide after bruising Perth draw",
+     "url": "https://kuwaittimes.com/article/55687/sports/cricket/australia-nz-seek-breakthrough-in-adelaide-after-bruising-perth-draw/"
+    }
+   ]
+  },
+  {
+   "id": "premier-league",
+   "section": "sports",
+   "front": true,
+   "rank": 9,
+   "type": "results",
+   "at": "2026-12-20",
+   "art": "football",
+   "geo": {
+    "place": "Emirates Stadium, London",
+    "lat": 51.555,
+    "lon": -0.108
+   },
+   "alt": "Illustration of a football.",
+   "kicker": "Football · Premier League",
+   "headline": "Arsenal beat Manchester United 3-2 to go six points clear at the top of the Premier League",
+   "dek": "Brighton won 4-0, Nottingham Forest beat Everton 2-1 and Sunderland drew 2-2 with Crystal Palace on Sunday; Chelsea host Aston Villa at 1:30 am IST on Tuesday.",
+   "body": "Arsenal beat Manchester United 3-2 at the Emirates on Sunday, leading 2-1 at half-time, to move six points clear of second-placed Manchester City after 16 games, Sports Mole reports. Citing Opta, it says Arsenal will be six clear at the top on Christmas Day for the first time since 1932-33. Bruno Fernandes scored both goals for United and Kai Havertz scored for Arsenal; that page’s full scorer list is garbled, so I name only those two.\n\nElsewhere on Sunday, Brighton beat Ipswich 4-0, Nottingham Forest beat Everton 2-1 and Sunderland drew 2-2 with Crystal Palace, Sky Sports’ scoreboard shows. Saturday’s results were Liverpool 2-1 Tottenham, Manchester City 2-1 Hull, Leeds 3-0 Fulham, Brentford 1-4 Newcastle and Bournemouth 1-1 Coventry. Chelsea host Aston Villa at 8 pm UK time tonight.",
+   "when": "Sat 19 – Sun 20 Dec; Chelsea v Villa Mon 21 Dec",
+   "why": "Arsenal have not been six points clear on Christmas Day since 1932-33, per Opta, but 22 games remain.",
+   "keyPoints": [
+    "Arsenal 3-2 Manchester United, with Arsenal 2-1 up at half-time; Bruno Fernandes scored both United goals.",
+    "Sports Mole says Arsenal are six points clear of Manchester City after 16 games.",
+    "Citing Opta, it says a six-point lead on Christmas Day would be Arsenal’s first since 1932-33.",
+    "Sunday’s other results: Brighton 4-0 Ipswich, Nottingham Forest 2-1 Everton, Sunderland 2-2 Crystal Palace."
+   ],
+   "numbers": [
+    {
+     "v": "3-2",
+     "l": "Arsenal v Manchester United, Sunday"
+    },
+    {
+     "v": "6",
+     "l": "points Arsenal lead Manchester City by, per Sports Mole"
+    },
+    {
+     "v": "16",
+     "l": "games each club has played"
+    },
+    {
+     "v": "1932-33",
+     "l": "last season Arsenal led by six on Christmas Day, per Opta"
+    }
+   ],
+   "tags": [
+    "Premier League",
+    "Arsenal",
+    "Football"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Chelsea v Aston Villa, 8 pm UK (1:30 am IST Tue)"
+    }
+   ],
+   "full": [
+    "Arsenal’s 3-2 win over Manchester United on Sunday gave them a six-point lead at the top before Christmas.",
+    "## The match",
+    "Arsenal led 2-1 at half-time at the Emirates Stadium and won 3-2. Sports Mole’s report lists Bruno Fernandes scoring for United twice, in first-half stoppage time and again early in the second half, and Kai Havertz scoring for Arsenal; its list of the other Arsenal scorers is garbled, so I do not name them. It reports Arsenal six points ahead of second-placed Manchester City after 16 games and, citing Opta, the first six-point lead on Christmas Day since the 1932-33 season.",
+    "## The weekend’s results",
+    "- Sunday: Brighton 4-0 Ipswich, Nottingham Forest 2-1 Everton, Sunderland 2-2 Crystal Palace.",
+    "- Saturday: Brentford 1-4 Newcastle, Bournemouth 1-1 Coventry, Leeds 3-0 Fulham, Manchester City 2-1 Hull, Liverpool 2-1 Tottenham.",
+    "- Monday: Chelsea v Aston Villa, 8 pm UK time (1:30 am IST on Tuesday).",
+    "## What is not known",
+    "Full league points totals; the sources I read give the six-point gap but not each club’s total."
+   ],
+   "sources": [
+    {
+     "name": "Sports Mole: Arsenal 3-2 Man United, Arteta achieves 94-year first",
+     "url": "https://www.sportsmole.co.uk/football/arsenal/title-race/news/top-of-the-tree-arsenal-achieve-94-year-first-after-defeating-united_611578.html"
+    },
+    {
+     "name": "Sky Sports: Premier League scores and fixtures",
+     "url": "https://www.skysports.com/premier-league-scores-fixtures"
+    },
+    {
+     "name": "NBC Sports: Arsenal vs Manchester United live updates",
+     "url": "https://www.nbcsports.com/soccer/live/arsenal-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-december-20"
+    }
+   ]
+  },
+  {
+   "id": "india-markets",
+   "section": "markets",
+   "front": true,
+   "rank": 10,
+   "type": "data",
+   "at": "2026-12-21",
+   "art": "bell",
+   "geo": {
+    "place": "Mumbai",
+    "lat": 18.93,
+    "lon": 72.83
+   },
+   "alt": "Illustration of a stock-exchange bell.",
+   "kicker": "Markets · Monday open",
+   "headline": "Indian shares reopen after Friday’s modest gain; AI-linked IT hiring worries and SEBI reforms are in focus",
+   "dek": "The Nifty closed Friday at 25,728.55, up 0.27%, and trading starts at 9:15 am today; InvestSights’ AI-written digest flags IT-sector headlines and a SEBI reform package.",
+   "body": "Indian markets reopen today after the weekend. At Friday’s close the Nifty 50 stood at 25,728.55, up 0.27%, and the Sensex at 83,654.40, up 0.08%, InvestSights data show. The Bank Nifty gained 0.52% to 63,909.60, and breadth was weak, with 47.4% of stocks rising.\n\nInvestSights’ digest, an AI-written summary generated at 6:27 am today, flags IT-sector headlines: reports of up to 50% lower campus tech hiring linked to AI, a warning from former Infosys CEO Vishal Sikka about software-developer demand, and a report that foreign portfolio investors directed ₹6,500 crore to IT stocks. It also lists reforms SEBI is considering, including easier FPI disclosures and a ₹1 lakh SME IPO limit. The rupee ended Friday at 92.30 per dollar. NSE and BSE are closed on Friday 25 December.",
+   "when": "Fri 18 Dec close; Mon 21 Dec open",
+   "why": "IT is where the day’s news flow is concentrated, and banking supplied Friday’s support.",
+   "keyPoints": [
+    "The Nifty closed at 25,728.55 (up 0.27%), the Sensex at 83,654.40 (up 0.08%) and the Bank Nifty at 63,909.60 (up 0.52%) on Friday.",
+    "By sector on Friday, pharma and healthcare rose 2.25% on average, banking 1.6%; airlines fell about 2.2% and auto components 1.6%.",
+    "InvestSights’ digest cites reports of weaker campus tech hiring linked to AI and ₹6,500 crore of foreign money into IT stocks.",
+    "SEBI is considering easier FPI disclosures and a ₹1 lakh SME IPO threshold, the digest says; its meeting date is not given."
+   ],
+   "numbers": [
+    {
+     "v": "25,728.55",
+     "l": "Nifty 50 close, Friday"
+    },
+    {
+     "v": "83,654.40",
+     "l": "Sensex close, Friday"
+    },
+    {
+     "v": "47.4%",
+     "l": "share of stocks that rose on Friday"
+    },
+    {
+     "v": "92.30",
+     "l": "rupees per dollar at Friday’s close"
+    }
+   ],
+   "tags": [
+    "Markets",
+    "Rupee",
+    "Stocks",
+    "IT"
+   ],
+   "related": [],
+   "next": [
+    {
+     "d": "Mon 21 Dec",
+     "t": "Indian markets reopen at 9:15 am IST"
+    },
+    {
+     "d": "Fri 25 Dec",
+     "t": "NSE and BSE closed for Christmas"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "ranges"
+    },
+    {
+     "type": "movers"
+    }
+   ],
+   "full": [
+    "Indian benchmarks reopen today after a weekend. The figures below are Friday’s closing data from InvestSights; no Indian trading has taken place since, so nothing here reflects this morning’s moves.",
+    "## The indices",
+    "The Nifty 50 rose 68.30 points (0.27%) on Friday to 25,728.55, between a low of 25,543.30 and a high of 25,819.60. The Sensex gained 67.85 points (0.08%) to 83,654.40 and the Bank Nifty 329.85 points (0.52%) to 63,909.60. Breadth was weak: 47.4% of stocks rose and 52.6% fell, and the feed’s sentiment score is 54.9, labelled “Neutral”.",
+    "## Sectors and stocks",
+    "- By average move on Friday, pharma and healthcare gained 2.25%, banking 1.6%, chemicals 1.45% and IT 1.14%; airlines fell about 2.2%, auto components 1.6% and telecom 1.3%.",
+    "- Among Nifty 500 stocks, BSE Ltd rose 9.21% to ₹4,317.10, Urban Company 8.39% and Graphite India 8.22%.",
+    "- Choice International fell 49.69% to ₹389; the feed gives no reason. Waaree Energies fell 8.28% and Premier Energies 7.22%.",
+    "## What the digest flags",
+    "InvestSights’ digest, an AI-written daily summary generated at 6:27 am IST today, lists headlines rather than confirmed facts. They include a report of up to 50% lower campus tech hiring in India linked to AI, a warning from former Infosys CEO Vishal Sikka that AI may reduce software-developer demand, a report that foreign portfolio investors directed ₹6,500 crore to IT stocks, and one saying the Nifty IT index shows a possible reversal. On regulation it lists SEBI considering easier FPI disclosures, a ₹1 lakh SME IPO limit and mutual-fund governance changes, and a SEBI probe into Stockal’s role in an alleged US stock-account breach.",
+    "## Commodities and the dollar",
+    "The feed shows gold at $3,677.90 an ounce (down 1.07%), silver at $43.14, crude at $80.69 a barrel (up 0.05%), natural gas at $3.57, copper at $5.45 and the rupee at 92.30 per dollar. The Washington Post put Brent near $89 on 20 December, so the feed’s crude figure may be a different benchmark or an earlier reading. These prices can differ from official settlements.",
+    "## What I could not confirm",
+    "Today’s opening levels, US market closes and the date of the SEBI board meeting."
+   ],
+   "sources": [
+    {
+     "name": "InvestSights: market overview and digest for 18 December",
+     "url": "https://investsights.in"
+    },
+    {
+     "name": "News Beep (Washington Post): With little progress breaking U.S. blockade, Iran escalates attacks",
+     "url": "https://www.newsbeep.com/853536/"
+    }
+   ]
+  },
+  {
+   "id": "cuba-us",
+   "section": "world",
+   "front": false,
+   "rank": 11,
+   "at": "2026-12-20",
+   "art": "globe",
+   "geo": {
+    "place": "Havana",
+    "lat": 23.11,
+    "lon": -82.37
+   },
+   "alt": "Illustration of a globe.",
+   "kicker": "World · Cuba and the US",
+   "headline": "Cuba warns of ‘hell on earth’ for any invader as Trump hints at change in Havana",
+   "dek": "President Díaz-Canel says he wants dialogue; Trump says some governments “are going to topple”, and the US sanctioned five people and 11 entities on 19 December.",
+   "body": "Cuba’s president, Miguel Díaz-Canel, has said an attack would bring “hell on earth for any invader”, while also saying he does not want a military confrontation and is open to “serious and responsible dialogue”, Al Jazeera reports. Havana says it has revised emergency plans, reinforced territorial defences and stepped up training for reservists and militias.\n\nTrump has hinted at something “very positive and dramatic” for Cuba, declined to discuss toppling its government, but said some regimes “are going to topple”. The State Department sanctioned five individuals and 11 entities on 19 December. Rubio reportedly favours sustained pressure over military action.\n\nTwo reports are unconfirmed: a New York Times account that Cuban officials were offered exile in Türkiye, which Cuba denies, and a Wall Street Journal report of a Marine exercise at Guantánamo.",
+   "when": "Fri 19 – Sun 20 Dec, Havana and Washington",
+   "why": "Cuba is bracing for pressure that could escalate, and the signals from Washington are mixed.",
+   "keyPoints": [
+    "Díaz-Canel said Cuba has prepared a “theatre of operations” and wants dialogue; he said he does not want a military confrontation.",
+    "Trump hinted at “very positive and dramatic” change but declined to discuss toppling the government, saying some regimes “are going to topple”.",
+    "The State Department sanctioned five individuals and 11 entities on 19 December, Al Jazeera reports.",
+    "Cuba denies a New York Times report that officials were offered exile in Türkiye; a Marine exercise at Guantánamo is reported but unconfirmed."
+   ],
+   "numbers": [
+    {
+     "v": "5 + 11",
+     "l": "individuals and entities sanctioned by the State Department on 19 December"
+    },
+    {
+     "v": "−12%",
+     "l": "GDP change Cuba’s government projects for this year"
+    },
+    {
+     "v": "200+",
+     "l": "people killed in US strikes on alleged drug boats, per Al Jazeera"
+    }
+   ],
+   "developing": true,
+   "short": "Cuba braces; Trump hints at change",
+   "know": [
+    "The US added sanctions on 19 December; Cuba says it has reinforced its defences.",
+    "Díaz-Canel says he wants dialogue but promises resistance to any invasion."
+   ],
+   "unknown": [
+    "Whether the US plans military action; Trump has neither ruled it in nor out in the remarks reported.",
+    "The NYT’s exile report and the WSJ’s Guantánamo report are unconfirmed."
+   ],
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Sanctions"
+   ],
+   "related": [
+    "iran-blockade"
+   ],
+   "full": [
+    "Cuba and the United States are trading warnings, with Havana preparing for the worst and Washington sending mixed signals about what it wants.",
+    "## Cuba’s message",
+    "Al Jazeera reports that President Miguel Díaz-Canel said Cuba had prepared a “theatre of operations” so that an attack would bring “hell on earth for any invader”. He also said he did not want a military confrontation and was willing to pursue dialogue. Cuba says it has revised emergency plans, reinforced territorial defences, increased training for reservists and militias and reviewed civilian relocation plans.",
+    "## Washington’s signals",
+    "Trump hinted at something “very positive and dramatic” for Cuba, declined to discuss toppling the government, but said some regimes “are going to topple” and that change could come within two years. The State Department sanctioned five individuals and 11 entities on 19 December. Secretary of State Marco Rubio reportedly favours sustained pressure over military action, and Al Jazeera notes that after Maduro’s abduction in January, as it describes it, the US blocked Venezuelan fuel shipments to Cuba, which has suffered countrywide blackouts.",
+    "## What is unconfirmed",
+    "The New York Times reported that up to six Cuban officials were offered exile in Türkiye; Cuba’s deputy foreign minister called the reports false. The Wall Street Journal reported a Marine exercise at Guantánamo Bay in coming weeks, and the Pentagon “declines to deny” buildup reports, per Al Jazeera’s link. Cuba’s GDP forecast comes from its own government. I could not verify any of these independently."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Cuba warns against US invasion, will Trump topple its communist government?",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"
+    }
+   ]
+  },
+  {
+   "id": "lebanon-hezbollah",
+   "section": "world",
+   "front": false,
+   "rank": 12,
+   "at": "2026-12-20",
+   "art": "dome",
+   "geo": {
+    "place": "Beirut",
+    "lat": 33.89,
+    "lon": 35.5
+   },
+   "alt": "Illustration of a domed government building.",
+   "kicker": "World · Lebanon",
+   "headline": "Hezbollah rallies near Lebanon’s government headquarters as its standoff with the state deepens",
+   "dek": "Prime Minister Nawaf Salam says the government will not back down; more than 150 soldiers and security personnel have been wounded in protest violence over nearly three weeks.",
+   "body": "Hezbollah supporters gathered in Riad al-Solh Square in central Beirut on Sunday before a televised address by its secretary-general, Naim Qassem, Al Jazeera reports. Buses brought people from the south and east of the country. It was the group’s first mass mobilisation since the government’s 1 December decision to refer a seizure of explosives to the highest court, and followed nearly three weeks of protests in which more than 150 soldiers and security personnel were wounded.\n\nHezbollah demands the release of those held in the explosives case and the lifting of the government’s March ban on its military and security activities, and threatens to escalate protests. Prime Minister Nawaf Salam said he wanted to avoid confrontation and was open to dialogue, but said “We won’t back down from our decisions”. Qassem says the authorities are yielding to US and Israeli pressure, which is his claim.",
+   "when": "Sun 20 Dec, Beirut",
+   "why": "The standoff tests whether Lebanon’s government can disarm Hezbollah under the US-mediated framework without a domestic clash.",
+   "keyPoints": [
+    "Hezbollah supporters rallied in Riad al-Solh Square before a televised address by Naim Qassem, the group’s first mass mobilisation since 1 December.",
+    "More than 150 soldiers and security personnel have been wounded in protest violence over nearly three weeks, Al Jazeera reports.",
+    "Hezbollah demands the release of those held in the explosives case and an end to the March ban on its military activity.",
+    "Prime Minister Salam says the government will not change course but is open to dialogue within constitutional institutions."
+   ],
+   "numbers": [
+    {
+     "v": "150+",
+     "l": "soldiers and security personnel wounded in protest violence"
+    },
+    {
+     "v": "~3 weeks",
+     "l": "length of the protests so far"
+    },
+    {
+     "v": "1 Dec",
+     "l": "date of the government decision that triggered the standoff"
+    }
+   ],
+   "tags": [
+    "Lebanon",
+    "Hezbollah",
+    "Disarmament"
+   ],
+   "related": [
+    "gaza-eisenkot"
+   ],
+   "full": [
+    "Lebanon’s standoff between Hezbollah and the government moved into the streets near government headquarters on Sunday.",
+    "## The rally",
+    "Al Jazeera reports that Hezbollah supporters filled Riad al-Solh Square in central Beirut before a televised speech by Secretary-General Naim Qassem. The photo caption gave the rally’s slogan as “In Defence of Existence”. It was the group’s first mass mobilisation since the government decided on 1 December to refer a seizure of explosives to the highest court, and it came after nearly three weeks of protests in which more than 150 soldiers and security personnel were wounded.",
+    "## The demands and the response",
+    "Hezbollah is demanding that those held in the explosives case be freed and that the government lift its March ban on the group’s military and security activities, and it has threatened to escalate. Hezbollah says the explosives were meant for its fight against Israel; that is its position, not an established fact. Prime Minister Nawaf Salam said he wanted to avoid confrontation and was open to dialogue within constitutional institutions but ruled out changing course, saying the decisions are essential to rebuilding the state. The government has promised to disarm Hezbollah under a US-mediated framework agreement with Israel. Qassem says the authorities are yielding to US and Israeli pressure.",
+    "## What is not known",
+    "Whether the protests escalate, how the explosives case proceeds, and how the government will enforce its ban. Al Jazeera’s page also carried headlines about a shooting at a Beirut protest and an Israeli strike that killed two people; I could not read those reports."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+     "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+    }
+   ]
+  },
+  {
+   "id": "us-storm",
+   "section": "world",
+   "front": false,
+   "rank": 13,
+   "at": "2026-12-20",
+   "art": "radar",
+   "geo": {
+    "place": "New York",
+    "lat": 40.71,
+    "lon": -74
+   },
+   "alt": "Illustration of a weather radar.",
+   "kicker": "World · US weather",
+   "headline": "A coast-to-coast storm threatens Christmas travel across the United States",
+   "dek": "Forecasters expect snow in the West and upper Midwest and heavy rain in the East by Thursday; the FAA expects more than 49,000 flights on Wednesday, the peak day.",
+   "body": "A large winter storm is expected to cross the United States before Christmas, bringing snow to the West and upper Midwest, heavy rain and possible severe thunderstorms in the central and eastern states, and gusty winds on the coast, Al Jazeera reports. A winter storm warning covering more than 1.2 million people was already in place in the West on Saturday.\n\nThe storm is forecast to reach the Mississippi Valley on Monday and Tuesday, the Midwest on Wednesday, and New York City on Thursday, with gusts near the coast of about 60 mph and minor to moderate coastal flooding at high tide. Transportation Secretary Sean Duffy says holiday air travel will be the busiest in 20 years, and the FAA expects over 49,000 flights on Wednesday. AAA expects more than 121 million people to travel 50 miles or more between 23 December and 3 January.",
+   "when": "Sun 20 – Fri 25 Dec, United States",
+   "why": "Record holiday travel meets a storm that could delay flights and roads in the busiest days of the year.",
+   "keyPoints": [
+    "The storm moves inland from the West Coast on Sunday, reaching the Mississippi Valley on Monday and Tuesday and the Midwest on Wednesday.",
+    "New York City’s heaviest rain is expected on Thursday morning, with gusts near 60 mph on the coast.",
+    "The FAA expects over 49,000 flights on Wednesday; the transportation secretary expects the busiest holiday air travel in 20 years.",
+    "AAA expects more than 121 million people to travel 50 miles or more from 23 December to 3 January, about 90% by road."
+   ],
+   "numbers": [
+    {
+     "v": "49,000+",
+     "l": "flights the FAA expects on Wednesday 23 December"
+    },
+    {
+     "v": "121m",
+     "l": "people AAA expects to travel 50+ miles, 23 Dec–3 Jan"
+    },
+    {
+     "v": "~60 mph",
+     "l": "possible gusts near New York’s coast on Thursday"
+    }
+   ],
+   "tags": [
+    "Weather",
+    "Travel",
+    "United States"
+   ],
+   "related": [],
+   "full": [
+    "A broad winter storm is set to cross the US during the busiest travel days of the year.",
+    "## The forecast",
+    "Al Jazeera reports that the storm moves inland from the West Coast on Sunday with rain and high-elevation snow, then settles over the Rockies before reaching the central US. Heavier rain and possible severe thunderstorms hit the Mississippi Valley on Monday and Tuesday, snow reaches Minnesota, Wisconsin and Michigan on Wednesday, and New York City sees its heaviest rain on Thursday morning. Tornado risk is flagged in the South, and king tides plus winds raise coastal flooding risks. A winter storm warning covering over 1.2 million people was in place in the West on Saturday and about 1.5 million more were under advisories.",
+    "## Travel",
+    "Transportation Secretary Sean Duffy says holiday air travel will be the busiest in 20 years, about 4% above last year. The FAA expects over 49,000 flights on Wednesday. AAA estimates more than 121 million people will travel 50 miles or more from 23 December to 3 January, about 90% by road. New York’s emergency management agency warns of delays at the city’s airports, especially Wednesday night through Thursday.",
+    "## What is not known",
+    "Exact snowfall and rainfall totals; the report gives few figures, and forecasts will change."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Huge storm threatening Christmas travel on US East Coast, what to know",
+     "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
+    }
+   ]
+  },
+  {
+   "id": "brazil-sentences",
+   "section": "world",
+   "front": false,
+   "rank": 14,
+   "at": "2026-12-20",
+   "art": "capitol",
+   "geo": {
+    "place": "Brasília",
+    "lat": -15.79,
+    "lon": -47.88
+   },
+   "alt": "Illustration of a legislative building.",
+   "kicker": "World · Brazil",
+   "headline": "Brazil’s Justice de Moraes cuts sentences for dozens of 8 January rioters as Bolsonaro’s lawyers seek a reduction",
+   "dek": "More than 100 decisions since Thursday follow the Supreme Court’s 16 December ruling upholding a law that shortens penalties and lets prisoners move sooner to looser regimes.",
+   "body": "Supreme Court Justice Alexandre de Moraes has signed more than 100 decisions since Thursday reducing sentences for people convicted over the 8 January 2023 attack on government buildings in Brasília, including 40 on Saturday, Al Jazeera reports. The report does not say by how much each sentence was cut. More than 400 people were originally given custodial sentences, in cases de Moraes led.\n\nThe Supreme Court upheld the Dosimetry Law on 16 December. It reduces penalties and lets people move sooner to less restrictive prison regimes. Lawyers for former president Jair Bolsonaro, 71, have asked to reduce his sentence of 27 years and three months; legal analysts say his full-time prison stay could drop from seven years to about two years and three months. He is under house arrest for health reasons. Right-wing supporters have long argued the prosecutions were political.",
+   "when": "Thu 17 – Sat 19 Dec, Brasília",
+   "why": "The ruling could shorten the time Bolsonaro and hundreds of others spend in prison for the 2023 attack.",
+   "keyPoints": [
+    "Justice de Moraes has signed more than 100 decisions reducing sentences since Thursday, including 40 on Saturday.",
+    "The Supreme Court upheld the Dosimetry Law on 16 December; it cuts penalties and speeds moves to less restrictive regimes.",
+    "Bolsonaro’s lawyers have asked to reduce his 27-year, three-month sentence; analysts say full-time prison time could fall to about two years and three months.",
+    "The report does not give the size of each cut or the new sentences."
+   ],
+   "numbers": [
+    {
+     "v": "100+",
+     "l": "sentence-reduction decisions since Thursday, 40 on Saturday"
+    },
+    {
+     "v": "400+",
+     "l": "people originally given custodial sentences"
+    },
+    {
+     "v": "27y 3m",
+     "l": "Bolsonaro’s sentence, set in September 2025"
+    }
+   ],
+   "tags": [
+    "Brazil",
+    "Bolsonaro",
+    "Courts"
+   ],
+   "related": [],
+   "full": [
+    "Brazil’s Supreme Court is shortening sentences for people convicted over the 8 January 2023 attack on government buildings.",
+    "## The decisions",
+    "Al Jazeera reports that Justice Alexandre de Moraes has signed more than 100 decisions since Thursday covering dozens of convictions, including 40 on Saturday. The report does not state the size of the cuts or the new sentences. More than 400 people were originally given custodial sentences for the attack on the presidential palace, Congress and the Supreme Court.",
+    "## The law behind them",
+    "On 16 December the Supreme Court upheld the Dosimetry Law, which reduces penalties and lets people move sooner to less restrictive prison regimes. Bolsonaro’s lawyers have filed a request to reduce his sentence; legal analysts cited by Al Jazeera say his full-time prison stay could drop from seven years to about two years and three months, after which he may be allowed out during the day. Bolsonaro, 71, was sentenced in September 2025 to 27 years and three months and is under house arrest for health reasons.",
+    "## What is not known",
+    "Whether the request for Bolsonaro will be granted, and how many of the 400-plus original sentences will be cut."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+     "url": "https://aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters"
+    }
+   ]
+  },
+  {
+   "id": "sudan-nyala",
+   "section": "world",
+   "front": false,
+   "rank": 15,
+   "at": "2026-12-19",
+   "art": "ribbon",
+   "geo": {
+    "place": "Nyala, South Darfur",
+    "lat": 12.05,
+    "lon": 24.88
+   },
+   "alt": "Illustration of a ribbon marking a day of mourning.",
+   "kicker": "World · Sudan",
+   "headline": "Drone attacks on Nyala kill civilians in Darfur; a rights group says 13 died at a camp pitch and blames the army",
+   "dek": "The UN humanitarian office reports higher casualties from drone strikes on the RSF-held city, and the army has not commented on the rights group’s claim.",
+   "body": "A drone struck a football pitch in a displacement camp in Nyala, the capital of South Darfur, on Saturday 19 December, killing 13 civilians including four children, according to the Sudanese rights group Emergency Lawyers, which blames the army, Al Jazeera reports. The army has not commented. The UN humanitarian office, OCHA, said drone attacks on Nyala that day reportedly killed dozens of civilians and wounded hundreds, including a strike on a camp market.\n\nNyala is the de facto capital of the paramilitary Rapid Support Forces, which seized it in October 2023. The army has intensified its air campaign against the RSF, and a 15 December strike hit RSF headquarters there. The war began in April 2023 and aid workers estimate it has killed more than 200,000 people. The army’s responsibility and the death toll are unverified.",
+   "when": "Sat 19 Dec, Nyala, Sudan",
+   "why": "The strikes show the war’s air campaign hitting displaced civilians, while the death toll remains in dispute.",
+   "keyPoints": [
+    "Emergency Lawyers says a drone hit a football pitch in a displacement camp in Nyala on 19 December, killing 13 civilians including four children.",
+    "OCHA says drone attacks on Nyala that day reportedly killed dozens of civilians and wounded hundreds.",
+    "The rights group blames the army; the army has not commented and I found no independent confirmation.",
+    "Aid workers estimate the war has killed more than 200,000 people since April 2023."
+   ],
+   "numbers": [
+    {
+     "v": "13",
+     "l": "civilians killed at the camp pitch, per Emergency Lawyers"
+    },
+    {
+     "v": "4",
+     "l": "of them children, per the same group"
+    },
+    {
+     "v": "200,000+",
+     "l": "estimated deaths in the war since April 2023, per aid workers"
+    }
+   ],
+   "tags": [
+    "Sudan",
+    "Darfur",
+    "Drone strikes"
+   ],
+   "related": [],
+   "full": [
+    "Drone strikes on the RSF-held city of Nyala killed civilians in a camp for displaced people on Saturday; the toll depends on who is counting.",
+    "## What was reported",
+    "Al Jazeera reports that Emergency Lawyers, a Sudanese rights group, said a drone hit a football pitch in a displacement camp in Nyala on 19 December and killed 13 civilians including four children. The group blames the Sudanese army. The army has not commented. OCHA, the UN humanitarian office, said drone attacks on Nyala that Saturday reportedly killed dozens of civilians and wounded hundreds, including a strike on a camp market; its figures are higher than the rights group’s.",
+    "## Context",
+    "The war between the army and the paramilitary Rapid Support Forces began in April 2023. The RSF took Nyala in October 2023 and treats it as its de facto capital. Al Jazeera describes an intensified army air campaign there, including a 15 December strike on RSF headquarters, and rising tension on the Ethiopian border, where army-aligned forces sent reinforcements to Gadarif on 19 December. Sudan accuses Ethiopia of backing the RSF; Ethiopia denies it.",
+    "## What is not known",
+    "Who carried out the strikes and the true death toll; the sources disagree and none is independent."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Drone attack in Sudan kills 13 civilians, rights group says",
+     "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+    }
+   ]
+  },
+  {
+   "id": "libya-cyber",
+   "section": "world",
+   "front": false,
+   "rank": 16,
+   "at": "2026-12-21",
+   "art": "chip",
+   "geo": {
+    "place": "Tripoli",
+    "lat": 32.89,
+    "lon": 13.19
+   },
+   "alt": "Illustration of a microchip.",
+   "kicker": "World · Cyber",
+   "headline": "Cyberattack disrupts Libyan government websites; no one has claimed it",
+   "dek": "Authorities say an emergency plan was triggered after servers run by the state telecoms company were hit, and technical teams are still working to restore services.",
+   "body": "A cyberattack on servers run by the state-owned Libya Telecommunications and Technology Company partly disrupted access to several Libyan government websites over the weekend, Al Jazeera reports. A joint statement from the communications authority, the National Information Security and Safety Authority (NISSA) and the telecoms company said an emergency response plan was triggered and that they had begun “joint coordination to contain the attack and analyse its source and nature”.\n\nNISSA says technical teams are still working to restore affected services. The report names no agencies, gives no user numbers and says nobody has claimed responsibility. Al Jazeera mentions other recent cyberattacks in Australia and Europe but does not link them to the Libyan incident.",
+   "when": "Weekend of 19–20 Dec, Libya",
+   "why": "Libya’s government services depend on a single state telecoms provider, so one attack can cut access to many sites.",
+   "keyPoints": [
+    "The attack hit servers run by the state-owned Libya Telecommunications and Technology Company.",
+    "Several government websites were partly disrupted; the report does not name them.",
+    "A joint statement from three bodies says an emergency response plan was triggered.",
+    "Nobody has claimed responsibility and the origin is not known."
+   ],
+   "numbers": [
+    {
+     "v": "3",
+     "l": "bodies that issued the joint statement"
+    },
+    {
+     "v": "0",
+     "l": "groups that have claimed responsibility, in the report I read"
+    },
+    {
+     "v": "1",
+     "l": "state telecoms company whose servers were hit"
+    }
+   ],
+   "tags": [
+    "Libya",
+    "Cyber",
+    "Government"
+   ],
+   "related": [],
+   "full": [
+    "A cyberattack has partly disrupted access to several Libyan government websites.",
+    "## What happened",
+    "Al Jazeera reports, in a piece published on 21 December, that the attack targeted servers run by the state-owned Libya Telecommunications and Technology Company. A joint statement from the General Authority for Communications and Informatics, NISSA and the telecoms company said the attack triggered an emergency response plan and that the bodies had begun joint coordination to contain it and analyse its source and nature.",
+    "## Status",
+    "NISSA says technical teams are still working to restore the affected services. The article does not name specific agencies or give user numbers.",
+    "## What is not known",
+    "Who carried out the attack, where it came from, how much was disrupted, and when services will be fully restored."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Cyberattack targets Libya’s government websites, disrupts services",
+     "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services"
+    }
+   ]
+  },
+  {
+   "id": "explain-iran-gas",
+   "section": "world",
+   "front": false,
+   "rank": 30,
+   "type": "explainer",
+   "at": "2026-12-20",
+   "art": "barrel",
+   "geo": {
+    "place": "Tehran",
+    "lat": 35.69,
+    "lon": 51.39
+   },
+   "alt": "Illustration of an oil barrel.",
+   "kicker": "World · Explained",
+   "headline": "Explained: why Iran is short of gas this winter, and what it is doing about it",
+   "dek": "Iran sits on huge gas reserves but cannot meet winter demand; the war has damaged processing plants and the blockade has cut export income, officials and analysts say.",
+   "body": "Iran holds about 16% of the world’s proven gas reserves, but it struggles to meet winter demand, Al Jazeera reports. Even before the war its winter deficit was about 250 million cubic metres a day, according to an analyst; the Interior Ministry says the war adds a further 130 million, and officials cited by Reuters warn the shortfall could reach 430 million at peak demand.\n\nThe government has cut office hours until March, moved universities online and announced gas rationing; the cabinet has ordered government offices shut on Tuesday 22 December. Causes include Israeli strikes in March that damaged gas-processing plants serving the South Pars field, the US naval blockade, sanctions and years of underinvestment. A Lancaster University analyst warns of possible unrest.",
+   "when": "Sun 20 – Tue 22 Dec, Iran",
+   "why": "A winter energy squeeze adds domestic pressure on a government already under blockade.",
+   "keyPoints": [
+    "Even before the war Iran’s winter gas deficit was about 250 million cubic metres a day, according to analyst Dalga Khatinoglu.",
+    "The Interior Ministry says the war adds a 130-million-cubic-metre daily shortfall; officials cited by Reuters say it could reach 430 million at peak.",
+    "Israeli strikes in March removed about 230 million cubic metres a day of processing capacity serving South Pars, an Iranian gas official says.",
+    "The cabinet ordered government offices shut on Tuesday 22 December; reduced hours stay until March."
+   ],
+   "numbers": [
+    {
+     "v": "~250m m³",
+     "l": "daily winter gas deficit before the war, per an analyst"
+    },
+    {
+     "v": "130m m³",
+     "l": "extra daily shortfall from the war, per the Interior Ministry"
+    },
+    {
+     "v": "430m m³",
+     "l": "possible peak-demand shortfall, per officials cited by Reuters"
+    },
+    {
+     "v": "70%+",
+     "l": "share of Iran’s gas supplied by South Pars, per the IEA"
+    }
+   ],
+   "tags": [
+    "Iran",
+    "Energy",
+    "Gas"
+   ],
+   "related": [
+    "iran-blockade"
+   ],
+   "full": [
+    "This explainer answers common questions from Al Jazeera’s 20 December report and Iran International’s live blog.",
+    "## How big is the shortfall?",
+    "Iran holds about 16% of the world’s proven gas reserves, according to 2023 US estimates cited by Al Jazeera, but processed gas output was 794 million cubic metres a day in autumn 2025 and 838 million the following winter, per analyst Dalga Khatinoglu. Even then the winter deficit was about 250 million a day. The Interior Ministry’s spokesman says the war adds another 130 million, and officials cited by Reuters warn the gap could hit 430 million at peak demand. Household use reportedly rises from about 54 million cubic metres a day in summer to over 323 million in winter.",
+    "## Why did the war make it worse?",
+    "Israeli strikes in March damaged four gas-processing plants serving the South Pars field, removing about 230 million cubic metres a day of capacity, according to an official of the National Iranian Gas Company. South Pars, shared with Qatar, supplies over 70% of Iran’s gas, per the IEA. The US naval blockade and tighter sanctions have cut oil exports and revenue, and Khatinoglu notes that winter heating demand drives much of the gap and that long-running sanctions, mismanagement and ageing infrastructure also play a part.",
+    "## What is the government doing?",
+    "Government office hours are reduced until March, universities will teach online until the end of the semester, and gas rationing has been announced. Iran International reports the cabinet ordered all government offices closed on Tuesday 22 December to conserve energy, with banks, public service centres and law enforcement staying open. Interior Ministry spokesman Ali Zeinivand says more closures may be needed, and the northern provinces, at the end of the distribution network, are most exposed.",
+    "## What could happen next?",
+    "Simon Mabon of Lancaster University warns that sanctions are biting and unrest is possible, and that the blockade could push Tehran toward escalation. The World Bank projected in October that Iran’s economy would shrink 7.7% in 2026–27, with inflation at 74.2% and 38.4% of Iranians below the poverty threshold. These are projections, not outcomes."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: How severe is Iran’s energy crisis as winter sets in?",
+     "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in"
+    },
+    {
+     "name": "Iran International: live blog for 20 December",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297"
+    }
+   ]
+  },
+  {
+   "id": "explain-winter-session",
+   "section": "india",
+   "front": false,
+   "rank": 31,
+   "type": "explainer",
+   "at": "2026-12-21",
+   "art": "dome",
+   "geo": {
+    "place": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "alt": "Illustration of a domed government building.",
+   "kicker": "India · Explained",
+   "headline": "Explained: what India’s short winter session is meant to do, and why opponents object",
+   "dek": "Seven sittings, six new bills and supplementary demands for grants: what the 21–30 December session covers, and what the opposition says is wrong with it.",
+   "body": "Parliament’s winter session opens today and runs to 30 December. All India Radio reports seven sittings and six new bills, including three GST amendment bills that follow the 57th GST Council meeting of 8 October, an anti-doping amendment and a banking governance bill. The government says the short session is needed to take up supplementary demands for grants for 2026–27.\n\nOpposition MPs from the CPI(M) and TMC called the schedule a farce and argued that the Lok Sabha is being enlarged while its working time is cut. The previous session ran 137 days and was the longest on record, but was among the least productive by hours.",
+   "when": "Mon 21 – Wed 30 Dec, New Delhi",
+   "why": "The session shows how much business a short sitting can transact, and what the opposition will contest.",
+   "keyPoints": [
+    "The session runs from 21 to 30 December, with seven sittings and six new bills listed.",
+    "Three GST amendment bills follow recommendations of the 57th GST Council meeting on 8 October.",
+    "The government needs the House to take up supplementary demands for grants for 2026–27.",
+    "CPI(M) and TMC MPs object to the short schedule and the expansion of the Lok Sabha."
+   ],
+   "numbers": [
+    {
+     "v": "7",
+     "l": "sittings in the session"
+    },
+    {
+     "v": "6",
+     "l": "new bills listed"
+    },
+    {
+     "v": "137",
+     "l": "days the previous session ran"
+    },
+    {
+     "v": "81 h",
+     "l": "about how much Lok Sabha time the last session lost to interruptions"
+    }
+   ],
+   "tags": [
+    "Parliament",
+    "GST",
+    "Explainer"
+   ],
+   "related": [
+    "parliament-session"
+   ],
+   "full": [
+    "This explainer answers common questions about the winter session using the day’s sourced stories.",
+    "## When does the session run and what is listed?",
+    "It runs from 21 to 30 December with seven sittings, All India Radio reported after the all-party meeting. Six new bills are listed: the National Anti-Doping (Amendment) Bill 2026, the Banking Corporate Governance Reforms Bill and three GST amendment bills that follow the 57th GST Council meeting on 8 October.",
+    "## Why is it so short?",
+    "Deccan Herald reported on 4 December that the government called the session because supplementary demands for grants for 2026–27 must be taken up, after earlier speculation that there would be no winter session at all. The Monsoon Session, which had run 137 days and was the longest in Indian parliamentary history, was prorogued the same day.",
+    "## What does the opposition say?",
+    "CPI(M)’s John Brittas said “A farce is being played out” and that Parliament is being expanded physically but finished institutionally. TMC’s Sagarika Ghose questioned the point of a bigger House with a smaller Parliament, and noted only seven sittings. TMC’s Saket Gokhale said Parliament had been made “more irrelevant” than a rubber stamp. Their objections cover the session’s length, the delimitation bill and the Lok Sabha’s expansion.",
+    "## How did the last session go?",
+    "In the Lok Sabha it held 22 sittings and about 39 hours 45 minutes of business, the third least productive session of the 18th Lok Sabha by hours, and lost about 81 hours 27 minutes to interruptions. Of 15 bills introduced, 14 passed the Lok Sabha, and only four of 360 starred questions got oral replies, Deccan Herald reported."
+   ],
+   "sources": [
+    {
+     "name": "News On AIR: Morning news bulletin, 20 December 2026",
+     "url": "https://newsonair.gov.in/bulletins-detail-category/morning-news/"
+    },
+    {
+     "name": "Deccan Herald: Parliament winter session from December 21 to 30",
+     "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330"
+    },
+    {
+     "name": "Deccan Herald: Opposition slams short winter session",
+     "url": "https://deccanherald.com/india/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant-4243101"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  "explain-iran-gas",
+  "serbia-blasts",
+  "asansol-mine",
+  "explain-winter-session",
+  "gaza-eisenkot"
+ ],
+ "quiz": [
+  {
+   "q": "How many vessels has a Washington Institute count recorded as struck around Hormuz since last Sunday?",
+   "o": [
+    "8",
+    "14",
+    "37"
+   ],
+   "a": 1,
+   "why": "The count is one think tank’s, reported by the Washington Post on 20 December.",
+   "id": "iran-blockade"
+  },
+  {
+   "q": "Where is Israeli Prime Minister Gadi Eisenkot due to meet Donald Trump on Tuesday?",
+   "o": [
+    "Mar-a-Lago",
+    "Camp David",
+    "The White House"
+   ],
+   "a": 0,
+   "why": "Jewish Insider says it is their first in-person meeting, with Eisenkot flying out and straight back.",
+   "id": "gaza-eisenkot"
+  },
+  {
+   "q": "Which Russian service do US officials reportedly assess was behind the Baric arms-factory blasts?",
+   "o": [
+    "The GRU",
+    "The FSB",
+    "The SVR"
+   ],
+   "a": 0,
+   "why": "Two senior US officials told RFE/RL the assessment is preliminary; Serbia has not confirmed it.",
+   "id": "serbia-blasts"
+  },
+  {
+   "q": "How many of the ten accused in the Chinakuri mine case had been arrested by Saturday?",
+   "o": [
+    "Three",
+    "Six",
+    "All ten"
+   ],
+   "a": 1,
+   "why": "West Bengal’s chief minister said police are searching for four more.",
+   "id": "asansol-mine"
+  },
+  {
+   "q": "How many new bills are listed for Parliament’s winter session, per All India Radio?",
+   "o": [
+    "Four",
+    "Six",
+    "Fourteen"
+   ],
+   "a": 1,
+   "why": "They include three GST amendment bills; the session has seven sittings.",
+   "id": "parliament-session"
+  },
+  {
+   "q": "What target did New Zealand set Australia in the Adelaide Test?",
+   "o": [
+    "301",
+    "351",
+    "401"
+   ],
+   "a": 1,
+   "why": "Australia were 9 without loss at stumps on day four.",
+   "id": "aus-nz-test"
+  }
+ ]
+}

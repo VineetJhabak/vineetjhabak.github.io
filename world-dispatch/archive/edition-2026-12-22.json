@@ -1,0 +1,2122 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-22T01:53:30Z",
+  "editionLabel": "Vol. I · No. 22 · Tuesday, 22 December 2026",
+  "stampLabel": "Morning edition · compiled Tue 22 Dec 2026, 7:23 am IST · Indian markets as of Monday’s 21 Dec close (they reopen at 9:15 am today); AP election counts not refreshed for this edition, so it carries no AP vote counts",
+  "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
+  "config": {
+    "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
+  },
+  "ticker": [
+    {
+      "l": "NIFTY",
+      "v": "25,562.55",
+      "c": -0.65
+    },
+    {
+      "l": "SENSEX",
+      "v": "83,165.62",
+      "c": -0.58
+    },
+    {
+      "l": "BANK NIFTY",
+      "v": "62,906.95",
+      "c": -1.57
+    },
+    {
+      "l": "GOLD",
+      "v": "$3,677.90",
+      "c": -1.07
+    },
+    {
+      "l": "CRUDE",
+      "v": "$80.66",
+      "c": -0.59
+    },
+    {
+      "l": "USD/INR",
+      "v": "92.36",
+      "c": 0.07
+    }
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "value": 25562.55,
+        "change_percent": -0.65,
+        "points_change": -166,
+        "open": 25730.15,
+        "day_high": 25761.15,
+        "day_low": 25532.85,
+        "previous_close": 25728.55
+      },
+      {
+        "name": "SENSEX",
+        "value": 83165.62,
+        "change_percent": -0.58,
+        "points_change": -488.78,
+        "open": 83613.89,
+        "day_high": 83802.17,
+        "day_low": 83109.14,
+        "previous_close": 83654.4
+      },
+      {
+        "name": "BANK NIFTY",
+        "value": 62906.95,
+        "change_percent": -1.57,
+        "points_change": -1002.65,
+        "open": 63796.15,
+        "day_high": 63918.45,
+        "day_low": 62876.5,
+        "previous_close": 63909.6
+      }
+    ],
+    "psychology": {
+      "bull_pct": 36.1,
+      "bear_pct": 63.9,
+      "score": 50.6,
+      "label": "Neutral"
+    },
+    "movers": {
+      "gainers": [
+        {
+          "name": "Belrise Industries",
+          "price": 275.04,
+          "change": 13.54
+        },
+        {
+          "name": "Engineers India",
+          "price": 331.5,
+          "change": 9.26
+        },
+        {
+          "name": "Affle (India)",
+          "price": 1576.2,
+          "change": 9.09
+        },
+        {
+          "name": "Zydus Wellness",
+          "price": 460,
+          "change": 6.05
+        },
+        {
+          "name": "Can Fin Homes",
+          "price": 782,
+          "change": 5.62
+        }
+      ],
+      "losers": [
+        {
+          "name": "IIFL Finance",
+          "price": 463.8,
+          "change": -11.34
+        },
+        {
+          "name": "Capri Global Capital",
+          "price": 233.69,
+          "change": -9.33
+        },
+        {
+          "name": "Vedanta Oil & Gas",
+          "price": 24.63,
+          "change": -7.68
+        },
+        {
+          "name": "City Union Bank",
+          "price": 193,
+          "change": -7.66
+        },
+        {
+          "name": "Bank of Maharashtra",
+          "price": 87.84,
+          "change": -6.55
+        }
+      ]
+    },
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "per ounce",
+        "prefix": "$",
+        "price": 3677.9,
+        "change": -1.07
+      },
+      {
+        "name": "Silver",
+        "unit": "per ounce",
+        "prefix": "$",
+        "price": 42.9,
+        "change": -0.34
+      },
+      {
+        "name": "Crude oil",
+        "unit": "per barrel",
+        "prefix": "$",
+        "price": 80.66,
+        "change": -0.59
+      },
+      {
+        "name": "Natural gas",
+        "unit": "per MMBtu",
+        "prefix": "$",
+        "price": 3.52,
+        "change": -1.15
+      },
+      {
+        "name": "Copper",
+        "unit": "per lb",
+        "prefix": "$",
+        "price": 5.5,
+        "change": 0.7
+      },
+      {
+        "name": "USD/INR",
+        "unit": "rupees per dollar",
+        "prefix": "₹",
+        "price": 92.36,
+        "change": 0.07
+      }
+    ],
+    "note": "Source: InvestSights data feed, Monday 21 December close, read Tuesday 22 December before the Indian market opened. Movers are from the Nifty 500. The gold reading is from Friday 18 December and is marked stale in the feed. Commodity readings are that feed’s and can differ from official settlements. Descriptive data, not investment advice."
+  },
+  "scoreboard": {
+    "leagues": [
+      {
+        "name": "Cricket",
+        "lines": [
+          {
+            "head": "Australia v New Zealand, 2nd Test, Adelaide",
+            "sub": "New Zealand won by 77 runs on day 5 (Mon 21 Dec) · New Zealand 384 and 329-8, Australia 363 and 273 (target 351) · Smith 61, Head 55; Fisher 4-48, Ravindra 3-28 · New Zealand lead the series; 3rd Test at the MCG, 26–30 Dec, first ball 5:00 am IST on 26 Dec"
+          },
+          {
+            "head": "India women v South Africa women, 2nd ODI, Cape Town",
+            "sub": "India 366-5, South Africa 236 all out in 46 overs, India won by 130 runs and lead the three-match series 2-0, per All India Radio’s 20 Dec bulletin (no fresher result found)"
+          }
+        ]
+      },
+      {
+        "name": "Premier League",
+        "rows": [
+          {
+            "a": "Chelsea",
+            "as": 0,
+            "b": "Aston Villa",
+            "bs": 2,
+            "meta": "Full time · Mon 21 Dec · Alysson scored both; Villa’s Joao Gomes sent off, 55’"
+          },
+          {
+            "a": "Arsenal",
+            "as": 3,
+            "b": "Manchester United",
+            "bs": 2,
+            "meta": "Full time · Sun 20 Dec · 2-1 at half-time"
+          },
+          {
+            "a": "Brighton",
+            "as": 4,
+            "b": "Ipswich Town",
+            "bs": 0,
+            "meta": "Full time · Sun 20 Dec"
+          },
+          {
+            "a": "Nottingham Forest",
+            "as": 2,
+            "b": "Everton",
+            "bs": 1,
+            "meta": "Full time · Sun 20 Dec"
+          },
+          {
+            "a": "Sunderland",
+            "as": 2,
+            "b": "Crystal Palace",
+            "bs": 2,
+            "meta": "Full time · Sun 20 Dec"
+          },
+          {
+            "a": "Liverpool",
+            "as": 2,
+            "b": "Tottenham Hotspur",
+            "bs": 1,
+            "meta": "Full time · Sat 19 Dec"
+          },
+          {
+            "a": "Manchester City",
+            "as": 2,
+            "b": "Hull City",
+            "bs": 1,
+            "meta": "Full time · Sat 19 Dec"
+          }
+        ],
+        "lines": [
+          {
+            "head": "Table",
+            "sub": "Arsenal are six points ahead of second-placed Manchester City after 16 games, per Sports Mole’s Sunday report; Chelsea will be 10th on Christmas Day after a seventh league defeat, per Sky Sports"
+          },
+          {
+            "head": "Also Sat 19 Dec",
+            "sub": "Leeds 3-0 Fulham · Brentford 1-4 Newcastle · Bournemouth 1-1 Coventry"
+          }
+        ]
+      }
+    ],
+    "note": "Football lists the home side first. Scores come from web sources and may be revised. All times IST unless marked. The sports data feed was not available for this edition, so only results I could confirm from match reports are listed; I found no NBA, NFL, La Liga, Serie A or Bundesliga results I could confirm."
+  },
+  "stories": [
+    {
+      "id": "iran-hormuz",
+      "section": "world",
+      "front": true,
+      "rank": 1,
+      "at": "2026-12-21",
+      "art": "strait",
+      "geo": {
+        "place": "Strait of Hormuz",
+        "lat": 26.57,
+        "lon": 56.25
+      },
+      "alt": "Illustration of a narrow sea strait with ships, one of them smoking.",
+      "kicker": "World · Iran war",
+      "headline": "Two more ships burn in the Strait of Hormuz as the US calls its blockade “ironclad” and Iran’s Guards say they can break it",
+      "dek": "The UK maritime agency reports a tanker and a bulk carrier hit by projectiles on Sunday, but no one has been named; the US says it has turned back 174 vessels.",
+      "body": "A tanker and a bulk carrier caught fire in the Strait of Hormuz on Sunday after being struck by projectiles, the UK Maritime Trade Operations agency (UKMTO) said on Monday. The tanker’s fire was put out and no casualties or environmental damage were reported. Nobody has been named as responsible; Al Jazeera says Iran has stepped up attacks on ships that avoid its approved routes.\n\nUS Central Command said its forces have redirected 174 commercial vessels and disabled seven that tried to run the blockade. Secretary of State Marco Rubio said Washington is no closer to a deal with Iran.\n\nForeign Minister Abbas Araghchi said Iranians will not bow to pressure, though he acknowledged that sanctions and the blockade have hurt. A Guards commander said the force will break the blockade “whenever we decide”; that is his claim.",
+      "when": "Sun 20 – Mon 21 Dec, Gulf region",
+      "why": "Whether the US blockade holds or breaks decides how much Gulf oil moves and whether any deal is within reach.",
+      "keyPoints": [
+        "UKMTO says a tanker and a bulk carrier were hit by projectiles on Sunday; the tanker fire is out and no casualties were reported.",
+        "US Central Command says it has redirected 174 commercial vessels and disabled seven that tried to violate the blockade.",
+        "The Guards say they struck four vessels on Saturday and at least eight on Thursday; these are Iran’s own, unverified figures.",
+        "Iran’s army chief says almost all weapons fired since 28 February have been replaced; that is his claim and is unverified.",
+        "The Senate’s failure to pass the defence bill, which Democrats tied to limits on the war, is covered in a separate story."
+      ],
+      "numbers": [
+        {
+          "v": "174",
+          "l": "commercial vessels redirected by US forces, per Central Command"
+        },
+        {
+          "v": "7",
+          "l": "vessels Central Command says it disabled for trying to run the blockade"
+        },
+        {
+          "v": "8+",
+          "l": "vessels the Guards say they struck on Thursday, the most in a day since the war began (their claim)"
+        },
+        {
+          "v": "28 Feb",
+          "l": "date the US-Israeli war with Iran began, per Al Jazeera"
+        }
+      ],
+      "developing": true,
+      "short": "Ships hit; blockade holds",
+      "know": [
+        "UKMTO says a tanker and a bulk carrier were hit by projectiles on Sunday; the tanker fire is out.",
+        "Central Command says 174 vessels have been redirected and seven disabled, as of Sunday.",
+        "Rubio says the US is no closer to a resolution with Iran."
+      ],
+      "unknown": [
+        "Who fired on the two ships on Sunday; no party has been named in the reports I read.",
+        "Whether the Guards’ counts of ships struck (four on Saturday, at least eight on Thursday) are accurate.",
+        "What Iran’s army means by reaching US interests “beyond West Asia”; the claim is unverified."
+      ],
+      "next": [
+        {
+          "d": "Tue 22 Dec",
+          "t": "Iran closes government offices to save gas"
+        },
+        {
+          "d": "3 Jan",
+          "t": "A new US Congress convenes; Democrats say they will take up the war then"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "US blockade, per Central Command (as of Sunday)",
+          "max": 200,
+          "items": [
+            {
+              "l": "Vessels redirected",
+              "v": 174,
+              "t": "174"
+            },
+            {
+              "l": "Vessels disabled",
+              "v": 7,
+              "t": "7"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Iran war",
+        "Hormuz",
+        "Shipping",
+        "US Navy"
+      ],
+      "related": [
+        "iraq-strike",
+        "explain-iran-gas",
+        "ndaa-fails"
+      ],
+      "full": [
+        "Two more merchant ships were set on fire in the Strait of Hormuz on Sunday, and the US and Iran traded public claims over who controls the waterway. This account rests on Al Jazeera’s reporting and live blog, the Times of Israel’s live blog and a think-tank summary of Reuters and Washington Post reporting.",
+        "## What happened on the water",
+        "- The UKMTO said a tanker was hit on its bow and a bulk carrier on its starboard quarter on Sunday, and both caught fire. It reported the tanker’s fire extinguished and “no casualties or environmental impact”, and told ships to transit with caution.",
+        "- The reports I read do not say who fired. Al Jazeera notes that Iran has stepped up attacks on vessels that do not use the routes it authorises, as it tries to assert authority over the strait and counter the US blockade of Iranian ports.",
+        "- The Guards reported four vessels struck on Saturday and at least eight on Thursday, which Al Jazeera calls the most in a single day since the war began. Those are Iranian figures and I could not check them.",
+        "- Reuters, relayed in a think-tank summary, reported that two oil tankers were hit by a drone at Basra in Iraq.",
+        "## The US position",
+        "US Central Command said on Sunday that its forces continue to enforce an “ironclad blockade”, and that they have redirected 174 commercial vessels and disabled seven that tried to violate it. Rubio said the US is no closer to resolving the conflict, and that the only oil not leaving the Middle East at the moment is Iran’s.",
+        "## Iran’s position",
+        "Araghchi told a Sunday audience that the blockade and sanctions have been harsh and burdensome but that the US has failed in its aims. A Guards commander said the force is ready to break the blockade and alleged that most American forces have retreated from the Gulf; neither claim is verified. Army spokesman Brigadier-General Mohammad Akraminia warned that Tehran is prepared if attacked again, and said Iran has equipment to hit US interests beyond West Asia, as reported by Press TV. The military chief of staff, Ali Abdollahi, said Iran has replaced almost all the weapons fired since the war began on 28 February.",
+        "## Elsewhere in the region",
+        "Saudi Arabia says a Houthi attack on a pier at Jazan port killed one worker and wounded two. The Houthis claimed strikes on Jeddah and on the East-West pipeline; the Saudi-led coalition describes the Jazan attack differently, and I could not verify the Houthi claims.",
+        "## Pressure in Washington",
+        "The Senate blocked the annual defence bill on Sunday after Democrats asked for limits on funding for the war (see our separate story). Trump said the vote gave Iran a “Hope Certificate”. Al Jazeera adds that he has recently threatened new strikes on mainland Iran, including the underground Pickaxe Mountain nuclear site.",
+        "## What is not known",
+        "Who struck the two ships, how many vessels have really been hit this week, and what the Guards’ claim of an ability to break the blockade would mean in practice."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Two more ships attacked in Hormuz as Iran remains defiant",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+        },
+        {
+          "name": "Al Jazeera: Iran war live, Araghchi says Iranians will not kneel despite US sanctions",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+        },
+        {
+          "name": "Al Jazeera: Trump says Iran given “hope certificate” after Pentagon funding bill fails",
+          "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails"
+        },
+        {
+          "name": "Times of Israel: live blog for 21 December",
+          "url": "https://www.timesofisrael.com/liveblog-december-21-2026/"
+        },
+        {
+          "name": "FDD: overnight brief, 21 December (summarising Reuters and the Washington Post)",
+          "url": "https://www.fdd.org/overnight-brief/december-21-2026/"
+        }
+      ]
+    },
+    {
+      "id": "gaza-eisenkot",
+      "section": "world",
+      "front": true,
+      "rank": 2,
+      "at": "2026-12-21",
+      "art": "olive",
+      "geo": {
+        "place": "Mar-a-Lago, Florida",
+        "lat": 26.677,
+        "lon": -80.037
+      },
+      "alt": "Illustration of an olive branch above a map outline.",
+      "kicker": "World · Israel and Gaza",
+      "headline": "Eisenkot meets Trump at Mar-a-Lago on Tuesday with Iran, Gaza and Syria on the table, as protests at home turn violent",
+      "dek": "The Israeli prime minister’s first face-to-face meeting with Trump comes as Israeli strikes continue in Gaza and Netanyahu, now in opposition, looks for openings.",
+      "body": "Prime Minister Gadi Eisenkot meets Donald Trump at Mar-a-Lago on Tuesday, their first face-to-face meeting. The White House schedule shows 5 pm Eastern, about 3:30 am IST on Wednesday, the Times of Israel reports. His office says Iran’s nuclear programme is the focus, though it argues the regime cannot be toppled from the air. The Times of Israel expects Trump to press for progress on Hamas disarmament, a Palestinian police training plan and a pullback in Syria.\n\nAt home, anti-government protests have turned violent; police reported more than 40 officers hurt and 45 arrests at Saturday’s Tel Aviv rally, the Washington Post says. In Gaza, Al Jazeera reports at least four Palestinians killed on Sunday after Israeli tanks advanced near Deir el-Balah. The Israeli military says it killed at least three Hamas operatives over the weekend.",
+      "when": "Sun 20 – Tue 22 Dec, Israel and Florida",
+      "why": "The meeting shapes Israel’s next steps on Iran and Gaza, and tests the new government’s ties with Washington.",
+      "keyPoints": [
+        "The meeting is at Mar-a-Lago on Tuesday; the White House schedule shows 5 pm Eastern, about 3:30 am IST on Wednesday, per the Times of Israel.",
+        "Eisenkot’s office says Iran’s nuclear programme is the focus; the Times of Israel expects Trump to also raise Hamas disarmament, police training and Syria.",
+        "Eisenkot calls disarming Hamas an urgent task needing action “in the coming months”; Hamas says his line disregards the Board of Peace arrangements.",
+        "Al Jazeera reports at least four Palestinians killed on Sunday and 1,805 killed since the October 2025 ceasefire; the Israeli military says it targeted Hamas operatives.",
+        "Netanyahu, now opposition leader, says Eisenkot cancelled Iran strike preparations; Eisenkot’s office denies it."
+      ],
+      "numbers": [
+        {
+          "v": "5 pm ET",
+          "l": "meeting time on the White House schedule, about 3:30 am IST on Wednesday"
+        },
+        {
+          "v": "1,805",
+          "l": "Palestinians killed in Gaza since the October 2025 ceasefire, per Al Jazeera"
+        },
+        {
+          "v": "40+",
+          "l": "police officers hurt at Saturday’s Tel Aviv protest, per the Washington Post"
+        },
+        {
+          "v": "45",
+          "l": "people arrested at that protest"
+        }
+      ],
+      "developing": true,
+      "short": "Eisenkot–Trump meeting",
+      "know": [
+        "The two meet at Mar-a-Lago on Tuesday; Iran is the stated focus of Eisenkot’s office.",
+        "Israeli strikes and tank advances in Gaza killed at least four on Sunday, per Al Jazeera.",
+        "Protests against the new government have turned violent, with arrests and injuries."
+      ],
+      "unknown": [
+        "What, if anything, Eisenkot and Trump agree on Iran; the Times of Israel says Trump has been waiting to hear his approach.",
+        "How long Hamas has to disarm: reports say three months (Jerusalem Post, via a summary) or four (Channel 12, Al Jazeera).",
+        "Whether Netanyahu’s claim about a cancelled Iran strike plan is true; Eisenkot’s office denies it."
+      ],
+      "next": [
+        {
+          "d": "Tue 22 Dec",
+          "t": "Eisenkot meets Trump at Mar-a-Lago (5 pm Eastern)"
+        }
+      ],
+      "tags": [
+        "Israel",
+        "Gaza",
+        "Eisenkot",
+        "Trump"
+      ],
+      "related": [
+        "iran-hormuz",
+        "lebanon-hezbollah"
+      ],
+      "full": [
+        "Israel’s new prime minister flies to Florida for his first meeting with Donald Trump while violence on the streets of Israel and in Gaza sets the backdrop. This account draws on the Times of Israel’s analysis and live blog, Al Jazeera and a think-tank summary of Washington Post and Reuters reporting.",
+        "## The meeting",
+        "- Eisenkot took office on 10 December after Netanyahu lost the election. Tuesday’s session at Mar-a-Lago is described as a whirlwind visit; he leaves overnight and departs again on Tuesday night.",
+        "- His office first gave 4 pm local time; the White House schedule shows 5 pm Eastern, which is midnight Israel time and about 3:30 am IST on Wednesday.",
+        "- The prime minister’s office says the talks will centre on Iran’s nuclear programme and options for action, adding that the regime “can’t be toppled from the air”. The Times of Israel says Trump has been waiting for the new government before deciding on fresh strikes.",
+        "- On Gaza, the Times of Israel expects Trump to ask for progress on Hamas disarmament, Israeli troop withdrawal and reconstruction under the Board of Peace, and to press for a Palestinian police training programme. Eisenkot has approved training for several hundred Gazans in Egypt; thousands more vetted candidates lack permission to cross.",
+        "- The paper says Syria is the likelier pressure point: Washington has asked Israel several times to scale back operations in its buffer zone there.",
+        "## Gaza",
+        "Al Jazeera reports that Israeli tanks advanced into the south-east of Deir el-Balah on Sunday, a drone struck a man walking between camps in al-Mawasi, and an attack on a residential building killed a woman and a child; at least 11 people were killed on Saturday. The Israeli military says it killed at least three Hamas operatives over the weekend, including in an overnight strike in Gaza City’s Zeitoun district, and says it is looking into reports of three deaths, including a five-year-old, after artillery hit a former UN relief agency centre.",
+        "Eisenkot has said Israel will stay in Gaza for a very long time and reportedly gave Hamas four months to disarm. He met Board of Peace officials Nickolay Mladenov and Tony Blair and called disarmament urgent. US envoy Jared Kushner praised the new government’s “constructive partnership” on the 20-point plan. Hamas official Bassem Naim accused Eisenkot of ignoring what was agreed with the Board of Peace.",
+        "## Protests and politics at home",
+        "The Washington Post reports that more than 40 officers were hurt and 45 people arrested at an anti-government protest in Tel Aviv on Saturday. The Times of Israel’s Monday live blog adds that protesters set a dumpster alight and tried to block a road at Modiin Illit, and that a fourth person was arrested after a Molotov cocktail was thrown at officers at a Jerusalem riot. Security for Public Security Minister Yair Golan was raised after reported assassination threats. Netanyahu called Golan a fascist in a video address to a right-wing protest. President Isaac Herzog said protest is fine but violence and racism are not.",
+        "## Iran and the Netanyahu claim",
+        "Netanyahu says Eisenkot and Defence Minister Avigdor Liberman cancelled preparations for an Iran strike. Eisenkot’s office denies it. Liberman separately alleged that Netanyahu gave an order to the military that was manifestly illegal and would have killed thousands; I could not verify either side’s account.",
+        "## What is not known",
+        "What the two leaders will agree, whether Trump will commit to a position on new strikes on Iran, and how long the Gaza disarmament period will be: the reports I read disagree."
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel: As Eisenkot looks to forge trust at first meet with Trump, Netanyahu eyes opportunities to pounce",
+          "url": "https://www.timesofisrael.com/as-eisenkot-looks-to-forge-trust-at-first-meet-with-trump-netanyahu-eyes-opportunities-to-pounce/"
+        },
+        {
+          "name": "Times of Israel: live blog for 21 December",
+          "url": "https://www.timesofisrael.com/liveblog-december-21-2026/"
+        },
+        {
+          "name": "Al Jazeera: Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+          "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+        },
+        {
+          "name": "FDD: overnight brief, 21 December (summarising the Washington Post, WSJ and Jerusalem Post)",
+          "url": "https://www.fdd.org/overnight-brief/december-21-2026/"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-fails",
+      "section": "world",
+      "front": true,
+      "rank": 3,
+      "at": "2026-12-21",
+      "art": "capitol",
+      "geo": {
+        "place": "US Capitol, Washington",
+        "lat": 38.89,
+        "lon": -77.01
+      },
+      "alt": "Illustration of the US Capitol dome.",
+      "kicker": "World · US politics",
+      "headline": "US Senate blocks the $1.15 trillion defence bill 56–42 as Democrats demand limits on the Iran war; a 65-year run may end",
+      "dek": "The defence authorisation bill fell four votes short of the 60 needed; Trump says Democrats gave Iran hope, and Democrats say they will return to the war when they take control of Congress.",
+      "body": "The Senate voted 56 to 42 on Sunday not to advance the $1.15 trillion National Defense Authorization Act, four votes short of the 60 needed. Fifty-one Republicans, four Democrats and one independent voted yes; 41 Democrats and one independent voted no, Al Jazeera reports. Democrats wanted binding limits on funding for military operations in the war on Iran, which began on 28 February.\n\nIt was the bill’s fourth defeat in Congress this month; the House rejected it three times earlier. The act has passed every year since 1961. Trump said on Truth Social that Democrats had handed Iran a “Hope Certificate”.\n\nAl Jazeera says Democrats take control of Congress on 3 January and that a stopgap law already funds the military through March. Before leaving, the Senate also confirmed 103 Trump nominees, 50–47, and passed three chip export-control bills.",
+      "when": "Sat 19 – Mon 21 Dec, Washington",
+      "why": "It is the first sign that Congress may use defence money to limit the Iran war, and it ends the year with a break in a 65-year routine.",
+      "keyPoints": [
+        "The Senate voted 56–42 not to advance the bill, four short of the 60 needed; 51 Republicans, four Democrats and one independent voted yes.",
+        "Democrats wanted binding limits on funding for military operations against Iran; Senator Tammy Duckworth said she would not “rubber-stamp” the bill.",
+        "It was the bill’s fourth defeat in Congress this month; the House rejected it three times before the Senate vote.",
+        "Al Jazeera says a stopgap law already funds the military through March, without limits on the Iran war.",
+        "Before its break the Senate also confirmed 103 Trump nominees in one 50–47 vote, per Al Jazeera."
+      ],
+      "numbers": [
+        {
+          "v": "56–42",
+          "l": "Senate vote on whether to advance the bill; 60 were needed"
+        },
+        {
+          "v": "$1.15tn",
+          "l": "size of the defence authorisation bill, per Al Jazeera"
+        },
+        {
+          "v": "1961",
+          "l": "year the act was first passed; it has passed every year since"
+        },
+        {
+          "v": "103",
+          "l": "Trump nominees the Senate confirmed in one package, 50–47"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Senate vote on the defence bill, Sunday",
+          "max": 60,
+          "items": [
+            {
+              "l": "Yes",
+              "v": 56,
+              "t": "56"
+            },
+            {
+              "l": "No",
+              "v": 42,
+              "t": "42"
+            },
+            {
+              "l": "Needed to advance",
+              "v": 60,
+              "t": "60"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "US Congress",
+        "Defence",
+        "Iran war",
+        "Democrats"
+      ],
+      "related": [
+        "explain-ndaa",
+        "iran-hormuz",
+        "chip-controls"
+      ],
+      "full": [
+        "The US Senate left for its holiday break without passing the annual defence bill, the first time in 65 years Congress may fail to do so. This account draws on Al Jazeera’s reports of 20 and 21 December.",
+        "## The vote",
+        "The Senate refused to advance the $1.15 trillion National Defense Authorization Act on a procedural vote of 56–42, four short of the 60 needed to overcome a filibuster. Fifty-one Republicans, four Democrats and one independent voted yes. Forty-one Democrats and one independent voted no. Majority Leader John Thune and Armed Services Chairman Roger Wicker, both Republicans, tried overnight to revive it, with talks running from late Saturday into early Sunday.",
+        "## Why Democrats said no",
+        "- They wanted binding restrictions on funds that would limit Trump’s ability to carry out military operations in the war on Iran, which began almost ten months ago and has disrupted the global economy after Tehran closed the Strait of Hormuz.",
+        "- Senator Tammy Duckworth said she would not “rubber-stamp” a bill that lets the war continue.",
+        "- Senator Bernie Sanders objected to the bill’s length and cost: it is about 30 per cent larger than the previous one, Al Jazeera reports.",
+        "## Trump’s response",
+        "Trump wrote on Truth Social that Democrats had given Iran a “Hope Certificate”, that Iran is “desperate to surrender, or make a deal”, and that the vote “will cost us time and lives”. He added that the US will win regardless and that Iran will never have a nuclear weapon.",
+        "## What happens now",
+        "This Congress has no scheduled session days left and many lawmakers have gone home. Al Jazeera says Democrats take control of Congress on 3 January and plan to take up the Iran issue then. Lawmakers had already passed a stopgap bill funding the military through March; it contains no limits on the war.",
+        "## Also before the break",
+        "The Republican-majority Senate voted 50–47 to confirm 103 Trump nominees in one package, including a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission, five US attorneys, about two dozen ambassadors and a director of the National Counterterrorism Center. A rule adopted in September 2025 allows such packages by simple majority; it does not cover judges or top Cabinet posts. Thune said the Senate has confirmed more than 600 of Trump’s civilian nominees since 2025. Schumer has said Democrats will not allow “crappy nominees”, and Al Jazeera says Trump will need at least some Democratic support for future nominations. Al Jazeera also reported a bipartisan compromise to renew US spy powers that heads to Trump’s desk; I read only that headline.",
+        "## What is not known",
+        "Whether lawmakers will return to the bill in January, in what form, and whether Democrats will succeed in attaching limits on the Iran war."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: US Senate fails to pass defence policy budget, maybe breaking 65-year streak",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak"
+        },
+        {
+          "name": "Al Jazeera: Trump says Iran given “hope certificate” after Pentagon funding bill fails",
+          "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails"
+        },
+        {
+          "name": "Al Jazeera: US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority"
+        }
+      ]
+    },
+    {
+      "id": "asansol-mine",
+      "section": "india",
+      "front": true,
+      "rank": 4,
+      "at": "2026-12-21",
+      "art": "ribbon",
+      "geo": {
+        "place": "Kulti, near Asansol",
+        "lat": 23.73,
+        "lon": 86.85
+      },
+      "alt": "Illustration of a mine entrance with a ribbon of remembrance.",
+      "kicker": "India · Chinakuri mine blast",
+      "headline": "Chinakuri mine: 50 dead and eight missing on Eastern Coalfields’ count, but unions say over 100 may have been underground",
+      "dek": "Nine days after the blast, nobody agrees how many workers went in; two more people were arrested on Sunday over damaged CCTV cameras and missing records.",
+      "body": "The 13 December blast at Chinakuri No. 3 mine near Asansol has killed 50, with eight workers still missing, Eastern Coalfields (ECL) chairman Satish Chandra Jha told Reuters on Saturday. How many people were underground is disputed. ECL keeps an official list of 58 workers; the count of missing persons has risen to 62 after four more families’ complaints were accepted, Business Standard reports. Union leaders say more than 100 may have been inside and allege attendance records were destroyed. Chief Minister Suvendu Adhikari says the attendance register and CCTV footage have been found.\n\nPolice arrested two people on Sunday for damaging CCTV cameras and concealing documents. Six people tied to the operator, Innovative Mining Projects, were already in custody, and its executives have sought anticipatory bail from the Calcutta High Court. Six DNA matches are confirmed.",
+      "when": "Sat 19 – Mon 21 Dec, Asansol, West Bengal",
+      "why": "The disaster is one of India’s deadliest in coal mining, and the missing-worker count decides who gets compensation and whether anyone is held to account.",
+      "keyPoints": [
+        "ECL’s chairman told Reuters on Saturday that 50 people had died and eight workers were missing; ECL’s official list has 58 workers.",
+        "Business Standard says the missing-persons count rose to 62; unions fear more than 100 workers may have been underground.",
+        "Two people were arrested on Sunday for damaging CCTV cameras and hiding documents; six people tied to the operator were already held.",
+        "The operator’s executives have sought anticipatory bail from the Calcutta High Court; ECL has begun steps to suspend its contract.",
+        "Families accepted the compensation terms but still want permanent Coal India jobs; six DNA matches are confirmed."
+      ],
+      "numbers": [
+        {
+          "v": "50",
+          "l": "dead, per ECL’s chairman to Reuters on Saturday"
+        },
+        {
+          "v": "58",
+          "l": "workers on ECL’s official list; 50 dead and eight missing"
+        },
+        {
+          "v": "62",
+          "l": "missing-persons count after four more families’ complaints, per Business Standard"
+        },
+        {
+          "v": "100+",
+          "l": "workers unions fear may have been underground"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Chinakuri mine, ECL’s count as relayed by Reuters (Saturday)",
+          "max": 60,
+          "items": [
+            {
+              "l": "Dead",
+              "v": 50,
+              "t": "50"
+            },
+            {
+              "l": "Still missing",
+              "v": 8,
+              "t": "8"
+            },
+            {
+              "l": "Persons reported missing",
+              "v": 62,
+              "t": "62"
+            }
+          ]
+        }
+      ],
+      "developing": true,
+      "short": "Toll 50; count disputed",
+      "know": [
+        "ECL’s chairman says 50 have died and eight are missing; its list has 58 workers.",
+        "Police arrested two people on Sunday over damaged CCTV cameras and hidden documents.",
+        "The Union Coal Ministry has set up an inquiry committee to report within 15 days, per Open magazine."
+      ],
+      "unknown": [
+        "How many workers were underground: ECL says 58, unions say over 100, and the missing-persons count is 62.",
+        "Whether attendance registers were destroyed, as unions allege, or recovered, as the chief minister says.",
+        "Who is responsible: the charges, including culpable homicide not amounting to murder, are allegations under investigation."
+      ],
+      "next": [
+        {
+          "d": "Within 15 days",
+          "t": "Coal Ministry committee due to report (start date not stated)"
+        },
+        {
+          "d": "Pending",
+          "t": "Calcutta High Court hearing on the executives’ anticipatory bail request"
+        }
+      ],
+      "tags": [
+        "Chinakuri",
+        "Coal mining",
+        "West Bengal",
+        "Mine safety"
+      ],
+      "related": [
+        "parliament-session"
+      ],
+      "full": [
+        "Nine days after a methane explosion in a West Bengal coal mine, the death toll stands at 50, but the question of how many people were underground remains open. This account draws on Business Standard, Open magazine, Down To Earth and Al Jazeera.",
+        "## What is known",
+        "- The explosion happened on 13 December at the Chinakuri No. 3 mine on the outskirts of Asansol. Preliminary reports point to methane build-up. The workers were trapped about 400 metres down and 1,500 metres in from the entrance, Down To Earth says.",
+        "- ECL chairman Satish Chandra Jha told Reuters on Saturday that 50 people had died and eight workers were missing. An ECL bulletin at 8 am on Sunday 20 December put the bodies retrieved at 35, Open magazine reports. Army divers have joined the final phase.",
+        "- Many bodies are badly disfigured, so identification relies on DNA tests; Business Standard reports six DNA matches so far.",
+        "## The count dispute",
+        "ECL says it has a list of 58 workers. Business Standard reports that the missing-persons count rose to 62 after four more families’ complaints were accepted. Sujeet Bhattacharjee of the Colliery Mazdoor Sabha of India said there is “absolutely no clarity” on how many went in. Sudipta Pal Adhikari of a contract workers’ union said about 80 workers went in on each of two shifts and about 30 were made to work overtime. Unions allege the operator destroyed attendance registers; Chief Minister Suvendu Adhikari says the register and CCTV footage have been located. The paper calls this an apparent contradiction.",
+        "## Arrests and legal action",
+        "A case was registered at Kulti police station over alleged negligence. Police arrested manager Rakesh Gorai, director Debal Gangopadhyay and human relations manager Ranjit Chaudhary; managing director Abodh Kumar Thakur and two other officials surrendered in court on 19 December, making six. The owners, Alok Agarwal and Naveen Tulsiyan, are being sought, with raids in several states. On Sunday police arrested two more people, Shubham Das and Anil Turaha, accused of damaging CCTV cameras, removing recording equipment and hiding documents; Business Standard calls it a widening of the probe. Executives of the private operator have asked the Calcutta High Court for anticipatory bail. ECL has begun steps to suspend its contract with Innovative Mining Projects, Reuters reported. These are allegations; no one has been convicted.",
+        "## Safety questions",
+        "A former Bengal mining official, Rajat Chatterjee, listed five preliminary concerns: an inadequate methane extraction system, insufficient ventilation, reportedly 10 to 16 blasts a day against a prescribed two to five, a gas leak reportedly detected two days earlier without the required gas tests before blasting, and weak coal-dust controls. A worker said gas had been building since 11 December and prompted a two-day strike. These are claims, not findings. The Union Coal Ministry has formed a committee under former secretary Shailesh Kumar Singh to report within 15 days.",
+        "## Compensation and history",
+        "Families have accepted the administration’s compensation terms, but still demand permanent jobs. Reports give the compensation as ₹97 lakh per family from Coal India and the state, with ₹2 lakh more from the Prime Minister’s National Relief Fund. Al Jazeera says that if no one survives, it would be India’s deadliest coal mine accident since 1995, when flooding killed 64 miners in what is now Jharkhand; an explosion at the same Chinakuri mine killed 175 in 1958.",
+        "## What is not known",
+        "The true number of workers underground, whether any records were destroyed, and who will face charges."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard: Eight days on, Chinakuri digs up more questions on missing miner count",
+          "url": "https://www.business-standard.com/india-news/eight-days-on-no-clarity-on-trapped-workers-in-chinakuri-mine-disaster-126122101290_1.html"
+        },
+        {
+          "name": "Open: Asansol coal mine blast, 50 dead, 35 bodies recovered, eight still missing as rescue enters eighth day",
+          "url": "https://openthemagazine.com/india/asansol-coal-mine-blast-50-dead-35-bodies-recovered-eight-still-missing-as-rescue-enters-eighth-day"
+        },
+        {
+          "name": "Down To Earth: Eight days on, rescue efforts continue at Asansol coal mine",
+          "url": "https://www.downtoearth.org.in/environment-news/eight-days-on-rescue-efforts-continue-at-asansol-coal-mine"
+        },
+        {
+          "name": "Al Jazeera: Indian mine blast death toll rises to 50 as rescue enters final phase",
+          "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase"
+        }
+      ]
+    },
+    {
+      "id": "parliament-session",
+      "section": "india",
+      "front": true,
+      "rank": 5,
+      "at": "2026-12-21",
+      "art": "dome",
+      "geo": {
+        "place": "New Delhi",
+        "lat": 28.61,
+        "lon": 77.21
+      },
+      "alt": "Illustration of a domed legislature building.",
+      "kicker": "India · Parliament",
+      "headline": "Parliament’s winter session opens in uproar; Lok Sabha adjourns for the day as the opposition protests over tribal rights",
+      "dek": "The seven-sitting session began with sloganeering after tribal protesters stormed the Chhattisgarh Assembly last week; the government says disruptions only hurt the opposition.",
+      "body": "Parliament’s winter session began on Monday amid opposition sloganeering. Lok Sabha was adjourned twice and, after reassembling at 3 pm, for the rest of the day, PTI reports; it meets again on Tuesday morning. Opposition members raised a tribal-rights issue after thousands of tribal protesters stormed the Chhattisgarh Assembly premises last week. Seven questions were taken in Question Hour, and External Affairs Minister S Jaishankar made a statement on Prime Minister Narendra Modi’s recent visits to the Czech Republic, Canada, the US and Belgium.\n\nSpeaker Om Birla refused to adjourn during Question Hour and said the disruptions looked pre-planned. Parliamentary Affairs Minister Kiren Rijiju accused the opposition of seeking political gain. Mallikarjun Kharge alleged the session was kept short on purpose; the government says it was shortened because part of the previous session was deferred.",
+      "when": "Mon 21 Dec, New Delhi",
+      "why": "The session has seven sittings, so each lost day cuts into the time left for legislation and debate.",
+      "keyPoints": [
+        "Lok Sabha was adjourned twice and then for the day after sloganeering; seven questions were taken in Question Hour, per PTI.",
+        "The opposition raised a tribal-rights issue after tribal protesters stormed the Chhattisgarh Assembly premises last week.",
+        "Speaker Om Birla said he would not give in to disruptions and called them pre-planned; Rijiju said the government respects tribal rights.",
+        "Kharge alleged the session was kept short deliberately; minister Prahlad Joshi says it was shortened because the extended part of the last session was deferred.",
+        "The session runs to 30 December; the Budget Session is due next month, per All India Radio."
+      ],
+      "numbers": [
+        {
+          "v": "7",
+          "l": "questions taken in Lok Sabha’s Question Hour despite the protests"
+        },
+        {
+          "v": "7",
+          "l": "sittings in the session, which runs 21–30 December"
+        },
+        {
+          "v": "3 pm",
+          "l": "time Lok Sabha reassembled before adjourning for the day"
+        },
+        {
+          "v": "4",
+          "l": "countries in Modi’s recent tour covered in Jaishankar’s statement: Czech Republic, Canada, US, Belgium"
+        }
+      ],
+      "developing": true,
+      "short": "Stormy first day",
+      "know": [
+        "Lok Sabha adjourned for the day on Monday and meets again on Tuesday morning.",
+        "Jaishankar made a statement on the prime minister’s visits to four countries.",
+        "Each side blames the other for the disruption."
+      ],
+      "unknown": [
+        "Which bills will be taken up: the sources I read name none.",
+        "What happened in Rajya Sabha: I found only a headline saying both Houses were adjourned till 2 pm.",
+        "Whether the opposition’s tribal-rights demand will be taken up for discussion."
+      ],
+      "next": [
+        {
+          "d": "Tue 22 Dec",
+          "t": "Both Houses meet again; Lok Sabha in the morning"
+        },
+        {
+          "d": "30 Dec",
+          "t": "Session scheduled to end"
+        }
+      ],
+      "tags": [
+        "Parliament",
+        "Winter session",
+        "Opposition",
+        "Tribal rights"
+      ],
+      "related": [
+        "asansol-mine"
+      ],
+      "full": [
+        "India’s Parliament began a short winter session on Monday with protests, adjournments and an exchange over who is to blame. This account draws on a PTI report, All India Radio and the minister’s own statements.",
+        "## What happened",
+        "- Both Houses were adjourned till 2 pm at first, according to a DD India headline. Lok Sabha was adjourned twice early in the day, and after it reassembled at 3 pm the chair adjourned it for the day because of sloganeering.",
+        "- Opposition members protested over a tribal-rights issue. PTI links it to the incident in Chhattisgarh, where thousands of tribal protesters stormed the state Assembly premises, broke windows and doors, damaged furniture and entered the chamber before leaving.",
+        "- Despite the noise, seven questions were taken in Question Hour. Jaishankar made a statement on Modi’s recent visits to the Czech Republic, Canada, the US and Belgium.",
+        "## The Speaker and the government",
+        "Om Birla said he refused to adjourn during Question Hour and would not give in to the opposition’s tactics of drowning out proceedings. He condemned the repeated disruptions as appearing pre-planned. Rijiju said the government “respects tribals and their rights” and accused the opposition of raising the issue for political gain; he noted that President Droupadi Murmu is the first tribal woman to hold the office. Later he said participation in government business benefits both the opposition and the country, and that disruptions deny opposition MPs the chance to speak. Minister of State Arjun Ram Meghwal urged the Speaker to act against opposition members, alleging they threw papers at the Secretary General.",
+        "## The row over the session’s length",
+        "Kharge, Leader of the Opposition in the Rajya Sabha, alleged the session was kept short on purpose. Prahlad Joshi said the opposition’s claim is wrong and the session was shortened because the extended part of the previous session was deferred. JD(U) MP Sanjay Jha urged the opposition to hold the government to account through debate rather than disruption. All India Radio says the Budget Session is scheduled to begin next month.",
+        "## What is not known",
+        "The sources I read do not list the bills for the session or describe Rajya Sabha’s day, and the protests’ demands beyond the tribal-rights issue are not spelled out."
+      ],
+      "sources": [
+        {
+          "name": "DT Next (PTI): Lok Sabha adjourned for day amid Opposition protest over tribal rights issue",
+          "url": "https://www.dtnext.in/news/national/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue"
+        },
+        {
+          "name": "News On AIR: Rijiju says parliamentary disruptions will deny opposition MPs an opportunity to raise key national issues",
+          "url": "https://newsonair.gov.in/parliamentary-affairs-minister-kiren-rijiju-says-parliamentary-disruptions-will-deny-opposition-mps-an-opportunity-to-raise-key-national-issues-and-debate-important-bills/"
+        },
+        {
+          "name": "News On AIR: Winter Session of Parliament to begin on December 21",
+          "url": "https://newsonair.gov.in/winter-session-of-parliament-to-begin-on-december-21/"
+        },
+        {
+          "name": "DD India: Winter Session, Lok Sabha and Rajya Sabha adjourned till 2 pm",
+          "url": "https://ddindia.co.in/2026/12/winter-session-lok-sabha-rajya-sabha-adjourned-till-2-pm/"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-kerch",
+      "section": "world",
+      "front": true,
+      "rank": 6,
+      "at": "2026-12-21",
+      "art": "olive",
+      "geo": {
+        "place": "Kerch Bridge, Crimea",
+        "lat": 45.31,
+        "lon": 36.51
+      },
+      "alt": "Illustration of an olive branch over a map outline.",
+      "kicker": "World · Russia–Ukraine war",
+      "headline": "Ukraine says its strikes have cut all transport links to Crimea over the Kerch Bridge; Moscow says the bridge will be restored",
+      "dek": "Kyiv struck the bridge on Friday and again on Sunday, days before three short holiday ceasefires; the windows differ by report and Zelensky wants them extended.",
+      "body": "Ukraine struck the Kerch Bridge, which links Russia to Crimea, on Friday and again on Sunday, Al Jazeera reports. Ukraine’s General Staff says a multistage operation with Ukrainian-made Flamingo and Neptune missiles produced more than 20 strikes on the rail section and damaged an arch, a support pillar, a joint and the tracks, and that all transport links to Crimea were halted. Those are Ukraine’s claims. Russian officials say they intercepted more than 200 drones and missiles on Sunday and that a blackout hit Crimea; the Kremlin says the bridge will be restored “even better than before”.\n\nRussia and Ukraine have agreed three short US-mediated holiday ceasefires, but the dates differ between reports. Zelensky wants the pause extended beyond 8 January; Russia’s answer is unclear.",
+      "when": "Fri 18 – Mon 21 Dec, Crimea",
+      "why": "The bridge is Russia’s main land link to Crimea, and the strikes land just before the holiday truces that could shape talks.",
+      "keyPoints": [
+        "Ukraine’s General Staff says more than 20 strikes hit the bridge’s rail section on Sunday and halted all transport links to Crimea; this is its claim.",
+        "Russian officials say they intercepted 341 Ukrainian drones on Friday and more than 200 drones and missiles on Sunday.",
+        "The Kremlin says the bridge will be restored “even better than before”; a Russia-installed official said a blackout hit Crimea.",
+        "Three US-mediated holiday ceasefires are agreed; the Kyiv Independent lists 24–25 Dec, 31 Dec–1 Jan and 5–7 Jan, and other reports differ.",
+        "Zelensky has asked Washington to help extend the truce beyond 8 January; Russia has said a temporary pause does not address root causes."
+      ],
+      "numbers": [
+        {
+          "v": "20+",
+          "l": "strikes on the rail section on Sunday, per Ukraine’s General Staff (its claim)"
+        },
+        {
+          "v": "341",
+          "l": "Ukrainian drones Russian officials say they intercepted on Friday"
+        },
+        {
+          "v": "200+",
+          "l": "drones and missiles Russian officials say they intercepted on Sunday"
+        },
+        {
+          "v": "2018",
+          "l": "year Putin opened the bridge"
+        }
+      ],
+      "developing": true,
+      "short": "Kerch Bridge hit again",
+      "know": [
+        "Ukraine struck the bridge on Friday and Sunday, and says its rail section is damaged.",
+        "Russian officials say they intercepted large numbers of drones and missiles; the Kremlin says the bridge will be rebuilt.",
+        "Three short holiday ceasefires have been agreed, with dates that differ by report."
+      ],
+      "unknown": [
+        "How badly the rail span is damaged and whether any road or rail traffic is moving: both sides give different pictures.",
+        "The exact dates and times of the holiday ceasefires: reports give different windows.",
+        "Whether Russia will agree to extend the pause beyond 8 January."
+      ],
+      "next": [
+        {
+          "d": "24–25 Dec",
+          "t": "First holiday ceasefire window, per the Kyiv Independent"
+        },
+        {
+          "d": "31 Dec–1 Jan",
+          "t": "New Year window"
+        },
+        {
+          "d": "5–7 Jan",
+          "t": "Orthodox Christmas window"
+        }
+      ],
+      "tags": [
+        "Ukraine war",
+        "Crimea",
+        "Kerch Bridge",
+        "Ceasefire"
+      ],
+      "related": [
+        "iran-hormuz"
+      ],
+      "full": [
+        "Ukraine has hit Russia’s road-and-rail link to Crimea again, and each side describes the damage differently. This account draws on an Al Jazeera explainer, a Kyiv Independent report of 18 December and a think-tank summary of Reuters and Bloomberg reporting.",
+        "## What Ukraine says it did",
+        "- Ukrainian drones and missiles hit the bridge on Friday, and again on Sunday. Ukraine’s General Staff says Sunday’s multistage operation, using only Ukrainian-made weapons including Flamingo and Neptune missiles, produced more than 20 strikes on the rail section and damaged an arch, a support pillar, a structural joint and the tracks.",
+        "- It says all transport links to Crimea were halted. Defence Minister Yevhenii Khmara said, per Reuters, that the bridge “truly belongs” at the bottom of the Black Sea.",
+        "- Al Jazeera says Ukraine hit the bridge in November too, when it brought down the road section over three days after suppressing the defences around it.",
+        "## What Russia says",
+        "Sergey Aksyonov, the Russia-installed leader in Crimea, said traffic was briefly suspended on Friday and rail service resumed about 1:30 pm local time; Russian officials said they intercepted 341 Ukrainian drones over Crimea and Russia. For Sunday they said they intercepted more than 200 drones and missiles and that the attacks caused a power blackout in Crimea. Kremlin spokesman Dmitry Peskov called the strikes attacks on civilian targets and said the bridge would be restored. I could not verify either side’s numbers.",
+        "## Why the bridge matters",
+        "Putin opened it in 2018 and it symbolises the 2014 annexation. Kyiv calls it a vital artery for fuel, ammunition and troops in southern Ukraine. Analyst Ian Lesser of the German Marshall Fund told Al Jazeera the strikes aim to show Russia’s hold on Crimea carries costs.",
+        "## The holiday truces",
+        "The Kyiv Independent reported on 18 December that Russia agreed to halt hostilities and long-range strikes on 24–25 December, 31 December–1 January and 5–7 January. Al Jazeera describes three 48-hour ceasefires for Western Christmas, New Year and Orthodox Christmas. Zelensky said he raised an extension with Trump in a call on 11 December and wants the pause extended past 8 January. Russia has repeatedly rejected a full ceasefire and demands that Ukraine give up parts of Donetsk and Luhansk that its forces have not captured. Previous truces had mixed results: Ukraine said Russia broke the Orthodox Easter truce 10,721 times.",
+        "## Also in the region",
+        "A think-tank summary of Reuters and Bloomberg reporting lists several items: Romania’s president blamed Russia for drone strikes on three merchant ships in the Black Sea; Canada’s support will help Ukraine secure about $3.15 billion for its 2027 budget; and Valerii Zaluzhnyi resigned as ambassador to Britain and is reportedly preparing a challenge to Zelensky, which I could not confirm.",
+        "## What is not known",
+        "The real extent of the damage, whether the truces will hold, and what Russia will answer on an extension."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: How and why is Ukraine striking the Kerch Bridge again?",
+          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again"
+        },
+        {
+          "name": "The Kyiv Independent: Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming",
+          "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+        },
+        {
+          "name": "FDD: overnight brief, 21 December (summarising Reuters and Bloomberg)",
+          "url": "https://www.fdd.org/overnight-brief/december-21-2026/"
+        }
+      ]
+    },
+    {
+      "id": "iraq-strike",
+      "section": "world",
+      "front": true,
+      "rank": 7,
+      "at": "2026-12-21",
+      "art": "radar",
+      "geo": {
+        "place": "Dhi Qar province, Iraq",
+        "lat": 31.05,
+        "lon": 46.26
+      },
+      "alt": "Illustration of a radar screen with a single marked point.",
+      "kicker": "World · Iran war",
+      "headline": "A drone strike on the Baghdad–Basra highway kills four; Kataib Hezbollah says they were its fighters and Iran says Iranians died",
+      "dek": "No one has claimed the strike, and Axios reports the US carried it out; Iraq’s prime minister ordered an inquiry and called it a violation of sovereignty.",
+      "body": "A drone struck a civilian vehicle on Monday evening in al-Batha district of Dhi Qar province, on the highway linking Baghdad and Basra, Al Jazeera reports. Four people died and the driver was injured. The Iran-aligned group Kataib Hezbollah says four of its fighters were killed and named them; a security source said a senior commander was among the dead. Iran’s consul general in Basra said three Iranian nationals were killed but did not say who they were. The two accounts do not add up neatly.\n\nPrime Minister Ali al-Zaidi called the attack a “flagrant violation” of Iraqi sovereignty and ordered an immediate investigation. No one has claimed it. Axios reported that the US carried out the strike; US Central Command and the Pentagon declined to comment.",
+      "when": "Mon 21 Dec, Dhi Qar, Iraq",
+      "why": "A strike on Iranian-linked figures inside Iraq could widen the war and puts Baghdad between Washington and Tehran.",
+      "keyPoints": [
+        "A drone hit a civilian vehicle on the Baghdad–Basra highway in Dhi Qar on Monday evening; four charred bodies were recovered and the driver was hurt.",
+        "Kataib Hezbollah confirmed four of its fighters died and named them; a security source said a senior commander was among the dead.",
+        "Iran’s consul general in Basra said three Iranian nationals were killed; an AP caption cites militant officials calling them Iranian advisers linked to the Guards.",
+        "Prime Minister Ali al-Zaidi ordered an immediate investigation; Tehran asked Baghdad for an explanation.",
+        "Axios reports the US carried out the strike; Central Command and the Pentagon declined to comment."
+      ],
+      "numbers": [
+        {
+          "v": "4",
+          "l": "bodies recovered from the vehicle"
+        },
+        {
+          "v": "4",
+          "l": "Kataib Hezbollah fighters the group says were killed"
+        },
+        {
+          "v": "3",
+          "l": "Iranian nationals killed, per Iran’s consul general in Basra"
+        },
+        {
+          "v": "1",
+          "l": "person injured: the vehicle’s driver, taken to hospital"
+        }
+      ],
+      "developing": true,
+      "short": "Iraq drone strike",
+      "know": [
+        "A drone hit a vehicle on the Baghdad–Basra highway on Monday evening and four people died.",
+        "Kataib Hezbollah and Iran’s consul general both say their people were among the dead.",
+        "Iraq’s government has called it a violation of sovereignty and ordered an inquiry."
+      ],
+      "unknown": [
+        "Who carried out the strike: Axios says the US, but no one has claimed it and Washington declined to comment.",
+        "Whether the four fighters and the three Iranians are the same people; the numbers do not match.",
+        "Whether the Iranians were Guards advisers, as militant officials said; Iran’s consul did not say."
+      ],
+      "next": [
+        {
+          "d": "Pending",
+          "t": "Iraq’s inquiry and a task force formed by the Security Media Cell"
+        }
+      ],
+      "tags": [
+        "Iran war",
+        "Iraq",
+        "Kataib Hezbollah",
+        "Drone strikes"
+      ],
+      "related": [
+        "iran-hormuz"
+      ],
+      "full": [
+        "A drone strike on a highway in southern Iraq has killed members of an Iran-aligned militia and, according to Tehran, Iranian citizens, drawing a sharp protest from Baghdad. This account rests on Al Jazeera’s report of 21 December.",
+        "## What happened",
+        "- A drone struck a civilian vehicle on Monday evening in the al-Batha district of Dhi Qar province, on the highway linking Baghdad and Basra. The vehicle caught fire; Iraqi security services recovered four charred bodies. The driver was injured and taken to hospital.",
+        "- Kataib Hezbollah confirmed four of its fighters died and named them as Abu al-Mujtaba, Mojtaba Azimi, Youssef Bourseh and Mustafa Siraj. A security source told Al Jazeera that a senior commander was among the dead. The group blamed the “Zionist-American enemy” and called the attack a heinous crime.",
+        "- Iran’s consul general in Basra, Mustafa al-Tarafi, said three Iranian nationals were killed, without giving their identities or saying whether they belonged to the Revolutionary Guards. An AP photo caption cites Iraqi militant officials saying the three were Iranian advisers linked to the Guards.",
+        "## Reactions",
+        "Prime Minister Ali al-Zaidi condemned the attack as a flagrant violation of Iraqi sovereignty and international law and ordered an immediate investigation. Saad Maan, head of the Security Media Cell, said a specialised task force has been formed, and the security information service said Iraq would not become an arena for “settling scores”. Iran’s Mehr news agency says Tehran asked Baghdad for an official explanation and expressed strong dissatisfaction that Iraq did not protect Iranian citizens.",
+        "## Who did it",
+        "No party has publicly claimed the strike. Axios reported that the US carried out an attack aimed at Iranian elements. US Central Command and the Pentagon declined to comment. Al Jazeera’s Baghdad correspondent noted that the US has carried out similar strikes against Iranian and Iranian-aligned commanders in Iraq before.",
+        "## What is not known",
+        "The responsible party, the identities of the dead and whether the militia’s four and Iran’s three are the same people."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Iraq orders probe after “flagrant violation” drone strike kills four",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+        },
+        {
+          "name": "Al Jazeera: Iran war updates, Iraq condemns drone strike that killed four",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+        }
+      ]
+    },
+    {
+      "id": "aus-nz-test",
+      "section": "sports",
+      "front": true,
+      "rank": 8,
+      "type": "results",
+      "at": "2026-12-21",
+      "art": "cricket",
+      "geo": {
+        "place": "Adelaide Oval",
+        "lat": -34.91,
+        "lon": 138.6
+      },
+      "alt": "Illustration of a cricket bat and ball on a pitch.",
+      "kicker": "Sport · Cricket",
+      "headline": "New Zealand beat Australia by 77 runs in Adelaide, their first Test win at the ground, after a collapse of seven for 50",
+      "dek": "Australia were bowled out for 273 chasing 351 on day five, with three players hurt; New Zealand lead the series going into the Boxing Day Test.",
+      "body": "New Zealand won the second Test at Adelaide Oval by 77 runs on day five, bowling Australia out for 273 chasing 351, cricket.com.au reports. Steve Smith made 61 and passed Allan Border as Australia’s second-highest run scorer, and Travis Head made 55. The chase then collapsed after Cameron Green was run out, hesitating over a single and beaten by a one-handed direct hit from Glenn Phillips, starting a slide of seven wickets for 50.\n\nMatt Fisher took 4-48, Rachin Ravindra 3-28 and Michael Rae 2-52, including Smith. The report says it is New Zealand’s first Test win in Australia since 2011 and their first at Adelaide Oval. Australia are hurt: Matthew Renshaw has a hamstring injury, Alex Carey a fractured ring finger and Mitchell Starc a hamstring complaint. The first Test was drawn; the third starts at the MCG on 26 December.",
+      "when": "Sun 20 – Mon 21 Dec, Adelaide",
+      "why": "New Zealand lead the series, and injuries to three Australians go into the next Test.",
+      "keyPoints": [
+        "New Zealand won by 77 runs; Australia were all out for 273 chasing 351 on day five.",
+        "Steve Smith made 61 and passed Allan Border as Australia’s second-highest run scorer; Travis Head made 55.",
+        "After Cameron Green’s run-out, Australia lost seven wickets for 50; Matt Fisher took 4-48 and Rachin Ravindra 3-28.",
+        "Renshaw (hamstring), Carey (fractured ring finger) and Starc (hamstring complaint) are Australia’s injury worries.",
+        "The third Test is at the MCG, 26–30 December, starting 10:30 am AEDT."
+      ],
+      "numbers": [
+        {
+          "v": "77",
+          "l": "runs: New Zealand’s winning margin"
+        },
+        {
+          "v": "273",
+          "l": "Australia all out chasing 351"
+        },
+        {
+          "v": "61",
+          "l": "runs by Steve Smith, who passed Allan Border on the all-time list"
+        },
+        {
+          "v": "7 for 50",
+          "l": "Australia’s collapse after Cameron Green’s run-out"
+        }
+      ],
+      "next": [
+        {
+          "d": "Sat 26 Dec",
+          "t": "Third Test at the MCG, starting 10:30 am AEDT (5:00 am IST)"
+        }
+      ],
+      "tags": [
+        "Cricket",
+        "Australia v New Zealand",
+        "Test cricket"
+      ],
+      "related": [],
+      "full": [
+        "New Zealand won the Adelaide Test on the last day, taking the lead in the series. This report rests on cricket.com.au’s match reports from days three and five.",
+        "## The result",
+        "- New Zealand set Australia 351 after posting 384 in the first innings, to which Australia replied with 363, and 329-8 in the second. Australia were bowled out for 273 on day five, a margin of 77 runs.",
+        "- Smith made 61 off 109 balls and passed Allan Border as Australia’s second-highest run scorer before Rae bowled him. Head made 55 off 68 balls.",
+        "- Cameron Green was run out after hesitating on a single; Glenn Phillips hit the stumps with a one-handed direct throw. The collapse took seven wickets for 50 runs.",
+        "- Fisher took 4-48, Ravindra 3-28 and Rae 2-52.",
+        "## What it means",
+        "The page says it is New Zealand’s first Test win in Australia since 2011 and their first ever at Adelaide Oval. The first Test in Perth was drawn, so New Zealand now lead the series. Australia are short of players: Matthew Renshaw has a hamstring injury, Alex Carey a fractured ring finger and Mitchell Starc a hamstring complaint.",
+        "## Earlier in the match",
+        "On day three Travis Head made 151 and Josh Inglis fell one run short of a century on 99, but New Zealand’s Nathan Smith took five wickets and New Zealand kept the Test finely balanced.",
+        "## What is next",
+        "The third Test is at the MCG in Melbourne on 26–30 December, starting at 10:30 am local time, which is 5:00 am IST."
+      ],
+      "sources": [
+        {
+          "name": "cricket.com.au: Relentless Kiwis storm to famous Test win late on day five",
+          "url": "https://www.cricket.com.au/news/4626772/match-report-australia-v-new-zealand-day-five-second-test-adelaide-oval-stats-highlights-scores-news-renshaw-steve-smith-runs-cameron-green-run-out-phillips-rae-injuries-starc-carey-hamstrings"
+        },
+        {
+          "name": "cricket.com.au: Head, Inglis superb but New Zealand keep Test in balance",
+          "url": "https://www.cricket.com.au/news/4626054"
+        }
+      ]
+    },
+    {
+      "id": "premier-league",
+      "section": "sports",
+      "front": true,
+      "rank": 9,
+      "type": "results",
+      "at": "2026-12-21",
+      "art": "football",
+      "geo": {
+        "place": "Stamford Bridge, London",
+        "lat": 51.482,
+        "lon": -0.191
+      },
+      "alt": "Illustration of a football on grass.",
+      "kicker": "Sport · Football",
+      "headline": "Chelsea lose 0-2 at home to ten-man Aston Villa; Arsenal stay six points clear at the top",
+      "dek": "Alysson scored both Villa goals before half-time and Chelsea had two efforts ruled out for offside, ending the Premier League’s pre-Christmas weekend.",
+      "body": "Alysson scored twice in the first half as Aston Villa won 2-0 at Chelsea on Monday night, Sky Sports reports. Villa’s Joao Gomes was sent off in the 55th minute for a second yellow card, for bundling Moises Caicedo to the ground, a decision Sky calls controversial. Chelsea had two goals ruled out for offside, including Joao Pedro’s in the 74th minute. It was Chelsea’s seventh league defeat of the season, and they will be 10th on Christmas Day, Sky says.\n\nArsenal beat Manchester United 3-2 on Sunday, Sports Mole reported, to go six points clear of second-placed Manchester City after 16 games; citing Opta, it said it is Arsenal’s first six-point lead at Christmas since 1932-33. Elsewhere on the weekend, Brighton beat Ipswich 4-0 and Nottingham Forest beat Everton 2-1.",
+      "when": "Mon 21 Dec, London",
+      "why": "Arsenal head into Christmas with a six-point lead while Chelsea slip to tenth.",
+      "keyPoints": [
+        "Aston Villa won 2-0 at Chelsea on Monday; Alysson scored both goals in the first half.",
+        "Villa’s Joao Gomes was sent off in the 55th minute for a second yellow card, and Chelsea had two goals ruled out for offside.",
+        "It was Chelsea’s seventh league defeat of the season; they will be 10th on Christmas Day, per Sky Sports.",
+        "Arsenal are six points clear of Manchester City after 16 games, per Sports Mole’s Sunday report.",
+        "Sunday’s other results included Brighton 4-0 Ipswich and Nottingham Forest 2-1 Everton."
+      ],
+      "numbers": [
+        {
+          "v": "2-0",
+          "l": "Aston Villa’s win at Chelsea; both goals scored by Alysson"
+        },
+        {
+          "v": "55’",
+          "l": "minute of Joao Gomes’s second yellow card, which left Villa with ten men"
+        },
+        {
+          "v": "7",
+          "l": "league defeats for Chelsea this season, per Sky Sports"
+        },
+        {
+          "v": "6",
+          "l": "points Arsenal lead Manchester City by after 16 games, per Sports Mole"
+        }
+      ],
+      "tags": [
+        "Premier League",
+        "Chelsea",
+        "Aston Villa",
+        "Arsenal"
+      ],
+      "related": [],
+      "full": [
+        "Chelsea’s home defeat by ten-man Aston Villa closed the Premier League’s last round before Christmas Day. This report draws on Sky Sports’ match coverage and Sports Mole’s report of Sunday’s games.",
+        "## Chelsea 0-2 Aston Villa",
+        "- Alysson scored both goals in the first half for Villa.",
+        "- Joao Gomes was shown a second yellow card in the 55th minute for bundling Moises Caicedo to the ground. Sky Sports calls the decision controversial.",
+        "- Chelsea had two goals disallowed for offside; Joao Pedro’s came in the 74th minute and another was tight.",
+        "- Sky pundit Gary Neville called Chelsea “inconsistent” and “immature defensively”; head coach Xabi Alonso said his side were punished by two goals despite allowing few chances.",
+        "- It was Chelsea’s seventh league defeat of the season, and Sky says they will be 10th on Christmas Day.",
+        "## The title race",
+        "Sports Mole reported on Sunday that Arsenal beat Manchester United 3-2 at the Emirates, after leading 2-1 at half-time, to move six points clear of second-placed Manchester City after 16 games. Citing Opta, it said Arsenal will be six points clear on Christmas Day for the first time since 1932-33. Bruno Fernandes scored both goals for United and Kai Havertz scored for Arsenal; the page’s full list of scorers was garbled, so I name only those two.",
+        "## Other weekend results",
+        "Brighton 4-0 Ipswich, Nottingham Forest 2-1 Everton and Sunderland 2-2 Crystal Palace on Sunday; Liverpool 2-1 Tottenham, Manchester City 2-1 Hull, Leeds 3-0 Fulham, Brentford 1-4 Newcastle and Bournemouth 1-1 Coventry on Saturday."
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports: Chelsea 0-2 Aston Villa, “inconsistent” Chelsea once again pay the price for defensive immaturity in home defeat",
+          "url": "https://www.skysports.com/football/news/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat"
+        },
+        {
+          "name": "Sports Mole: Arsenal achieve a 94-year first after defeating United (carried from Sunday’s edition)",
+          "url": "https://www.sportsmole.co.uk/football/arsenal/title-race/news/top-of-the-tree-arsenal-achieve-94-year-first-after-defeating-united_611578.html"
+        }
+      ]
+    },
+    {
+      "id": "india-markets",
+      "section": "markets",
+      "front": true,
+      "rank": 10,
+      "type": "data",
+      "at": "2026-12-21",
+      "art": "bell",
+      "geo": {
+        "place": "Mumbai",
+        "lat": 18.93,
+        "lon": 72.83
+      },
+      "alt": "Illustration of a stock exchange bell.",
+      "kicker": "Markets · India",
+      "headline": "Indian shares fall on Monday as banks slide and foreign investors sell; SEBI’s board meets today on FPI and SME IPO rules",
+      "dek": "The Nifty closed down 0.65% and the Bank Nifty fell 1.57%, while defence stocks gained on average; the market regulator’s board meets on Tuesday.",
+      "body": "Indian shares fell on Monday. The Nifty 50 closed at 25,562.55, down 0.65%, the Sensex at 83,165.62, down 0.58%, and the Bank Nifty at 62,906.95, down 1.57%, InvestSights data show. Only 36.1% of stocks rose. Among Nifty 500 stocks, Belrise Industries gained 13.54% and IIFL Finance fell 11.34%. Defence stocks led on average, up about 2.0%, while automobiles (down 1.05%) and financial services (down 0.9%) lagged. Foreign institutions were net sellers of ₹9,429.67 crore and domestic institutions net buyers of ₹7,654.64 crore.\n\nSEBI’s board meets today; reports say it may ease FPI disclosure rules, cut the SME IPO minimum application from ₹2 lakh to ₹1 lakh and change exchange governance rules. Brokerages are split on Indian IT stocks. The rupee ended at 92.36 per dollar. NSE and BSE are shut on Friday 25 December.",
+      "when": "Mon 21 Dec close; Tue 22 Dec open",
+      "why": "The regulator’s decisions on foreign-investor disclosure and SME listings can change who invests and how, and IT stocks are in the spotlight.",
+      "keyPoints": [
+        "The Nifty closed at 25,562.55 (down 0.65%), the Sensex at 83,165.62 (down 0.58%) and the Bank Nifty at 62,906.95 (down 1.57%).",
+        "Only 36.1% of stocks rose; by sector, defence rose about 2.0% on average, financial services fell 0.9% and automobiles 1.05%.",
+        "Foreign institutions sold a net ₹9,429.67 crore and domestic institutions bought a net ₹7,654.64 crore, per InvestSights flow data.",
+        "SEBI’s board meets on Tuesday; agenda items reported include FPI disclosure relief, a ₹1 lakh SME IPO minimum and exchange governance.",
+        "Brokerage views on Indian IT are divided: Investec and Nomura are positive, CLSA keeps Underperform ratings, per InvestSights’ digest."
+      ],
+      "numbers": [
+        {
+          "v": "25,562.55",
+          "l": "Nifty 50 close, Monday (down 0.65%)"
+        },
+        {
+          "v": "83,165.62",
+          "l": "Sensex close, Monday (down 0.58%)"
+        },
+        {
+          "v": "36.1%",
+          "l": "share of stocks that rose on Monday"
+        },
+        {
+          "v": "₹9,430 cr",
+          "l": "net sold by foreign institutions on Monday, per InvestSights"
+        }
+      ],
+      "next": [
+        {
+          "d": "Tue 22 Dec",
+          "t": "SEBI board meeting; Indian markets open at 9:15 am IST"
+        },
+        {
+          "d": "Fri 25 Dec",
+          "t": "NSE and BSE closed for Christmas"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "ranges"
+        },
+        {
+          "type": "movers"
+        }
+      ],
+      "tags": [
+        "Markets",
+        "SEBI",
+        "Rupee",
+        "IT stocks"
+      ],
+      "related": [],
+      "full": [
+        "Indian equities started the week lower, led by a slide in banks, while the market regulator prepares to meet. The data below come from InvestSights’ feed and its AI-written digest, generated at 6:32 am IST today, and from a Univest explainer on the regulator’s agenda; none of this is investment advice.",
+        "## Monday’s session",
+        "- Nifty 50: 25,562.55, down 166 points or 0.65%, with a day range of 25,532.85 to 25,761.15 after opening at 25,730.15.",
+        "- Sensex: 83,165.62, down 488.78 points or 0.58%.",
+        "- Bank Nifty: 62,906.95, down 1.57%.",
+        "- Breadth was weak: 36.1% of stocks rose and 63.9% fell, and InvestSights’ composite sentiment score was 50.6, labelled neutral.",
+        "- Sector averages from the feed: defence +2.01%, capital goods +0.44%, financial services −0.9%, automobiles −1.05%, infrastructure and realty −1.04%. The AI digest’s text quotes bigger sector falls than the feed’s averages, so I use the feed’s numbers.",
+        "- Biggest Nifty 500 movers: Belrise Industries +13.54%, Engineers India +9.26%, Affle +9.09%; IIFL Finance −11.34%, Capri Global Capital −9.33%, Vedanta Oil & Gas −7.68%.",
+        "- Commodities and currency: crude oil $80.66 a barrel (−0.59%), silver $42.90, natural gas $3.52, copper $5.50 a pound, and the rupee at 92.36 per dollar. The gold reading, $3,677.90, is from 18 December and is marked stale in the feed.",
+        "## Flows",
+        "Foreign institutions bought ₹13,769.35 crore and sold ₹23,199.02 crore, a net sale of ₹9,429.67 crore, while domestic institutions bought ₹21,493.93 crore and sold ₹13,839.29 crore, a net purchase of ₹7,654.64 crore.",
+        "## What SEBI’s board may take up",
+        "Univest says the board is likely to consider five consultation papers on Tuesday, though it can change or defer items. They include removing granular beneficial-ownership disclosures added in August 2023 for high-risk foreign portfolio investors, cutting the SME IPO minimum application from ₹2 lakh to ₹1 lakh, shorter tenures for some exchange managing directors and a lower age limit for public interest directors, and tighter monitoring of how IPO proceeds are used. These are proposals; the official outcome statement will decide.",
+        "## IT stocks",
+        "InvestSights’ digest lists divided brokerage views: Investec reports positive ratings on TCS, Infosys, Wipro and HCL Technologies, Nomura names TCS and Infosys among preferred IT companies for FY28, and CLSA keeps Underperform ratings on major Indian IT stocks. It also cites worries about AI pricing pressure and BFSI clients shifting work in-house.",
+        "## What is not known",
+        "What SEBI’s board will decide, and how markets react once trading resumes at 9:15 am IST."
+      ],
+      "sources": [
+        {
+          "name": "InvestSights market data feed and AI digest, read 22 December before the open",
+          "url": "https://investsights.in"
+        },
+        {
+          "name": "Univest: SEBI board meeting on 22 December, exchange leadership tenure, FPI disclosure relief and SME IPO framework",
+          "url": "https://univest.in/blogs/sebi-board-meeting-22-december-exchange-leadership-tenure-fpi-disclosure-relief-sme-initial-public-offering-framework-use-of-proceeds-agenda-december-18-2026"
+        }
+      ]
+    },
+    {
+      "id": "chip-controls",
+      "section": "business",
+      "front": false,
+      "rank": 11,
+      "at": "2026-12-21",
+      "art": "chip",
+      "geo": {
+        "place": "Washington",
+        "lat": 38.9,
+        "lon": -77.04
+      },
+      "alt": "Illustration of a computer chip.",
+      "kicker": "Business · Technology policy",
+      "headline": "US Senate passes three chip export-control bills as the Nvidia scandal widens; the House was expected to follow",
+      "dek": "The bills passed without objection in an overnight session; senators first hoped to attach them to the defence bill that then stalled.",
+      "body": "The Senate passed three export-control bills in an overnight session before its year-end break, with wide bipartisan support and no objection, Al Jazeera reports. The Chip Security Act would require location verification or other tracking for exported chips. The AI Overwatch Act tightens limits on exports of advanced AI chips to China and some other countries. The MATCH Act would have agencies work with allies to keep chip-making equipment from countries of concern.\n\nLawmakers first hoped to attach the controls to the defence bill, which then failed. They come as Congress examines how Nvidia’s most advanced chips reached China; Nvidia’s chief executive Jensen Huang has been questioned in several hearings, and Commerce Secretary Howard Lutnick was pressed on export controls. Al Jazeera says the House was expected to approve similar legislation.",
+      "when": "Sun 20 – Mon 21 Dec, Washington",
+      "why": "The bills could tighten how advanced AI chips leave the US, and they put Nvidia and the Commerce Department under scrutiny.",
+      "keyPoints": [
+        "The Senate passed the Chip Security Act, the AI Overwatch Act and the MATCH Act overnight without objection, per Al Jazeera.",
+        "The Chip Security Act would require location verification or other tracking so exported chips are not diverted.",
+        "Senator Elizabeth Warren called passage a critical step; Senator Pete Ricketts, a MATCH Act co-sponsor, urged the House to act quickly.",
+        "Jensen Huang was questioned in several December hearings; Lutnick was pressed on export controls the week before.",
+        "It is not stated whether Trump supports the bills or would sign them."
+      ],
+      "numbers": [
+        {
+          "v": "3",
+          "l": "chip export-control bills passed by the Senate"
+        },
+        {
+          "v": "0",
+          "l": "objections: the bills passed without objection, per Al Jazeera"
+        },
+        {
+          "v": "Billions",
+          "l": "of dollars of advanced Nvidia chips bought by Megaspeed, per Al Jazeera"
+        },
+        {
+          "v": "1",
+          "l": "chamber left to act: the House was expected to approve similar legislation"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Export controls",
+        "US Congress",
+        "AI chips"
+      ],
+      "related": [
+        "ndaa-fails"
+      ],
+      "full": [
+        "The Senate used its last overnight session before the year-end break to pass three bills tightening how advanced chips and chip-making tools are exported. This account rests on Al Jazeera’s report of 21 December and a think-tank summary of other outlets.",
+        "## The bills",
+        "- The Chip Security Act: exported chips would need location verification or other tracking to ensure they are not diverted.",
+        "- The AI Overwatch Act: tightens restrictions on exports of advanced AI chips to China and certain other countries.",
+        "- The MATCH Act: requires federal agencies to work more closely with US allies to keep semiconductor manufacturing equipment and related hardware away from countries of concern.",
+        "They were first meant to be attached to the major defence bill; when that faltered, the Senate passed them separately. Democratic leader Chuck Schumer said the legislation targets Nvidia in particular.",
+        "## The Nvidia scandal",
+        "Nvidia’s chief executive, Jensen Huang, was questioned in several congressional hearings in December. Al Jazeera reports that he admitted a romantic relationship with a former executive of Megaspeed, a company that bought billions of dollars of Nvidia’s advanced AI chips and whose former executive is suspected of links to Chinese intelligence. Commerce Secretary Howard Lutnick was questioned the week before, declined to take responsibility for chips going overseas and pointed to other agencies over possible smuggling, the report says. A widening investigation is looking at how the administration handled exports, since Nvidia’s most advanced chips reached China despite US restrictions.",
+        "## Other reporting",
+        "A think-tank summary of other outlets lists: a Wall Street Journal report that Nvidia customers allegedly smuggled chips with the help of lax oversight; a Bloomberg report that Republican senators criticised Lutnick; and an AP report that the Senate approved the export-control legislation unanimously.",
+        "## What happens next",
+        "Sen. Pete Ricketts urged the House to pass the package “as soon as possible”, and Al Jazeera says the House was expected to approve similar legislation, with its report giving the date as 22 December. Congress’s break leaves the timing unclear.",
+        "## What is not known",
+        "Whether the House will pass the Senate’s versions, whether Trump will sign them, and what the congressional investigation will find."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: US Senate passes chip export controls amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+        },
+        {
+          "name": "FDD: overnight brief, 21 December (summarising the WSJ, Bloomberg and AP)",
+          "url": "https://www.fdd.org/overnight-brief/december-21-2026/"
+        }
+      ]
+    },
+    {
+      "id": "malaysia-anwar",
+      "section": "world",
+      "front": false,
+      "rank": 12,
+      "at": "2026-12-21",
+      "art": "ballot",
+      "geo": {
+        "place": "Kuala Lumpur",
+        "lat": 3.14,
+        "lon": 101.69
+      },
+      "alt": "Illustration of a ballot box.",
+      "kicker": "World · Malaysia",
+      "headline": "Malaysia’s Barisan Nasional withdraws support for Prime Minister Anwar, leaving him with a slim majority",
+      "dek": "The bloc led by UMNO says all its ministers will resign; Anwar says his government still commands a comfortable majority and has reshuffled the cabinet.",
+      "body": "Barisan Nasional (BN), the bloc chaired by Ahmad Zahid Hamidi that includes UMNO, said it has lost confidence in Prime Minister Anwar Ibrahim and that all its ministers and deputy ministers will resign, Al Jazeera reports. Anwar said his government “continues to command a comfortable majority” and thanked parties from peninsular Malaysia and from Sarawak and Sabah for staying in.\n\nHe named Mohamed Khaled Nordin of UMNO to replace Zahid as deputy prime minister, took the home affairs portfolio himself and appointed Johan Mahmood Merian finance minister. The report gives no seat counts but says the move leaves Anwar with a slim majority and without the two-thirds needed for constitutional amendments. The next election is due by February 2028; Anwar could call one sooner.",
+      "when": "Mon 21 Dec, Kuala Lumpur",
+      "why": "The loss of Anwar’s main coalition partner raises the chance of an early election and puts promised reforms in doubt.",
+      "keyPoints": [
+        "BN, chaired by Ahmad Zahid Hamidi, says it has lost confidence in Anwar and its ministers and deputy ministers will resign.",
+        "Anwar says the government commands a comfortable majority; the report gives no seat numbers and calls the majority slim.",
+        "Without BN, Anwar lacks the two-thirds majority for constitutional amendments, including the promised two-term limit for prime ministers.",
+        "Thirteen opposition and independent lawmakers signed an agreement earlier this year to back Anwar until the end of the term.",
+        "The next general election must be held by February 2028; UMNO says parliament should be dissolved now."
+      ],
+      "numbers": [
+        {
+          "v": "2/3",
+          "l": "majority needed for constitutional amendments, which Anwar now lacks"
+        },
+        {
+          "v": "13",
+          "l": "opposition and independent lawmakers who pledged to back him to the end of the term"
+        },
+        {
+          "v": "Feb 2028",
+          "l": "deadline for the next general election"
+        },
+        {
+          "v": "2022",
+          "l": "election after which Anwar’s coalition formed a government with BN"
+        }
+      ],
+      "tags": [
+        "Malaysia",
+        "Anwar Ibrahim",
+        "UMNO",
+        "Coalition politics"
+      ],
+      "related": [],
+      "full": [
+        "Malaysia’s governing coalition has lost its biggest partner. This account is based on Al Jazeera’s report of 21 December.",
+        "## What happened",
+        "BN, which includes UMNO and is chaired by Ahmad Zahid Hamidi, said it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers and deputy ministers would resign. Anwar said the government continues to command a comfortable majority in parliament and thanked parties from peninsular Malaysia and the eastern states of Sarawak and Sabah for staying in the unity government.",
+        "## The reshuffle",
+        "- Mohamed Khaled Nordin of UMNO replaces Zahid as deputy prime minister.",
+        "- Anwar takes the home affairs portfolio himself.",
+        "- Johan Mahmood Merian replaces Anwar as finance minister.",
+        "## What it means",
+        "Al Jazeera gives no exact seat counts but says the withdrawal leaves Anwar with a slim majority. Without BN he lacks the two-thirds majority needed for constitutional amendments, including reforms promised in the coalition agreement such as capping the prime minister’s tenure at two terms. Thirteen opposition and independent lawmakers signed an agreement earlier this year pledging to back him until the end of the term.",
+        "## Background",
+        "Anwar’s coalition won the most seats in the 2022 election but not enough to govern alone, so it formed a government with BN. Anwar said last Thursday that attempts to topple the government had shaken Malaysia; Zahid said those claims were meant to divert attention from UMNO’s position that parliament should be dissolved at once for a fresh mandate.",
+        "## What is not known",
+        "The exact size of Anwar’s majority, whether he will call a snap election, and whether any more partners will leave."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+        }
+      ]
+    },
+    {
+      "id": "ebola-drc",
+      "section": "health",
+      "front": false,
+      "rank": 13,
+      "at": "2026-12-19",
+      "art": "globe",
+      "geo": {
+        "place": "Ituri province, DR Congo",
+        "lat": 1.57,
+        "lon": 30.25
+      },
+      "alt": "Illustration of a globe with a marked region.",
+      "kicker": "Health · Ebola",
+      "headline": "DR Congo’s Bundibugyo Ebola outbreak passes 13,000 confirmed cases; the IMF unlocks $755 million",
+      "dek": "The European disease agency counts 13,392 confirmed cases and 6,710 deaths in eight provinces and says the true outbreak is probably larger.",
+      "body": "The European Centre for Disease Prevention and Control (ECDC) counts 13,392 confirmed Ebola cases and 6,710 related deaths in the Democratic Republic of Congo, with data up to 15–16 December. Eight provinces are affected and 69 of 178 health zones; Ituri has the most cases (8,647), followed by North Kivu (3,982). The DRC says its figures are still under review, and the ECDC says the true outbreak is probably larger.\n\nThe virus is Bundibugyo, a rare strain, and Reuters reports that no approved vaccine or treatment exists; fighting and attacks on health facilities have hampered the response. On Friday the IMF said it unlocked about $755 million for the DRC after reviews of two lending programmes and raised financing access to fight Ebola. The ECDC rates the risk to the EU as very low.",
+      "when": "Data to 16 Dec; IMF decision Fri 18 Dec",
+      "why": "It is one of the largest Ebola outbreaks recorded, with no approved vaccine for this strain, in a region affected by conflict.",
+      "keyPoints": [
+        "ECDC counts 13,392 confirmed cases and 6,710 related deaths in the DRC, with data up to 15–16 December.",
+        "Eight provinces and 69 of 178 health zones are affected; Ituri has 8,647 cases and Nord-Kivu 3,982.",
+        "Reuters reports that no vaccine or treatment is approved for the Bundibugyo strain; conflict is hampering the response.",
+        "The IMF unlocked about $755 million for the DRC and raised financing access to fight Ebola.",
+        "The ECDC rates the risk to the EU as very low; cases outside the DRC include 20 in Uganda and nine in Kenya."
+      ],
+      "numbers": [
+        {
+          "v": "13,392",
+          "l": "confirmed cases in the DRC, per the ECDC (data to 16 Dec)"
+        },
+        {
+          "v": "6,710",
+          "l": "related deaths in the DRC, per the ECDC"
+        },
+        {
+          "v": "8",
+          "l": "DRC provinces affected; 69 of 178 health zones"
+        },
+        {
+          "v": "$755m",
+          "l": "unlocked by the IMF for the DRC on 18 December"
+        }
+      ],
+      "tags": [
+        "Ebola",
+        "DR Congo",
+        "Public health",
+        "IMF"
+      ],
+      "related": [],
+      "full": [
+        "DR Congo’s Ebola outbreak, caused by a rare strain with no approved vaccine, continues to grow in a conflict zone. This account draws on the ECDC’s update of 17 December and Reuters’ report of the IMF decision, relayed by TimesLIVE.",
+        "## The numbers",
+        "- ECDC’s page, dated 17 December with case data as of 16 December, counts 13,392 confirmed cases and 6,710 related deaths in the DRC, with community transmission ongoing.",
+        "- 1,135 patients were in isolation in hospital and 3,782 confirmed patients had recovered. 74.4% of identified contacts were being followed.",
+        "- Eight provinces are affected: Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uélé, Bas-Uélé, Sud-Ubangi and Nord-Ubangi. Ituri has the most cases (8,647 and 4,137 deaths), followed by Nord-Kivu (3,982 and 2,273 deaths).",
+        "- The DRC warns its figures are still being reviewed and harmonised, and the ECDC says the true outbreak is likely larger than reported.",
+        "## Beyond the DRC",
+        "Uganda has reported 20 cases and Kenya nine, with two deaths. Nigeria had one case, medically evacuated to Switzerland, and was declared Ebola-free on 7 December. The UK, Switzerland, the Netherlands, Germany and France have each received cases or contacts since mid-2026, and several patients have been discharged. The ECDC rates the likelihood of infection for EU residents living in or visiting affected areas as low, and the overall risk for the EU population as very low.",
+        "## Response",
+        "Reuters says the strain is Bundibugyo, that no approved vaccine or treatment exists, and that fighting and attacks on health facilities have hampered containment. On 18 December the IMF said it was unlocking about $755 million after completing reviews of two lending programmes and increased financing access by 399.75 million special drawing rights to fight Ebola and strengthen preparedness for future health emergencies. It urged Congo to rein in spending and raise domestic revenue; deputy managing director Kenji Okamura said the outbreak is weighing heavily on the country.",
+        "## What is not known",
+        "The true size of the outbreak, and when a vaccine or treatment could be available: the sources I read give no timetable."
+      ],
+      "sources": [
+        {
+          "name": "ECDC: Ebola disease outbreak caused by Bundibugyo virus, update of 17 December 2026",
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+        },
+        {
+          "name": "TimesLIVE (Reuters): IMF unlocks $755m for DRC as Ebola outbreak spreads",
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-19-imf-unlocks-755m-for-drc-as-ebola-outbreak-spreads/"
+        }
+      ]
+    },
+    {
+      "id": "lebanon-hezbollah",
+      "section": "world",
+      "front": false,
+      "rank": 14,
+      "at": "2026-12-21",
+      "art": "dome",
+      "geo": {
+        "place": "Beirut",
+        "lat": 33.89,
+        "lon": 35.5
+      },
+      "alt": "Illustration of a domed government building.",
+      "kicker": "World · Lebanon",
+      "headline": "One killed by a gunman after Hezbollah’s Beirut rally as Macron visits French peacekeepers and UNIFIL’s mandate nears its end",
+      "dek": "Thousands rallied against the government’s ban on Hezbollah’s military activities; the Lebanese Red Cross counts one dead and 23 injured in the shooting afterwards.",
+      "body": "Thousands of Hezbollah supporters rallied in central Beirut on Sunday to demand that the government reverse its ban on the group’s military activities, in the largest protest since rallies began on 1 December, Al Jazeera reports. Estimates of the size vary; the Times of Israel’s live blog cites 200,000. After the rally a gunman fired on people walking home near the Cola roundabout; Hasan Mokdad was killed and the Lebanese Red Cross counts 23 injured. The gunman was arrested, and Prime Minister Nawaf Salam ordered the inquiry expedited.\n\nHezbollah leader Naim Qassem spoke by video from an undisclosed location and said Israel has killed 10,000 people in a little over two years of war, his figure. French President Emmanuel Macron was due to visit French UN peacekeepers on Monday; UNIFIL’s mandate expires on 31 December.",
+      "when": "Sun 20 – Mon 21 Dec, Beirut",
+      "why": "The shooting raised fears of sectarian strife in a country where the government is trying to assert control over an armed group.",
+      "keyPoints": [
+        "Thousands rallied in Beirut on Sunday to demand the government lift its ban on Hezbollah’s military activities; estimates of the crowd vary.",
+        "Al Jazeera says a gunman fired on people leaving the rally, killing Hasan Mokdad; the Red Cross counts 23 injured; the gunman was arrested.",
+        "Qassem said Israel has killed 10,000 people in a little over two years; that is his figure.",
+        "Macron was due to visit about 700 French peacekeepers on Monday; UNIFIL’s mandate ends on 31 December, with a phased withdrawal planned for 2027.",
+        "Lebanon arrested four senior officers, including former army chief Jean Kahwaji, over the 2020 Beirut port blast, per the Times of Israel."
+      ],
+      "numbers": [
+        {
+          "v": "1",
+          "l": "killed in the shooting after the rally (Hasan Mokdad)"
+        },
+        {
+          "v": "23",
+          "l": "injured in the shooting, per the Lebanese Red Cross"
+        },
+        {
+          "v": "700",
+          "l": "French UN peacekeepers Macron was reported to be visiting"
+        },
+        {
+          "v": "31 Dec",
+          "l": "date UNIFIL’s current mandate expires"
+        }
+      ],
+      "developing": true,
+      "short": "Rally shooting; UNIFIL ends",
+      "know": [
+        "A gunman fired on Hezbollah supporters leaving Sunday’s rally; one died and 23 were hurt.",
+        "Prime Minister Salam ordered the investigation expedited; the gunman is in custody.",
+        "The UN Security Council has adopted a French-drafted resolution on UNIFIL’s withdrawal in 2027."
+      ],
+      "unknown": [
+        "Who fired: Al Jazeera describes a gunman who was arrested, while the Times of Israel’s live blog says Lebanese army fire killed one person.",
+        "The real size of the rally: Al Jazeera says thousands, the Times of Israel cites an estimate of 200,000.",
+        "Whether Hezbollah will escalate its street protests, as Qassem has threatened."
+      ],
+      "next": [
+        {
+          "d": "31 Dec",
+          "t": "UNIFIL’s current mandate expires"
+        },
+        {
+          "d": "End of March",
+          "t": "Security Council due to decide on future support for Lebanon"
+        }
+      ],
+      "tags": [
+        "Lebanon",
+        "Hezbollah",
+        "UNIFIL",
+        "Macron"
+      ],
+      "related": [
+        "gaza-eisenkot"
+      ],
+      "full": [
+        "Hezbollah’s biggest rally in weeks ended with a shooting, a day before the French president visited UN peacekeepers in Lebanon. This account draws on Al Jazeera and the Times of Israel’s live blog.",
+        "## The rally and the shooting",
+        "- Thousands of supporters travelled to central Beirut on Sunday, the largest protest since rallies began on 1 December; daily demonstrations otherwise drew a few dozen to a few hundred people, Al Jazeera says.",
+        "- After the rally a gunman fired on protesters walking home through the Cola roundabout, a transport hub on Beirut’s southern edge. Hasan Mokdad was killed. The Lebanese Red Cross said one person was killed and 23 injured. Security forces soon arrested the gunman.",
+        "- Some protesters had walked near Tariq al-Jadideh, a mostly Sunni neighbourhood, and civic groups there condemned the shooting. Hezbollah lawmaker Hasan Fadlallah urged calm and the arrest of the gunman. The Amal movement, a main ally of Hezbollah, did not take part.",
+        "## What Qassem and the government said",
+        "Hezbollah secretary-general Naim Qassem spoke from an undisclosed location and questioned the government’s decision to refer an explosives-smuggling case to the country’s highest security court. He said Israel has killed 10,000 people in a little over two years of war. Prime Minister Nawaf Salam ordered the investigation into Mokdad’s death expedited. Protesters chanted against Salam and President Joseph Aoun, over direct negotiations with Israel and a June framework with the US and Israel aimed at Hezbollah’s disarmament.",
+        "## Macron and UNIFIL",
+        "Macron was due on Monday to visit French peacekeepers, attend military demonstrations and have Christmas dinner with them, and to meet Aoun, Salam and parliament speaker Nabih Berri; the trip had not been officially announced, according to Al Jazeera and the Times of Israel’s sources. UNIFIL’s mandate expires on 31 December after almost five decades. Last week the UN Security Council approved a French-drafted resolution that lets the peacekeepers keep limited duties during a pullout planned for 2027; the vote count is not given in the report I read. Aoun welcomed it but stressed Israel must withdraw from areas it still occupies and that there must be no security vacuum.",
+        "## Also in Lebanon",
+        "The Times of Israel’s live blog reports that Lebanon arrested four senior officers, including former army chief Gen. Jean Kahwaji, over the 2020 Beirut port blast. The same live blog says Lebanese army fire at people leaving the rally killed one person, which differs from Al Jazeera’s account of a gunman; I could not reconcile the two.",
+        "## What is not known",
+        "Who fired the shot that killed Mokdad (the reports differ), the gunman’s motive and whether the shooting will push the standoff towards confrontation."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Thousands rally, one killed, Hezbollah protests in Lebanon raise alarm",
+          "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm"
+        },
+        {
+          "name": "Al Jazeera: France’s Macron to visit peacekeepers as tension rises in Lebanon",
+          "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon"
+        },
+        {
+          "name": "Times of Israel: live blog for 21 December",
+          "url": "https://www.timesofisrael.com/liveblog-december-21-2026/"
+        }
+      ]
+    },
+    {
+      "id": "cuba-us",
+      "section": "world",
+      "front": false,
+      "rank": 15,
+      "at": "2026-12-20",
+      "art": "globe",
+      "geo": {
+        "place": "Havana",
+        "lat": 23.11,
+        "lon": -82.37
+      },
+      "alt": "Illustration of a globe turned towards the Caribbean.",
+      "kicker": "World · Cuba and the US",
+      "headline": "Cuba says it is ready for dialogue as Rubio calls it a failed state and reports of a US buildup at Guantánamo go unconfirmed",
+      "dek": "Havana’s UN ambassador says confrontation is not its priority, while Trump says something dramatic is coming within two years and the Pentagon declines to deny a buildup.",
+      "body": "Cuba’s UN ambassador, Ernesto Soberón Guzmán, said on Sunday that Havana’s priority is not a military confrontation with the US and that it wants talks on equal footing, with respect for sovereignty. He denied reports that Cuban leaders are planning exile. President Miguel Díaz-Canel told parliament on Saturday that Cuba would defend itself and would talk if Washington is genuinely willing.\n\nTrump said on Friday that something “very dramatic and positive” would happen in Cuba within two years, and Rubio said the US is working to accelerate change and called Cuba a failed state, Al Jazeera reports. Reports of a troop buildup at Guantánamo Bay are unconfirmed; the Pentagon declined to deny them. Al Jazeera adds that US forces captured Venezuela’s president, Nicolás Maduro, in January.",
+      "when": "Fri 18 – Sun 20 Dec, Havana and Washington",
+      "why": "A military operation against Cuba, 150 km from Florida, would be the next step after the capture of Venezuela’s president.",
+      "keyPoints": [
+        "Cuba’s UN ambassador says military confrontation is not Havana’s priority and it wants talks on equal footing.",
+        "Díaz-Canel told parliament on Saturday that Cuba would defend itself but would talk if the US is genuinely willing.",
+        "Trump said on Friday that something very dramatic and positive would happen in Cuba within two years; Rubio called Cuba a failed state.",
+        "Reports of a troop buildup at Guantánamo Bay are unconfirmed; the Pentagon declined to deny them.",
+        "Al Jazeera says about 32 Cuban soldiers in Caracas were killed when US forces captured Maduro in January."
+      ],
+      "numbers": [
+        {
+          "v": "150 km",
+          "l": "distance from Cuba to Florida, per Al Jazeera"
+        },
+        {
+          "v": "2 years",
+          "l": "timeframe Trump gave for something “dramatic and positive” in Cuba"
+        },
+        {
+          "v": "~32",
+          "l": "Cuban soldiers killed in Caracas during the January operation, per Al Jazeera"
+        },
+        {
+          "v": "0",
+          "l": "US military plans against Cuba confirmed in the reports I read"
+        }
+      ],
+      "tags": [
+        "Cuba",
+        "US foreign policy",
+        "Rubio",
+        "Caribbean"
+      ],
+      "related": [
+        "iran-hormuz"
+      ],
+      "full": [
+        "Cuba says it wants dialogue while the US government talks of change in Havana and rumours of military moves circulate. This account is based on Al Jazeera’s reports of 20 December.",
+        "## Cuba’s position",
+        "UN ambassador Ernesto Soberón Guzmán said on Sunday that Cuba’s priority is not a military confrontation with the US. He wants talks on equal footing, with respect for sovereignty and independence and non-interference, and denied reports that Cuban leaders are planning exile. On Saturday President Miguel Díaz-Canel told parliament that Cuba is ready to defend itself, promising “hell on earth” for any invader, and that it would talk if the US is genuinely willing to seek solutions through serious and responsible dialogue.",
+        "## The US position",
+        "Trump said on Friday that something “very dramatic and positive” would happen in Cuba within the next two years, before the end of his term. Secretary of State Marco Rubio said the US is working to accelerate change and called Cuba a failed state.",
+        "## Reports of military moves",
+        "Reports describe a troop buildup at Guantánamo Bay, which the Pentagon declined to deny, and more US military presence and reconnaissance flights around the island. Speculation is growing that Washington might plan an operation to topple the government; Al Jazeera says this is not confirmed.",
+        "## Background",
+        "In January, US forces captured Venezuelan President Nicolás Maduro, who now faces US charges; about 32 Cuban soldiers stationed in Caracas were killed in that operation, Al Jazeera reports.",
+        "## What is not known",
+        "Whether any US military operation is planned, what Trump means by his remark, and whether talks will begin."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Cuba “ready for dialogue”, ambassador to UN says",
+          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+        },
+        {
+          "name": "Al Jazeera: Cuba warns against US invasion, will Trump topple its communist government?",
+          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"
+        }
+      ]
+    },
+    {
+      "id": "us-storm",
+      "section": "world",
+      "front": false,
+      "rank": 16,
+      "at": "2026-12-21",
+      "art": "radar",
+      "geo": {
+        "place": "New York",
+        "lat": 40.71,
+        "lon": -74
+      },
+      "alt": "Illustration of a weather radar sweeping a map.",
+      "kicker": "World · US weather",
+      "headline": "A coast-to-coast storm cuts power to more than 500,000 in the Northwest and heads for the busiest travel days of the year",
+      "dek": "Forecasters expect the worst disruption on Wednesday, when the FAA predicts more than 49,000 flights, with heavy rain along the East Coast on Christmas Eve.",
+      "body": "A cross-country storm threatens one of the busiest travel weeks of the year with heavy snow, strong winds, flooding rain and severe thunderstorms, CBS News reports; forecasts suggest roughly 300 million people could be affected in some way. It has already knocked out power for more than 500,000 people in Oregon and Washington. On Monday, more than 250 flights at Seattle-Tacoma were cancelled and more than 350 delayed, FlightAware figures show.\n\nThe system moves into the central US on Tuesday, with heavy snow from the southern Plains towards the Upper Midwest. Wednesday, expected to be the busiest air travel day of the year, is likely the most disruptive, with snow and wind in the Midwest and Great Lakes. On Christmas Eve, heavy rain and gusts hit the I-95 corridor from Washington to Boston. AAA expects more than 121 million Americans to travel at least 50 miles.",
+      "when": "Mon 21 – Fri 25 Dec, United States",
+      "why": "Millions of people are travelling, and bad weather on the busiest days can strand passengers and cut power.",
+      "keyPoints": [
+        "The storm cut power to more than 500,000 people in Oregon and Washington; over 250 flights at Seattle-Tacoma were cancelled on Monday.",
+        "Heavy snow spreads from the southern Plains to the Upper Midwest on Tuesday night; some areas could get up to a foot of snow.",
+        "Wednesday, expected to be the busiest air-travel day of the year, is likely the most disruptive; the FAA predicts over 49,000 flights.",
+        "Christmas Eve brings heavy rain and gusts along I-95 from Washington to Boston; conditions improve on Christmas Day.",
+        "AAA expects more than 121 million Americans to travel at least 50 miles during the holiday period."
+      ],
+      "numbers": [
+        {
+          "v": "500,000+",
+          "l": "people without power in Oregon and Washington"
+        },
+        {
+          "v": "49,000+",
+          "l": "flights the FAA predicts for Wednesday"
+        },
+        {
+          "v": "121m",
+          "l": "Americans AAA expects to travel 50 miles or more"
+        },
+        {
+          "v": "300m",
+          "l": "people forecasts suggest could be affected in some way, per CBS News"
+        }
+      ],
+      "tags": [
+        "Weather",
+        "US travel",
+        "Winter storm"
+      ],
+      "related": [],
+      "full": [
+        "A storm crossing the United States threatens the busiest part of the holiday travel season. This account rests on CBS News’s forecast, updated on Monday evening Eastern time.",
+        "## Where the storm stands",
+        "- The storm has already knocked out power for more than 500,000 people in parts of Oregon and Washington. On Monday more than 250 flights into or out of Seattle-Tacoma were cancelled and more than 350 delayed, per FlightAware.",
+        "- National Weather Service warnings run from the Pacific Northwest into the middle of the country, including Iowa, Kansas and parts of Minnesota, Missouri and Wisconsin, with some areas facing up to a foot of snow. Heavy mountain snow is making passes difficult in the Cascades and Northern Rockies.",
+        "## The forecast",
+        "- Tuesday: the system moves into the central US. Heavy snow spreads from the southern Plains toward the Upper Midwest by night, with severe storms possible from Texas into the lower Mississippi Valley.",
+        "- Wednesday: expected to be the busiest air-travel day of the year and likely the most disruptive. Snow and strong winds threaten the Midwest and Great Lakes, and a few tornadoes, damaging winds and large hail may hit the Gulf Coast and move up to the Ohio Valley. The FAA predicts more than 49,000 flights.",
+        "- Thursday, Christmas Eve: heavy rain and gusty winds along I-95 from Washington through Philadelphia and New York to Boston, with lake-effect snow near the Great Lakes. A separate Pacific storm brings rain and mountain snow to the Northwest and Northern California.",
+        "- Christmas Day: conditions improve gradually as the main storm moves offshore, followed by colder air.",
+        "## Coastal flooding",
+        "Exceptionally high “king tides” are forecast on the West Coast from Wednesday to Friday, coinciding with Wednesday’s full moon, and the next Pacific storm could worsen flooding and beach erosion in California.",
+        "## Travel numbers",
+        "AAA expects more than 121 million Americans to travel at least 50 miles from home between the days before Christmas and the first days of the new year. Transportation Secretary Sean Duffy said the season is expected to be among the busiest in two decades.",
+        "## What is not known",
+        "How severe the storm will be at each airport, and how many flights will be cancelled."
+      ],
+      "sources": [
+        {
+          "name": "CBS News: Holiday travel maps and storm latest forecast",
+          "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+        }
+      ]
+    },
+    {
+      "id": "bangladesh-hasina",
+      "section": "world",
+      "front": false,
+      "rank": 17,
+      "at": "2026-12-19",
+      "art": "ballot",
+      "geo": {
+        "place": "Gopalganj, Bangladesh",
+        "lat": 23,
+        "lon": 89.83
+      },
+      "alt": "Illustration of a ballot box and a map outline.",
+      "kicker": "World · Bangladesh",
+      "headline": "Six killed as supporters of ousted Sheikh Hasina clash with security forces in central Bangladesh",
+      "dek": "Doctors and police told Reuters more than 50 people were hurt in Gopalganj and Madaripur, with Hasina’s possible return from India as the backdrop.",
+      "body": "Six people were killed and more than 50 injured on Saturday 19 December in clashes between security forces and supporters of ousted prime minister Sheikh Hasina in the central districts of Gopalganj and Madaripur, doctors and police told Reuters. Several of the injured had bullet wounds. Local media reported that protesters blocked highways.\n\nReuters says the protests backed Hasina’s planned return from India, which has emboldened supporters of the banned Awami League; I could not confirm any date or plan for a return. The government of Prime Minister Tarique Rahman, in office since February, has refused to issue her a passport and has asked India to extradite her as a convicted fugitive. A Bangladeshi court sentenced Hasina, 79, to death in absentia last year; she denies ordering the crackdown that the UN says killed up to 1,400 people.",
+      "when": "Sat 19 Dec, Gopalganj and Madaripur",
+      "why": "An extradition request puts Dhaka and New Delhi on a collision course, and the violence signals unrest ahead.",
+      "keyPoints": [
+        "Six people were killed and more than 50 injured in clashes in Gopalganj and Madaripur on Saturday, per doctors and police cited by Reuters.",
+        "The protests supported Hasina’s planned return from India, per Reuters; the plan is unconfirmed.",
+        "Prime Minister Tarique Rahman’s government has refused her a passport and wants India to extradite her.",
+        "A court sentenced Hasina, 79, to death in absentia last year; she denies ordering the crackdown, which the UN says killed up to 1,400.",
+        "The Awami League is banned; Hasina fled to India in August 2024 after a student-led uprising."
+      ],
+      "numbers": [
+        {
+          "v": "6",
+          "l": "killed in Saturday’s clashes, per doctors and police"
+        },
+        {
+          "v": "50+",
+          "l": "injured, several with bullet wounds"
+        },
+        {
+          "v": "1,400",
+          "l": "people the UN estimates were killed in the 2024 crackdown"
+        },
+        {
+          "v": "79",
+          "l": "Hasina’s age; she was sentenced to death in absentia last year"
+        }
+      ],
+      "tags": [
+        "Bangladesh",
+        "Sheikh Hasina",
+        "India",
+        "Awami League"
+      ],
+      "related": [],
+      "full": [
+        "Deadly clashes in Hasina’s home district show how tense Bangladesh remains over its ousted leader. This account rests on a Reuters report of 19 December, republished by ThePrint, and a think-tank summary.",
+        "## What happened",
+        "Doctors and police said six people died and more than 50 were injured on Saturday in clashes between security forces and supporters of former prime minister Sheikh Hasina in Gopalganj, her ancestral home, and neighbouring Madaripur. Several injured people had gunshot wounds and some were critical. Local media reported that protesters blocked highways.",
+        "## Why it matters",
+        "Reuters says the protests supported Hasina’s planned return from India, which it links to this month, and have emboldened supporters of the banned Awami League and renewed demands that she face punishment. I could not confirm a return date or plan.",
+        "## Background",
+        "Hasina, 79, fled to India in August 2024 after a student-led uprising ended her 15-year rule. A Bangladeshi court sentenced her to death in absentia last year for ordering a crackdown on protests; the UN estimates up to 1,400 people were killed. She denies the charge. Prime Minister Tarique Rahman’s government, in office since February, has refused to issue her a passport and has demanded that India extradite her as a convicted fugitive, which Reuters says could set up a confrontation with New Delhi.",
+        "## What is not known",
+        "Who fired the shots, whether Hasina intends to return, and how India will respond to the extradition request."
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (Reuters): Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+          "url": "https://theprint.in/world/six-killed-in-bangladesh-as-supporters-of-former-pm-hasina-clash-with-security-forces/3131513/"
+        },
+        {
+          "name": "FDD: overnight brief, 21 December (summarising Reuters)",
+          "url": "https://www.fdd.org/overnight-brief/december-21-2026/"
+        }
+      ]
+    },
+    {
+      "id": "explain-iran-gas",
+      "section": "world",
+      "front": false,
+      "rank": 20,
+      "type": "explainer",
+      "at": "2026-12-21",
+      "art": "barrel",
+      "geo": {
+        "place": "Tehran",
+        "lat": 35.69,
+        "lon": 51.39
+      },
+      "alt": "Illustration of an oil barrel and a gas flame.",
+      "kicker": "World · Explained",
+      "headline": "Explained: why Iran is short of gas this winter, and why its government offices are shut again today",
+      "dek": "Today’s closure is Iran’s third nationwide shutdown in December; officials say it could save 20 to 30 million cubic metres of gas a day.",
+      "body": "Iran has closed government offices and state-run centres nationwide today to save energy, its third nationwide shutdown this month, political.org reports. Interior Ministry spokesman Ali Zeinivand said closing offices and schools could save 20 to 30 million cubic metres of gas a day and that shortages could last until early March.\n\nIran’s National Gas Company puts the daily shortfall at 250 to 300 million cubic metres, rising to 430 million on the coldest days, and gas-fired plants generate about 80% of its electricity. The reported causes include Israeli strikes on the South Pars gas field in March, which damaged four gas-processing facilities, a US naval blockade of Iranian ports reimposed on 14 July, and long-standing underinvestment. Scheduled power cuts of up to two hours a day have been introduced.",
+      "when": "Tue 22 Dec, Iran",
+      "why": "A winter gas shortage hits homes, power and factories, and adds domestic pressure on the government.",
+      "keyPoints": [
+        "The cabinet closed government offices and state-run centres on Tuesday 22 December; some banks stay open.",
+        "The Interior Ministry says closures could save 20–30 million cubic metres of gas a day, and shortages could last until early March.",
+        "The National Gas Company reports a daily shortfall of 250–300 million cubic metres, up to 430 million on the coldest days.",
+        "Gas-fired plants generate about 80% of Iran’s electricity; scheduled power cuts of up to two hours a day have begun.",
+        "Up to 11 of Iran’s 31 provinces could face shortages, according to the Interior Ministry spokesman."
+      ],
+      "numbers": [
+        {
+          "v": "250–300m m³",
+          "l": "daily gas shortfall, per the National Gas Company"
+        },
+        {
+          "v": "430m m³",
+          "l": "possible shortfall on the coldest days"
+        },
+        {
+          "v": "20–30m m³",
+          "l": "gas a day the closures could save, per the Interior Ministry"
+        },
+        {
+          "v": "80%",
+          "l": "share of Iran’s electricity generated by gas-fired plants"
+        }
+      ],
+      "tags": [
+        "Iran",
+        "Energy",
+        "Winter",
+        "Gas"
+      ],
+      "related": [
+        "iran-hormuz"
+      ],
+      "full": [
+        "Iran has shut government offices again to cope with a winter gas shortage. This explainer rests on political.org’s report of 21 December and Al Jazeera’s coverage of the war.",
+        "## What has Iran closed today?",
+        "The cabinet ordered all government offices and state-run centres to close on Tuesday 22 December; state TV announced it on 20 December. Some banks stay open. Schools and universities were to move online, but an Education Ministry spokesman said virtual lessons would also be suspended. It is the third nationwide shutdown this month; the earlier two were to conserve energy and to contain an influenza outbreak.",
+        "## How big is the shortage?",
+        "The National Gas Company reports a daily shortfall of 250 to 300 million cubic metres, and warns it could reach 430 million on the coldest days. Interior Ministry spokesman Ali Zeinivand said the closures could save 20 to 30 million cubic metres a day, that shortages could last until early March, and that as many as 11 of Iran’s 31 provinces could face shortages.",
+        "## Why does a gas shortage mean power cuts?",
+        "Gas-fired plants generate about 80% of Iran’s electricity, so shortages of gas feed into the power system. Scheduled power cuts of up to two hours a day have been introduced.",
+        "## What caused it?",
+        "Political.org cites Israeli strikes on the South Pars gas field in March, which damaged four gas-processing facilities, long-standing underinvestment and inefficient energy policy, and a US naval blockade of Iranian ports reimposed on 14 July. Al Jazeera adds that Iran has announced gas rationing and reduced office hours.",
+        "## What are Iranian officials saying?",
+        "Zeinivand said on 19 December that closures are ordered “out of necessity”. US Treasury Secretary Scott Bessent said the government put nuclear ambitions and proxy wars ahead of people’s basic needs. President Masoud Pezeshkian wrote on 11 December that the light switch in his office is on his wall, not on a desk at the US Treasury.",
+        "## What is not known",
+        "How long the shortage will last and whether it will lead to wider unrest: the sources I read give no forecast beyond early March."
+      ],
+      "sources": [
+        {
+          "name": "political.org: Iran orders third nationwide shutdown in December as gas shortages and blackouts deepen",
+          "url": "https://political.org/2026/12/21/iran-orders-third-nationwide-shutdown-in-december-as-gas-shortages-and-blackouts-deepen/"
+        },
+        {
+          "name": "Al Jazeera: Two more ships attacked in Hormuz as Iran remains defiant",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+        }
+      ]
+    },
+    {
+      "id": "explain-ndaa",
+      "section": "world",
+      "front": false,
+      "rank": 21,
+      "type": "explainer",
+      "at": "2026-12-21",
+      "art": "capitol",
+      "geo": {
+        "place": "US Capitol, Washington",
+        "lat": 38.89,
+        "lon": -77.01
+      },
+      "alt": "Illustration of the US Capitol dome.",
+      "kicker": "World · Explained",
+      "headline": "Explained: what the US defence bill is, why the Senate blocked it, and what happens to military funding now",
+      "dek": "The National Defense Authorization Act has passed every year since 1961; this year Democrats withheld votes over the Iran war and the bill fell four short.",
+      "body": "The National Defense Authorization Act is the annual US bill that authorises purchases of military hardware such as aircraft and ships, sets active-duty personnel strength levels and sets policy on the Defense Department’s dealings with foreign nations, Al Jazeera explains. It has passed every year since it was first enacted in 1961.\n\nOn Sunday the Senate voted 56 to 42 not to advance the $1.15 trillion version, four votes short of the 60 needed. Democrats wanted binding limits on funding for military operations in the Iran war. Al Jazeera says a stopgap law already funds the military through March, and that Democrats take control of Congress on 3 January and plan to return to the issue.",
+      "when": "Sun 20 – Mon 21 Dec, Washington",
+      "why": "The bill sets the Pentagon’s direction for the year, and its failure shifts the argument over the Iran war into 2027.",
+      "keyPoints": [
+        "The act authorises purchases of military hardware, sets active-duty strength levels and sets policy on dealings with foreign nations.",
+        "The Senate voted 56–42 against advancing it; 60 votes were needed.",
+        "Democrats wanted binding limits on funding for the Iran war; Senator Bernie Sanders also objected to the bill’s size.",
+        "A stopgap law funds the military through March, per Al Jazeera, with no limits on the war.",
+        "Democrats take control of Congress on 3 January and plan to take up the issue."
+      ],
+      "numbers": [
+        {
+          "v": "1961",
+          "l": "year the act was first enacted"
+        },
+        {
+          "v": "56–42",
+          "l": "Senate vote on advancing the bill; 60 were needed"
+        },
+        {
+          "v": "4",
+          "l": "defeats the bill has suffered in Congress this month"
+        },
+        {
+          "v": "March",
+          "l": "month through which a stopgap law funds the military"
+        }
+      ],
+      "tags": [
+        "US Congress",
+        "Defence",
+        "Explainer"
+      ],
+      "related": [
+        "ndaa-fails"
+      ],
+      "full": [
+        "This explainer answers five questions about the US defence bill that failed in the Senate on Sunday. Every answer comes from Al Jazeera’s reports of 20 and 21 December.",
+        "## What is the National Defense Authorization Act?",
+        "It is the annual bill that authorises purchases of military hardware such as aircraft and ships, sets active-duty personnel strength levels and sets policy on the Defense Department’s dealings with foreign nations, among other provisions. It was first enacted in 1961 and has passed every year since. This year’s version is $1.15 trillion, about 30 per cent larger than the previous one, according to the report.",
+        "## What did the Senate vote on, and why did it fail?",
+        "It voted 56–42 on a procedural motion to advance the bill; 60 votes were needed to overcome a filibuster. Fifty-one Republicans, four Democrats and one independent voted yes; 41 Democrats and one independent voted no. Most Democrats objected that the bill did not include binding limits on funds for military operations in the war on Iran. Senator Tammy Duckworth said she would not rubber-stamp it, and Senator Bernie Sanders objected to its length and spending increase.",
+        "## Has this happened before this month?",
+        "Yes. Al Jazeera says it was the bill’s fourth defeat in Congress this month: the House rejected it three times before the Senate vote. Majority Leader John Thune and Armed Services Chairman Roger Wicker, both Republicans, tried overnight to revive it.",
+        "## Does the military lose its funding?",
+        "Al Jazeera reports that lawmakers had already passed a stopgap bill funding the military through March, and that it contains no limits on the Iran war. One of its reports does not mention a stopgap, so the funding details are worth checking against official sources.",
+        "## What happens next?",
+        "The current Congress has no scheduled session days left and many lawmakers have gone home. Democrats take control of Congress on 3 January and plan to take up the Iran issue then. Trump said Democrats had handed Iran a “Hope Certificate”, and that the vote “will cost us time and lives”.",
+        "## What is not known",
+        "Whether Congress will pass the bill in 2027, and in what form."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: US Senate fails to pass defence policy budget, maybe breaking 65-year streak",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak"
+        },
+        {
+          "name": "Al Jazeera: Trump says Iran given “hope certificate” after Pentagon funding bill fails",
+          "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails"
+        }
+      ]
+    }
+  ],
+  "picks": [
+    "explain-ndaa",
+    "asansol-mine",
+    "iraq-strike",
+    "explain-iran-gas",
+    "ukraine-kerch"
+  ],
+  "quiz": [
+    {
+      "q": "How many commercial vessels has US Central Command said it has redirected under its blockade of Iran?",
+      "o": [
+        "74",
+        "174",
+        "274"
+      ],
+      "a": 1,
+      "why": "Central Command also says it disabled seven that tried to violate the blockade, as of Sunday.",
+      "id": "iran-hormuz"
+    },
+    {
+      "q": "How many votes did the Senate need to advance the defence authorisation bill?",
+      "o": [
+        "50",
+        "60",
+        "67"
+      ],
+      "a": 1,
+      "why": "The procedural vote was 56–42, four short of the 60 needed.",
+      "id": "ndaa-fails"
+    },
+    {
+      "q": "Where is Israeli Prime Minister Gadi Eisenkot meeting Donald Trump on Tuesday?",
+      "o": [
+        "Camp David",
+        "Mar-a-Lago",
+        "The White House"
+      ],
+      "a": 1,
+      "why": "The White House schedule shows 5 pm Eastern, about 3:30 am IST on Wednesday.",
+      "id": "gaza-eisenkot"
+    },
+    {
+      "q": "How many deaths did Eastern Coalfields’ chairman give Reuters for the Chinakuri mine blast?",
+      "o": [
+        "34",
+        "50",
+        "62"
+      ],
+      "a": 1,
+      "why": "The missing-persons count is a separate, higher figure (62), per Business Standard.",
+      "id": "asansol-mine"
+    },
+    {
+      "q": "By how many runs did New Zealand beat Australia in the Adelaide Test?",
+      "o": [
+        "47",
+        "77",
+        "107"
+      ],
+      "a": 1,
+      "why": "Australia were bowled out for 273 chasing 351.",
+      "id": "aus-nz-test"
+    },
+    {
+      "q": "Which strain of Ebola is behind the outbreak in DR Congo?",
+      "o": [
+        "Zaire",
+        "Bundibugyo",
+        "Sudan"
+      ],
+      "a": 1,
+      "why": "Reuters says no approved vaccine or treatment exists for it.",
+      "id": "ebola-drc"
+    }
+  ]
+}

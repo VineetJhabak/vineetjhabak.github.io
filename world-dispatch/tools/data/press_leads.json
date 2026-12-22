@@ -1,1 +1,284 @@
-{"read":"2026-12-21","leads":[{"n":"Al Jazeera","c":"Qatar","u":"https://www.aljazeera.com","how":"Front page read on 21 Dec 2026 through the fetch tool (a stored copy from 20 Dec, 16:19 UTC); its RSS feed request went unanswered and was not worked around; two more headlines come from web-search results limited to the outlet; item dates come from the article URLs","items":[{"t":"Suspected targeted killing: a blast near Tehran kills two, one described as a technology specialist","u":"https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes","sid":"iran-blockade"},{"t":"How severe is Iran’s winter energy crisis, with gas rationing and shorter office hours","u":"https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in","sid":"explain-iran-gas"},{"t":"Cuba warns against a US invasion as Trump hints at change in Havana","u":"https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government","sid":"cuba-us"},{"t":"Hezbollah rallies near Lebanon’s government headquarters as the power struggle intensifies","u":"https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies","sid":"lebanon-hezbollah"},{"t":"Analysis: Eisenkot’s Gaza strategy mixes Trump diplomacy with threats of renewed war","u":"https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats","sid":"gaza-eisenkot"},{"t":"Russian attacks on Zaporizhzhia kill four; Ukraine hits the Crimea bridge again","u":"https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again","sid":"ukraine-ceasefire"},{"t":"Pakistan and India summon each other’s diplomats over a border incident","u":"https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident","sid":"pak-india-border"},{"t":"Cyberattack hits Libya’s government websites and disrupts services","u":"https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services","sid":"libya-cyber"}]},{"n":"The Kyiv Independent","c":"Ukraine","u":"https://kyivindependent.com","how":"Front page read on 21 Dec 2026 through the fetch tool (a stored copy from 20 Dec, 11:20 UTC); times shown on the page are Kyiv time","items":[{"t":"Russian attacks kill seven and injure at least 88 across Ukraine, 65 of them in Zaporizhzhia Oblast","u":"https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/","at":"2026-12-20T12:13:00+02:00","sid":"ukraine-ceasefire"},{"t":"Russian airstrikes kill three and injure 20 in Zaporizhzhia","u":"https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/","at":"2026-12-20T03:53:00+02:00","sid":"ukraine-ceasefire"},{"t":"Ukraine’s ombudsman wants 2,000 civilians held by Russia returned","u":"https://kyivindependent.com/ukraine-wants-to-return-2-000-civilians-imprisoned-by-russia-ombudsman-says/","at":"2026-12-19T23:50:00+02:00"},{"t":"Japan pledges $3.5 billion in World Bank budget support for Ukraine in 2027, Zelensky says","u":"https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/"},{"t":"Ukraine’s drone chief says Russia is already forcing mobilisation and monthly losses could reach 100,000 in 2027","u":"https://kyivindependent.com/russias-hidden-draft-kremlin-already-conducting-forced-mobilization-monthly-losses-could-reach-100-000-in-2027-drone-chief-says/","at":"2026-12-19T20:08:00+02:00"}]},{"n":"News On AIR","c":"India","u":"https://newsonair.gov.in","how":"National headlines page and the 20 Dec morning bulletin read on 21 Dec 2026 through the fetch tool (stored copies); times on the national page are IST; items point to the pages they were read on","items":[{"t":"India summons a senior Pakistani diplomat over repeated cross-border infiltration","u":"https://newsonair.gov.in/category/national/","at":"2026-12-20T21:15:00+05:30","sid":"pak-india-border"},{"t":"Parliament’s winter session begins Monday and runs to 30 December after an all-party meeting","u":"https://newsonair.gov.in/category/national/","at":"2026-12-20T21:10:00+05:30","sid":"parliament-session"},{"t":"Winter session: seven sittings and six new bills, including three GST amendment bills","u":"https://newsonair.gov.in/bulletins-detail-category/morning-news/","sid":"parliament-session"},{"t":"Chinakuri mine: 42 bodies traced, 34 recovered, DNA tests under way, six arrested","u":"https://newsonair.gov.in/bulletins-detail-category/morning-news/","sid":"asansol-mine"},{"t":"BSF rejects Pakistan’s border-firing claims and says an armed intruder was shot","u":"https://newsonair.gov.in/bulletins-detail-category/morning-news/","sid":"pak-india-border"},{"t":"Over ₹92.5 crore allegedly siphoned from Bank of Maharashtra accounts in a cyber fraud spanning 57 banks","u":"https://newsonair.gov.in/category/national/","at":"2026-12-20T19:27:00+05:30"},{"t":"Goyal says India’s 10 trade deals open markets covering nearly half the global economy","u":"https://newsonair.gov.in/category/national/","at":"2026-12-20T19:12:00+05:30"},{"t":"India women beat South Africa by 130 runs in the second ODI and take a 2-0 lead","u":"https://newsonair.gov.in/bulletins-detail-category/morning-news/"}]},{"n":"The Tribune","c":"India","u":"https://www.tribuneindia.com","how":"One article opened on 21 Dec 2026; the outlet’s front page was not read","items":[{"t":"Bengal mining firm’s managing director among six held as waterlogging hampers rescue","u":"https://www.tribuneindia.com/news/india/bengal-mining-firm-md-among-6-held-as-waterlogging-hampers-rescue/","at":"2026-12-20T01:13:00+05:30","sid":"asansol-mine"}]},{"n":"Gulf News","c":"United Arab Emirates","u":"https://gulfnews.com","how":"One article opened on 21 Dec 2026; the outlet’s front page was not read","items":[{"t":"Analysis: are Iran’s mine claims a way to control global oil shipping?","u":"https://gulfnews.com/world/mena/hormuz-mine-claims-is-iran-using-fear-to-control-global-oil-shipping-1.500790854","sid":"iran-blockade"}]},{"n":"N1 Serbia","c":"Serbia","u":"https://n1info.rs","how":"One article opened on 21 Dec 2026; the outlet’s front page was not read","items":[{"t":"US intelligence believes Russia was behind the Baric explosions","u":"https://n1info.rs/english/news/us-intelligence-believes-russia-was-behind-baric-explosions","sid":"serbia-blasts"}]},{"n":"Iran International","c":"United Kingdom","u":"https://www.iranintl.com","how":"One live blog opened on 21 Dec 2026; the outlet’s front page was not read","items":[{"t":"Live blog, 20 Dec: Pezeshkian on alternative export routes, a blast near Tehran, offices to close on Tuesday","u":"https://www.iranintl.com/en/liveblog/202612126297","sid":"iran-blockade"}]},{"n":"Sports Mole","c":"United Kingdom","u":"https://www.sportsmole.co.uk","how":"One article opened on 21 Dec 2026; the outlet’s front page was not read","items":[{"t":"Arsenal beat Manchester United 3-2 and lead the table by six points at Christmas","u":"https://www.sportsmole.co.uk/football/arsenal/title-race/news/top-of-the-tree-arsenal-achieve-94-year-first-after-defeating-united_611578.html","sid":"premier-league"}]}],"coverage":[{"t":"Russian strikes across Ukraine and Ukraine’s attack on the Kerch Bridge","sid":"ukraine-ceasefire","o":[{"n":"The Kyiv Independent","c":"Ukraine"},{"n":"Al Jazeera","c":"Qatar"}]},{"t":"Eisenkot’s planned Mar-a-Lago meeting with Trump and the Tel Aviv protests","sid":"gaza-eisenkot","o":[{"n":"Al Jazeera","c":"Qatar"},{"n":"Jewish Insider","c":"United States"},{"n":"Hürriyet Daily News","c":"Türkiye"}]},{"t":"The vehicle blast near Tehran that killed two people","sid":"iran-blockade","o":[{"n":"Al Jazeera","c":"Qatar"},{"n":"Iran International","c":"United Kingdom"}]},{"t":"India–Pakistan summons over the Punjab border shooting","sid":"pak-india-border","o":[{"n":"Al Jazeera","c":"Qatar"},{"n":"News On AIR","c":"India"}]},{"t":"Arsenal v Manchester United","sid":"premier-league","o":[{"n":"Sports Mole","c":"United Kingdom"},{"n":"NBC Sports","c":"United States"},{"n":"Al Jazeera","c":"Qatar"}]}]}
+{
+ "read": "2026-12-22",
+ "leads": [
+  {
+   "n": "Al Jazeera",
+   "c": "Qatar",
+   "u": "https://www.aljazeera.com",
+   "how": "Article pages and search results read on 22 Dec 2026 through the fetch and search tools; its RSS feed request was refused and was not worked around; item dates come from the article URLs",
+   "items": [
+    {
+     "t": "Two more ships attacked in Hormuz as Iran remains defiant",
+     "u": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+     "sid": "iran-hormuz"
+    },
+    {
+     "t": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+     "sid": "iran-hormuz"
+    },
+    {
+     "t": "Iraq orders probe after “flagrant violation” drone strike kills four",
+     "u": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+     "sid": "iraq-strike"
+    },
+    {
+     "t": "Trump says Iran given “hope certificate” after Pentagon funding bill fails",
+     "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
+     "sid": "ndaa-fails"
+    },
+    {
+     "t": "US Senate passes chip export controls amid Nvidia scandal",
+     "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+     "sid": "chip-controls"
+    },
+    {
+     "t": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+     "u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
+     "sid": "malaysia-anwar"
+    },
+    {
+     "t": "How and why is Ukraine striking the Kerch Bridge again?",
+     "u": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+     "sid": "ukraine-kerch"
+    },
+    {
+     "t": "Thousands rally, one killed, Hezbollah protests in Lebanon raise alarm",
+     "u": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm",
+     "sid": "lebanon-hezbollah"
+    },
+    {
+     "t": "Cuba “ready for dialogue”, ambassador to UN says",
+     "u": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+     "sid": "cuba-us"
+    },
+    {
+     "t": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+     "u": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
+     "sid": "asansol-mine"
+    },
+    {
+     "t": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+     "u": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+     "sid": "gaza-eisenkot"
+    }
+   ]
+  },
+  {
+   "n": "Times of Israel",
+   "c": "Israel",
+   "u": "https://www.timesofisrael.com",
+   "how": "Live blog for 21 Dec and one analysis piece, read through the fetch tool after search results surfaced them; the front page was not read",
+   "items": [
+    {
+     "t": "Live blog, 21 December 2026",
+     "u": "https://www.timesofisrael.com/liveblog-december-21-2026/",
+     "sid": "gaza-eisenkot"
+    },
+    {
+     "t": "As Eisenkot looks to forge trust at first meet with Trump, Netanyahu eyes opportunities to pounce",
+     "u": "https://www.timesofisrael.com/as-eisenkot-looks-to-forge-trust-at-first-meet-with-trump-netanyahu-eyes-opportunities-to-pounce/",
+     "sid": "gaza-eisenkot"
+    }
+   ]
+  },
+  {
+   "n": "Business Standard",
+   "c": "India",
+   "u": "https://www.business-standard.com",
+   "how": "One article page, found through web search; the front page was not read",
+   "items": [
+    {
+     "t": "Eight days on, Chinakuri digs up more questions on missing miner count",
+     "u": "https://www.business-standard.com/india-news/eight-days-on-no-clarity-on-trapped-workers-in-chinakuri-mine-disaster-126122101290_1.html",
+     "sid": "asansol-mine"
+    }
+   ]
+  },
+  {
+   "n": "News On AIR",
+   "c": "India",
+   "u": "https://newsonair.gov.in",
+   "how": "Two article pages, found through web search; the front page was not read",
+   "items": [
+    {
+     "t": "Rijiju says parliamentary disruptions will deny opposition MPs an opportunity to raise key national issues and debate important bills",
+     "u": "https://newsonair.gov.in/parliamentary-affairs-minister-kiren-rijiju-says-parliamentary-disruptions-will-deny-opposition-mps-an-opportunity-to-raise-key-national-issues-and-debate-important-bills/",
+     "sid": "parliament-session"
+    },
+    {
+     "t": "Winter Session of Parliament to begin on December 21",
+     "u": "https://newsonair.gov.in/winter-session-of-parliament-to-begin-on-december-21/",
+     "sid": "parliament-session"
+    }
+   ]
+  },
+  {
+   "n": "DT Next",
+   "c": "India",
+   "u": "https://www.dtnext.in",
+   "how": "One PTI article carried by DT Next, found through web search",
+   "items": [
+    {
+     "t": "Lok Sabha adjourned for day amid Opposition protest over tribal rights issue",
+     "u": "https://www.dtnext.in/news/national/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue",
+     "sid": "parliament-session"
+    }
+   ]
+  },
+  {
+   "n": "DD India",
+   "c": "India",
+   "u": "https://ddindia.co.in",
+   "how": "One article, found through web search",
+   "items": [
+    {
+     "t": "Winter Session: Lok Sabha and Rajya Sabha adjourned till 2 pm",
+     "u": "https://ddindia.co.in/2026/12/winter-session-lok-sabha-rajya-sabha-adjourned-till-2-pm/",
+     "sid": "parliament-session"
+    }
+   ]
+  },
+  {
+   "n": "The Kyiv Independent",
+   "c": "Ukraine",
+   "u": "https://kyivindependent.com",
+   "how": "One article, found through web search; the front page could not be read",
+   "items": [
+    {
+     "t": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says",
+     "u": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+     "sid": "ukraine-kerch"
+    }
+   ]
+  },
+  {
+   "n": "Sky Sports",
+   "c": "United Kingdom",
+   "u": "https://www.skysports.com",
+   "how": "One match-report article, found through web search",
+   "items": [
+    {
+     "t": "Chelsea 0-2 Aston Villa: “inconsistent” Chelsea once again pay the price for defensive immaturity in home defeat",
+     "u": "https://www.skysports.com/football/news/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+     "sid": "premier-league"
+    }
+   ]
+  },
+  {
+   "n": "cricket.com.au",
+   "c": "Australia",
+   "u": "https://www.cricket.com.au",
+   "how": "One match report, found through web search",
+   "items": [
+    {
+     "t": "Relentless Kiwis storm to famous Test win late on day five",
+     "u": "https://www.cricket.com.au/news/4626772/match-report-australia-v-new-zealand-day-five-second-test-adelaide-oval-stats-highlights-scores-news-renshaw-steve-smith-runs-cameron-green-run-out-phillips-rae-injuries-starc-carey-hamstrings",
+     "sid": "aus-nz-test"
+    }
+   ]
+  },
+  {
+   "n": "CBS News",
+   "c": "United States",
+   "u": "https://www.cbsnews.com",
+   "how": "One article, found through web search",
+   "items": [
+    {
+     "t": "Holiday travel maps and storm latest forecast",
+     "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "sid": "us-storm"
+    }
+   ]
+  },
+  {
+   "n": "ThePrint",
+   "c": "India",
+   "u": "https://theprint.in",
+   "how": "One Reuters wire article carried by ThePrint, found through web search",
+   "items": [
+    {
+     "t": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+     "u": "https://theprint.in/world/six-killed-in-bangladesh-as-supporters-of-former-pm-hasina-clash-with-security-forces/3131513/",
+     "sid": "bangladesh-hasina"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "t": "Ukraine’s strikes on the Kerch Bridge and the holiday ceasefires",
+   "sid": "ukraine-kerch",
+   "o": [
+    {
+     "n": "Al Jazeera",
+     "c": "Qatar"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "c": "Ukraine"
+    }
+   ]
+  },
+  {
+   "t": "Eisenkot’s planned Mar-a-Lago meeting with Trump",
+   "sid": "gaza-eisenkot",
+   "o": [
+    {
+     "n": "Times of Israel",
+     "c": "Israel"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Qatar"
+    }
+   ]
+  },
+  {
+   "t": "The Chinakuri coal-mine blast near Asansol",
+   "sid": "asansol-mine",
+   "o": [
+    {
+     "n": "Business Standard",
+     "c": "India"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Qatar"
+    }
+   ]
+  },
+  {
+   "t": "Parliament’s winter session opens amid opposition protests",
+   "sid": "parliament-session",
+   "o": [
+    {
+     "n": "News On AIR",
+     "c": "India"
+    },
+    {
+     "n": "DT Next",
+     "c": "India"
+    },
+    {
+     "n": "DD India",
+     "c": "India"
+    }
+   ]
+  },
+  {
+   "t": "Ships hit in the Strait of Hormuz",
+   "sid": "iran-hormuz",
+   "o": [
+    {
+     "n": "Al Jazeera",
+     "c": "Qatar"
+    },
+    {
+     "n": "Times of Israel",
+     "c": "Israel"
+    }
+   ]
+  }
+ ]
+}

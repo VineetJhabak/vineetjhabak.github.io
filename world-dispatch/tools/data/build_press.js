@@ -7,6 +7,14 @@ const L = JSON.parse(fs.readFileSync(leadp, 'utf8'));
 
 // outlet-name rules for what this edition cited: [regex, display name, country, note]
 const RULES = [
+  // added 23 Dec 2026
+  [/^TAFS/, 'TAFS', 'Aggregators & others'], [/^IBTimes:/, 'IBTimes', 'United States'], [/^Malaysiakini/, 'Malaysiakini', 'Malaysia'],
+  [/^Reuters via The Spokesman-Review/, 'The Spokesman-Review', 'United States', 'carrying Reuters'], [/^AP via WPXI/, 'WPXI', 'United States', 'carrying AP'],
+  [/^CGTN/, 'CGTN', 'China', 'state-run broadcaster'], [/^AP via KTAR/, 'KTAR', 'United States', 'carrying AP'], [/^Reuters via Dawn/, 'Dawn', 'Pakistan', 'carrying Reuters'],
+  [/^Hindustan Times via KhanList/, 'KhanList', 'Aggregators & others', 'carrying Hindustan Times'], [/^Reuters via Khaleej Times/, 'Khaleej Times', 'United Arab Emirates', 'carrying Reuters'],
+  [/^PTI via ThePrint/, 'ThePrint', 'India', 'carrying PTI'], [/^Daily Jagran/, 'The Daily Jagran', 'India'], [/^NewsMobile/, 'NewsMobile', 'India'], [/^NBC News/, 'NBC News', 'United States'],
+  [/^RTÉ:/, 'RTÉ News', 'Ireland'], [/^The Hawk/, 'The Hawk', 'India'], [/^Boston Globe/, 'The Boston Globe', 'United States'], [/^Africanews/, 'Africanews', 'France', 'Euronews sister channel'],
+  [/^MyNorthwest/, 'MyNorthwest', 'United States'], [/^NASA/, 'NASA', 'Primary sources and official data'],
   // added 22 Dec 2026
   [/^FDD/, 'Foundation for Defense of Democracies', 'United States'], [/^Down To Earth/, 'Down To Earth', 'India'], [/^DT Next/, 'DT Next', 'India', 'carrying PTI'],
   [/^DD India/, 'DD India', 'India'], [/^TimesLIVE/, 'TimesLIVE', 'South Africa', 'carrying Reuters'], [/^ECDC/, 'ECDC', 'Primary sources and official data'],

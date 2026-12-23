@@ -1,0 +1,2264 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T01:43:39Z",
+  "editionLabel": "Vol. I · No. 23 · Wednesday, 23 December 2026",
+  "stampLabel": "Morning edition · compiled Wed 23 Dec 2026, 7:13 am IST · Indian markets as of Tuesday’s 22 Dec close (they reopen at 9:15 am today); AP election counts could not be refreshed for this edition, so it carries no AP vote counts",
+  "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
+  "config": {
+    "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
+  },
+  "ticker": [
+    {
+      "l": "NIFTY",
+      "v": "25,465.20",
+      "c": -0.38
+    },
+    {
+      "l": "SENSEX",
+      "v": "82,831.56",
+      "c": -0.54
+    },
+    {
+      "l": "BANK NIFTY",
+      "v": "62,739.00",
+      "c": -0.27
+    },
+    {
+      "l": "GOLD",
+      "v": "$3,599.50",
+      "c": -0.99
+    },
+    {
+      "l": "CRUDE",
+      "v": "$82.69",
+      "c": 1.1
+    },
+    {
+      "l": "USD/INR",
+      "v": "92.79",
+      "c": 0.47
+    }
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "value": 25465.2,
+        "change_percent": -0.38,
+        "points_change": -97.35,
+        "open": 25570.9,
+        "day_high": 25609.55,
+        "day_low": 25247.85,
+        "previous_close": 25562.55
+      },
+      {
+        "name": "SENSEX",
+        "value": 82831.56,
+        "change_percent": -0.54,
+        "points_change": -446.26,
+        "open": 83191.16,
+        "day_high": 83375.72,
+        "day_low": 82152.71,
+        "previous_close": 83277.82
+      },
+      {
+        "name": "BANK NIFTY",
+        "value": 62739.0,
+        "change_percent": -0.27,
+        "points_change": -167.95,
+        "open": 62877.5,
+        "day_high": 63053.55,
+        "day_low": 61822.9,
+        "previous_close": 62906.95
+      }
+    ],
+    "psychology": {
+      "bull_pct": 33.1,
+      "bear_pct": 66.9,
+      "score": 47.7,
+      "label": "Neutral"
+    },
+    "movers": {
+      "gainers": [
+        {
+          "name": "SJVN",
+          "price": 63.82,
+          "change": 19.98
+        },
+        {
+          "name": "Shipping Corporation of India",
+          "price": 231.2,
+          "change": 12.06
+        },
+        {
+          "name": "Laurus Labs",
+          "price": 2860,
+          "change": 6.3
+        },
+        {
+          "name": "L&T Technology Services",
+          "price": 4719,
+          "change": 4.67
+        },
+        {
+          "name": "Redington",
+          "price": 320,
+          "change": 4.35
+        }
+      ],
+      "losers": [
+        {
+          "name": "Capri Global Capital",
+          "price": 210,
+          "change": -11.89
+        },
+        {
+          "name": "Cupid",
+          "price": 403.8,
+          "change": -6.46
+        },
+        {
+          "name": "Anupam Rasayan India",
+          "price": 1349.9,
+          "change": -6.3
+        },
+        {
+          "name": "BLS International Services",
+          "price": 276,
+          "change": -6.26
+        },
+        {
+          "name": "Welspun Living",
+          "price": 261.5,
+          "change": -5.03
+        }
+      ]
+    },
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "per ounce",
+        "prefix": "$",
+        "price": 3599.5,
+        "change": -0.99
+      },
+      {
+        "name": "Silver",
+        "unit": "per ounce",
+        "prefix": "$",
+        "price": 41.23,
+        "change": -2.44
+      },
+      {
+        "name": "Crude oil",
+        "unit": "per barrel",
+        "prefix": "$",
+        "price": 82.69,
+        "change": 1.1
+      },
+      {
+        "name": "Natural gas",
+        "unit": "per MMBtu",
+        "prefix": "$",
+        "price": 3.59,
+        "change": 2.78
+      },
+      {
+        "name": "Copper",
+        "unit": "per lb",
+        "prefix": "$",
+        "price": 5.44,
+        "change": -1.11
+      },
+      {
+        "name": "USD/INR",
+        "unit": "rupees per dollar",
+        "prefix": "₹",
+        "price": 92.79,
+        "change": 0.47
+      }
+    ],
+    "note": "Source: InvestSights data feed, Tuesday 22 December close, read Wednesday 23 December before the Indian market opened. Movers are from the Nifty 500. The feed’s previous-close figure for the Sensex differs from the one reported in yesterday’s edition. Commodity readings are that feed’s and can differ from official settlements. Descriptive data, not investment advice."
+  },
+  "scoreboard": {
+    "leagues": [
+      {
+        "name": "Cricket",
+        "lines": [
+          {
+            "head": "India v Sri Lanka, 1st T20I, Rajkot",
+            "sub": "India won by 5 wickets (Tue 22 Dec) · Sri Lanka 168-8, India 169-5 in 16.3 overs · Axar Patel 4-26 (career best), Abhishek Sharma 48 off 19, Ishan Kishan 41; Kamindu Mendis 58 off 26 · India lead the three-match series 1-0; 2nd T20I at Cuttack on Thu 24 Dec"
+          },
+          {
+            "head": "South Africa women v India women, 3rd ODI, Bloemfontein",
+            "sub": "India won by 154 runs (Tue 22 Dec) · India 378-5 (Mandhana 137, Shafali Verma 131), South Africa 224 all out · India won the series 3-0; Shafali Verma was player of the match and the series"
+          },
+          {
+            "head": "Australia v New Zealand, 2nd Test, Adelaide",
+            "sub": "New Zealand won by 77 runs on day 5 (Mon 21 Dec) · New Zealand 384 and 329-8, Australia 363 and 273 (target 351) · New Zealand lead the series; 3rd Test at the MCG, 26–30 Dec, first ball 5:00 am IST on 26 Dec"
+          }
+        ]
+      },
+      {
+        "name": "Premier League",
+        "rows": [
+          {
+            "a": "Chelsea",
+            "as": 0,
+            "b": "Aston Villa",
+            "bs": 2,
+            "meta": "Full time · Mon 21 Dec · Alysson scored both; Villa’s Joao Gomes sent off, 55’"
+          },
+          {
+            "a": "Arsenal",
+            "as": 3,
+            "b": "Manchester United",
+            "bs": 2,
+            "meta": "Full time · Sun 20 Dec · 2-1 at half-time"
+          },
+          {
+            "a": "Brighton",
+            "as": 4,
+            "b": "Ipswich Town",
+            "bs": 0,
+            "meta": "Full time · Sun 20 Dec"
+          },
+          {
+            "a": "Nottingham Forest",
+            "as": 2,
+            "b": "Everton",
+            "bs": 1,
+            "meta": "Full time · Sun 20 Dec"
+          },
+          {
+            "a": "Sunderland",
+            "as": 2,
+            "b": "Crystal Palace",
+            "bs": 2,
+            "meta": "Full time · Sun 20 Dec"
+          },
+          {
+            "a": "Liverpool",
+            "as": 2,
+            "b": "Tottenham Hotspur",
+            "bs": 1,
+            "meta": "Full time · Sat 19 Dec"
+          },
+          {
+            "a": "Manchester City",
+            "as": 2,
+            "b": "Hull City",
+            "bs": 1,
+            "meta": "Full time · Sat 19 Dec"
+          }
+        ],
+        "lines": [
+          {
+            "head": "Table",
+            "sub": "Arsenal are six points ahead of second-placed Manchester City after 16 games, per Sports Mole’s Sunday report; Chelsea will be 10th on Christmas Day after a seventh league defeat, per Sky Sports"
+          },
+          {
+            "head": "Also Sat 19 Dec",
+            "sub": "Leeds 3-0 Fulham · Brentford 1-4 Newcastle · Bournemouth 1-1 Coventry"
+          },
+          {
+            "head": "Latest",
+            "sub": "I found no Premier League results newer than Chelsea 0-2 Aston Villa on Mon 21 Dec"
+          }
+        ]
+      }
+    ],
+    "note": "Football lists the home side first. Scores come from web sources and may be revised. All times IST unless marked. The sports data feed was not available for this edition, so only results I could confirm from match reports are listed; I found no NBA, NFL, La Liga, Serie A or Bundesliga results I could confirm."
+  },
+  "stories": [
+    {
+      "id": "iran-hormuz",
+      "section": "world",
+      "front": true,
+      "rank": 1,
+      "at": "2026-12-23",
+      "art": "strait",
+      "geo": {
+        "place": "Strait of Hormuz",
+        "lat": 26.57,
+        "lon": 56.25
+      },
+      "alt": "Illustration of a narrow sea strait with ships, one of them smoking.",
+      "kicker": "World · Iran war",
+      "headline": "Iran’s Guards say they hit a US Patriot site in Kuwait and that five tankers struck mines near Hormuz; Kuwait reports attacks, but the claims are unconfirmed",
+      "dek": "Kuwait says its air defences met missile and drone attacks early Tuesday and reports no damage; UKMTO and US Central Command have not confirmed Iran’s mine claims.",
+      "body": "Iran’s Revolutionary Guards say they fired missiles at a US Patriot air-defence system at Ali Al Salem Air Base in Kuwait early on Tuesday, in retaliation for what they called an airspace violation and a failed US attack near Jask in southern Iran. Kuwait’s military said its air defences were confronting hostile missile and drone attacks, blamed no one and reported no damage or casualties, Al Jazeera reports.\n\nIran’s navies separately say five tankers hit mines on Tuesday, with another fire reported early Wednesday; neither UKMTO nor Central Command had confirmed any of it. A drone strike south of Baghdad killed four fighters, three of them Iranian, and Iran’s security chief vowed “painful revenge”. Trump, after meeting Israel’s prime minister, said he is “not looking for anything immediate” on Iran.",
+      "when": "Mon 21 – Wed 23 Dec, Gulf region",
+      "why": "Attacks on a Gulf host of US forces, and mine claims in the strait, test whether the blockade standoff widens before any talks begin.",
+      "keyPoints": [
+        "The Guards say they fired surface-to-surface missiles at a Patriot system at Ali Al Salem; Kuwait says it faced missile and drone attacks, with no damage or casualties reported.",
+        "Iran says five tankers hit mines on Tuesday and a sixth caught fire early Wednesday; UKMTO and Central Command had not confirmed this, and no vessels were named.",
+        "A drone strike south of Baghdad killed four fighters, three of them Iranian; Iraq has ordered an investigation and Iran’s security chief promised “painful revenge”.",
+        "After meeting Israel’s Gadi Eisenkot, Trump said he is “not looking for anything immediate” on Iran and will decide his next step in January.",
+        "The latest Central Command blockade count I found is still Sunday’s: 174 vessels redirected and seven disabled."
+      ],
+      "numbers": [
+        {
+          "v": "5",
+          "l": "tankers Iran says hit mines on Tuesday (unconfirmed)"
+        },
+        {
+          "v": "4th",
+          "l": "attack on Kuwait since mid-November, by Al Jazeera’s count"
+        },
+        {
+          "v": "4",
+          "l": "fighters killed in the drone strike south of Baghdad, three of them Iranian"
+        },
+        {
+          "v": "174",
+          "l": "vessels redirected under the US blockade, per Central Command as of Sunday"
+        }
+      ],
+      "developing": true,
+      "short": "Kuwait attack claimed; mine claims",
+      "know": [
+        "Kuwait says its air defences faced hostile missile and drone attacks early Tuesday; it reported no damage or casualties.",
+        "The Guards say they hit a Patriot system at Ali Al Salem; I found no US statement on the attack.",
+        "Four fighters, three of them Iranian, died in a drone strike south of Baghdad; Iraq has ordered a probe."
+      ],
+      "unknown": [
+        "Who fired in Kuwait, and whether the Guards’ claim of hitting a Patriot system is accurate.",
+        "Whether any of the tankers Iran says hit mines were actually struck; the vessels were not named.",
+        "Who carried out the Iraq strike; reports differ and the US has declined to comment."
+      ],
+      "next": [
+        {
+          "d": "Jan",
+          "t": "Trump says he will decide his next step on Iran"
+        },
+        {
+          "d": "1 Jan",
+          "t": "Iran’s announced Hormuz ban on ships calling at Israeli ports would start, per its Gulf Strait Authority"
+        },
+        {
+          "d": "3 Jan",
+          "t": "A new US Congress convenes; Democrats say they will take up the war"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Tuesday’s tanker claims vs confirmation (reports I read)",
+          "max": 6,
+          "items": [
+            {
+              "l": "Tankers Iran says hit mines (22 Dec)",
+              "v": 5,
+              "t": "5"
+            },
+            {
+              "l": "Confirmed by UKMTO or Central Command",
+              "v": 0,
+              "t": "0"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Iran war",
+        "Hormuz",
+        "Kuwait",
+        "Shipping"
+      ],
+      "related": [
+        "gaza-eisenkot",
+        "ndaa-fails",
+        "cuba-us"
+      ],
+      "full": [
+        "Iran’s Revolutionary Guards say they struck a US missile-defence site in Kuwait, and Iran’s military says more tankers have hit mines near the Strait of Hormuz. None of this is independently confirmed. This account rests on Al Jazeera’s reports of 22 December, a Gulf News piece on maritime security, Axios’s report of Trump’s remarks and two accounts of Iranian navy statements.",
+        "## The Kuwait claim",
+        "- The Guards say they fired surface-to-surface missiles at a US Patriot missile-defence system at Ali Al Salem Air Base. They call it retaliation for an airspace violation and for a failed US attack on positions at Jask in southern Iran. Their spokesman, Hossein Mohebbi, said hours earlier that Iran would “soon” break the US blockade of its ports.",
+        "- Kuwait’s military said early on Tuesday that its air defences were confronting hostile missile and drone attacks, and said any explosions were interceptions. The state news agency reported sirens nationwide. Kuwait did not say who was behind the attack and reported no damage or casualties.",
+        "- Al Jazeera counts it as the fourth attack on Kuwait since mid-November. Late last month two Italian technicians died in a drone attack on a Kuwaiti military site; Rome and Kuwait blamed Iran and Tehran denied involvement.",
+        "## Tankers and mines",
+        "- On Tuesday the Guards’ navy and Iran’s regular navy issued separate statements saying five more tankers hit mines in and around the strait and caught fire. They named no vessels; one statement said a tanker with its radar off entered a restricted zone on the eastern side. Iran’s navy later said another tanker caught fire east of the strait early on Wednesday, again with no vessel details or casualty figures.",
+        "- The UK Maritime Trade Operations office and US Central Command had not confirmed any of this in the accounts I read. A multinational maritime information centre said on 20 December that it had found no confirmed attacks in the Gulf or the strait over the previous 72 hours, and Central Command has said the main routes are clear of mines; those assessments pre-date Tuesday’s claims.",
+        "- Traffic is thin. The UK agency put crossings from 10 to 16 December about 80% below pre-war levels. Crude oil closed Tuesday at $82.69 a barrel, up 1.1%, in InvestSights’ feed.",
+        "## Iraq and Washington",
+        "- A drone strike on a highway south of Baghdad killed four fighters, three of them Iranian nationals. Iraq condemned it and ordered an investigation. Iran’s security chief, Mohsen Rezaei, promised “painful revenge” for what he called hasty assassinations. Yesterday’s reports said Kataib Hezbollah claimed the dead and that Axios had reported a US strike; Central Command and the Pentagon declined to comment, and I found no confirmation of who fired.",
+        "- After about two hours with Israel’s prime minister, Trump told reporters he was “not looking for anything immediate” on Iran and that he would decide his next move in January. He also claimed Iran has about a week of oil left; that is his claim and I could not verify it.",
+        "- Separately, the State Department said late on Monday that it had approved a $12bn sale to Saudi Arabia of ballistic-missile warning satellites, ground stations and related equipment. Congress has 30 days to raise objections.",
+        "## What is not known",
+        "Who fired in Kuwait, whether any tanker was actually mined, and whether the US struck Jask as the Guards allege."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+          "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+        },
+        {
+          "name": "Al Jazeera: Iran war live, 22 December",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+        },
+        {
+          "name": "Gulf News: IRGC harassment ‘persists’ in Hormuz, shipping remains subdued",
+          "url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651"
+        },
+        {
+          "name": "GSM Global News: Iran’s military says five more tankers hit mines",
+          "url": "https://gsmglobalnews.com/article/d20261222-hormuz5tankers1.html"
+        },
+        {
+          "name": "TAFS: Third tanker catches fire east of the Strait of Hormuz",
+          "url": "https://tafs.uz/en/2026/12/23/third-tanker-catches-fire-after-striking-a-mine-east-of-the-strait-of-hormuz"
+        },
+        {
+          "name": "Axios: Trump says there’s ‘no immediate plan’ on Iran after meeting Eisenkot",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+        },
+        {
+          "name": "Al Jazeera: US approves $12bn ballistic warning system sale to Saudi Arabia",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia"
+        },
+        {
+          "name": "InvestSights market data (crude oil, Tuesday close)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "gaza-eisenkot",
+      "section": "world",
+      "front": true,
+      "rank": 2,
+      "at": "2026-12-23",
+      "art": "olive",
+      "geo": {
+        "place": "Mar-a-Lago, Florida",
+        "lat": 26.677,
+        "lon": -80.037
+      },
+      "alt": "Illustration of an olive branch.",
+      "kicker": "World · Israel and Gaza",
+      "headline": "Trump says there is “no immediate plan” for new strikes on Iran after two hours with Eisenkot, while Israel’s new government says troops will stay in Gaza",
+      "dek": "No agreement was reported from the first Trump–Eisenkot meeting; Gaza’s health ministry counts 1,808 killed since last October’s ceasefire and few aid trucks are getting in.",
+      "body": "Donald Trump said after a two-hour meeting at Mar-a-Lago with Israel’s new prime minister, Gadi Eisenkot, that he is not looking for anything immediate on Iran and will decide his next move in January, Axios reports. It reports no agreement or joint decision. Eisenkot, who denies Benjamin Netanyahu’s claim that his government cancelled a planned strike, does not see an imminent Iranian threat that would justify new strikes, per Axios.\n\nOn Gaza, Al Jazeera reports that Eisenkot told border-town mayors troops would stay “a very long time”, and Defence Minister Avigdor Lieberman told Board of Peace envoys that Hamas must disarm within three months. Gaza’s health ministry counts 1,808 Palestinians killed since the October 2025 ceasefire; UN figures show 290 of 4,200 expected aid trucks entered in the week before 18 December.",
+      "when": "Tue 22 Dec, Palm Beach · Gaza figures to 21 Dec",
+      "why": "The meeting shapes whether the US and Israel strike Iran again, and Israel’s Gaza plans decide whether the ceasefire’s second phase can move.",
+      "keyPoints": [
+        "Trump said after the meeting that he is “not looking for anything immediate” on Iran and will decide his next step in January, per Axios.",
+        "Axios reports no agreement or joint decision; Eisenkot denies Netanyahu’s claim that his government cancelled a planned strike on Iran.",
+        "Gaza’s health ministry counts 1,808 Palestinians killed since the October 2025 ceasefire, and 74,947 since October 2023.",
+        "Eisenkot told border mayors troops would stay in Gaza “a very long time”; Lieberman gave Hamas three months to disarm.",
+        "UN figures show 290 of 4,200 expected aid trucks entered Gaza in the week before 18 December; COGAT says it has facilitated large-scale deliveries."
+      ],
+      "numbers": [
+        {
+          "v": "2 hrs",
+          "l": "length of the Trump–Eisenkot meeting, per Axios"
+        },
+        {
+          "v": "1,808",
+          "l": "Palestinians killed in Gaza since the October 2025 ceasefire, per its health ministry"
+        },
+        {
+          "v": "290 of 4,200",
+          "l": "expected aid trucks that entered Gaza in the week before 18 Dec, per UN figures"
+        },
+        {
+          "v": "3 months",
+          "l": "time Israel’s defence minister gave Hamas to disarm, per Al Jazeera"
+        }
+      ],
+      "know": [
+        "Trump and Eisenkot met for about two hours at Mar-a-Lago; Trump says there is no immediate plan on Iran.",
+        "Gaza’s health ministry counts 1,808 killed since the ceasefire began in October 2025.",
+        "Israel’s defence minister has set Hamas a three-month disarmament deadline, per Al Jazeera."
+      ],
+      "unknown": [
+        "What, if anything, the two leaders agreed on Gaza, Lebanon, Syria or Saudi normalisation; no agreement was reported.",
+        "Whether Israel is preparing a new Gaza offensive; Channel 12 reports plans, per Al Jazeera, and I found no official confirmation."
+      ],
+      "next": [
+        {
+          "d": "Jan",
+          "t": "Trump says he will decide on Iran; Egypt-run training for about 400 Gaza police is due to start, per the Board of Peace"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "Aid trucks, week before 18 Dec (UN figures)",
+          "max": 4200,
+          "items": [
+            {
+              "l": "Expected",
+              "v": 4200,
+              "t": "4,200"
+            },
+            {
+              "l": "Entered",
+              "v": 290,
+              "t": "290"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Israel",
+        "Gaza",
+        "Iran",
+        "Trump"
+      ],
+      "related": [
+        "iran-hormuz",
+        "lebanon-unifil"
+      ],
+      "full": [
+        "Israel’s new prime minister has met Donald Trump for the first time, and the one thing made clear afterwards is that nothing on Iran is imminent. This account rests on Axios’s report of the meeting, a Particle summary of other coverage and Al Jazeera’s weekly Gaza report of 22 December.",
+        "## The meeting",
+        "- Trump spoke to reporters after about two hours with Eisenkot at Mar-a-Lago. He said the US is “not looking for anything immediate” on Iran and that his next move would come in January if Iran does not “virtually surrender”. He also said Iran has about a week of oil left; that is his claim and I could not verify it.",
+        "- On Netanyahu’s claim that Israel had planned a unilateral strike on Iran, Trump said he did not think Netanyahu would have done that. Eisenkot, per Axios, denies that his government cancelled any such plan and does not see an imminent Iranian threat that would justify new strikes.",
+        "- Particle’s summary says White House sources said the talks also covered Trump’s 20-point Gaza plan and stability in the West Bank. Before the meeting, IBTimes, citing Axios, said Trump wanted to speed up the stalled second phase of the Gaza plan, restart US-brokered talks with Lebanon and Syria and encourage Saudi–Israeli normalisation. None of that was reported as agreed.",
+        "## Gaza this week",
+        "- Gaza’s health ministry says 1,808 Palestinians have been killed since the October 2025 ceasefire and 74,947 since October 2023, as of the morning of 21 December. Al Jazeera lists Israeli strikes on 18, 19, 20 and 21 December, including 11 deaths on 19 December. The army said it was targeting Hamas operatives or suspects who crossed the so-called Yellow Line.",
+        "- A fourth infant died of hypothermia on Sunday, and the Gaza Media Office counts 18 weather-related deaths this winter. UN figures show 290 of 4,200 expected aid trucks entered in the week before 18 December. Six aid groups told Reuters the new government has not eased restrictions; COGAT says it has facilitated large-scale deliveries.",
+        "## What Israel’s government says",
+        "- Eisenkot told border-town mayors that troops would stay in Gaza “a very long time”, with a buffer zone of 1 to 1.5 km and an 18-month goal of destroying Hamas’s capabilities, per Al Jazeera. Defence Minister Avigdor Lieberman told Board of Peace envoy Nickolay Mladenov and Tony Blair that Hamas must disarm within three months or Israel would act by “all means at its disposal”.",
+        "- Israel’s Channel 12 reports that plans for another campaign, possibly retaking Gaza City, are being prepared. I found no official confirmation. The Board of Peace announced a training deal with Egypt for about 400 Gaza police, starting in January.",
+        "## What is not known",
+        "What the leaders agreed on Gaza, Lebanon and Syria; no agreement was reported."
+      ],
+      "sources": [
+        {
+          "name": "Axios: Trump says there’s ‘no immediate plan’ on Iran after meeting Eisenkot",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+        },
+        {
+          "name": "Particle: Trump meets Eisenkot at Mar-a-Lago, no immediate military plan",
+          "url": "https://particle.news/story/trump-meets-eisenkot-at-maralago-to-discuss-iran-no-immediate-military-plan"
+        },
+        {
+          "name": "IBTimes: Eisenkot could help advance regional de-escalation in upcoming meeting with Trump",
+          "url": "https://www.ibtimes.com/eisenkot-trump-meeting-gaza-lebanon-syria-iran-3811101"
+        },
+        {
+          "name": "Al Jazeera: Palestine Weekly, new Israeli government talks change, attacks continue",
+          "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks"
+        }
+      ]
+    },
+    {
+      "id": "malaysia-anwar",
+      "section": "world",
+      "front": true,
+      "rank": 3,
+      "at": "2026-12-22",
+      "art": "ballot",
+      "geo": {
+        "place": "Kuala Lumpur",
+        "lat": 3.14,
+        "lon": 101.69
+      },
+      "alt": "Illustration of a ballot box.",
+      "kicker": "World · Malaysia",
+      "headline": "Anwar names a new finance minister and takes the home portfolio as UMNO rejects all cabinet posts; his side says it still holds 126 of 218 seats",
+      "dek": "A day after Barisan Nasional withdrew, UMNO’s choice for deputy prime minister skipped the swearing-in, and the ringgit fell to its weakest in over a year after the announcement.",
+      "body": "A new finance minister, Treasury chief Johan Mahmood Merican, was sworn in on Tuesday and Prime Minister Anwar Ibrahim took the home affairs portfolio himself, after the Barisan Nasional (BN) bloc led by UMNO withdrew its support on Monday. Mohamed Khaled Nordin, whom Anwar named deputy prime minister, did not attend the ceremony; Malaysiakini says UMNO unanimously rejected all cabinet posts, and the palace and prime minister’s office have said nothing on what comes next.\n\nCommunications Minister Fahmi Fadzil said the government still holds 126 of Parliament’s 218 seats, 14 above a simple majority, after BN’s 30 seats left. UMNO wants Parliament dissolved and an election. Reuters said the ringgit fell to its lowest in over a year after BN’s announcement.",
+      "when": "Mon 21 – Tue 22 Dec, Kuala Lumpur",
+      "why": "Anwar’s majority now rests on smaller parties, which raises the odds of an early election and puts promised constitutional reforms in doubt.",
+      "keyPoints": [
+        "Johan Mahmood Merican was sworn in as finance minister and Amirudin Shari as a minister on Tuesday; Anwar moved to the Home Ministry.",
+        "Khaled Nordin, named deputy prime minister, did not attend; UMNO unanimously rejected all cabinet posts, per Malaysiakini, and there is no official word on what happens next.",
+        "Fahmi Fadzil says the government has 126 of 218 seats, 14 above the 112 needed, after BN’s 30 seats left; I could not check the count independently.",
+        "Without BN, Anwar lacks the two-thirds majority needed for constitutional amendments; UMNO wants Parliament dissolved and an election.",
+        "The ringgit fell to 4.194 per US dollar, its lowest in over a year, Reuters reported after BN’s announcement."
+      ],
+      "numbers": [
+        {
+          "v": "126 / 218",
+          "l": "seats the government says it still holds, per Fahmi Fadzil"
+        },
+        {
+          "v": "30",
+          "l": "BN seats withdrawn from the government"
+        },
+        {
+          "v": "112",
+          "l": "seats needed for a simple majority"
+        },
+        {
+          "v": "4.194",
+          "l": "ringgit per US dollar, its weakest in over a year, per Reuters"
+        }
+      ],
+      "developing": true,
+      "short": "UMNO rejects posts; majority claimed",
+      "know": [
+        "BN announced on 21 December that it had lost confidence in Anwar and that its ministers would resign.",
+        "A new finance minister was sworn in and Anwar took the home portfolio on Tuesday.",
+        "The government says it holds 126 of 218 seats, 14 above a simple majority."
+      ],
+      "unknown": [
+        "Whether Khaled Nordin will accept the deputy prime minister’s post; there is no official word from the palace or prime minister’s office.",
+        "Whether the 126-seat count holds; it is the government’s own figure, and UMNO’s demand for a dissolution stands."
+      ],
+      "next": [
+        {
+          "d": "By Feb 2028",
+          "t": "The next general election must be held; UMNO wants it sooner"
+        }
+      ],
+      "tags": [
+        "Malaysia",
+        "Anwar Ibrahim",
+        "UMNO",
+        "Coalition politics"
+      ],
+      "related": [],
+      "full": [
+        "Malaysia’s ruling coalition has lost its largest partner, and the first day of the reshuffle showed how unsettled things remain. This account rests on Malay Mail’s reports of 21 and 22 December, Malaysiakini’s report of the swearing-in and Reuters’ wire story.",
+        "## What happened",
+        "- On Monday BN chairman Ahmad Zahid Hamidi said UMNO and BN had lost confidence in Anwar and withdrew from the unity government. He said Anwar had approached an unnamed senior UMNO figure about advising the King to make him deputy prime minister in Zahid’s place, which Zahid called irresponsible and a breach of the 2022 BN–Pakatan Harapan agreement. UMNO wants Parliament dissolved and a general election.",
+        "- Anwar said the King had consented to Mohamed Khaled Nordin, UMNO’s vice-president and the outgoing defence minister, as the new deputy prime minister, and that he would give up the finance portfolio and take home affairs.",
+        "## Tuesday’s swearing-in",
+        "- At Istana Negara, Johan Mahmood Merican, the Treasury secretary-general, was sworn in as a minister and also as a senator, and Selangor chief minister Amirudin Shari was sworn in as a minister in the prime minister’s department, Malaysiakini reports.",
+        "- Khaled did not attend. Malaysiakini says UMNO unanimously rejected all cabinet appointments after its supreme council met; an unnamed aide said Khaled was at the Defence Ministry settling matters. There was no official word from the palace or the prime minister’s office on what happens next.",
+        "## The numbers",
+        "- Communications Minister Fahmi Fadzil told a PKR leadership meeting that the government still has the support of 126 of 218 MPs even without BN’s 30 seats, 14 above the 112 needed for a simple majority. That is the government’s own figure.",
+        "- Reuters noted that without BN, Anwar loses the two-thirds majority needed for constitutional amendments, though 13 opposition and independent lawmakers had pledged earlier to back him until the end of the term. The next election must be held by February 2028. The ringgit fell to 4.194 per dollar, its lowest in over a year.",
+        "## What is not known",
+        "Whether Khaled will take the oath, whether some BN ministers will stay on despite the party’s order, and whether the King will be asked to dissolve Parliament."
+      ],
+      "sources": [
+        {
+          "name": "Malay Mail: BN pulls plug on Anwar’s unity government",
+          "url": "https://malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946"
+        },
+        {
+          "name": "Malay Mail: Anwar tells ministers to carry on with duties after BN pullout, says Fahmi",
+          "url": "https://malaymail.com/news/malaysia/2026/12/22/anwar-tells-ministers-to-carry-on-with-duties-after-bn-pullout-says-fahmi/248140"
+        },
+        {
+          "name": "Malaysiakini: Khaled absent from DPM swearing-in; new finance minister sworn in as senator",
+          "url": "https://www.malaysiakini.com/news/916972-khaled-absent-from-dpm-swearing-in-ceremony-new-finance-minister-sworn-in-as-senator"
+        },
+        {
+          "name": "Reuters via The Spokesman-Review: Malaysia’s Barisan Nasional coalition withdraws support for PM",
+          "url": "https://www.spokesman.com/stories/2026/dec/20/malaysias-barisan-nasional-coalition-withdraws-sup/"
+        }
+      ]
+    },
+    {
+      "id": "chip-controls",
+      "section": "business",
+      "front": true,
+      "rank": 4,
+      "at": "2026-12-22",
+      "art": "chip",
+      "geo": {
+        "place": "Washington",
+        "lat": 38.9,
+        "lon": -77.04
+      },
+      "alt": "Illustration of a computer chip.",
+      "kicker": "Business · AI chips",
+      "headline": "Congress passes sweeping AI-chip export curbs 331–0 after the Nvidia smuggling probes; China threatens countermeasures and Trump has not said whether he will sign",
+      "dek": "The package bars licences for the most advanced chips to companies in China and requires tracking of chips shipped abroad; Beijing says it will respond if Washington persists.",
+      "body": "The US House passed the Export Controls Modernization Act 331–0 on Monday, a day after the Senate approved it unanimously, ABC News reports. The package would stop Commerce licensing the most advanced “restricted” chips, such as Nvidia’s Blackwell, to companies in China, require tracking of advanced AI chips shipped abroad, and target Chinese firms that rent US chips through cloud providers. It now goes to President Trump, and the White House has not said whether he will sign it.\n\nChina’s Foreign Ministry opposed it on Monday, and its Commerce Ministry said on Tuesday it would take countermeasures if Washington persists, CGTN reports. The votes follow a Senate hearing at which Commerce Secretary Howard Lutnick was criticised over export enforcement.",
+      "when": "Sun 20 – Tue 22 Dec, Washington and Beijing",
+      "why": "The law would reshape which AI chips can reach Chinese buyers, and Beijing’s response could widen the US–China technology dispute.",
+      "keyPoints": [
+        "The House voted 331–0 on Monday; the Senate passed the same package unanimously early on Sunday, 20 December.",
+        "A “restricted” tier, including Nvidia’s Blackwell chips, could not be licensed to companies in China; older H200 chips are “covered” and could be licensed with 15 days’ notice to Congress.",
+        "It requires tracking of advanced AI chips shipped abroad and targets Chinese firms renting advanced US chips through cloud providers.",
+        "China’s Commerce Ministry said on Tuesday it would respond with countermeasures if the US insists on its course.",
+        "The White House did not say whether Trump will sign; he told ABC earlier this month his team was “studying” chip export controls."
+      ],
+      "numbers": [
+        {
+          "v": "331–0",
+          "l": "House vote on Monday 21 December; 101 members did not vote"
+        },
+        {
+          "v": "2",
+          "l": "chip tiers: “restricted” (such as Blackwell) and “covered” (such as H200)"
+        },
+        {
+          "v": "15 days",
+          "l": "notice to Congress before covered chips could be licensed to China"
+        },
+        {
+          "v": "3",
+          "l": "bills in the package: Chip Security, AI OVERWATCH and MATCH Acts"
+        }
+      ],
+      "tags": [
+        "AI chips",
+        "Export controls",
+        "China",
+        "Nvidia"
+      ],
+      "related": [
+        "explain-chips",
+        "ndaa-fails"
+      ],
+      "full": [
+        "Congress has sent President Trump a package that would tighten the rules on exporting advanced AI chips. This account rests on ABC News’s report of the House vote, an AP report on the Senate vote and CGTN’s report of China’s response.",
+        "## What the package does",
+        "- It combines three bills: the Chip Security Act, sponsored by Senator Tom Cotton; the AI OVERWATCH Act, from Senators Elizabeth Warren and Jim Banks; and the MATCH Act, which would have federal agencies work with allies to keep chipmaking equipment from countries of concern. Lawmakers first tried to attach them to the defence bill, which stalled.",
+        "- It creates two tiers. “Restricted” chips, such as Nvidia’s Blackwell, could not be licensed to companies in China. “Covered” chips, such as the older H200, could be licensed with 15 days’ notice to Congress. ABC says that, unlike the failed defence-bill text, it could allow some sales to Chinese companies outside China.",
+        "- It also requires tracking of advanced AI chips shipped abroad and targets Chinese firms that rent advanced US chips through cloud providers, and it calls for identifying foreign actors that copy American AI models at scale.",
+        "## The politics",
+        "- The Senate passed it unanimously in an overnight session on Sunday; the House followed 331–0 on Monday with 166 Republicans and 165 Democrats voting. It follows a Senate Banking hearing at which Lutnick drew criticism over enforcement. Senator John Kennedy said the controls are not being enforced. Commerce blacklisted Singapore-based Megaspeed last month over allegedly diverting Nvidia chips to China, and a wider congressional inquiry is looking at how the administration handled exports.",
+        "- The White House did not say whether Trump will sign. Earlier this month he told ABC News the White House was “studying” chip export controls.",
+        "## China’s response",
+        "- Foreign Ministry spokesman Guo Jiakun said on Monday that China firmly opposes the US misusing export controls and urged it to stop politicising trade. On Tuesday a Commerce Ministry spokesperson said the legislation stretches national security and threatens global supply chains, and that China would take countermeasures if the US persists, per CGTN, which is state-run.",
+        "## What is not known",
+        "Whether Trump will sign it, how Commerce would draw the line between tiers, and what form any Chinese countermeasures would take."
+      ],
+      "sources": [
+        {
+          "name": "ABC News (US): House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        },
+        {
+          "name": "AP via WPXI: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://www.wpxi.com/news/business/congress-rushes/CMQKKBOUDA2GRDY3FDPW526X6Y/"
+        },
+        {
+          "name": "CGTN: US Congress passes chip export control legislation",
+          "url": "https://news.cgtn.com/news/2026-12-22/US-Congress-passes-chip-export-control-legislation-1T53qCAdQxq/p.html"
+        }
+      ]
+    },
+    {
+      "id": "un-secretary-general",
+      "section": "world",
+      "front": true,
+      "rank": 5,
+      "at": "2026-12-21",
+      "art": "globe",
+      "geo": {
+        "place": "United Nations, New York",
+        "lat": 40.749,
+        "lon": -73.968
+      },
+      "alt": "Illustration of a globe.",
+      "kicker": "World · United Nations",
+      "headline": "UN Security Council recommends Catherine Pollard as caretaker secretary-general for January and February after failing to agree on a successor to Guterres",
+      "dek": "It is the first time since 1961 that the Council has not chosen a new chief by the end of the incumbent’s term; the General Assembly must still approve the stopgap.",
+      "body": "The UN Security Council on Monday recommended Catherine Pollard, a 66-year-old Guyanese UN management official, as caretaker secretary-general from 1 January to 28 February, after 11 votes since July failed to produce a successor to António Guterres, whose term ends on 31 December, according to UN News and AP. The resolution also bars her from being considered for the permanent post.\n\nNone of the seven candidates won the backing of all five permanent members, each of which holds a veto. Costa Rica’s Rebeca Grynspan topped most straw polls and the UAE’s Lana Nusseibeh came second. The 193-member General Assembly must still approve the arrangement. A caretaker would run day-to-day administration but would not be expected to make appointments or launch diplomatic initiatives.",
+      "when": "Mon 21 Dec, New York",
+      "why": "The UN will enter 2027 without an elected leader at a time of wars in Ukraine, Gaza and the Gulf, and with limits on what a caretaker can do.",
+      "keyPoints": [
+        "The Council recommended Catherine Pollard, 66, an under-secretary-general for management, as caretaker from 1 January to 28 February 2027, per UN News.",
+        "The resolution bars her from being considered for the permanent post; the General Assembly’s 193 members must approve the arrangement.",
+        "After 11 votes since July, none of seven candidates won all five veto-holding members; Latin America’s turn by tradition, and Grynspan topped most polls.",
+        "A caretaker would run day-to-day administration but would not be expected to make appointments or take diplomatic initiatives, AP reports.",
+        "Panama’s ambassador said the selection process can do nothing but weaken the image of the organisation."
+      ],
+      "numbers": [
+        {
+          "v": "11",
+          "l": "Security Council votes since July without a winner"
+        },
+        {
+          "v": "7",
+          "l": "candidates, none acceptable to all five permanent members"
+        },
+        {
+          "v": "2 months",
+          "l": "caretaker term, 1 January to 28 February 2027"
+        },
+        {
+          "v": "1961",
+          "l": "last time the UN failed to pick a chief by this point, per AP"
+        }
+      ],
+      "tags": [
+        "United Nations",
+        "Secretary-General",
+        "Security Council"
+      ],
+      "related": [
+        "explain-un"
+      ],
+      "full": [
+        "The United Nations will begin 2027 with a caretaker at the top. This account rests on UN News’s report of the Council’s resolution, AP’s report of 18 December and Al Jazeera’s explainer of 19 December.",
+        "## What the Council decided",
+        "- On Monday the Council recommended Catherine Pollard, a Guyanese under-secretary-general for management strategy, policy and compliance who joined the UN in 1989, as caretaker for two months from 1 January. UN News says resolution 2846 also bars her from being considered for the next full appointment. The Council’s December president, Liberia’s ambassador Lewis Brown, announced the decision.",
+        "- The 193-member General Assembly has the authority to make the appointment and must consider the proposal.",
+        "## Why there is a caretaker",
+        "- AP reports that the Council failed in 11 votes starting in July, and that none of the seven candidates won support from all five permanent members, Britain, China, France, Russia and the United States. Four candidates were from Latin America, which is due the post by regional rotation. Rebeca Grynspan topped most polls; Lana Nusseibeh was second in the last one, per AP.",
+        "- Al Jazeera’s account of the last poll said Grynspan had 10 votes but two permanent members voted against her, Nusseibeh had eight in favour with one permanent member against, and Rafael Grossi, the IAEA director general, was third with three permanent members opposed.",
+        "## What a caretaker can do",
+        "- The UN Charter does not address a leadership vacancy. AP says a caretaker would run day-to-day administration without making appointments or taking diplomatic initiatives. Al Jazeera notes that Pollard’s background is in budgets and management rather than peace and security.",
+        "## What is not known",
+        "Whether the five new elected Council members who join in January will change support for any candidate, and whether the caretaker term will be extended beyond February."
+      ],
+      "sources": [
+        {
+          "name": "UN News: Security Council recommends Catherine Pollard as caretaker Secretary-General",
+          "url": "https://news.un.org/en/story/2026/12/1169042"
+        },
+        {
+          "name": "AP via KTAR: UN Security Council agrees to a senior UN official as caretaker",
+          "url": "https://ktar.com/national-news/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader"
+        },
+        {
+          "name": "Al Jazeera: UN set for caretaker leader, here’s what we know",
+          "url": "https://aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know"
+        }
+      ]
+    },
+    {
+      "id": "asansol-mine",
+      "section": "india",
+      "front": true,
+      "rank": 6,
+      "at": "2026-12-22",
+      "art": "ribbon",
+      "geo": {
+        "place": "Kulti, near Asansol",
+        "lat": 23.73,
+        "lon": 86.85
+      },
+      "alt": "Illustration of a mourning ribbon.",
+      "kicker": "India · Chinakuri mine blast",
+      "headline": "Chinakuri mine disaster: tolls differ by source, eight people are arrested and families clash with police as the search enters a tenth day",
+      "dek": "Reuters counts 50 bodies located and 36 recovered; Hindustan Times, citing officials, reports 42 dead and 19 miners unaccounted for; the coal minister told Parliament eight have been arrested.",
+      "body": "Rescuers entered the tenth day on Tuesday at Eastern Coalfields’ Chinakuri No. 3 mine near Asansol, where an explosion on 13 December trapped about 60 workers. Counts differ. Reuters reported on Monday that 50 bodies had been located and 36 recovered, while Hindustan Times, citing officials and the coal minister, reported 42 dead and 19 miners unaccounted for. The company’s list names 58 workers; unions said last week more than 100 were inside.\n\nUnion Coal Minister G Kishan Reddy told the Rajya Sabha that eight people have been arrested. On Monday relatives broke through barriers near the site and clashed with police, Reuters reported. Flooded sections are the main obstacle; authorities have told families there is no chance of finding survivors.",
+      "when": "Sun 13 – Tue 22 Dec, Asansol, West Bengal",
+      "why": "It is among India’s deadliest coal-mine disasters in years, and the arrests and the differing counts raise questions about the contractor, the company’s records and safety checks.",
+      "keyPoints": [
+        "Reuters (21 Dec): 50 bodies located and 36 recovered, six identified by DNA. Hindustan Times (22 Dec): 42 dead, 36 recovered, 17 identified, 19 miners unaccounted for.",
+        "Eastern Coalfields says 58 workers entered on the second shift on 13 December; unions say more than 100 were inside and some contract workers are not on the list.",
+        "Coal Minister G Kishan Reddy told the Rajya Sabha that eight people have been arrested; the West Bengal government has ordered a safety audit of all state mines.",
+        "Relatives broke through barriers on Monday and clashed with police over stalled searches; floodwater in the deepest sections remains the main obstacle.",
+        "Eastern Coalfields has sought to suspend the contract of operator Innovative Mining and take over the mine, Reuters reports."
+      ],
+      "numbers": [
+        {
+          "v": "13 Dec",
+          "l": "date of the explosion at Chinakuri No. 3 colliery"
+        },
+        {
+          "v": "36",
+          "l": "bodies recovered, per both Reuters and Hindustan Times"
+        },
+        {
+          "v": "58",
+          "l": "workers on the company’s list for the shift; unions say more than 100"
+        },
+        {
+          "v": "8",
+          "l": "people arrested, per the coal minister in the Rajya Sabha"
+        }
+      ],
+      "developing": true,
+      "short": "Tolls differ; eight arrested",
+      "know": [
+        "The explosion was on 13 December; 36 bodies have been recovered, per both Reuters and Hindustan Times.",
+        "Eight people have been arrested, per the coal minister; a case names directors and officials of the operator.",
+        "Floodwater and gas risk are slowing the search; authorities say there is no chance of survivors."
+      ],
+      "unknown": [
+        "The true death toll and number missing: Reuters counts 50 bodies located, Hindustan Times 42 dead and 19 unaccounted for.",
+        "How many workers were underground; the company lists 58, unions say more than 100.",
+        "The cause: officials point to a build-up of methane and carbon monoxide; no investigation finding has been published."
+      ],
+      "next": [
+        {
+          "d": "Ongoing",
+          "t": "Pumping and DNA identification continue; families await remains and compensation"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "What the counts say",
+          "max": 60,
+          "items": [
+            {
+              "l": "Bodies located (Reuters, 21 Dec)",
+              "v": 50,
+              "t": "50"
+            },
+            {
+              "l": "Dead (Hindustan Times, 22 Dec)",
+              "v": 42,
+              "t": "42"
+            },
+            {
+              "l": "Bodies recovered (both)",
+              "v": 36,
+              "t": "36"
+            },
+            {
+              "l": "Identified by DNA (Hindustan Times)",
+              "v": 17,
+              "t": "17"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Coal mining",
+        "West Bengal",
+        "Industrial safety"
+      ],
+      "related": [
+        "parliament-session"
+      ],
+      "full": [
+        "Ten days after the blast at Chinakuri No. 3 colliery, the number of dead and missing is still disputed. This account rests on Reuters reports of 19 and 21 December, a Hindustan Times report of 22 December carried by KhanList, and Down To Earth.",
+        "## The counts",
+        "- Reuters, reporting on Monday (day nine), said rescuers had located 50 bodies, recovered 36 and identified six by DNA testing. Hindustan Times, reporting on Tuesday and citing the coal minister, company statements and officials, said 42 had been found, 36 recovered and 17 identified by DNA, with 19 miners still unaccounted for and no new bodies or trapped miners found since 18 December.",
+        "- The company, Eastern Coalfields, says 58 workers entered on the second shift on 13 December, from a list and attendance register. Unions say more than 100 were inside, including subcontracted workers and some on a 12-hour shift who may not be on the list.",
+        "## The search",
+        "- Water in the deepest sections beyond the last two pillars is the main obstacle; heavy pumps are being moved in with army and mining teams. The company says electricity has been restored to 1,200 metres, and air is being sampled to prevent a second methane blast. Relatives broke through barriers on Monday and clashed with police over the pace of the search, Reuters reported.",
+        "- A professor from IIT (ISM) Dhanbad who is assisting said on 17 December that survival chances deep inside are remote. Authorities have told families there is no chance of survivors.",
+        "## Arrests and accountability",
+        "- Coal Minister G Kishan Reddy told the Rajya Sabha on Tuesday that eight people have been arrested. Reuters reports a police case against seven people including directors and senior officials of the operator, Innovative Mining, and that Eastern Coalfields has sought to suspend its contract and take over the mine. West Bengal has ordered a safety audit of all state mines.",
+        "- The opposition has asked Parliament to discuss the disaster. Officials say the blast may have been triggered by methane build-up; no investigation finding has been published.",
+        "## What is not known",
+        "The final number of dead and missing, the exact cause, and how many contract workers were underground."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Dawn: Desperate families clash with Indian police as mine rescue drags into ninth day",
+          "url": "https://www.dawn.com/news/2052814/desperate-families-clash-with-indian-police-as-mine-rescue-drags-into-ninth-day"
+        },
+        {
+          "name": "Hindustan Times via KhanList: No trace of 19 trapped Chinakuri 3 miners as rescue ops enter 10th day",
+          "url": "https://khanlist.com/story/no-trace-of-19-trapped-chinakuri-3-miners-as-rescue-ops-8204d6e0"
+        },
+        {
+          "name": "Reuters via Khaleej Times: Grief and anger mount as death toll rises to 50 in India mine blast",
+          "url": "https://www.khaleejtimes.com/asia/grief-anger-death-toll-50-india-mine-blast"
+        },
+        {
+          "name": "Down To Earth: Chinakuri mine rescue enters sixth day amid dispute over missing miners",
+          "url": "https://www.downtoearth.org.in/amp/story/mining/chinakuri-mine-rescue-enters-sixth-day-amid-dispute-over-missing-miners"
+        }
+      ]
+    },
+    {
+      "id": "parliament-session",
+      "section": "india",
+      "front": true,
+      "rank": 7,
+      "at": "2026-12-22",
+      "art": "dome",
+      "geo": {
+        "place": "New Delhi",
+        "lat": 28.61,
+        "lon": 77.21
+      },
+      "alt": "Illustration of a domed parliament building.",
+      "kicker": "India · Parliament",
+      "headline": "Rajya Sabha passes the Delhi unauthorised-development protection bill as opposition protests over tribal unrest and SIR go on and the government offers to split the debates",
+      "dek": "The bill shields slums, hawkers and unauthorised colonies from punitive action until the end of 2030; the opposition wants debates on SIR, Chhattisgarh and the Asansol mine disaster.",
+      "body": "The Rajya Sabha on Tuesday passed the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026, which would extend protection for specified unauthorised developments in Delhi, including slums, hawker sites and unauthorised colonies, from 31 December 2026 to 31 December 2030, PTI reports. Members across parties urged a permanent solution rather than four-year relief.\n\nThe opposition has demanded debates on SIR, tribal unrest in Chhattisgarh, the Asansol mine tragedy and inflation. Parliamentary Affairs Minister Kiren Rijiju reportedly offered a Lok Sabha debate on SIR and a Rajya Sabha debate on tribal issues; Daily Jagran said the government awaited Congress’s reply. The Lok Sabha was adjourned till 2 pm amid sloganeering, ANI reported. The session ends on 30 December.",
+      "when": "Mon 21 – Tue 22 Dec, New Delhi",
+      "why": "A short session with limited sittings leaves little time for the debates the opposition wants, and the Delhi bill affects residents of unauthorised homes before the old protection lapses on 31 December.",
+      "keyPoints": [
+        "The Rajya Sabha passed the Delhi special-provisions bill, extending protection from punitive action for specified unauthorised developments to 31 December 2030.",
+        "Housing Minister Manohar Lal said jhuggi residents would be rehabilitated within 3 to 5 km of where they live; members across parties asked for a permanent solution.",
+        "Opposition parties want debates on SIR, Chhattisgarh tribal unrest, the Asansol mine tragedy and inflation; Rijiju offered to split SIR and tribal debates between the two Houses.",
+        "The Lok Sabha was adjourned till 2 pm amid sloganeering; the Rajya Sabha was due to meet again on Wednesday at 11 am.",
+        "The session, 21 to 30 December with seven sittings, is the shortest winter session since 2004, per Deccan Herald."
+      ],
+      "numbers": [
+        {
+          "v": "2030",
+          "l": "year to which protection for specified unauthorised developments in Delhi is extended"
+        },
+        {
+          "v": "4 years",
+          "l": "length of the extension; current protection ends 31 December 2026"
+        },
+        {
+          "v": "7",
+          "l": "sittings in the winter session, 21 to 30 December"
+        },
+        {
+          "v": "30 Dec",
+          "l": "scheduled last day of the session"
+        }
+      ],
+      "developing": true,
+      "short": "Debates sought; Delhi bill passed",
+      "know": [
+        "The Rajya Sabha passed the Delhi special-provisions bill on Tuesday, per PTI.",
+        "The opposition wants debates on SIR, tribal unrest in Chhattisgarh, the Asansol mine tragedy and inflation.",
+        "The government offered to hold the SIR debate in the Lok Sabha and the tribal debate in the Rajya Sabha."
+      ],
+      "unknown": [
+        "Whether the opposition has accepted the government’s offer; reports I read differ and I found no confirmed date.",
+        "Whether the Lok Sabha took up the Corporate Laws (Amendment) Bill on Tuesday as scheduled."
+      ],
+      "next": [
+        {
+          "d": "Wed 23 Dec",
+          "t": "Rajya Sabha reconvenes at 11 am"
+        },
+        {
+          "d": "30 Dec",
+          "t": "Winter session scheduled to end"
+        }
+      ],
+      "tags": [
+        "Parliament",
+        "Winter session",
+        "SIR",
+        "Delhi"
+      ],
+      "related": [
+        "asansol-mine"
+      ],
+      "full": [
+        "The second day of Parliament’s winter session brought one passed bill and more protests. This account rests on PTI’s report on ThePrint, Daily Jagran’s account of the government’s offer, India TV’s schedule and Deccan Herald’s note on the session’s length.",
+        "## The Delhi bill",
+        "- The Rajya Sabha passed the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026. It shields specified unauthorised developments and encroachments from punitive action, including slum dwellers, hawkers, residents of unauthorised colonies and structures such as schools, religious and cultural institutions and agricultural godowns.",
+        "- Current protection runs to 31 December 2026; the bill extends it by four years to 31 December 2030. Housing and Urban Affairs Minister Manohar Lal told the House that jhuggi residents would be rehabilitated within 3 to 5 km of where they live. PTI says members across parties urged the government to find a permanent solution.",
+        "## The protests",
+        "- On Monday both Houses were adjourned amid uproar. The opposition wants discussion of SIR, tribal rights in Chhattisgarh, the Asansol mine tragedy and inflation. Rijiju proposed splitting the demands: SIR in the Lok Sabha and tribal unrest in the Rajya Sabha. Congress’s chief whip, Kodikunnil Suresh, said the party had pressed for both at the Business Advisory Committee and that the minister would respond later.",
+        "- Rijiju said the government respects tribals and accused the opposition of raising the issue for political gain; Minister of State Arjun Ram Meghwal asked the Speaker to act against members he said were throwing papers. Speaker Om Birla said the disruptions appeared pre-planned. On Tuesday the Lok Sabha took up Question Hour amid protests and was adjourned till 2 pm, per India TV and ANI.",
+        "## The session",
+        "- It runs from 21 to 30 December with seven sittings, the shortest winter session since 2004, per Deccan Herald. The Lok Sabha was scheduled to take up the Corporate Laws (Amendment) Bill, 2026, and both Houses were to table committee reports.",
+        "## What is not known",
+        "Whether the opposition accepts the offered debates, and whether the Corporate Laws bill passed on Tuesday."
+      ],
+      "sources": [
+        {
+          "name": "PTI via ThePrint: Rajya Sabha passes bill to protect unauthorised developments in Delhi from punitive action",
+          "url": "https://theprint.in/india/rajya-sabha-passes-bill-to-protect-unauthorised-developments-in-delhi-from-punitive-action/3133668/"
+        },
+        {
+          "name": "Daily Jagran: Govt offers SIR discussion in Lok Sabha, tribal issue in Rajya Sabha",
+          "url": "https://www.thedailyjagran.com/india/news/parliament-winter-session-day-2-govt-offers-sir-discussion-in-lok-sabha-tribal-issue-in-rajya-sabha-awaits-congress-response-10340824"
+        },
+        {
+          "name": "India TV: Parliament winter session live updates, 22 December",
+          "url": "https://www.indiatvnews.com/news/india/parliament-winter-session-live-updates-lok-sabha-rajya-sabha-gst-amendment-bill-corporate-laws-sir-debate-opposition-protest-latest-news-december-22-1062515"
+        },
+        {
+          "name": "Deccan Herald: 2026 will see the shortest winter session of Parliament since 2004",
+          "url": "https://www.deccanherald.com/india/2026-will-see-the-shortest-winter-session-of-parliament-since-2004-4243884"
+        },
+        {
+          "name": "NewsMobile: Rajya Sabha adjourned, House to reconvene on 23 December (headline only)",
+          "url": "https://www.newsmobile.in/nation/parliament-winter-session-rajya-sabha-adjourned-house-to-reconvene-at-11-am-on-december-23-top-updates/"
+        },
+        {
+          "name": "ANI: Lok Sabha adjourned till 2 pm amid Opposition sloganeering (headline only)",
+          "url": "https://www.aninews.in/news/national/general-news/lok-sabha-adjourned-till-2-pm-amid-opposition-sloganeering20261222122414/"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-kerch",
+      "section": "world",
+      "front": true,
+      "rank": 8,
+      "at": "2026-12-22",
+      "art": "olive",
+      "geo": {
+        "place": "Kerch Bridge, Crimea",
+        "lat": 45.31,
+        "lon": 36.51
+      },
+      "alt": "Illustration of an olive branch.",
+      "kicker": "World · Ukraine war",
+      "headline": "Ukraine hits the Kerch Bridge again and Zelensky claims a first strike with a Ukrainian-made ballistic missile, as the Kremlin says it will keep its Christmas ceasefire",
+      "dek": "Russia’s Kherson governor says traffic on another Crimea bridge was halted; Moscow’s spokesman says nothing has changed on the holiday pauses, which start tonight on Russia’s timetable.",
+      "body": "Ukrainian drones attacked the Kerch Bridge linking Russia to Crimea, Euronews reports, two days after an attack in which Ukrainian forces reportedly fired more than 200 drones and rockets at it, hitting it over 20 times and suspending rail traffic; Russian officials said trains resumed the next day. Russian-installed Kherson governor Vladimir Saldo said traffic on the Arabat Spit bridge was halted and a temporary crossing was set up. NBC News’s headline says Kyiv claims strikes fully halted transport across the Kerch Bridge; I could not read that report.\n\nPresident Zelensky said Ukraine scored its first “100% effective” strike with its own FP-7 ballistic missile; the claim could not be independently verified. Kremlin spokesman Dmitry Peskov said Russia would honour the planned Christmas and New Year ceasefire.",
+      "when": "Mon 21 – Tue 22 Dec, Crimea and Ukraine",
+      "why": "Cutting the bridges strains Russia’s supply line to Crimea, and the holiday pauses test whether either side will hold fire.",
+      "keyPoints": [
+        "Ukrainian drones attacked the Kerch Bridge again; Russian-installed Kherson governor Vladimir Saldo said Arabat Spit bridge traffic was halted and a temporary crossing set up.",
+        "Two days earlier Ukraine reportedly fired over 200 drones and rockets at the bridge, hitting it more than 20 times; Russian officials said rail traffic resumed the next day.",
+        "Zelensky claims Ukraine’s first 100% effective strike with its own FP-7 ballistic missile, made by Fire Point; the claim is unverified and Russia has not responded.",
+        "Kremlin spokesman Peskov said Russia confirmed it would honour the planned Christmas and New Year ceasefire.",
+        "Kyiv says Western interceptor supplies are slow or stalled while Russia uses ballistic missiles against major cities."
+      ],
+      "numbers": [
+        {
+          "v": "200+",
+          "l": "drones and rockets Ukraine reportedly fired at the bridge two days earlier"
+        },
+        {
+          "v": "20+",
+          "l": "reported hits on the bridge in that attack"
+        },
+        {
+          "v": "FP-7",
+          "l": "Ukrainian-made ballistic missile Zelensky says hit its first target"
+        },
+        {
+          "v": "2",
+          "l": "holiday ceasefire windows planned: Christmas and New Year"
+        }
+      ],
+      "developing": true,
+      "short": "Bridge hit again; holiday pause due",
+      "know": [
+        "Ukrainian drones attacked the Kerch Bridge again; Russian officials say rail traffic resumed after the earlier attack.",
+        "Peskov says Russia will keep its Christmas and New Year ceasefire.",
+        "Zelensky says an FP-7 missile hit its target; no independent check exists."
+      ],
+      "unknown": [
+        "How much damage the bridges have taken and when traffic will fully resume; Russia and Ukraine give different accounts.",
+        "Whether the holiday pauses will hold, and for how long; reports gave 23–25 or 24–26 December for the Christmas window."
+      ],
+      "next": [
+        {
+          "d": "23–26 Dec",
+          "t": "Christmas ceasefire window; Russia’s starts at 11.01pm Kyiv time on 23 Dec, per earlier reports"
+        },
+        {
+          "d": "31 Dec–2 Jan",
+          "t": "New Year pause planned"
+        }
+      ],
+      "tags": [
+        "Ukraine war",
+        "Crimea",
+        "Kerch Bridge",
+        "Ceasefire"
+      ],
+      "related": [
+        "poland-arson"
+      ],
+      "full": [
+        "Ukraine has struck the bridges that link Crimea to Russia again, days before the first holiday pause. This account rests on Euronews’s report of 22 December, the NBC News headline I could see and the Kremlin’s comments as reported by Euronews.",
+        "## The bridges",
+        "- Euronews reports that Ukrainian drones attacked the Kerch Bridge. Russian-installed Kherson governor Vladimir Saldo said traffic on the Arabat Spit bridge was halted and a temporary crossing was set up.",
+        "- That followed an attack two days earlier in which Ukrainian forces reportedly fired more than 200 drones and rockets at the bridge, hitting it more than 20 times and suspending rail traffic. Russian officials said trains resumed the next day.",
+        "- NBC News’s headline says Kyiv claims new strikes fully halted transport across the Kerch Bridge. I could not open that report, so I cannot say what evidence it cites; Russia disputes the extent of the damage.",
+        "## The missile claim",
+        "- Zelensky said on X that Ukraine had its first “100% effective” strike with its own ballistic missile. Euronews identifies it as the FP-7, made by Fire Point; his video appeared to show a projectile hitting a Russian military target at an undisclosed location. The claim could not be independently verified and Russia did not immediately comment.",
+        "- The armed forces chief, Lt Gen Mykhailo Drapatyi, had said weeks earlier that Ukraine already has ballistic capabilities. Kyiv has warned that Western interceptor supplies are slow or stalled while Russia fires ballistic missiles at its cities.",
+        "## The holiday pause",
+        "- Kremlin spokesman Dmitry Peskov said Russia has confirmed it will honour the planned Christmas and New Year ceasefire and that its position has not changed. Earlier reports gave Russia’s Christmas window as starting at 11.01pm Kyiv time on 23 December; the end date was reported variously as 25 or 26 December, and Zelensky wants it extended.",
+        "## What is not known",
+        "The extent of the damage to the bridges, and whether the pauses will survive the week."
+      ],
+      "sources": [
+        {
+          "name": "Euronews: Zelenskyy claims first strike on Russian target using domestically produced missile",
+          "url": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile"
+        },
+        {
+          "name": "NBC News: New Ukrainian strikes fully halt transport across Crimea’s Kerch Bridge, Kyiv says (headline only)",
+          "url": "https://www.nbcnews.com/world/ukraine/new-ukrainian-strikes-fully-halt-transport-crimeas-kerch-bridge-rcna615603"
+        },
+        {
+          "name": "RTÉ: Fresh Ukraine attack on Crimea bridge halts rail traffic (headline only)",
+          "url": "https://www.rte.ie/news/2026/1221/1603593-ukraine-russia/"
+        }
+      ]
+    },
+    {
+      "id": "india-cricket",
+      "section": "sports",
+      "front": true,
+      "rank": 9,
+      "at": "2026-12-22",
+      "art": "cricket",
+      "type": "results",
+      "geo": {
+        "place": "Niranjan Shah Stadium, Rajkot",
+        "lat": 22.29,
+        "lon": 70.8
+      },
+      "alt": "Illustration of a cricket bat and ball on a pitch.",
+      "kicker": "Sport · Cricket",
+      "headline": "India beat Sri Lanka by five wickets in the first T20I as Axar Patel takes a career-best 4-26, and India’s women sweep South Africa 3-0 with centuries from Mandhana and Shafali",
+      "dek": "Abhishek Sharma hit 48 off 19 balls as India chased 169 in 16.3 overs at Rajkot; the second T20I is in Cuttack on Thursday.",
+      "body": "India beat Sri Lanka by five wickets in the first T20I at Rajkot on Tuesday, chasing 169 in 16.3 overs with 21 balls to spare, to lead the three-match series 1-0. Axar Patel took a career-best 4-26 as Sri Lanka made 168-8, with Kamindu Mendis top-scoring on 58 off 26. Abhishek Sharma hit 48 off 19 balls and Ishan Kishan made 41. The second T20I is in Cuttack on 24 December.\n\nIn South Africa, India’s women completed a 3-0 sweep with a 154-run win in the third ODI at Bloemfontein. Smriti Mandhana made 137 and Shafali Verma 131 as India posted 378-5; South Africa were all out for 224. Shafali, who also took 4-31, was player of the match and the series.",
+      "when": "Tue 22 Dec, Rajkot and Bloemfontein",
+      "why": "It is a strong start to the series against Sri Lanka and a clean sweep for the women’s side.",
+      "keyPoints": [
+        "India won the first T20I by five wickets, reaching 169-5 in 16.3 overs after Sri Lanka made 168-8.",
+        "Axar Patel took a career-best 4-26; Abhishek Sharma made 48 off 19 balls and Ishan Kishan 41.",
+        "Kamindu Mendis made 58 off 26 and Lahiru Udara 45 off 34 for Sri Lanka.",
+        "India’s women beat South Africa by 154 runs in the third ODI at Bloemfontein to win the series 3-0.",
+        "Smriti Mandhana made 137 and Shafali Verma 131 as India posted 378-5; Shafali also took 4-31 and was player of the series."
+      ],
+      "numbers": [
+        {
+          "v": "4-26",
+          "l": "Axar Patel’s career-best T20I figures"
+        },
+        {
+          "v": "21",
+          "l": "balls India had to spare in the chase"
+        },
+        {
+          "v": "154",
+          "l": "runs: India women’s winning margin in the third ODI"
+        },
+        {
+          "v": "378-5",
+          "l": "India women’s total at Bloemfontein"
+        }
+      ],
+      "next": [
+        {
+          "d": "Thu 24 Dec",
+          "t": "Second T20I, India v Sri Lanka, Cuttack"
+        },
+        {
+          "d": "Sat 26 Dec",
+          "t": "Third Test, Australia v New Zealand, MCG, first ball 5:00 am IST"
+        }
+      ],
+      "tags": [
+        "Cricket",
+        "India v Sri Lanka",
+        "Women’s cricket"
+      ],
+      "related": [],
+      "full": [
+        "India won both of Tuesday’s international matches, one by a distance. This account rests on a match report of the T20I carried by The Hawk and an Outlook India report of the women’s ODI.",
+        "## First T20I, Rajkot",
+        "- Sri Lanka made 168-8 in 20 overs, with Kamindu Mendis scoring 58 off 26 balls and Lahiru Udara 45 off 34. Axar Patel took 4-26, his best figures in the format.",
+        "- India replied with 169-5 in 16.3 overs. Abhishek Sharma hit 48 off 19 balls and Ishan Kishan made 41. India won by five wickets with 21 balls left and lead the three-match series 1-0.",
+        "- The second T20I is in Cuttack on 24 December.",
+        "## Third women’s ODI, Bloemfontein",
+        "- India’s women made 378-5 at Mangaung Oval, with Smriti Mandhana scoring 137 (15 fours, two sixes) and Shafali Verma 131 (11 fours, five sixes). South Africa were all out for 224, a margin of 154 runs.",
+        "- India won the series 3-0. Shafali, who also took 4-31, was named player of the match and player of the series.",
+        "## Elsewhere in cricket",
+        "- New Zealand lead Australia in the Test series after their 77-run win at Adelaide on Monday; the third Test starts at the MCG on 26 December, with the first ball at 5:00 am IST."
+      ],
+      "sources": [
+        {
+          "name": "The Hawk: Axar Patel, Abhishek Sharma power India to five-wicket win over Sri Lanka",
+          "url": "https://www.thehawk.in/news/sports/cricket/1st-t20i-axar-patel-abhishek-sharma-power-india-to-five-wicket-win-over-sri-lanka"
+        },
+        {
+          "name": "Outlook India: Mandhana and Verma centuries power India women to a 3-0 sweep over South Africa",
+          "url": "https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-3rd-odi-2026-match-report"
+        }
+      ]
+    },
+    {
+      "id": "india-markets",
+      "section": "markets",
+      "front": true,
+      "rank": 10,
+      "at": "2026-12-22",
+      "art": "bell",
+      "type": "data",
+      "geo": {
+        "place": "Mumbai",
+        "lat": 18.93,
+        "lon": 72.83
+      },
+      "alt": "Illustration of a stock exchange bell.",
+      "kicker": "Markets · India",
+      "headline": "Indian shares fall for a second day as the Nifty slips 0.38% to 25,465; SEBI’s board scraps extra FPI disclosures and halves the SME IPO minimum to ₹1 lakh",
+      "dek": "The Nifty, Sensex and Bank Nifty all closed lower on Tuesday with weak breadth, and IT stocks slipped after CLSA flagged third-quarter margin pressure.",
+      "body": "Indian shares fell for a second day on Tuesday. The Nifty 50 closed at 25,465.20, down 0.38%, the Sensex at 82,831.56, down 0.54%, and the Bank Nifty at 62,739.00, down 0.27%, InvestSights data show. Only 33.1% of stocks rose. Among Nifty 500 stocks, SJVN jumped 19.98% and Shipping Corporation of India 12.06%, while Capri Global Capital fell 11.89%. Pharma and healthcare was the only listed sector to gain on average (0.19%); automobiles fell 0.77%. IT stocks slipped after CLSA flagged third-quarter margin pressure.\n\nSEBI’s board approved scrapping the extra disclosure framework for foreign portfolio investors, cutting the minimum SME IPO application from ₹2 lakh to ₹1 lakh and tightening tenure limits for exchange heads, PTI reports. The rupee ended at 92.79 per dollar. Markets are shut on Friday 25 December.",
+      "when": "Tue 22 Dec close; Wed 23 Dec open",
+      "why": "Weak breadth and a falling rupee frame the open, while SEBI’s changes affect foreign investors and small-company listings.",
+      "keyPoints": [
+        "The Nifty closed at 25,465.20 (down 0.38%), the Sensex at 82,831.56 (down 0.54%) and the Bank Nifty at 62,739.00 (down 0.27%).",
+        "Only 33.1% of stocks rose; by sector, pharma and healthcare gained 0.19% on average, while automobiles fell 0.77% and consumer discretionary 0.79%.",
+        "SEBI’s board approved abolishing the additional FPI disclosure framework and cutting the SME IPO minimum application to ₹1 lakh, per PTI.",
+        "Gold fell 0.99% to $3,599.50 an ounce, silver 2.44% to $41.23, and crude rose 1.1% to $82.69 a barrel; the rupee ended at 92.79 per dollar.",
+        "IT shares slipped after CLSA kept an Underperform stance on large-cap Indian IT, flagging Q3 margin pressure and weak discretionary demand."
+      ],
+      "numbers": [
+        {
+          "v": "25,465.20",
+          "l": "Nifty 50 close, Tuesday (down 0.38%)"
+        },
+        {
+          "v": "82,831.56",
+          "l": "Sensex close, Tuesday (down 0.54%)"
+        },
+        {
+          "v": "33.1%",
+          "l": "share of stocks that rose on Tuesday"
+        },
+        {
+          "v": "₹1 lakh",
+          "l": "new SME IPO minimum application, from ₹2 lakh"
+        }
+      ],
+      "next": [
+        {
+          "d": "Wed 23 Dec",
+          "t": "Indian markets open at 9:15 am IST"
+        },
+        {
+          "d": "Fri 25 Dec",
+          "t": "NSE and BSE closed for Christmas"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "ranges"
+        },
+        {
+          "type": "movers"
+        }
+      ],
+      "tags": [
+        "Markets",
+        "SEBI",
+        "Rupee",
+        "IT stocks"
+      ],
+      "related": [],
+      "full": [
+        "Indian equities slipped again on Tuesday while the market regulator cleared a package of changes. The data below come from InvestSights’ feed and its AI-written digest generated at 6:35 am IST today, and from PTI’s report on the SEBI board meeting. None of this is investment advice.",
+        "## Tuesday’s session",
+        "- Nifty 50: 25,465.20, down 97.35 points or 0.38%, with a day range of 25,247.85 to 25,609.55 after opening at 25,570.90.",
+        "- Sensex: 82,831.56, down 446.26 points or 0.54%. Bank Nifty: 62,739.00, down 0.27%. The feed’s previous-close figure for the Sensex differs from the one in yesterday’s edition, so I use today’s feed.",
+        "- Breadth was weak: 33.1% of stocks rose and 66.9% fell; InvestSights’ composite sentiment score was 47.7, labelled neutral.",
+        "- Sector averages from the digest: pharma and healthcare +0.19%, defence −0.1%, IT −0.27%, banking −0.28%, oil, gas and energy −0.35%, telecom −0.59%, metals −0.76%, automobiles −0.77%, FMCG −0.78%, consumer discretionary −0.79%.",
+        "- Biggest Nifty 500 movers: SJVN +19.98%, Shipping Corporation of India +12.06%, Laurus Labs +6.3%; Capri Global Capital −11.89%, Cupid −6.46%, Anupam Rasayan −6.3%.",
+        "- Commodities and currency: crude oil $82.69 a barrel (+1.1%), gold $3,599.50 an ounce (−0.99%), silver $41.23 (−2.44%), natural gas $3.59 (+2.78%), copper $5.44 a pound (−1.11%) and the rupee at 92.79 per dollar.",
+        "## What SEBI’s board decided on 22 December",
+        "- It cleared abolishing the additional disclosure framework for foreign portfolio investors, which had required certain FPIs to disclose entities in which they hold ownership, economic interest or control. SEBI says the change aligns the regime with global standards.",
+        "- The minimum SME IPO application falls from ₹2 lakh to ₹1 lakh. SME-listed companies with a market capitalisation of ₹1,000 crore or more but under ₹4,000 crore may migrate voluntarily to the mainboard, and those above ₹4,000 crore must, subject to eligibility conditions.",
+        "- Tenure limits for managing directors of exchanges, clearing corporations and depositories are tightened. PTI’s report does not cover the proposals on how issue proceeds are used.",
+        "## IT stocks and other headlines",
+        "- InvestSights’ news list says IT stocks fell after CLSA kept an Underperform stance on large-cap Indian IT, citing Q3 margin pressure, weak discretionary demand, currency and foreign flows. HCLTech expanded an AI-led services partnership with a Swedish commercial-vehicle maker. The list also carries reports that SEBI is examining some mutual-fund managers’ investments in the Sagar Defence IPO; I have not read the underlying reports.",
+        "## What is not known",
+        "How markets react when trading resumes at 9:15 am IST, and the full text of SEBI’s decisions, which the official statement will set out."
+      ],
+      "sources": [
+        {
+          "name": "InvestSights: Indian market overview and daily digest, Tuesday 22 December close (read 6:35 am IST Wednesday)",
+          "url": ""
+        },
+        {
+          "name": "PTI via ThePrint: Sebi board clears easier FPI disclosure rules; cuts SME IPO application size to Rs 1 lakh",
+          "url": "https://theprint.in/economy/sebi-board-clears-easier-fpi-disclosure-rules-cuts-sme-ipo-application-size-to-rs-1-lakh/3133753/"
+        },
+        {
+          "name": "Business Today: SEBI board to meet on December 22",
+          "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-fails",
+      "section": "world",
+      "front": false,
+      "rank": 11,
+      "at": "2026-12-22",
+      "art": "capitol",
+      "geo": {
+        "place": "US Capitol, Washington",
+        "lat": 38.89,
+        "lon": -77.01
+      },
+      "alt": "Illustration of the US Capitol dome.",
+      "kicker": "World · US Congress",
+      "headline": "The $1.15 trillion US defence bill stays stalled after the Senate and House both blocked it; a narrower bill is being floated for January",
+      "dek": "The Senate fell four votes short of the 60 needed on Sunday and the House rejected its version 205–216 last week, leaving the 65-year run of annual passage in doubt.",
+      "body": "The National Defense Authorization Act, which has passed every year since 1961, is stalled. The Senate voted 56–42 on Sunday on a procedural motion to advance the $1.15 trillion bill, four votes short of the 60 needed, after Democrats sought binding limits on funds for offensive operations against Iran, IBTimes reports. The House rejected its own version 205–216 on 17 December after failed procedural votes on 10 and 15 December.\n\nIBTimes says Democrats take control of both chambers on 3 January and are expected to revisit the bill; some lawmakers have floated a narrower “skinny” bill, but nothing is agreed. The failure does not itself halt existing military funding or operations. The Senate also voted 73–25 to extend the FISA Section 702 surveillance powers to 17 June 2027, and Congress passed chip export controls as a separate package.",
+      "when": "Sun 20 – Tue 22 Dec, Washington",
+      "why": "The bill sets Pentagon policy for the year, and its failure moves the argument over the Iran war into 2027.",
+      "keyPoints": [
+        "The Senate voted 56–42 on Sunday to advance the bill; 60 votes were needed.",
+        "The House rejected its version 205–216 on 17 December, after failed procedural votes on 10 and 15 December.",
+        "Democrats wanted binding language restricting funds for offensive operations against Iran; Republicans opposed it, per IBTimes.",
+        "The Senate voted 73–25 to extend FISA Section 702 surveillance powers through 17 June 2027.",
+        "The chip export controls that lawmakers first tried to attach to the bill passed separately, 331–0 in the House."
+      ],
+      "numbers": [
+        {
+          "v": "56–42",
+          "l": "Senate vote on advancing the bill; 60 were needed"
+        },
+        {
+          "v": "205–216",
+          "l": "House vote that rejected its version on 17 December"
+        },
+        {
+          "v": "1961",
+          "l": "year the act was first enacted; it has passed every year since"
+        },
+        {
+          "v": "3 Jan",
+          "l": "date the new Congress convenes, when Democrats are expected to revisit it"
+        }
+      ],
+      "tags": [
+        "US Congress",
+        "Defence",
+        "Iran war"
+      ],
+      "related": [
+        "chip-controls",
+        "iran-hormuz"
+      ],
+      "full": [
+        "The annual US defence bill has failed for now. This account rests mainly on an IBTimes report, with context from our earlier coverage.",
+        "## Where the bill stands",
+        "- The Senate voted 56–42 on Sunday, 20 December, on a procedural motion to advance the $1.15 trillion package, four votes short of the 60 needed. The House rejected its version 205–216 on 17 December after failed procedural votes on 10 and 15 December.",
+        "- The dispute centres on the Iran war, which began after US and Israeli strikes on 28 February. Democrats sought binding language restricting funds for offensive operations against Iran; Republicans firmly opposed it. Senator Jack Reed, the top Democrat on the Armed Services Committee, backed moving the bill forward while seeking a chance to debate the restrictions.",
+        "## What happens next",
+        "- IBTimes says Democrats take control of both chambers on 3 January and are expected to revisit the bill. Some lawmakers have floated a narrower “skinny” defence bill in January, but there is no agreement. The failure does not automatically halt existing military funding or operations.",
+        "- Related legislation moved separately: the Senate voted 73–25 to extend FISA Section 702 surveillance authorities through 17 June 2027, with requirements to declassify a significant surveillance-court opinion and disclose certain Judgment Fund payments. The chip export controls, first tried as part of the defence bill, passed both chambers as a standalone package.",
+        "## What is not known",
+        "Whether a narrower bill can pass in January and whether the Iran-funding limits will be part of it."
+      ],
+      "sources": [
+        {
+          "name": "IBTimes UK: Senate fails to advance $1.15 trillion NDAA as Iran war powers standoff threatens 65-year passage streak",
+          "url": "https://www.ibtimes.co.uk/us-senate-ndaa-defence-bill-stalled-iran-war-powers-1839877"
+        },
+        {
+          "name": "Boston Globe: Defence bill fails to advance in Congress (headline only)",
+          "url": "https://bostonglobe.com/2026/12/20/nation/defense-bill-fails-to-advance-in-congress"
+        }
+      ]
+    },
+    {
+      "id": "ebola-drc",
+      "section": "health",
+      "front": false,
+      "rank": 12,
+      "at": "2026-12-20",
+      "art": "globe",
+      "geo": {
+        "place": "Ituri province, DR Congo",
+        "lat": 1.57,
+        "lon": 30.25
+      },
+      "alt": "Illustration of a globe.",
+      "kicker": "Health · Ebola",
+      "headline": "WHO: Congo’s Bundibugyo Ebola outbreak has passed 13,300 confirmed cases and 6,700 deaths; Kenya is due to be declared free of it today if no new case appears",
+      "dek": "Transmission continues in the four provinces hit by unrest, with 842 new confirmed cases in 11 days, and no approved vaccine or treatment exists, though trials are under way.",
+      "body": "The World Health Organization reports 13,392 confirmed cases of Bundibugyo virus disease in the Democratic Republic of the Congo and 6,710 deaths as of 15 December, a fatality ratio of 50.1%. Since its 4 December update there have been 842 new confirmed cases and 501 new deaths. Ituri has 8,647 cases and Nord-Kivu 3,982.\n\nWHO says transmission has stopped in four provinces without civil unrest but continues in four where unrest persists, and rates the national risk as very high. Contact follow-up is 74.4%, below the 95% target, and WHO has verified 125 attacks on health care. Nigeria declared its imported case over on 7 December; Kenya will be declared free on 23 December if no new case appears. The IMF unlocked about $755 million for Congo on 19 December.",
+      "when": "Data to 15 Dec; WHO update 18 Dec",
+      "why": "The outbreak is the largest of its kind, there is no approved vaccine, and insecurity is blocking the response.",
+      "keyPoints": [
+        "As of 15 December: 13,392 confirmed cases and 6,710 deaths in the DRC, a crude fatality ratio of 50.1%, per WHO.",
+        "Since 4 December there were 842 new confirmed cases and 501 new deaths; 41 of 69 affected health zones reported new cases in the last 21 days.",
+        "Transmission has stopped in four provinces without unrest but continues in four with unrest; WHO rates the DRC risk as very high.",
+        "No approved vaccine or specific treatment exists; the Tumaini vaccine trial had over 600 participants by 16 December, with two more candidates added.",
+        "Kenya will be declared free of the outbreak on 23 December if no new case appears; Nigeria’s imported outbreak was declared over on 7 December."
+      ],
+      "numbers": [
+        {
+          "v": "13,392",
+          "l": "confirmed cases in the DRC as of 15 December, per WHO"
+        },
+        {
+          "v": "6,710",
+          "l": "deaths, a crude fatality ratio of 50.1%"
+        },
+        {
+          "v": "74.4%",
+          "l": "contact follow-up, against a 95% target"
+        },
+        {
+          "v": "125",
+          "l": "attacks on health care verified by WHO as of 17 December"
+        }
+      ],
+      "tags": [
+        "Ebola",
+        "DR Congo",
+        "Public health"
+      ],
+      "related": [],
+      "full": [
+        "The Ebola outbreak in eastern Congo is not slowing quickly. This account rests on WHO’s Disease Outbreak News of 18 December, a Contagion Live report on CDC’s figures and an Africanews report on the IMF funding.",
+        "## The numbers",
+        "- WHO counts 13,392 confirmed cases and 6,710 deaths in the DRC as of 15 December, with 3,782 recoveries and 1,135 patients in isolation or treatment. Since its 4 December update there were 842 new confirmed cases and 501 new deaths.",
+        "- Ituri has 8,647 cases and 4,137 deaths, about 64.5% of the national total; Nord-Kivu has 3,982 cases and 2,273 deaths. In the 21 days to 15 December Nord-Kivu accounted for 801 cases, 58.4% of new ones.",
+        "- CDC’s figures, reported by Contagion Live on 20 December, put the total across countries at 13,423 cases and 6,714 deaths, about 59 new cases a day, down from about 74 a day in the previous update. Cases outside the DRC are unchanged: Kenya 9 cases and 2 deaths, Uganda 20 confirmed cases, Nigeria 1 and France 1.",
+        "## The response",
+        "- WHO says transmission has stopped in four provinces without civil unrest but continues in the four where unrest persists, and rates the DRC risk as very high. Contact follow-up is 74.4%, below the 95% target, and lowest in Nord-Kivu amid a strike by response workers. WHO has verified 125 attacks on health care, causing seven deaths and 42 injuries.",
+        "- No vaccine or specific treatment is approved. The Tumaini vaccine trial in Bunia has enrolled over 600 people, and two more candidate vaccines have joined; a treatment trial has enrolled over 1,100 confirmed cases.",
+        "- The IMF unlocked about $755 million for Congo on 19 December after completing reviews of two lending programmes, including an increase for the Ebola response, Africanews reports.",
+        "## What is not known",
+        "Whether Kenya will be declared free on 23 December, and when insecurity will allow contact tracing to reach the 95% target."
+      ],
+      "sources": [
+        {
+          "name": "WHO: Ebola disease caused by Bundibugyo virus, DRC (Disease Outbreak News, 18 December)",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+        },
+        {
+          "name": "Contagion Live: Ebola outbreak tops 13,400 cases as DRC deaths pass 6,700",
+          "url": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700"
+        },
+        {
+          "name": "Africanews: IMF unlocks $755 million for DR Congo amid Ebola outbreak",
+          "url": "https://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/"
+        }
+      ]
+    },
+    {
+      "id": "lebanon-unifil",
+      "section": "world",
+      "front": false,
+      "rank": 13,
+      "at": "2026-12-22",
+      "art": "dome",
+      "geo": {
+        "place": "Deir Kifa, southern Lebanon",
+        "lat": 33.2,
+        "lon": 35.4
+      },
+      "alt": "Illustration of a domed building.",
+      "kicker": "World · Lebanon",
+      "headline": "Macron spends Christmas with French peacekeepers in south Lebanon as the UN force’s mandate ends on 31 December",
+      "dek": "The visit comes as Israel still holds a roughly 12 km zone inside Lebanon and the government tries to disarm Hezbollah; Al Jazeera reported one person killed after a Hezbollah rally in Beirut.",
+      "body": "French President Emmanuel Macron flew by helicopter on Monday to Deir Kifa in southern Lebanon to spend Christmas with French peacekeepers, in a two-day visit the presidency called a very strong symbol, The National reports. On Tuesday he was due to lay a wreath for fallen French soldiers, meet village mayors and meet Lebanese President Joseph Aoun. About 700 French troops serve in the UN force, UNIFIL, whose mandate expires on 31 December after nearly half a century.\n\nLast week the UN Security Council adopted a French-drafted resolution that lets UNIFIL keep some reduced operational duties during a phased withdrawal but rules out extending the mandate. Israel continues to occupy a roughly 12 km “security zone” inside south Lebanon, diplomatic efforts to secure its withdrawal are stalled, and tension between Hezbollah and the government is rising.",
+      "when": "Mon 21 – Tue 22 Dec, southern Lebanon",
+      "why": "When the UN force winds down, fewer international troops will stand between Israel and Hezbollah along a tense border.",
+      "keyPoints": [
+        "Macron arrived on Monday for a two-day visit with about 700 French peacekeepers; on Tuesday he was due to meet President Joseph Aoun.",
+        "UNIFIL’s mandate expires on 31 December; a French-drafted Council resolution allows a phased withdrawal and rules out extending the mandate.",
+        "Israel holds a roughly 12 km “security zone” inside south Lebanon, and talks on its withdrawal are stalled.",
+        "The government is trying to disarm Hezbollah; tensions are rising and there are fears of sectarian violence, per The National.",
+        "Al Jazeera reported on 21 December that one person was killed after a Hezbollah rally in Beirut."
+      ],
+      "numbers": [
+        {
+          "v": "700",
+          "l": "French peacekeepers in southern Lebanon"
+        },
+        {
+          "v": "31 Dec",
+          "l": "date UNIFIL’s mandate expires"
+        },
+        {
+          "v": "12 km",
+          "l": "approximate depth of the Israeli-held “security zone” in south Lebanon"
+        },
+        {
+          "v": "May 2027",
+          "l": "when Macron’s second term ends"
+        }
+      ],
+      "tags": [
+        "Lebanon",
+        "UNIFIL",
+        "Hezbollah",
+        "France"
+      ],
+      "related": [
+        "gaza-eisenkot"
+      ],
+      "full": [
+        "France’s president is marking his last Christmas in office with troops in Lebanon, days before the UN force they serve in loses its mandate. This account rests on The National’s report of 21 December and Al Jazeera’s headline reporting of the Beirut rally.",
+        "## The visit",
+        "- Macron flew from Beirut’s airport to Deir Kifa in southern Lebanon on Monday, 21 December. The presidency called the two-day visit a very strong symbol of France’s commitment to Lebanon and UNIFIL. On Tuesday he was due to lay a wreath for fallen French soldiers, meet village mayors and meet President Aoun. His second term ends in May 2027.",
+        "## The UN force",
+        "- UNIFIL’s mandate expires on 31 December. Last week the Security Council adopted a French-drafted resolution allowing the force to keep some significantly reduced operational duties during a phased withdrawal; it explicitly rules out extending the mandate. Peacekeepers will keep helping with humanitarian aid, but it is unclear whether they can still help civilians reach villages in Israeli-occupied areas.",
+        "## The situation on the ground",
+        "- Israel occupies a roughly 12 km “security zone” inside south Lebanon, and diplomatic efforts to secure its withdrawal are stalled. The Lebanese government is trying to disarm Hezbollah, tension between the two is rising and there are fears of sectarian violence.",
+        "- Al Jazeera reported on 21 December that thousands rallied for Hezbollah in Beirut and one person was killed; I have not read the details.",
+        "## What is not known",
+        "What the Council’s reduced mandate will let UNIFIL do in practice, and whether Israel will leave the zone."
+      ],
+      "sources": [
+        {
+          "name": "The National: Macron spends final Christmas as president with French peacekeepers in Lebanon",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/"
+        },
+        {
+          "name": "Al Jazeera: Thousands rally, one killed, Hezbollah protests in Lebanon raise alarm (headline only)",
+          "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm"
+        }
+      ]
+    },
+    {
+      "id": "cuba-us",
+      "section": "world",
+      "front": false,
+      "rank": 14,
+      "at": "2026-12-22",
+      "art": "globe",
+      "geo": {
+        "place": "Guantanamo Bay",
+        "lat": 19.9,
+        "lon": -75.1
+      },
+      "alt": "Illustration of a globe.",
+      "kicker": "World · Cuba and the US",
+      "headline": "US military holds training drills around Guantanamo Bay as Rubio calls Cuba a “failed state” and Havana says it would rather talk than fight",
+      "dek": "Southern Command says the exercises cover maritime interdiction and casualty evacuation; Cuba’s president warns of “hell on earth” for any invader, and the US has added sanctions.",
+      "body": "US Southern Command said on Tuesday that it is running a series of maritime and amphibious training events around Guantanamo Bay, including maritime interdiction, personnel recovery and casualty evacuation, Euronews reports. The command says the aim is responding to all hemispheric threats, which it says include “narco-terrorists”.\n\nSecretary of State Marco Rubio told Fox News that Cuba is a “failed state” that “has to change”, after new US sanctions on five individuals and 11 entities in its financial, manufacturing and energy sectors. President Donald Trump said on Friday that something “very dramatic and positive” would happen with Cuba within two years. Cuba’s UN ambassador said on Sunday that Havana’s priority is not a military confrontation, and President Miguel Díaz-Canel warned any invasion would be met with “hell on earth”.",
+      "when": "Fri 18 – Tue 22 Dec, Cuba and the Caribbean",
+      "why": "Military drills, sanctions and public warnings are raising fears of a US operation against Cuba’s government.",
+      "keyPoints": [
+        "Southern Command says it is running maritime and amphibious training events around Guantanamo Bay, including interdiction and casualty evacuation.",
+        "The US has added sanctions on five individuals and 11 entities in Cuba’s financial, manufacturing and energy sectors, per Euronews.",
+        "Rubio called Cuba a “failed state” that “has to change”; Trump said “something very dramatic and positive” will happen within two years.",
+        "Cuba’s UN ambassador said Havana wants dialogue on equal terms and denied leaders are preparing to go into exile; Díaz-Canel warned of “hell on earth” for an invader.",
+        "Al Jazeera says the Pentagon did not deny reports of a troop build-up at Guantanamo when asked last week."
+      ],
+      "numbers": [
+        {
+          "v": "5 + 11",
+          "l": "individuals and entities in new US sanctions on Cuba’s financial, manufacturing and energy sectors"
+        },
+        {
+          "v": "2 years",
+          "l": "time frame Trump gave for “something very dramatic and positive” in Cuba"
+        },
+        {
+          "v": "32",
+          "l": "Cuban soldiers killed in the January US operation in Venezuela, per Al Jazeera"
+        }
+      ],
+      "developing": true,
+      "short": "Drills near Guantanamo",
+      "know": [
+        "Southern Command says it is holding maritime and amphibious training around Guantanamo Bay.",
+        "The US has imposed new sanctions on Cuban individuals and entities.",
+        "Cuba says it wants dialogue and is not seeking military confrontation."
+      ],
+      "unknown": [
+        "Whether the drills are linked to any plan for an operation in Cuba; the US says they respond to hemispheric threats.",
+        "Whether talks between Washington and Havana are under way; Rubio has declined to confirm them."
+      ],
+      "tags": [
+        "Cuba",
+        "US foreign policy",
+        "Guantanamo"
+      ],
+      "related": [
+        "iran-hormuz"
+      ],
+      "full": [
+        "The US military is exercising near Cuba while Washington tightens sanctions and Havana says it is ready to talk. This account rests on Euronews’s report of 22 December and Al Jazeera’s report of 20 December.",
+        "## The drills",
+        "- US Southern Command said on Tuesday it is conducting “a series of maritime and amphibious training events” in the Caribbean, around Guantanamo Bay, including maritime interdiction, personnel recovery and casualty evacuation. It says the purpose is to be ready for hemispheric threats, which it says include “narco-terrorists”.",
+        "- Al Jazeera wrote on 20 December that there is widespread speculation about a US operation to topple Cuba’s government, and that the Pentagon had not denied reports of a troop build-up at Guantanamo when asked.",
+        "## Washington’s line",
+        "- Rubio told Fox News the US is working to accelerate change in Cuba and called it a “failed state”. His remarks followed new sanctions on five individuals and 11 entities. Trump, asked on Friday at Mar-a-Lago about a possible operation, said he did not want to discuss toppling a regime but that something “very dramatic and positive” would happen within two years.",
+        "## Havana’s line",
+        "- Cuba’s UN ambassador, Ernesto Soberón Guzmán, said on Sunday his country’s priority is not a military confrontation, that talks must rest on equal footing and respect for sovereignty, and that reports of leaders preparing to go into exile are false. President Miguel Díaz-Canel warned on Saturday of “hell on earth” for an invading force while saying Cuba remains open to talks.",
+        "- In January, US forces captured Venezuelan President Nicolás Maduro in an operation in which about 32 Cuban soldiers were killed, per Al Jazeera. Democratic Representative Jim McGovern said an invasion of Cuba would be a serious mistake.",
+        "## What is not known",
+        "Whether the exercises foreshadow military action, and whether negotiations are happening behind the scenes."
+      ],
+      "sources": [
+        {
+          "name": "Euronews: US holds military drills near Cuba as Trump continues to heap pressure on Havana",
+          "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
+        },
+        {
+          "name": "Al Jazeera: Cuba ‘ready for dialogue’, ambassador to UN says",
+          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+        }
+      ]
+    },
+    {
+      "id": "us-storm",
+      "section": "world",
+      "front": false,
+      "rank": 15,
+      "at": "2026-12-22",
+      "art": "radar",
+      "geo": {
+        "place": "Seattle",
+        "lat": 47.61,
+        "lon": -122.33
+      },
+      "alt": "Illustration of a weather radar sweeping a map.",
+      "kicker": "World · US weather",
+      "headline": "A storm that cut power to hundreds of thousands in the Northwest heads east for the busiest flying days of the season, with heavy rain forecast for the East Coast on Christmas Eve",
+      "dek": "Washington state had 318,887 customers without power on Monday afternoon after a peak above 470,000; forecasters expect snow and storms in the Midwest and South on Wednesday.",
+      "body": "A winter storm that hit the Pacific Northwest over the weekend left 318,887 Washington customers without power at 1:30 pm Monday, down from a peak above 470,000 on Sunday night, per PowerOutage.com figures reported by MyNorthwest. Puget Sound Energy said full restoration will take multiple days. In Oregon, more than 117,000 Pacific Power customers lost power on Sunday and 77,000 had been restored by Monday morning, OPB reports.\n\nThe system now moves east. Wednesday brings heavy snow and strong winds to the Midwest and Great Lakes and possible severe storms in the South, with the FAA expecting about 49,300 flights; Christmas Eve brings soaking rain and gusts from Washington to Boston, Latin Times reports, citing CBS and the National Weather Service. AAA projects 121.46 million Americans will travel between 23 December and 3 January.",
+      "when": "Sun 20 – Fri 25 Dec, United States",
+      "why": "Millions are travelling, and bad weather on the busiest days can strand passengers, cut power and flood coasts.",
+      "keyPoints": [
+        "Washington state had 318,887 customers without power at 1:30 pm Monday, down from a peak above 470,000; Puget Sound Energy expects multi-day restoration.",
+        "In Oregon, more than 117,000 Pacific Power customers lost power Sunday; 77,000 were restored by Monday morning.",
+        "Wednesday brings heavy snow and strong winds to the Midwest and Great Lakes and possible severe storms in the South; the FAA expects about 49,300 flights.",
+        "Christmas Eve brings heavy rain and gusts from Washington to Boston; the NWS in New York gives about a 75% chance of more than 2 inches of rain.",
+        "AAA projects 121.46 million Americans will travel 50 miles or more between 23 December and 3 January, just under last year’s record."
+      ],
+      "numbers": [
+        {
+          "v": "318,887",
+          "l": "Washington customers without power at 1:30 pm Monday, per PowerOutage.com"
+        },
+        {
+          "v": "470,000+",
+          "l": "peak outage in Washington on Sunday night"
+        },
+        {
+          "v": "49,300",
+          "l": "flights the FAA expects on Wednesday 23 December"
+        },
+        {
+          "v": "121.46m",
+          "l": "Americans AAA projects will travel 50 miles or more"
+        }
+      ],
+      "tags": [
+        "Weather",
+        "US travel",
+        "Winter storm"
+      ],
+      "related": [],
+      "full": [
+        "A storm crossing the United States has left a trail of outages and is heading for the busiest flying days of the year. This account rests on MyNorthwest’s and OPB’s reports of 20–21 December and a Latin Times forecast piece of 21 December, so some figures will have changed.",
+        "## The Northwest",
+        "- As of 1:30 pm on Monday, 318,887 customers were without power across Washington, per PowerOutage.com, after a peak above 470,000 on Sunday night. King County had over 190,000. Heavy wet snow weighed down branches and rain-soaked ground loosened tree roots, bringing trees onto power lines. Puget Sound Energy said full restoration would take multiple days.",
+        "- In Oregon, more than 117,000 Pacific Power customers in Oregon and California lost power on Sunday and 77,000 were restored by Monday morning. Snow fell in the Cascades, with more than 2 feet on Mount Hood, and Seattle got about 5 inches in a day. OPB’s report mentions no deaths. A coastal flood advisory runs through Thursday as king tides peak.",
+        "## The forecast",
+        "- Wednesday, 23 December: heavy snow and strong winds in the Midwest and Great Lakes, and possible severe storms, hail and tornadoes in parts of the South; the NWS says 23 and 24 December will be the roughest days east of the Rockies.",
+        "- Christmas Eve: soaking rain and gusty winds from Washington and Philadelphia through New York to Boston, with minor to moderate coastal flooding possible. Persistent Great Lakes snow bands from Thursday could drop more than 12 inches in places. A second Pacific storm on Thursday could worsen coastal flooding in California.",
+        "## Travel",
+        "- AAA projects 121.46 million Americans will travel at least 50 miles between 23 December and 3 January, just under last year’s record. The TSA expects to screen more than 43.5 million passengers and the FAA about 305,000 flights over the seven-day stretch.",
+        "## What is not known",
+        "Exactly where the heaviest snow will fall in the Upper Midwest, and how long the Northwest outages will last."
+      ],
+      "sources": [
+        {
+          "name": "MyNorthwest: Nearly 150,000 remain without power across WA as storm recovery continues",
+          "url": "https://mynorthwest.com/pacific-northwest-weather/power-washington/4314493"
+        },
+        {
+          "name": "OPB: PNW storm diverts flights to Portland, cuts power across region",
+          "url": "https://www.opb.org/article/2026/12/21/pnw-storm-diverts-flights-to-portland-cuts-power-across-region/"
+        },
+        {
+          "name": "Latin Times: Christmas storm forecast, Wednesday brings snow, tornado risk, major flight delays",
+          "url": "https://www.latintimes.com/christmas-storm-forecast-wednesday-brings-snow-tornado-risk-major-flight-delays-busiest-travel-603157"
+        }
+      ]
+    },
+    {
+      "id": "bangladesh-hasina",
+      "section": "world",
+      "front": false,
+      "rank": 16,
+      "at": "2026-12-22",
+      "art": "ballot",
+      "geo": {
+        "place": "Gopalganj, Bangladesh",
+        "lat": 23,
+        "lon": 89.83
+      },
+      "alt": "Illustration of a ballot box.",
+      "kicker": "World · Bangladesh",
+      "headline": "Hasina says she will return to Bangladesh between 25 and 27 December; Dhaka calls it a bluff and India urges calm after at least seven died in clashes",
+      "dek": "Her supporters clashed with security forces in Gopalganj and Madaripur on Saturday; India says it has noted the deaths and Dhaka wants her extradited.",
+      "body": "Former Prime Minister Sheikh Hasina, 79, said in a video message to an Awami League rally in the US that she will return “any day from December 25 to December 27”, The Tribune reports. She had postponed an earlier 16 December date and later said by 31 December. Bangladesh’s government, led by Prime Minister Tarique Rahman, called the announcement a “bluff”.\n\nOn Saturday at least seven people were killed in clashes between security forces and Hasina’s supporters in Gopalganj and Madaripur, Prothom Alo reported via Al Jazeera, with more than 60 injured. India’s foreign ministry said it had noted reports of firing and deaths, and urged all sides to avoid violence and preserve democratic space. Dhaka has refused to issue Hasina a passport and seeks her extradition; she was sentenced to death in absentia last year.",
+      "when": "Sat 19 – Tue 22 Dec, Bangladesh and New Delhi",
+      "why": "A promised return by a convicted ex-leader living in India could trigger more violence and test India–Bangladesh relations.",
+      "keyPoints": [
+        "Hasina says she will return between 25 and 27 December; Dhaka calls this a bluff and warns against any “parallel government” in Gopalganj.",
+        "At least seven died in clashes on 19 December, three in Gopalganj and four in Madaripur, per Prothom Alo; more than 60 were injured.",
+        "India’s foreign ministry urged all concerned to avoid violence and preserve democratic space.",
+        "Dhaka seeks her extradition under the existing treaty and has refused to issue a passport; extradition would need a legal process in India.",
+        "She was sentenced to death in absentia in November 2025 for the 2024 crackdown; she rejects the verdict."
+      ],
+      "numbers": [
+        {
+          "v": "7+",
+          "l": "people killed in clashes on 19 December, per Prothom Alo"
+        },
+        {
+          "v": "25–27 Dec",
+          "l": "dates Hasina gave for her return"
+        },
+        {
+          "v": "~20",
+          "l": "people killed in violent protests since she announced her return in November, per Al Jazeera"
+        }
+      ],
+      "developing": true,
+      "short": "Return dates announced; Dhaka scoffs",
+      "know": [
+        "Hasina says she will return between 25 and 27 December; she earlier postponed a 16 December date.",
+        "At least seven people died in clashes in Gopalganj and Madaripur on 19 December.",
+        "India has urged all sides to avoid violence; Dhaka wants her extradited."
+      ],
+      "unknown": [
+        "Whether she will actually travel; her earlier date slipped and Dhaka calls the plan a bluff.",
+        "What legal route could return her, since extradition from India would need a court process."
+      ],
+      "tags": [
+        "Bangladesh",
+        "Sheikh Hasina",
+        "India–Bangladesh"
+      ],
+      "related": [],
+      "full": [
+        "A former prime minister has set new dates for a return that few expect and that Dhaka says will not be easy. This account rests on The Tribune’s report of 22 December and Al Jazeera’s report of 19 December.",
+        "## The announcement",
+        "- Hasina, in India since August 2024, said in a video message shared at an Awami League rally in the US that she will return any day from 25 to 27 December. She had earlier planned 16 December, postponed it and later said she would return by 31 December. The Tribune notes a flight from Kolkata to Dhaka booked for 27 December.",
+        "- The government of Prime Minister Tarique Rahman called the plan a “bluff”. Information adviser Zahed Ur Rahman accused her of playing with her supporters and warned against any “parallel government” in Gopalganj.",
+        "## The clashes",
+        "- On Saturday security forces opened fire to disperse Awami League supporters blocking highways in Gopalganj, her ancestral home, and Madaripur. Prothom Alo counted at least seven dead, three in Gopalganj and four in Madaripur, and 61 injured. Al Jazeera says violent protests since she announced her return in November have left nearly 20 dead.",
+        "## India and extradition",
+        "- Foreign ministry spokesman Randhir Jaiswal said India had noted the reports of firing and deaths and urged all concerned to avoid violence, preserve democratic space and maintain peace.",
+        "- Dhaka seeks her extradition under the existing treaty, rejects a “voluntary return” and has refused to issue her a passport. Extradition would require a legal process in India, which she could challenge in court. A Bangladeshi tribunal sentenced her to death in absentia last year over the crackdown on the 2024 student protests, in which the UN estimates up to 1,400 died; she calls the case political.",
+        "## What is not known",
+        "Whether she will travel on the dates given, and how security forces will respond if she does."
+      ],
+      "sources": [
+        {
+          "name": "The Tribune: Hasina plans Dec 25–27 return; Dhaka terms it ‘bluff’, India urges calm",
+          "url": "https://www.tribuneindia.com/news/india/ex-bangladesh-pm-sheikh-hasina-plans-dec-25-27-return-dhaka-terms-it-bluff-india-urges-calm/"
+        },
+        {
+          "name": "Al Jazeera: Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+          "url": "https://aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+        }
+      ]
+    },
+    {
+      "id": "poland-arson",
+      "section": "world",
+      "front": false,
+      "rank": 17,
+      "at": "2026-12-22",
+      "art": "skyline",
+      "geo": {
+        "place": "Warsaw",
+        "lat": 52.23,
+        "lon": 21.01
+      },
+      "alt": "Illustration of a city skyline.",
+      "kicker": "World · Europe",
+      "headline": "Poland detains four Poles over alleged Russia-linked arson plots, including a July attack on a Ukrainian refugee centre in Riga",
+      "dek": "Poland’s security agency says Russian military intelligence directed the group through an Italian intermediary; Russia’s response was not included in the report I read.",
+      "body": "Poland’s Internal Security Agency has arrested four Polish nationals aged 30 to 42 on espionage charges, with three months’ pre-trial detention, Al Jazeera reports. Two are accused of a July arson attack on a centre supporting Ukrainian refugees in Riga, Latvia, in a joint investigation with Latvia’s state security service. The other two allegedly planned to set fire to a warehouse in Gdansk storing tyres for the Ukrainian military; security coordinator Tomasz Siemoniak said two suspects were arrested in a “specially prepared ambush”.\n\nThe agency says Russian military intelligence, the GRU, gave instructions to the cell’s leader through an Italian citizen who was detained in Latvia on 10 November, and that the group received or was promised cryptocurrency payments. Russia’s response was not in the report. These are the agency’s allegations.",
+      "when": "Announced this week, Poland and Latvia",
+      "why": "Poland is a main route for Western military aid to Ukraine, and European states have reported more suspected Russia-backed sabotage since 2022.",
+      "keyPoints": [
+        "Four Polish nationals aged 30 to 42 face espionage charges and three months of pre-trial detention.",
+        "Two are accused of a July arson attack on a Ukrainian refugee support centre in Riga; two allegedly planned to burn a Gdansk warehouse storing tyres for Ukraine’s military.",
+        "The agency says the GRU instructed the cell leader through an Italian citizen, detained in Latvia on 10 November; these are the agency’s allegations.",
+        "Investigators believe the group received, or was promised, cryptocurrency payments.",
+        "The four were detained on 19 November; the arrests were announced this week."
+      ],
+      "numbers": [
+        {
+          "v": "4",
+          "l": "Polish nationals arrested, aged 30 to 42"
+        },
+        {
+          "v": "3 months",
+          "l": "pre-trial detention ordered"
+        },
+        {
+          "v": "10 Nov",
+          "l": "date the Italian intermediary was detained in Latvia"
+        },
+        {
+          "v": "19 Nov",
+          "l": "date the four were detained"
+        }
+      ],
+      "tags": [
+        "Poland",
+        "Russia",
+        "Sabotage",
+        "Ukraine"
+      ],
+      "related": [
+        "ukraine-kerch"
+      ],
+      "full": [
+        "Poland says it has broken up a four-man cell that it alleges was run from Moscow. This account rests on Al Jazeera’s report of 22 December; the allegations are those of Poland’s Internal Security Agency, and I did not find a Russian reply.",
+        "## What Poland alleges",
+        "- The four men, all Polish, were detained on 19 November and charged with espionage. Two are accused of the July arson attack on a centre supporting Ukrainian refugees in Riga, a case investigated jointly with Latvia’s state security service. The other two allegedly planned to set fire to a Gdansk warehouse storing tyres for the Ukrainian military; Siemoniak said on X they were caught in a “specially prepared ambush”.",
+        "- The agency says the GRU gave instructions to the cell’s leader through an Italian citizen who passed tasks on over an internet messenger. Latvia detained the Italian on 10 November. Investigators believe the group received, or was promised, cryptocurrency payments.",
+        "## Context",
+        "- Poland is a key transit route for Western military aid to Ukraine, and European governments have reported more suspected Russia-backed sabotage since 2022. In November missiles and a drone fell in south-eastern Poland, which Prime Minister Donald Tusk called an intentional provocation.",
+        "## What is not known",
+        "Whether the evidence will stand up in court, and how Russia responds."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: Poland detains four suspected of Russia-linked arson plots",
+          "url": "https://aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots"
+        }
+      ]
+    },
+    {
+      "id": "measles-basel",
+      "section": "health",
+      "front": false,
+      "rank": 18,
+      "at": "2026-12-22",
+      "art": "ribbon",
+      "geo": {
+        "place": "Basel, Switzerland",
+        "lat": 47.56,
+        "lon": 7.59
+      },
+      "alt": "Illustration of a ribbon.",
+      "kicker": "Health · Measles",
+      "headline": "More than 70 people quarantined in Basel after three measles cases, with contact tracing across Switzerland, France and Germany",
+      "dek": "Authorities say Christmas gatherings can go ahead for people who are vaccinated or born before 1964; Switzerland’s vaccination coverage is about 90%, below the 95% WHO says is needed.",
+      "body": "Seventy-three people, including nine infants under six months, are in quarantine in the Swiss border city of Basel after three measles cases were found on 15 December, Al Jazeera reports. More than 350 contacts have been traced: over 300 in the Basel area, 17 in France, 12 in Germany and 22 elsewhere in Switzerland.\n\nLocal authorities say they remain vigilant because the incubation period can last up to 21 days, and that holiday gatherings can be held safely if participants are vaccinated or were born before 1964, a group considered immune. Measles vaccination is not mandatory in Switzerland, where coverage is about 90%; the World Health Organization says at least 95% coverage with two doses is needed to stop transmission.",
+      "when": "Cases found 15 Dec; update 22 Dec, Basel",
+      "why": "Measles spreads easily among unvaccinated people, and the cluster sits where three countries meet at Christmas.",
+      "keyPoints": [
+        "Three cases were discovered on 15 December; 73 people are in quarantine, including nine infants under six months.",
+        "More than 350 contacts were traced: over 300 in the Basel area, 17 in France, 12 in Germany and 22 elsewhere in Switzerland.",
+        "Incubation can last up to 21 days, so authorities say they remain vigilant.",
+        "Basel authorities say holiday gatherings can be held safely if everyone is vaccinated or was born before 1964.",
+        "Swiss vaccination coverage is about 90%; WHO says 95% with two doses is needed to stop transmission."
+      ],
+      "numbers": [
+        {
+          "v": "73",
+          "l": "people in quarantine in Basel, including nine infants under six months"
+        },
+        {
+          "v": "350+",
+          "l": "contacts traced across Switzerland, France and Germany"
+        },
+        {
+          "v": "21 days",
+          "l": "maximum incubation period, per Basel authorities"
+        },
+        {
+          "v": "95%",
+          "l": "two-dose coverage WHO says is needed to stop transmission; Switzerland is at about 90%"
+        }
+      ],
+      "tags": [
+        "Measles",
+        "Switzerland",
+        "Vaccination"
+      ],
+      "related": [],
+      "full": [
+        "A small measles cluster in Basel has pulled in contacts from three countries. This account rests on Al Jazeera’s report of 22 December.",
+        "## The outbreak",
+        "- Three cases were discovered on 15 December in Basel, which borders France and Germany. Seventy-three people are in quarantine, including nine infants under six months.",
+        "- More than 350 contacts have been traced across Switzerland, France and Germany: over 300 in the Basel area, 17 in France, 12 in Germany and 22 elsewhere in Switzerland.",
+        "## What authorities say",
+        "- Local authorities say they remain vigilant because the incubation period can last up to 21 days. They say holiday gatherings can be held safely if participants are vaccinated or were born before 1964, a group considered immune because of earlier widespread measles.",
+        "## Why it matters",
+        "- Measles vaccination is not mandatory in Switzerland and coverage is about 90%. The World Health Organization says at least 95% coverage with two doses is needed to stop transmission.",
+        "## What is not known",
+        "Whether further cases will emerge before the incubation window closes in early January."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera: More than 70 quarantined in Swiss border city after measles outbreak",
+          "url": "https://aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak"
+        }
+      ]
+    },
+    {
+      "id": "terra-satellite",
+      "section": "science",
+      "front": false,
+      "rank": 19,
+      "at": "2026-12-17",
+      "art": "spacecraft",
+      "alt": "Illustration of a spacecraft in orbit.",
+      "kicker": "Science · Earth observation",
+      "headline": "NASA’s Terra satellite has taken its last look at Earth after nearly 27 years, and its final Gulf Coast image is released",
+      "dek": "Launched in December 1999 as a six-year mission, Terra stopped collecting science data on 1 December; its remaining fuel will lower its orbit before it is decommissioned.",
+      "body": "NASA’s Earth Observatory has published Terra’s parting shot: a side-by-side of the US Gulf Coast, from the Texas Coastal Bend to the Mississippi River Delta, from 24 February 2000 and from 30 November 2026, the satellite’s final image of the area. Clouds hide much of the change to the delta’s land and water.\n\nTerra launched on 18 December 1999 as the first flagship of NASA’s Earth Observing System and was designed as a six-year mission. It stopped collecting science data on 1 December 2026, nearly 27 years later. MODIS, the instrument behind these images, was the last of its five instruments powered down. NASA says Terra’s remaining fuel will lower its orbit before full decommissioning. Aqua, NOAA-20 and NOAA-21 are carrying on the daily record.",
+      "when": "Image 30 Nov; NASA release 17 Dec",
+      "why": "Terra’s long record of land, ocean and atmosphere measurements underpins climate, wildfire and air-quality research.",
+      "keyPoints": [
+        "Terra’s final image of the Gulf Coast was taken on 30 November 2026 and paired with one from 24 February 2000.",
+        "It launched on 18 December 1999 as a six-year mission and stopped collecting science data on 1 December 2026.",
+        "Its five instruments were MODIS, ASTER, CERES, MISR and MOPITT; MODIS was the last powered down.",
+        "NASA says remaining fuel will lower Terra’s orbit before full decommissioning, and its data stays accessible.",
+        "Aqua, which carries a similar MODIS, and NOAA-20 and NOAA-21 (VIIRS) continue the daily record."
+      ],
+      "numbers": [
+        {
+          "v": "27 yrs",
+          "l": "of observations, from December 1999 to December 2026"
+        },
+        {
+          "v": "6 yrs",
+          "l": "the mission’s original design life"
+        },
+        {
+          "v": "5",
+          "l": "instruments: MODIS, ASTER, CERES, MISR, MOPITT"
+        },
+        {
+          "v": "27,000+",
+          "l": "scientific publications citing Terra data, per an earlier NASA page"
+        }
+      ],
+      "tags": [
+        "NASA",
+        "Earth observation",
+        "Climate"
+      ],
+      "related": [],
+      "full": [
+        "One of NASA’s most productive Earth-watching satellites has switched off its science instruments. This account rests on NASA Earth Observatory’s “Terra’s parting shot” of 17 December and an earlier NASA mission page.",
+        "## The last image",
+        "- The side-by-side shows the Gulf Coast from the Texas Coastal Bend to the Mississippi River Delta. The left view is from 24 February 2000 and the right is Terra’s final image of the area, from 30 November 2026. Clouds hide much of the change to the delta’s land and water.",
+        "## The mission",
+        "- Terra launched on 18 December 1999 as the first flagship of NASA’s Earth Observing System. It was designed as a six-year mission and stopped collecting science data on 1 December 2026. Its instruments were MODIS, ASTER, CERES, MISR and MOPITT; MODIS was the last to be powered down.",
+        "- NASA’s earlier mission page credits MOPITT with the longest-running record of carbon monoxide from space, MISR with advances in aerosol research, MODIS with tracking wildfires, floods, storms and eruptions, and CERES with work on Earth’s radiation budget, and says Terra data has been cited in more than 27,000 scientific publications. That page projected an end of science activities in February 2027; the later Earth Observatory article reports they ended on 1 December.",
+        "## What happens next",
+        "- NASA says Terra’s remaining fuel will lower its orbit before it is fully decommissioned, and its data stays accessible. Aqua still collects similar MODIS data and the VIIRS instruments on NOAA-20 and NOAA-21 carry the daily record forward.",
+        "## What is not known",
+        "The date of decommissioning and how long the orbit will take to decay."
+      ],
+      "sources": [
+        {
+          "name": "NASA Earth Observatory: Terra’s parting shot (17 December 2026)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+        },
+        {
+          "name": "NASA Science: Terra, the end of an era",
+          "url": "https://science.nasa.gov/science-research/earth-science/terra-the-end-of-an-era"
+        }
+      ]
+    },
+    {
+      "id": "explain-un",
+      "section": "world",
+      "front": false,
+      "rank": 20,
+      "type": "explainer",
+      "at": "2026-12-21",
+      "art": "globe",
+      "geo": {
+        "place": "United Nations, New York",
+        "lat": 40.749,
+        "lon": -73.968
+      },
+      "alt": "Illustration of a globe.",
+      "kicker": "World · Explained",
+      "headline": "Explained: why the UN has no new secretary-general, what a caretaker can and cannot do, and what happens next",
+      "dek": "After 11 votes and seven candidates, none acceptable to all five veto-holding powers, the Security Council has recommended a two-month stopgap.",
+      "body": "The Security Council has failed to choose a successor to António Guterres, whose second five-year term ends on 31 December. Eleven votes since July produced no candidate acceptable to all five permanent members, each of which holds a veto, AP reports.\n\nOn Monday the Council recommended Catherine Pollard, a 66-year-old Guyanese management official, as caretaker for 1 January to 28 February 2027, UN News says; the General Assembly must still approve. A caretaker would run day-to-day administration but would not be expected to make appointments or take diplomatic initiatives. AP says it is the first failure to choose a secretary-general since 1961.",
+      "when": "Mon 21 Dec, New York",
+      "why": "It explains what the UN’s top job will and will not do in the first two months of 2027.",
+      "keyPoints": [
+        "Eleven Council votes since July produced no candidate acceptable to all five permanent members, per AP.",
+        "Pollard would serve from 1 January to 28 February 2027 and cannot be considered for the permanent post, per UN News.",
+        "A caretaker runs day-to-day administration but is not expected to make appointments or take diplomatic initiatives.",
+        "All 193 General Assembly members must approve the stopgap; Guterres’s term ends on 31 December.",
+        "The last comparable failure was in 1961, when the Assembly named U Thant acting secretary-general, per AP."
+      ],
+      "numbers": [
+        {
+          "v": "11",
+          "l": "Security Council votes since July without a winner"
+        },
+        {
+          "v": "193",
+          "l": "General Assembly members who must approve the caretaker"
+        },
+        {
+          "v": "5",
+          "l": "permanent Council members, each with a veto"
+        },
+        {
+          "v": "2",
+          "l": "months of the caretaker term, 1 January to 28 February"
+        }
+      ],
+      "tags": [
+        "United Nations",
+        "Secretary-General",
+        "Explainer"
+      ],
+      "related": [
+        "un-secretary-general"
+      ],
+      "full": [
+        "This explainer answers five questions about the UN’s leadership deadlock. Every answer comes from AP’s report of 18 December, Al Jazeera’s explainer of 19 December and UN News’s report of the Council’s resolution.",
+        "## Why has the Security Council not chosen a successor?",
+        "The Council has held 11 votes since July, and none of the seven candidates won support from all five permanent members, Britain, China, France, Russia and the United States, each of which can veto. By tradition the post rotates by region and it is Latin America’s turn; four candidates came from the region. In the last informal poll, per Al Jazeera, Rebeca Grynspan of Costa Rica had 10 votes but two permanent members opposed her, Lana Nusseibeh of the UAE had eight with one permanent member opposed, and Rafael Grossi of Argentina, head of the IAEA, was third with three opposed.",
+        "## What is a caretaker secretary-general?",
+        "The UN Charter does not address a leadership vacancy. Al Jazeera says a caretaker would keep the UN bureaucracy running but would not carry out behind-the-scenes diplomacy or start new initiatives or appointments. UN News says the caretaker would serve two months from 1 January and that the resolution bars the caretaker from being considered for the permanent job.",
+        "## Who is Catherine Pollard?",
+        "She is a 66-year-old Guyanese official who joined the UN in 1989 and trained as an accountant. She is the under-secretary-general for management strategy, policy and compliance. Al Jazeera notes that her background is in budgets and management rather than peace and security.",
+        "## Has this happened before?",
+        "AP says this is the first failure to choose a secretary-general since 1961, when the General Assembly named U Thant acting secretary-general and later gave him a full term. Al Jazeera adds that in 1950 the Assembly extended Trygve Lie’s term.",
+        "## What happens next?",
+        "The 193-member General Assembly must approve the recommendation, which AP and Al Jazeera describe as historically a formality. Guterres’s term ends on 31 December. In January five newly elected Council members, Portugal, Austria, Kyrgyzstan, Zimbabwe and Trinidad and Tobago, join, which Al Jazeera says could shift support among candidates; the analyst it quotes expects the caretaker to serve through January and February."
+      ],
+      "sources": [
+        {
+          "name": "AP via KTAR: UN Security Council agrees to a senior UN official as caretaker",
+          "url": "https://ktar.com/national-news/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader"
+        },
+        {
+          "name": "Al Jazeera: UN set for caretaker leader, here’s what we know",
+          "url": "https://aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know"
+        },
+        {
+          "name": "UN News: Security Council recommends Catherine Pollard as caretaker Secretary-General",
+          "url": "https://news.un.org/en/story/2026/12/1169042"
+        }
+      ]
+    },
+    {
+      "id": "explain-chips",
+      "section": "business",
+      "front": false,
+      "rank": 21,
+      "type": "explainer",
+      "at": "2026-12-22",
+      "art": "chip",
+      "geo": {
+        "place": "Washington",
+        "lat": 38.9,
+        "lon": -77.04
+      },
+      "alt": "Illustration of a computer chip.",
+      "kicker": "Business · Explained",
+      "headline": "Explained: what the US chip export package does, who it targets and what could happen next",
+      "dek": "Congress has sent President Trump a package of three bills on AI-chip exports; here is what it changes, why it was rushed, and what China says.",
+      "body": "The Export Controls Modernization Act bundles three bills on advanced AI chips, ABC News reports. It sorts chips into a “restricted” tier, including Nvidia’s Blackwell, which Commerce could not license to companies in China, and a “covered” tier, such as the H200, which it could license with 15 days’ notice to Congress.\n\nIt also requires tracking of advanced chips shipped abroad and targets Chinese firms renting US chips through cloud providers. The Senate passed it unanimously on Sunday and the House 331–0 on Monday. China says it will respond with countermeasures if Washington persists, per CGTN, and the White House has not said whether Trump will sign.",
+      "when": "Sun 20 – Tue 22 Dec, Washington",
+      "why": "It explains a law that could change which AI chips reach Chinese buyers and how the US polices exports.",
+      "keyPoints": [
+        "The package combines the Chip Security Act, the AI OVERWATCH Act and the MATCH Act.",
+        "“Restricted” chips could not be licensed to companies in China; “covered” chips could, with 15 days’ notice to Congress.",
+        "Advanced AI chips shipped abroad would have to be tracked, and Chinese firms renting US chips through cloud providers are targeted.",
+        "Lawmakers moved after a Senate hearing in which Commerce Secretary Howard Lutnick was criticised over enforcement.",
+        "The White House has not said whether Trump will sign; China says it will take countermeasures if the US persists."
+      ],
+      "numbers": [
+        {
+          "v": "3",
+          "l": "bills in the package"
+        },
+        {
+          "v": "2",
+          "l": "chip tiers: restricted and covered"
+        },
+        {
+          "v": "331–0",
+          "l": "House vote on Monday"
+        },
+        {
+          "v": "15 days",
+          "l": "notice to Congress for licensing covered chips"
+        }
+      ],
+      "tags": [
+        "AI chips",
+        "Export controls",
+        "Explainer"
+      ],
+      "related": [
+        "chip-controls"
+      ],
+      "full": [
+        "This explainer answers five questions about the chip export package Congress passed this week. Every answer comes from ABC News’s report of 22 December, AP’s report of 20 December and CGTN’s report of China’s response.",
+        "## What did Congress pass?",
+        "The Export Controls Modernization Act, a package of three bills. The Chip Security Act, sponsored by Senator Tom Cotton, would require exported chips to carry location verification or other tracking to prevent diversion. The AI OVERWATCH Act, from Senators Elizabeth Warren and Jim Banks, would tighten exports of advanced AI chips to China and some other countries. The MATCH Act would have federal agencies work with allies to keep chipmaking equipment from countries of concern. The Senate passed it unanimously on 20 December and the House voted 331–0 on 21 December.",
+        "## How do the two chip tiers work?",
+        "ABC reports that “restricted” chips cover Nvidia’s Blackwell line and “covered” chips the older H200. Commerce would be barred from licensing restricted chips to companies in China. It could license covered chips with 15 days’ notice to Congress. Unlike the failed defence-bill text, the package could allow some sales of restricted and covered chips to Chinese companies outside China.",
+        "## Why was it rushed through now?",
+        "Lawmakers first tried to attach the provisions to the defence bill, which stalled. They then passed the package separately before the year-end recess, after a Senate Banking Committee hearing at which Lutnick drew bipartisan criticism over enforcement. A wider inquiry is looking at how the administration handled exports after advanced Nvidia chips reached China, and Commerce blacklisted Singapore-based Megaspeed last month over allegedly diverting chips.",
+        "## How has China responded?",
+        "CGTN, a state broadcaster, reports that Foreign Ministry spokesman Guo Jiakun said on Monday that China firmly opposes the US misusing export controls. On Tuesday a Commerce Ministry spokesperson said the law stretches national security and threatens global supply chains, and that China would take countermeasures if the US insists on its course.",
+        "## Will it become law?",
+        "It now goes to President Trump. ABC says the White House did not respond to whether he will sign, and that earlier this month he said the White House was “studying” chip export controls."
+      ],
+      "sources": [
+        {
+          "name": "ABC News (US): House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        },
+        {
+          "name": "AP via WPXI: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://www.wpxi.com/news/business/congress-rushes/CMQKKBOUDA2GRDY3FDPW526X6Y/"
+        },
+        {
+          "name": "CGTN: US Congress passes chip export control legislation",
+          "url": "https://news.cgtn.com/news/2026-12-22/US-Congress-passes-chip-export-control-legislation-1T53qCAdQxq/p.html"
+        }
+      ]
+    }
+  ],
+  "picks": [
+    "explain-un",
+    "asansol-mine",
+    "chip-controls",
+    "malaysia-anwar",
+    "explain-chips"
+  ],
+  "quiz": [
+    {
+      "q": "What was the House vote on the AI-chip export package?",
+      "o": [
+        "331–0",
+        "216–205",
+        "331–101"
+      ],
+      "a": 0,
+      "why": "The Senate had passed it unanimously the day before; 101 House members did not vote.",
+      "id": "chip-controls"
+    },
+    {
+      "q": "Who has the Security Council recommended as caretaker UN secretary-general?",
+      "o": [
+        "Rebeca Grynspan",
+        "Catherine Pollard",
+        "Lana Nusseibeh"
+      ],
+      "a": 1,
+      "why": "Pollard would serve from 1 January to 28 February 2027; the General Assembly must still approve.",
+      "id": "un-secretary-general"
+    },
+    {
+      "q": "How many of Malaysia’s 218 seats does the government say it still holds after Barisan Nasional’s 30 left?",
+      "o": [
+        "112",
+        "126",
+        "148"
+      ],
+      "a": 1,
+      "why": "That is 14 above the 112 needed for a simple majority, per Communications Minister Fahmi Fadzil.",
+      "id": "malaysia-anwar"
+    },
+    {
+      "q": "By how many wickets did India beat Sri Lanka in the first T20I at Rajkot?",
+      "o": [
+        "3",
+        "5",
+        "7"
+      ],
+      "a": 1,
+      "why": "India chased 169 in 16.3 overs with 21 balls to spare.",
+      "id": "india-cricket"
+    },
+    {
+      "q": "To what amount did SEBI’s board cut the minimum SME IPO application?",
+      "o": [
+        "₹50,000",
+        "₹1 lakh",
+        "₹2 lakh"
+      ],
+      "a": 1,
+      "why": "It was ₹2 lakh before the board met on 22 December.",
+      "id": "india-markets"
+    },
+    {
+      "q": "How many Palestinians has Gaza’s health ministry counted killed since the October 2025 ceasefire?",
+      "o": [
+        "808",
+        "1,808",
+        "18,080"
+      ],
+      "a": 1,
+      "why": "The count was as of the morning of 21 December, per Al Jazeera.",
+      "id": "gaza-eisenkot"
+    }
+  ]
+}

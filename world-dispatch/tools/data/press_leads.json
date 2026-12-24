@@ -1,59 +1,89 @@
 {
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "leads": [
     {
       "n": "Al Jazeera",
       "c": "Qatar",
       "u": "https://www.aljazeera.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; its public RSS feed was refused twice and was not worked around; item dates come from the article URLs",
+      "how": "Article pages, the news front page and search results read on 24 Dec 2026 through the fetch and search tools; its public RSS feed could not be fetched and was not worked around; item dates come from the article URLs",
       "items": [
         {
-          "t": "Kuwait condemns Iran attacks after Guards say they hit a US Patriot missile site",
-          "u": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-          "sid": "iran-hormuz"
+          "t": "Iran war live: Houthi drones aimed at Riyadh and four tankers ablaze in Hormuz",
+          "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+          "at": "2026-12-24",
+          "sid": "gulf-hormuz"
         },
         {
-          "t": "Iran war live, 22 December: Guards claim the Kuwait attack; three Iranians killed in an Iraq strike",
-          "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
-          "sid": "iran-hormuz"
+          "t": "Drones hit three oil tankers near Basra and Iraq halts oil exports",
+          "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+          "at": "2026-12-23",
+          "sid": "gulf-hormuz"
         },
         {
-          "t": "US approves a $12bn ballistic-warning system sale to Saudi Arabia",
-          "u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia",
-          "sid": "iran-hormuz"
+          "t": "Trump meets Israel’s Eisenkot and says he has no immediate plan on Iran",
+          "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+          "at": "2026-12-23",
+          "sid": "trump-eisenkot"
         },
         {
-          "t": "Palestine Weekly: new Israeli government talks of change while attacks continue",
-          "u": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks",
-          "sid": "gaza-eisenkot"
+          "t": "Key takeaways from the Trump–Eisenkot meeting: US backs Israel on Hamas",
+          "u": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting",
+          "at": "2026-12-23",
+          "sid": "trump-eisenkot"
         },
         {
-          "t": "Poland detains four suspected of Russia-linked arson plots",
-          "u": "https://aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
-          "sid": "poland-arson"
+          "t": "Board of Peace official says an international force will deploy in Gaza by February",
+          "u": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official",
+          "at": "2026-12-23",
+          "sid": "gaza-force"
         },
         {
-          "t": "More than 70 quarantined in a Swiss border city after a measles outbreak",
-          "u": "https://aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
-          "sid": "measles-basel"
+          "t": "Anwar survives Barisan Nasional’s exit, but tough tests lie ahead",
+          "u": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead",
+          "at": "2026-12-24",
+          "sid": "malaysia-anwar"
         },
         {
-          "t": "Thousands rally in Beirut, one killed, as Hezbollah protests raise alarm",
-          "u": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm",
-          "sid": "lebanon-unifil"
-        }
-      ]
-    },
-    {
-      "n": "Axios",
-      "c": "United States",
-      "u": "https://www.axios.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one article found through web search; the front page was not read",
-      "items": [
+          "t": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+          "u": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+          "at": "2026-12-23",
+          "sid": "un-pollard"
+        },
         {
-          "t": "Trump says there is “no immediate plan” on Iran after meeting Eisenkot",
-          "u": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
-          "sid": "gaza-eisenkot"
+          "t": "Pakistan launches deadly air raids on Afghanistan",
+          "u": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+          "at": "2026-12-23",
+          "sid": "pakistan-afghanistan"
+        },
+        {
+          "t": "Lebanon’s army reopens Beirut’s roads after Hezbollah protests",
+          "u": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+          "at": "2026-12-23",
+          "sid": "lebanon-hezbollah"
+        },
+        {
+          "t": "Kenya officially Ebola-free after 42 days with no new case",
+          "u": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+          "at": "2026-12-23",
+          "sid": "ebola-kenya"
+        },
+        {
+          "t": "Record El Niño brings deadly floods to South America ahead of the holidays",
+          "u": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+          "at": "2026-12-23",
+          "sid": "floods-south-america"
+        },
+        {
+          "t": "US and China extend their trade truce by six months, the Trump administration says",
+          "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "at": "2026-12-24",
+          "sid": "us-china-chips"
+        },
+        {
+          "t": "Chile shuts down a major copper mine over environmental contamination",
+          "u": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+          "at": "2026-12-23",
+          "sid": "chile-copper"
         }
       ]
     },
@@ -61,170 +91,31 @@
       "n": "Euronews",
       "c": "France",
       "u": "https://www.euronews.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; two article pages read; the front page was not read",
+      "how": "Article pages and search results read on 24 Dec 2026 through the fetch and search tools; four article pages and search results read; the front page was not read",
       "items": [
         {
-          "t": "Zelenskyy claims first strike on a Russian target with a domestically produced missile",
-          "u": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile",
-          "sid": "ukraine-kerch"
+          "t": "Trump rules out an immediate joint Iran offensive after meeting Israel’s Eisenkot",
+          "u": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+          "at": "2026-12-23",
+          "sid": "trump-eisenkot"
         },
         {
-          "t": "US holds military drills near Cuba as Trump keeps up pressure on Havana",
-          "u": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
-          "sid": "cuba-us"
-        }
-      ]
-    },
-    {
-      "n": "Malay Mail",
-      "c": "Malaysia",
-      "u": "https://www.malaymail.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; two article pages read; the front page was not read",
-      "items": [
-        {
-          "t": "Barisan Nasional pulls the plug on Anwar’s unity government; Zahid announces mass cabinet resignations",
-          "u": "https://malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946",
-          "sid": "malaysia-anwar"
+          "t": "US warns hostilities with Iran may escalate rapidly as attacks and Hormuz clashes continue",
+          "u": "https://euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+          "at": "2026-12-23",
+          "sid": "gulf-hormuz"
         },
         {
-          "t": "Anwar tells ministers to carry on with their duties after the BN pullout, says Fahmi",
-          "u": "https://malaymail.com/news/malaysia/2026/12/22/anwar-tells-ministers-to-carry-on-with-duties-after-bn-pullout-says-fahmi/248140",
-          "sid": "malaysia-anwar"
-        }
-      ]
-    },
-    {
-      "n": "Malaysiakini",
-      "c": "Malaysia",
-      "u": "https://www.malaysiakini.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one article page read; the front page was not read",
-      "items": [
-        {
-          "t": "Khaled absent from the deputy PM swearing-in; new finance minister sworn in as senator",
-          "u": "https://www.malaysiakini.com/news/916972-khaled-absent-from-dpm-swearing-in-ceremony-new-finance-minister-sworn-in-as-senator",
-          "sid": "malaysia-anwar"
-        }
-      ]
-    },
-    {
-      "n": "ABC News (US)",
-      "c": "United States",
-      "u": "https://abcnews.go.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one article page read",
-      "items": [
-        {
-          "t": "House unanimously passes the chip export control package after the Nvidia smuggling hearings",
-          "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
-          "sid": "chip-controls"
-        }
-      ]
-    },
-    {
-      "n": "CGTN",
-      "c": "China",
-      "u": "https://news.cgtn.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one article page read; CGTN is China’s state-run broadcaster",
-      "items": [
-        {
-          "t": "US Congress passes chip export control legislation",
-          "u": "https://news.cgtn.com/news/2026-12-22/US-Congress-passes-chip-export-control-legislation-1T53qCAdQxq/p.html",
-          "sid": "chip-controls"
-        }
-      ]
-    },
-    {
-      "n": "Dawn",
-      "c": "Pakistan",
-      "u": "https://www.dawn.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one Reuters article carried by Dawn; the front page was not read",
-      "items": [
-        {
-          "t": "Desperate families clash with Indian police as the mine rescue drags into a ninth day",
-          "u": "https://www.dawn.com/news/2052814/desperate-families-clash-with-indian-police-as-mine-rescue-drags-into-ninth-day",
-          "sid": "asansol-mine"
-        }
-      ]
-    },
-    {
-      "n": "ThePrint",
-      "c": "India",
-      "u": "https://theprint.in",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; two PTI articles carried by ThePrint, found through web search; the front page was not read",
-      "items": [
-        {
-          "t": "Rajya Sabha passes a bill to protect unauthorised developments in Delhi from punitive action",
-          "u": "https://theprint.in/india/rajya-sabha-passes-bill-to-protect-unauthorised-developments-in-delhi-from-punitive-action/3133668/",
-          "sid": "parliament-session"
+          "t": "Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
+          "u": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews",
+          "at": "2026-12-23",
+          "sid": "lebanon-hezbollah"
         },
         {
-          "t": "Sebi board clears easier FPI disclosure rules and cuts the SME IPO application size to Rs 1 lakh",
-          "u": "https://theprint.in/economy/sebi-board-clears-easier-fpi-disclosure-rules-cuts-sme-ipo-application-size-to-rs-1-lakh/3133753/",
-          "sid": "india-markets"
-        }
-      ]
-    },
-    {
-      "n": "The Daily Jagran",
-      "c": "India",
-      "u": "https://www.thedailyjagran.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one article page read; the front page was not read",
-      "items": [
-        {
-          "t": "Winter session day 2: the government offers an SIR discussion in the Lok Sabha and a tribal-issue debate in the Rajya Sabha",
-          "u": "https://www.thedailyjagran.com/india/news/parliament-winter-session-day-2-govt-offers-sir-discussion-in-lok-sabha-tribal-issue-in-rajya-sabha-awaits-congress-response-10340824",
-          "sid": "parliament-session"
-        }
-      ]
-    },
-    {
-      "n": "India TV",
-      "c": "India",
-      "u": "https://www.indiatvnews.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one live-updates page read; the front page was not read",
-      "items": [
-        {
-          "t": "Parliament winter session live updates, 22 December",
-          "u": "https://www.indiatvnews.com/news/india/parliament-winter-session-live-updates-lok-sabha-rajya-sabha-gst-amendment-bill-corporate-laws-sir-debate-opposition-protest-latest-news-december-22-1062515",
-          "sid": "parliament-session"
-        }
-      ]
-    },
-    {
-      "n": "The Tribune",
-      "c": "India",
-      "u": "https://www.tribuneindia.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one article page read; the front page was not read",
-      "items": [
-        {
-          "t": "Hasina plans a 25–27 December return; Dhaka calls it a bluff and India urges calm",
-          "u": "https://www.tribuneindia.com/news/india/ex-bangladesh-pm-sheikh-hasina-plans-dec-25-27-return-dhaka-terms-it-bluff-india-urges-calm/",
-          "sid": "bangladesh-hasina"
-        }
-      ]
-    },
-    {
-      "n": "The Hawk",
-      "c": "India",
-      "u": "https://www.thehawk.in",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one match report read; the front page was not read",
-      "items": [
-        {
-          "t": "Axar Patel and Abhishek Sharma power India to a five-wicket win over Sri Lanka in the first T20I",
-          "u": "https://www.thehawk.in/news/sports/cricket/1st-t20i-axar-patel-abhishek-sharma-power-india-to-five-wicket-win-over-sri-lanka",
-          "sid": "india-cricket"
-        }
-      ]
-    },
-    {
-      "n": "Outlook India",
-      "c": "India",
-      "u": "https://www.outlookindia.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one match report read; the front page was not read",
-      "items": [
-        {
-          "t": "Mandhana and Verma centuries power India’s women to a 3-0 sweep of South Africa",
-          "u": "https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-3rd-odi-2026-match-report",
-          "sid": "india-cricket"
+          "t": "A former US diplomat says Iran will try to hold Hormuz for a very long time",
+          "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
+          "at": "2026-12-23",
+          "sid": "gulf-hormuz"
         }
       ]
     },
@@ -232,228 +123,251 @@
       "n": "The National",
       "c": "United Arab Emirates",
       "u": "https://www.thenationalnews.com",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one article page read; the front page was not read",
+      "how": "Article pages and search results read on 24 Dec 2026 through the fetch and search tools; three article pages read; the front page was not read",
       "items": [
         {
-          "t": "Macron spends his final Christmas as president with French peacekeepers in Lebanon",
-          "u": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
-          "sid": "lebanon-unifil"
+          "t": "Trump says he expects Israel to hand some territory back to Syria",
+          "u": "https://www.thenationalnews.com/news/us/2026/12/23/trump-israel-syria-eisenkot/",
+          "at": "2026-12-23",
+          "sid": "trump-eisenkot"
+        },
+        {
+          "t": "Middle East live: Qatar condemns an Iranian attack on an LNG tanker",
+          "u": "https://www.thenationalnews.com/news/mena/2026/12/23/live-qatar-lng-vessel-gulf/",
+          "at": "2026-12-23",
+          "sid": "gulf-hormuz"
+        },
+        {
+          "t": "Saudi Arabia steps up European defence diplomacy as Houthi attacks escalate",
+          "u": "https://www.thenationalnews.com/news/gulf/2026/12/23/saudi-arabia-steps-up-european-defence-diplomacy-amid-escalating-houthi-attacks/",
+          "at": "2026-12-23",
+          "sid": "gulf-hormuz"
         }
       ]
     },
     {
-      "n": "OPB",
+      "n": "Axios",
       "c": "United States",
-      "u": "https://www.opb.org",
-      "how": "Article pages and search results read on 23 Dec 2026 through the fetch and search tools; one article page read; the front page was not read",
+      "u": "https://www.axios.com",
+      "how": "Article pages and search results read on 24 Dec 2026 through the fetch and search tools; one article page read; the front page was not read",
       "items": [
         {
-          "t": "Pacific Northwest storm diverts flights to Portland and cuts power across the region",
-          "u": "https://www.opb.org/article/2026/12/21/pnw-storm-diverts-flights-to-portland-cuts-power-across-region/",
+          "t": "Trump says there is no immediate plan for Iran strikes after meeting Eisenkot",
+          "u": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+          "at": "2026-12-23",
+          "sid": "trump-eisenkot"
+        }
+      ]
+    },
+    {
+      "n": "ABC News (US)",
+      "c": "United States",
+      "u": "https://abcnews.com",
+      "how": "Article pages and search results read on 24 Dec 2026 through the fetch and search tools; two article pages read; the front page was not read",
+      "items": [
+        {
+          "t": "Winter storm brings travel chaos to the Pacific Northwest as it moves east",
+          "u": "https://abcnews.com/US/winter-storm-brings-travel-chaos-pacific-northwest-set/story?id=139086740",
           "sid": "us-storm"
+        },
+        {
+          "t": "House passes the chip export control package unanimously",
+          "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "sid": "us-china-chips"
+        }
+      ]
+    },
+    {
+      "n": "The Kyiv Independent",
+      "c": "Ukraine",
+      "u": "https://kyivindependent.com",
+      "how": "Article pages and search results read on 24 Dec 2026 through the fetch and search tools; three article pages read; the front page was not read",
+      "items": [
+        {
+          "t": "Russian attacks kill at least 15 and injure 66 as the mass strike continues before the Christmas ceasefire",
+          "u": "https://kyivindependent.com/russian-attacks-kill-at-least-15-injure-66-across-ukraine-as-mass-attack-continues-ahead-of-christmas-ceasefire/",
+          "at": "2026-12-23",
+          "sid": "ukraine-barrage"
+        },
+        {
+          "t": "Russia pounds Kyiv in waves, with fires and blackouts reported ahead of the truce",
+          "u": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+          "at": "2026-12-23",
+          "sid": "ukraine-barrage"
+        },
+        {
+          "t": "Zelensky calls Trump and signals new air-defence deliveries",
+          "u": "https://kyivindependent.com/zelensky-calls-trump-signals-new-air-defense-deliveries/",
+          "at": "2026-12-23",
+          "sid": "ukraine-barrage"
+        }
+      ]
+    },
+    {
+      "n": "Malay Mail",
+      "c": "Malaysia",
+      "u": "https://www.malaymail.com",
+      "how": "Article pages and search results read on 24 Dec 2026 through the fetch and search tools; two article pages read; the front page was not read",
+      "items": [
+        {
+          "t": "Khaled says Anwar offered him the deputy prime minister’s post several times but he refused without UMNO’s nod",
+          "u": "https://www.malaymail.com/news/malaysia/2026/12/23/khaled-anwar-offered-me-dpm-post-several-times-but-i-refused-without-umnos-nod/248237",
+          "at": "2026-12-23",
+          "sid": "malaysia-anwar"
+        },
+        {
+          "t": "Palace aide dismisses reports that the King rejected Zahid’s audience request",
+          "u": "https://www.malaymail.com/news/malaysia/2026/12/23/did-the-king-reject-zahids-audience-request-aide-dismisses-reports-as-false/248183",
+          "at": "2026-12-23",
+          "sid": "malaysia-anwar"
+        }
+      ]
+    },
+    {
+      "n": "Dawn",
+      "c": "Pakistan",
+      "u": "https://www.dawn.com",
+      "how": "Article pages and search results read on 24 Dec 2026 through the fetch and search tools; one article page read; the front page was not read",
+      "items": [
+        {
+          "t": "Pakistan strikes terrorist camps and hideouts in Afghanistan’s Paktika",
+          "u": "https://www.dawn.com/news/2053227",
+          "at": "2026-12-23T15:40:00+05:00",
+          "sid": "pakistan-afghanistan"
+        }
+      ]
+    },
+    {
+      "n": "Siasat Daily",
+      "c": "India",
+      "u": "https://www.siasat.com",
+      "how": "Article pages and search results read on 24 Dec 2026 through the fetch and search tools; three article pages read, all carrying PTI reports; the front page was not read",
+      "items": [
+        {
+          "t": "Chinakuri mine protest: families of missing workers clash with police",
+          "u": "https://www.siasat.com/chinakuri-mine-protest-families-of-missing-workers-clash-with-police-3605246/",
+          "sid": "india-mine"
+        },
+        {
+          "t": "Lok Sabha holds Question Hour; Priyanka Gandhi raises Lakshadweep in the winter session",
+          "u": "https://www.siasat.com/parliament-winter-session-lok-sabha-rajya-sabha-debate-3606559/",
+          "sid": "india-parliament"
+        },
+        {
+          "t": "Rajya Sabha passes the bill amending the National Anti-Doping Act",
+          "u": "https://www.siasat.com/rajya-sabha-passes-bill-amending-national-anti-doping-act-3606941/",
+          "sid": "india-parliament"
         }
       ]
     }
   ],
   "coverage": [
     {
-      "t": "Iran’s claims and Trump’s “no immediate plan” on strikes",
-      "sid": "iran-hormuz",
+      "t": "Trump–Eisenkot talks and “no immediate plan” on Iran",
+      "sid": "trump-eisenkot",
       "o": [
         {
           "n": "Al Jazeera",
           "c": "Qatar"
         },
-        {
-          "n": "Axios",
-          "c": "United States"
-        }
-      ]
-    },
-    {
-      "t": "Trump’s Mar-a-Lago meeting with Eisenkot",
-      "sid": "gaza-eisenkot",
-      "o": [
-        {
-          "n": "Axios",
-          "c": "United States"
-        },
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        }
-      ]
-    },
-    {
-      "t": "Barisan Nasional’s withdrawal from Anwar’s government",
-      "sid": "malaysia-anwar",
-      "o": [
-        {
-          "n": "Malay Mail",
-          "c": "Malaysia"
-        },
-        {
-          "n": "Malaysiakini",
-          "c": "Malaysia"
-        },
-        {
-          "n": "The Spokesman-Review",
-          "c": "United States"
-        }
-      ]
-    },
-    {
-      "t": "Congress passes the AI-chip export package",
-      "sid": "chip-controls",
-      "o": [
-        {
-          "n": "ABC News (US)",
-          "c": "United States"
-        },
-        {
-          "n": "CGTN",
-          "c": "China"
-        }
-      ]
-    },
-    {
-      "t": "Security Council recommends a caretaker UN secretary-general",
-      "sid": "un-secretary-general",
-      "o": [
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        },
-        {
-          "n": "KTAR",
-          "c": "United States"
-        }
-      ]
-    },
-    {
-      "t": "The Chinakuri coal-mine disaster",
-      "sid": "asansol-mine",
-      "o": [
-        {
-          "n": "Dawn",
-          "c": "Pakistan"
-        },
-        {
-          "n": "Khaleej Times",
-          "c": "United Arab Emirates"
-        },
-        {
-          "n": "Down To Earth",
-          "c": "India"
-        }
-      ]
-    },
-    {
-      "t": "Parliament’s winter session",
-      "sid": "parliament-session",
-      "o": [
-        {
-          "n": "ThePrint",
-          "c": "India"
-        },
-        {
-          "n": "The Daily Jagran",
-          "c": "India"
-        },
-        {
-          "n": "India TV",
-          "c": "India"
-        }
-      ]
-    },
-    {
-      "t": "Ukraine’s new strikes and the holiday ceasefires",
-      "sid": "ukraine-kerch",
-      "o": [
         {
           "n": "Euronews",
           "c": "France"
         },
         {
-          "n": "NBC News",
+          "n": "Axios",
           "c": "United States"
         },
-        {
-          "n": "RTÉ News",
-          "c": "Ireland"
-        }
-      ]
-    },
-    {
-      "t": "US drills near Cuba and Havana’s call for talks",
-      "sid": "cuba-us",
-      "o": [
-        {
-          "n": "Euronews",
-          "c": "France"
-        },
-        {
-          "n": "Al Jazeera",
-          "c": "Qatar"
-        }
-      ]
-    },
-    {
-      "t": "Macron’s visit to French peacekeepers in Lebanon",
-      "sid": "lebanon-unifil",
-      "o": [
         {
           "n": "The National",
           "c": "United Arab Emirates"
-        },
+        }
+      ]
+    },
+    {
+      "t": "Drone and mine attacks on tankers in the Gulf and Hormuz",
+      "sid": "gulf-hormuz",
+      "o": [
         {
           "n": "Al Jazeera",
           "c": "Qatar"
+        },
+        {
+          "n": "Euronews",
+          "c": "France"
+        },
+        {
+          "n": "The National",
+          "c": "United Arab Emirates"
         }
       ]
     },
     {
-      "t": "Hasina’s announced return to Bangladesh",
-      "sid": "bangladesh-hasina",
+      "t": "Anwar after Barisan Nasional’s exit",
+      "sid": "malaysia-anwar",
       "o": [
-        {
-          "n": "The Tribune",
-          "c": "India"
-        },
         {
           "n": "Al Jazeera",
           "c": "Qatar"
+        },
+        {
+          "n": "Malay Mail",
+          "c": "Malaysia"
         }
       ]
     },
     {
-      "t": "The Senate and House block the defence bill",
-      "sid": "ndaa-fails",
+      "t": "Hezbollah protests and the Lebanese army",
+      "sid": "lebanon-hezbollah",
       "o": [
         {
-          "n": "IBTimes UK",
-          "c": "United Kingdom"
+          "n": "Al Jazeera",
+          "c": "Qatar"
         },
         {
-          "n": "The Boston Globe",
+          "n": "Euronews",
+          "c": "France"
+        }
+      ]
+    },
+    {
+      "t": "Pakistan’s strikes in Paktika",
+      "sid": "pakistan-afghanistan",
+      "o": [
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        },
+        {
+          "n": "Dawn",
+          "c": "Pakistan"
+        }
+      ]
+    },
+    {
+      "t": "Gaza’s international force and Hamas’s disarmament",
+      "sid": "gaza-force",
+      "o": [
+        {
+          "n": "Al Jazeera",
+          "c": "Qatar"
+        },
+        {
+          "n": "Al-Monitor",
           "c": "United States"
         }
       ]
     },
     {
-      "t": "The Christmas storm and holiday travel",
-      "sid": "us-storm",
+      "t": "US–China trade truce and the AI-chip export package",
+      "sid": "us-china-chips",
       "o": [
         {
-          "n": "OPB",
-          "c": "United States"
+          "n": "Al Jazeera",
+          "c": "Qatar"
         },
         {
-          "n": "MyNorthwest",
-          "c": "United States"
-        },
-        {
-          "n": "Latin Times",
+          "n": "ABC News (US)",
           "c": "United States"
         }
       ]

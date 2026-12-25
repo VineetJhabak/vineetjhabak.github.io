@@ -82,6 +82,9 @@ const RULES = [
   [/^The Defense Post/, 'The Defense Post', 'United States'], [/^News Tribune/, 'News Tribune', 'United States', 'carrying Bloomberg'], [/^Contagion Live/, 'Contagion Live', 'United States'],
   [/^Khel Now/, 'Khel Now', 'India'], [/^Fox Sports/, 'Fox Sports', 'United States', 'carrying AP'], [/^Nobel Prize/, 'Nobel Prize', 'Primary sources and official data'],
   [/^Elsevier/, 'Elsevier', 'Aggregators & others'], [/^Times of Oman/, 'Times of Oman', 'Oman'], [/^Cricket World/, 'Cricket World', 'Aggregators & others'],
+  // added 25 Dec 2026
+  [/^AP \(via KSAT\)/, 'KSAT', 'United States', 'carrying AP'], [/^KhanList/, 'KhanList', 'Aggregators & others'], [/^Devdiscourse/, 'Devdiscourse', 'India', 'carrying ANI'],
+  [/^AccuWeather/, 'AccuWeather', 'United States'],
   // added 8 Dec 2026
   [/^ABC News \(US\)/, 'ABC News (US)', 'United States'], [/^TIME/, 'TIME', 'United States'], [/^Stars and Stripes/, 'Stars and Stripes', 'United States'],
   [/^Nation Thailand/, 'Nation Thailand', 'Thailand'], [/^BNN Bloomberg/, 'BNN Bloomberg', 'Canada'], [/^AP via KRMG/, 'KRMG', 'United States', 'carrying AP'],

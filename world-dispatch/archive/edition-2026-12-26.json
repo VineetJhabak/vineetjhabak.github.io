@@ -1,0 +1,2283 @@
+{
+ "schema": 2,
+ "generatedAt": "2026-12-26T01:47:41Z",
+ "editionLabel": "Vol. I · No. 26 · Saturday, 26 December 2026",
+ "stampLabel": "Morning edition · compiled Sat 26 Dec 2026, 7:17 am IST · Indian markets as of Thursday’s 24 Dec close (NSE and BSE reopen on Monday 28 Dec); AP election counts could not be refreshed for this edition, so it carries no AP vote counts",
+ "footer": "The World Dispatch · every story rewritten in our own words from the sources linked under it · wire and feed data shown with the time it was read · market data is descriptive, not investment advice.",
+ "config": {
+  "siteUrl": "https://vineetjhabak.github.io/world-dispatch/"
+ },
+ "ticker": [
+  {
+   "l": "NIFTY",
+   "v": "25,280.40",
+   "c": -0.96
+  },
+  {
+   "l": "SENSEX",
+   "v": "82,179.20",
+   "c": -0.95
+  },
+  {
+   "l": "BANK NIFTY",
+   "v": "62,977.10",
+   "c": -0.02
+  },
+  {
+   "l": "GOLD",
+   "v": "$3,646.70",
+   "c": 0.14
+  },
+  {
+   "l": "CRUDE",
+   "v": "$80.93",
+   "c": -0.31
+  },
+  {
+   "l": "USD/INR",
+   "v": "92.93",
+   "c": 0.11
+  }
+ ],
+ "markets": {
+  "indices": [
+   {
+    "name": "NIFTY 50",
+    "value": 25280.4,
+    "change_percent": -0.96,
+    "points_change": -245.6,
+    "open": 25490.45,
+    "day_high": 25496.25,
+    "day_low": 25253.0,
+    "previous_close": 25526.0
+   },
+   {
+    "name": "SENSEX",
+    "value": 82179.2,
+    "change_percent": -0.95,
+    "points_change": -786.13,
+    "open": 82990.57,
+    "day_high": 82998.66,
+    "day_low": 82102.55,
+    "previous_close": 82965.33
+   },
+   {
+    "name": "BANK NIFTY",
+    "value": 62977.1,
+    "change_percent": -0.02,
+    "points_change": -13.4,
+    "open": 62907.85,
+    "day_high": 63235.45,
+    "day_low": 62666.0,
+    "previous_close": 62990.5
+   }
+  ],
+  "psychology": {
+   "bull_pct": 43.5,
+   "bear_pct": 56.5,
+   "score": 49.9,
+   "label": "Neutral"
+  },
+  "movers": {
+   "gainers": [
+    {
+     "name": "Jubilant Ingrevia",
+     "price": 660.1,
+     "change": 14.49
+    },
+    {
+     "name": "YES Bank",
+     "price": 19.69,
+     "change": 6.61
+    },
+    {
+     "name": "Home First Finance",
+     "price": 965.0,
+     "change": 6.58
+    },
+    {
+     "name": "LIC Housing Finance",
+     "price": 572.0,
+     "change": 5.83
+    },
+    {
+     "name": "MMTC",
+     "price": 51.05,
+     "change": 5.67
+    }
+   ],
+   "losers": [
+    {
+     "name": "Bosch",
+     "price": 2900.0,
+     "change": -11.31
+    },
+    {
+     "name": "SJVN",
+     "price": 61.9,
+     "change": -8.47
+    },
+    {
+     "name": "Olectra Greentech",
+     "price": 965.0,
+     "change": -6.26
+    },
+    {
+     "name": "Black Box",
+     "price": 1019.2,
+     "change": -5.94
+    },
+    {
+     "name": "Capri Global Capital",
+     "price": 213.8,
+     "change": -5.3
+    }
+   ]
+  },
+  "commodities": [
+   {
+    "name": "Gold",
+    "unit": "per ounce",
+    "prefix": "$",
+    "price": 3646.7,
+    "change": 0.14
+   },
+   {
+    "name": "Silver",
+    "unit": "per ounce",
+    "prefix": "$",
+    "price": 42.75,
+    "change": 1.06
+   },
+   {
+    "name": "Crude oil",
+    "unit": "per barrel",
+    "prefix": "$",
+    "price": 80.93,
+    "change": -0.31
+   },
+   {
+    "name": "Natural gas",
+    "unit": "per MMBtu",
+    "prefix": "$",
+    "price": 3.12,
+    "change": -1.76
+   },
+   {
+    "name": "Copper",
+    "unit": "per lb",
+    "prefix": "$",
+    "price": 5.51,
+    "change": 0.0
+   },
+   {
+    "name": "USD/INR",
+    "unit": "rupees per dollar",
+    "prefix": "₹",
+    "price": 92.93,
+    "change": 0.11
+   }
+  ],
+  "note": "Source: InvestSights data feed, Thursday 24 December close, read Saturday 26 December. NSE and BSE were closed on Friday for Christmas and are shut for the weekend, so there has been no trading since Thursday; they reopen on Monday 28 December. The Sensex close and change are the exchange figures reported by NewsDrum and The Daily Jagran (82,179.20, down 786.13 points); the feed itself showed 82,141.19. Open, high and low are the feed’s. Movers are from the Nifty 500. Gold, silver, crude and gas readings are the feed’s and are flagged as two days old; copper and USD/INR are dated 25 December. Commodity readings can differ from official settlements. Descriptive data, not investment advice."
+ },
+ "scoreboard": {
+  "leagues": [
+   {
+    "name": "Cricket",
+    "lines": [
+     {
+      "head": "Australia v New Zealand, 3rd Test, MCG, Melbourne",
+      "sub": "Sat 26 – Wed 30 Dec · first ball 10:30 am local, 5:00 am IST on Saturday · New Zealand lead 1-0 (first Test drawn; won the second at Adelaide by 77 runs) · toss and day-one score were not available when this edition was compiled"
+     },
+     {
+      "head": "India v Sri Lanka, 3rd T20I, Pune",
+      "sub": "Sun 27 Dec, 7:00 pm IST · India lead the three-match series 2-0, winning at Rajkot by 5 wickets (22 Dec) and at Cuttack by 30 runs (24 Dec)"
+     }
+    ]
+   },
+   {
+    "name": "Premier League",
+    "rows": [
+     {
+      "a": "Chelsea",
+      "as": 0,
+      "b": "Aston Villa",
+      "bs": 2,
+      "meta": "Full time · Mon 21 Dec · Alysson scored both; Villa’s Joao Gomes sent off, 55’"
+     },
+     {
+      "a": "Arsenal",
+      "as": 3,
+      "b": "Manchester United",
+      "bs": 2,
+      "meta": "Full time · Sun 20 Dec · 2-1 at half-time"
+     },
+     {
+      "a": "Brighton",
+      "as": 4,
+      "b": "Ipswich Town",
+      "bs": 0,
+      "meta": "Full time · Sun 20 Dec"
+     },
+     {
+      "a": "Nottingham Forest",
+      "as": 2,
+      "b": "Everton",
+      "bs": 1,
+      "meta": "Full time · Sun 20 Dec"
+     },
+     {
+      "a": "Sunderland",
+      "as": 2,
+      "b": "Crystal Palace",
+      "bs": 2,
+      "meta": "Full time · Sun 20 Dec"
+     },
+     {
+      "a": "Liverpool",
+      "as": 2,
+      "b": "Tottenham Hotspur",
+      "bs": 1,
+      "meta": "Full time · Sat 19 Dec"
+     },
+     {
+      "a": "Manchester City",
+      "as": 2,
+      "b": "Hull City",
+      "bs": 1,
+      "meta": "Full time · Sat 19 Dec"
+     }
+    ],
+    "lines": [
+     {
+      "head": "Today: Boxing Day, Sat 26 Dec (UK time)",
+      "sub": "Aston Villa v Leeds 12:30 · Everton v Sunderland, Fulham v Brighton, Ipswich v Brentford, Tottenham v Bournemouth (all 15:00) · Hull v Liverpool 17:30 · Newcastle v Manchester City 20:00"
+     },
+     {
+      "head": "Sun 27 Dec",
+      "sub": "Coventry v Chelsea 14:00 · Manchester United v Nottingham Forest 16:30 · Crystal Palace v Arsenal 19:00"
+     },
+     {
+      "head": "Table after Mon 21 Dec (16 games each)",
+      "sub": "Arsenal 37 points · Manchester City 31 · Brighton 30 · Liverpool 29 · Leeds 27 · bottom three: Crystal Palace 12, Ipswich 12, Manchester United 11, per Football Web Pages"
+     },
+     {
+      "head": "Latest results",
+      "sub": "No Premier League results newer than Chelsea 0-2 Aston Villa on Mon 21 Dec were found; the rows below are carried from our 23 December edition"
+     }
+    ]
+   },
+   {
+    "name": "NBA · Christmas Day",
+    "lines": [
+     {
+      "head": "Spurs 93, Knicks 91 (final)",
+      "sub": "Victor Wembanyama 41 points, 13 rebounds · Jalen Brunson 32 for New York · NBA.com"
+     },
+     {
+      "head": "Celtics 131, Heat 85 (final)",
+      "sub": "Jayson Tatum 30 points, 7 rebounds, 10 assists · Boston’s 11th straight win · Giannis Antetokounmpo 21 for Miami"
+     },
+     {
+      "head": "76ers 126, Lakers 104 (final)",
+      "sub": "Tyrese Maxey 29 points · LeBron James 24 points, 12 rebounds, 6 assists · Luka Dončić sat out with a quad contusion"
+     },
+     {
+      "head": "Thunder v Timberwolves; Nuggets at Warriors",
+      "sub": "Not final when the page was read: Thunder v Timberwolves tipped off at 8:00 pm ET (6:30 am IST Sat) and Nuggets at Warriors at 10:30 pm ET (9:00 am IST Sat)"
+     }
+    ]
+   },
+   {
+    "name": "NFL · Christmas Day",
+    "lines": [
+     {
+      "head": "Bears 21, Packers 19 (final)",
+      "sub": "D’Andre Swift ran for two touchdowns · Chicago (12-3) clinched a playoff berth; Green Bay (8-7) is all but out, per CBS Sports"
+     },
+     {
+      "head": "Bills v Broncos",
+      "sub": "CBS Sports’ headline says Buffalo stays in control of the AFC’s No. 1 seed in a Christmas Day thriller; the score was not read"
+     },
+     {
+      "head": "Rams at Seahawks",
+      "sub": "Kicked off 8:15 pm ET (6:45 am IST Sat); result not confirmed when this edition was compiled"
+     }
+    ]
+   }
+  ],
+  "note": "Football lists the home side first. Scores come from web sources and may be revised; Premier League results are carried from our 23 December edition because nothing newer was found, and Boxing Day matches kick off from 6:00 pm IST today. NBA and NFL results are from NBA.com and CBS Sports pages read before the later games finished. All times IST unless marked. The sports data feed was not available for this edition, and I found no La Liga, Serie A or Bundesliga results I could confirm."
+ },
+ "stories": [
+  {
+   "id": "gulf-hormuz",
+   "section": "world",
+   "front": true,
+   "rank": 1,
+   "at": "2026-12-25",
+   "art": "strait",
+   "geo": {
+    "place": "Strait of Hormuz and the Gulf of Oman",
+    "lat": 26.57,
+    "lon": 56.25
+   },
+   "alt": "Illustration of a narrow sea strait with a tanker.",
+   "kicker": "World · Iran war and Gulf shipping",
+   "headline": "Iran says 14 vessels have hit mines in two days and the US disputes it, as a tanker carrying 13 Indian crew is attacked off Oman",
+   "dek": "Most claims come from one side. Al Jazeera’s headline says the US disputes Iran’s mine count; India says two of 13 crew on the MT Al Tarf are missing; the reports read do not confirm Iran’s figures.",
+   "body": "Iran says 14 vessels have hit mines in the Strait of Hormuz over two days, and Al Jazeera’s headline on Friday says the US disputes the claim. Neither side’s account has been independently confirmed. On Thursday, Iranian military officials said at least three tankers on “unauthorised routes” hit naval mines, which Tehran says shows US claims that the waterway is clear are false.\n\nThe UK maritime agency UKMTO reported two attacks on or near tankers off Oman, one causing “multiple casualties” about 22 nautical miles north of Sohar. India’s foreign ministry says the Nicaragua-flagged tanker MT Al Tarf, with 13 Indian crew, was attacked: at least eight were rescued, three injured and two are missing. UKMTO also said a projectile hit a tanker off Jubail, Saudi Arabia; the crew was safe.",
+   "when": "Thu 24 – Fri 25 Dec, Gulf and Oman",
+   "why": "Shipping through Hormuz underpins world fuel supply, and the attacks now put crews, including Indian seafarers, directly at risk.",
+   "keyPoints": [
+    "Iran says 14 vessels hit mines in two days; Al Jazeera’s headline says the US disputes it. Neither count is independently confirmed.",
+    "Iranian officials said three tankers on “unauthorised routes” hit mines on Thursday; Tehran says this disproves US claims the waterway has been cleared.",
+    "UKMTO logged two attacks on or near tankers off Oman on Thursday, one with “multiple casualties” about 22 nautical miles north of Sohar.",
+    "India says the MT Al Tarf carried 13 Indian crew: at least eight rescued, three injured and two missing; Oman’s coast guard is searching.",
+    "UKMTO says a projectile hit a tanker off Jubail in Saudi Arabia; all crew were safe and the fire was put out."
+   ],
+   "numbers": [
+    {
+     "v": "14",
+     "l": "vessels Iran says hit mines in two days (unverified; the US disputes it)"
+    },
+    {
+     "v": "13",
+     "l": "Indian crew aboard the MT Al Tarf, per India’s foreign ministry"
+    },
+    {
+     "v": "2",
+     "l": "of those crew missing; at least 8 rescued and 3 injured"
+    },
+    {
+     "v": "22 nm",
+     "l": "north of Sohar, Oman, where UKMTO logged a tanker hit with multiple casualties"
+    }
+   ],
+   "developing": true,
+   "short": "Mine claims; US disputes; Indian crew missing",
+   "know": [
+    "UKMTO logged two attacks on or near tankers off Oman on Thursday, one with “multiple casualties.”",
+    "India says 13 Indian crew were on the MT Al Tarf: at least eight rescued, three injured, two missing.",
+    "The US has blockaded Iranian ports; Iran says normal shipping will not resume until its conditions for ending the war are met."
+   ],
+   "unknown": [
+    "Whether mines caused the explosions Iran describes; its counts have varied from three to four to 14 in reports read, and none is independently confirmed.",
+    "What the US actually said; we saw only Al Jazeera’s headline and web address, not the statement.",
+    "Whether the Sohar casualty attack and the Al Tarf attack are the same incident."
+   ],
+   "next": [
+    {
+     "d": "Ongoing",
+     "t": "Oman’s coast guard continues the search for two missing Indian crew, India’s shipping minister said"
+    }
+   ],
+   "tags": [
+    "Iran war",
+    "Strait of Hormuz",
+    "Oil",
+    "India"
+   ],
+   "related": [
+    "india-crew-oman",
+    "iran-ai-threat",
+    "yemen-ras-isa"
+   ],
+   "full": [
+    "Attacks, and claims of attacks, on shipping around the Gulf continued on Thursday and Friday, according to Al Jazeera. Most of what follows comes from one side, or from agencies that could not always say who fired.",
+    "## What Iran says",
+    "- Iran says 14 vessels have hit mines in the Strait of Hormuz over two days. That is the figure in Al Jazeera’s Friday headline; the page’s text was not available to us, so we cannot say which Iranian body gave it.",
+    "- On Thursday, Iranian military officials said at least three tankers on “unauthorised routes” struck naval mines, exploded and caught fire, Al Jazeera’s reporter in Tehran said. Tehran says this shows US claims of a mine-cleared waterway are false.",
+    "- Iran says normal shipping will not return until the US meets its conditions for ending the war. The US has blockaded Iranian ports, and Iran has stepped up attacks on ships it says are not using its authorised routes.",
+    "## What others report",
+    "- Al Jazeera’s Friday headline says the US disputes the mine claim, and the web address of its live page says the US called Iran’s account a lie. We did not see the US statement itself.",
+    "- The UK Maritime Trade Operations agency (UKMTO) reported two attacks on or near tankers off Oman on Thursday. One caused “multiple casualties” on a tanker about 22 nautical miles north of Sohar, hit by an “unknown projectile.” Al Jazeera’s report does not say whether this is the vessel carrying Indian crew.",
+    "- UKMTO also said an unidentified projectile struck a tanker off Jubail, on Saudi Arabia’s Gulf coast; all crew were safe and a fire was extinguished.",
+    "- Al Jazeera’s live page on Friday carried a headline that an Iraqi armed group claimed a drone attack on Kuwait. We saw only the headline and cannot give details.",
+    "## The Indian crew",
+    "- India’s foreign ministry condemned the attack on the Nicaragua-flagged tanker MT Al Tarf, which carried 13 Indian crew. At least eight were rescued, three were injured and taken to hospitals in Oman, and two are missing. Shipping Minister Sarbananda Sonowal said Oman’s coast guard is searching. Our separate India story has more.",
+    "## Earlier this week",
+    "Iraq halted oil exports after drones targeted three tankers near Basra, Al Jazeera reported on 23 December.",
+    "## What is not known",
+    "Whether the mine strikes happened as Iran describes and how it reaches 14, what exactly the US has said, whether the Sohar casualty attack involved the Al Tarf, and who fired the projectiles off Oman and Jubail."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Iran says 14 vessels hit mines in Hormuz over two days, US disputes claim (live page, 25 Dec; headline and web address only)",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+    },
+    {
+     "name": "Al Jazeera: Two Indian crew missing after tankers struck off Oman coast (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "name": "Al Jazeera: Air attack kills two at Yemen fuel port (25 Dec; UKMTO report of the Jubail tanker)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+    },
+    {
+     "name": "Al Jazeera: Iran war live updates, Thursday 24 Dec (headline only)",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+    },
+    {
+     "name": "Al Jazeera: Drone attacks target three oil tankers near Basra, Iraq halts oil exports (23 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-truce",
+   "section": "world",
+   "front": true,
+   "rank": 2,
+   "at": "2026-12-26",
+   "art": "skyline",
+   "geo": {
+    "place": "Kyiv",
+    "lat": 50.45,
+    "lon": 30.52
+   },
+   "alt": "Illustration of a city skyline at dusk.",
+   "kicker": "World · Russia–Ukraine war",
+   "headline": "Christmas truce expires at 11:01 pm Friday after both sides reported thousands of violations; The Kyiv Independent reports explosions in Kyiv just after midnight",
+   "dek": "Russia’s Defence Ministry counts 3,210 Ukrainian violations in 24 hours; Ukraine’s General Staff counts 4,033 Russian kamikaze drones. Neither tally is independently verified, and damage in Kyiv was not yet known.",
+   "body": "The first of three US-brokered holiday truces in the Russia–Ukraine war expired at 11:01 pm Kyiv time on Friday, 48 hours after it began. Russia’s Defence Ministry said Ukraine broke it 3,210 times in 24 hours, mostly with drones; Ukraine’s General Staff reported 101 combat clashes, 655 shelling attacks and 4,033 Russian kamikaze drones. Neither set of figures is independently verified, and Al Jazeera reported civilian casualties on both sides of the front line.\n\nKremlin spokesman Dmitry Peskov said Moscow was observing the truce “for now” and hoped the New Year and Orthodox Christmas pauses would also hold. Just after midnight, The Kyiv Independent reported several explosions in Kyiv as Mayor Vitali Klitschko urged residents to shelter; damage and casualties were not yet known.",
+   "when": "Wed 23 – Sat 26 Dec, Ukraine and Russia",
+   "why": "A truce that mostly held, even for 48 hours, is the first test of whether the US-led push for talks has any traction.",
+   "keyPoints": [
+    "The first truce expired at 11:01 pm Kyiv time on Friday; two more pauses are planned, with their exact dates reported differently.",
+    "Russia says Ukraine broke the truce 3,210 times in 24 hours; Ukraine says it logged 101 clashes and 4,033 Russian kamikaze drones. None is verified.",
+    "Peskov says Moscow is observing the truce “for now” and hopes the New Year and Orthodox Christmas pauses will succeed.",
+    "The Kyiv Independent reports explosions in Kyiv at 12:05 am and Mayor Klitschko told residents to shelter; damage and casualties were not yet known.",
+    "Officials report civilians killed or wounded in Donetsk, Zaporizhzhia and Kherson regions during the truce."
+   ],
+   "numbers": [
+    {
+     "v": "3,210",
+     "l": "Ukrainian violations Russia’s Defence Ministry claims in 24 hours (unverified)"
+    },
+    {
+     "v": "4,033",
+     "l": "kamikaze drones Ukraine’s General Staff says Russia used in 24 hours"
+    },
+    {
+     "v": "101",
+     "l": "combat clashes in 24 hours, per Ukraine’s General Staff"
+    },
+    {
+     "v": "11:01 pm",
+     "l": "Kyiv time on Friday when the first truce expired"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Counts for 24 hours, by source (unverified; different measures)",
+     "max": 4100,
+     "items": [
+      {
+       "l": "Russia: Ukrainian violations alleged",
+       "v": 3210,
+       "t": "3,210"
+      },
+      {
+       "l": "Ukraine: Russian kamikaze drones",
+       "v": 4033,
+       "t": "4,033"
+      },
+      {
+       "l": "Ukraine: Russian shelling attacks",
+       "v": 655,
+       "t": "655"
+      },
+      {
+       "l": "Ukraine: combat clashes",
+       "v": 101,
+       "t": "101"
+      }
+     ]
+    }
+   ],
+   "developing": true,
+   "short": "Truce expired; blasts heard in Kyiv",
+   "know": [
+    "The first truce expired at 11:01 pm Kyiv time on Friday, 48 hours after it began.",
+    "Both sides reported violations: Russia says 3,210 in 24 hours, Ukraine reports 101 combat clashes.",
+    "A US-led monitoring mechanism has started work, The Kyiv Independent reports."
+   ],
+   "unknown": [
+    "Damage and casualties from the explosions heard in Kyiv shortly after midnight.",
+    "Whether any extension will be agreed; none has been announced, though European leaders say the truce could be extended.",
+    "Whose violation counts are accurate; The Kyiv Independent could not verify Russia’s claims, and the General Staff’s figures differ between reports."
+   ],
+   "next": [
+    {
+     "d": "30 Dec–2 Jan (dates differ)",
+     "t": "Second holiday pause; The Kyiv Independent says 31 Dec–2 Jan, Russia’s earlier announcement said 30 Dec–1 Jan"
+    },
+    {
+     "d": "5–8 Jan (dates differ)",
+     "t": "Third pause around Orthodox Christmas; reports say 6–8 Jan or 5–7 Jan"
+    }
+   ],
+   "tags": [
+    "Ukraine war",
+    "Ceasefire",
+    "Russia"
+   ],
+   "related": [
+    "explain-ukraine-truce",
+    "christmas-day"
+   ],
+   "full": [
+    "The first holiday truce ended at 11:01 pm on Friday 25 December, Kyiv time, according to The Kyiv Independent. It had begun 48 hours earlier, at 11:01 pm on Wednesday.",
+    "## What each side says",
+    "- Russia’s Defence Ministry said Ukraine violated the truce 3,210 times over 24 hours, mostly with drone attacks, Al Jazeera reported. Earlier, Russia claimed 337 Ukrainian drone launches on 24 December, which The Kyiv Independent could not verify.",
+    "- Ukraine’s General Staff reported 101 combat clashes in 24 hours, with 655 shelling attacks and 4,033 kamikaze drones, per Al Jazeera. The Kyiv Independent’s own account of the General Staff update gives different attack totals in its text, so treat these counts with care.",
+    "- Kremlin spokesman Dmitry Peskov said on Friday: “We are observing the ceasefire for now and intend to continue doing so.” Moscow hopes the two remaining pauses will also succeed.",
+    "## On the ground",
+    "- Donetsk region (Ukrainian police, Thursday): two killed and six wounded. Zaporizhzhia region, Ukrainian-held (official Ivan Fedorov, Friday): four wounded; he counted 516 Russian attacks on 47 settlements in one day.",
+    "- Kherson city (State Emergency Service): a drone attack on a residential building wounded two. In Russian-held Kherson region, Governor Vladimir Saldo said a drone attack killed a 48-year-old truck driver; in Russian-held Zaporizhzhia, Governor Yevgeny Balitsky said a drone wounded a 15-year-old boy. We could not verify these reports.",
+    "- The Kyiv Independent says strikes in the Zaporizhzhia and Kherson regions on Christmas Day killed at least one person and injured five, citing military officials.",
+    "## Monitoring and extension",
+    "- A US-led monitoring mechanism overseen by US European Command, with Ukrainian and Russian military-intelligence representatives, has begun work, The Kyiv Independent reports.",
+    "- Leaders of five European countries and the EU said the truce “could be further extended”; no extension has been reported. Dates for the next two pauses are reported differently: The Kyiv Independent lists 31 December–2 January and 6–8 January, while Russia’s earlier announcement, as we reported, gave 30 December–1 January and 5–7 January.",
+    "## Before the truce",
+    "Russia launched large air attacks on Kyiv and other cities late on Tuesday and into Wednesday. Zelenskyy said they used 40 cruise missiles, 36 ballistic missiles and 295 long-range drones, and four power plants serving the capital were damaged, Al Jazeera reported. The Kyiv Independent put the toll in Kyiv at seven dead and 30 injured.",
+    "## What is not known",
+    "The damage and casualties from the explosions in Kyiv after midnight, whether either side will extend the truce, and whose violation counts are accurate."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera (with AP and Reuters): Russia says ceasefire holding as both sides report thousands of violations (25 Dec)",
+     "url": "https://aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    },
+    {
+     "name": "The Kyiv Independent: Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends (26 Dec, developing)",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": "The Kyiv Independent: Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says (25 Dec)",
+     "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
+    },
+    {
+     "name": "Al Jazeera: Russia launches blitz on Ukraine before ceasefire, insists it is winning (25 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
+    }
+   ]
+  },
+  {
+   "id": "pakistan-afghanistan",
+   "section": "world",
+   "front": true,
+   "rank": 3,
+   "at": "2026-12-25",
+   "art": "radar",
+   "geo": {
+    "place": "North Waziristan and Paktika",
+    "lat": 32.98,
+    "lon": 69.85
+   },
+   "alt": "Illustration of a radar screen with sweeping lines.",
+   "kicker": "World · Pakistan and Afghanistan",
+   "headline": "Pakistan calls Taliban claim of strikes in North Waziristan “baseless and fabricated”; Al Jazeera says its Islamabad bureau was shut on Friday",
+   "dek": "Kabul says it hit a joint Pakistani intelligence and Islamic State centre; Islamabad says it struck militants in Paktika and denies Kabul’s casualty claims, and Al Jazeera says police closed its Islamabad office.",
+   "body": "Pakistan’s Information Ministry called Kabul’s claim of airstrikes in North Waziristan “baseless and fabricated,” Dawn reported on Thursday. Afghanistan’s defence ministry said on Wednesday it had hit a facility it described as a joint centre for Pakistani intelligence and Islamic State, in retaliation for Pakistani strikes in Paktika. The Taliban government says those strikes killed at least 12 people, including women and children; Pakistan rejects that. Information Minister Attaullah Tarar said Pakistan hit two sites of militants it calls Fitna al Khwarij in Paktika and that initial reports suggested 19 died.\n\nAl Jazeera said on Friday that police and security staff closed its Islamabad bureau, calling it an escalation against press freedom. The page gave no reason from Pakistani authorities.",
+   "when": "Wed 23 – Fri 25 Dec, Pakistan–Afghanistan border",
+   "why": "Each side’s casualty claims are contested, and the exchange of strikes is the sharpest in weeks between two neighbours with a long, disputed border.",
+   "keyPoints": [
+    "Pakistan’s Information Ministry says the Taliban’s North Waziristan strike claim is “baseless and fabricated”; Kabul says it hit a joint Pakistani intelligence and Islamic State site.",
+    "The Taliban government says Pakistani strikes in Paktika killed at least 12, including women and children; Pakistan rejects that figure.",
+    "Pakistan’s information minister says initial reports show 19 militants killed in Paktika and weapons destroyed.",
+    "The UN mission in Afghanistan, UNAMA, confirmed at least eight civilians dead and 19 injured in Paktika, as reported on 24 December.",
+    "Al Jazeera says its Islamabad bureau was closed on Friday and condemns it as an escalation against press freedom; no official reason was given on the page."
+   ],
+   "numbers": [
+    {
+     "v": "12",
+     "l": "people the Taliban government says Pakistani strikes killed in Paktika (Pakistan rejects it)"
+    },
+    {
+     "v": "19",
+     "l": "militants Pakistan’s information minister says initial reports show killed in Paktika"
+    },
+    {
+     "v": "8+",
+     "l": "civilians UNAMA confirmed dead in Paktika, as reported 24 Dec"
+    },
+    {
+     "v": "15",
+     "l": "police and security personnel seen in CCTV footage of the Al Jazeera bureau closure"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Claims by source (different places; only UNAMA’s count is from an independent body)",
+     "max": 20,
+     "items": [
+      {
+       "l": "Pakistan: militants killed in Paktika (initial reports)",
+       "v": 19,
+       "t": "19"
+      },
+      {
+       "l": "Taliban: killed in Paktika (Pakistan rejects)",
+       "v": 12,
+       "t": "12"
+      },
+      {
+       "l": "UNAMA: civilians killed in Paktika",
+       "v": 8,
+       "t": "8+"
+      }
+     ]
+    }
+   ],
+   "developing": true,
+   "short": "Strike claims denied; bureau closed",
+   "know": [
+    "Pakistan’s Information Ministry called the Taliban’s North Waziristan strike claim baseless and fabricated.",
+    "UNAMA confirmed at least eight civilians dead and 19 injured in Pakistan’s Paktika strikes, as reported on 24 December.",
+    "Al Jazeera says it has had disruptions to its broadcasts and website since 5 December."
+   ],
+   "unknown": [
+    "Whether the Taliban struck anything in North Waziristan; AP could not verify it on 24 December and Pakistan denies it.",
+    "Who died in Paktika: Kabul says civilians including women and children, Pakistan says militants.",
+    "Why Pakistani authorities closed Al Jazeera’s bureau; the page we read gave no official reason."
+   ],
+   "tags": [
+    "Pakistan",
+    "Afghanistan",
+    "Taliban",
+    "Cross-border strikes"
+   ],
+   "related": [
+    "gulf-hormuz"
+   ],
+   "full": [
+    "Pakistan and Afghanistan’s Taliban government traded claims over cross-border strikes this week, and on Friday Al Jazeera said its own Islamabad office had been shut.",
+    "## What Kabul says",
+    "- On Wednesday 23 December, the Afghan defence ministry said Kabul carried out airstrikes on a facility in North Waziristan in retaliation for Pakistani strikes on Afghanistan. It alleged the site was a joint centre for Pakistani intelligence and Islamic State, used to gather location data on Afghan civilian homes and to organise espionage and sabotage, Dawn reported.",
+    "- The Taliban government says Pakistan’s fresh strikes killed at least 12 people, including women and children.",
+    "## What Pakistan says",
+    "- Pakistan’s Information Ministry fact-check account on X called the Afghan claim “baseless and fabricated, as usual,” and rejected Kabul’s casualty figures as a fabrication to hide Taliban patronage of terror.",
+    "- Information Minister Attaullah Tarar said Pakistani strikes hit two locations of militants the government calls Fitna al Khwarij in Paktika, and that initial reports suggested 19 militants were killed, including wanted commanders, with weapons and ammunition destroyed.",
+    "## Context",
+    "- Dawn places the strikes after an attack at Reko Diq in Balochistan on 4–5 December and Pakistani strikes in Nimroz on 8 December. Defence Minister Khawaja Asif has said Pakistan reserves the right to respond militarily or diplomatically.",
+    "- The UN mission in Afghanistan, UNAMA, confirmed at least eight civilians dead and 19 injured in the Paktika strikes, as we reported on 24 December.",
+    "## Al Jazeera’s Islamabad bureau",
+    "- Al Jazeera said on Friday that its Islamabad bureau was closed. CCTV footage it showed has 15 police officers and security personnel taking part. It said broadcasts and its website have been disrupted since 5 December and called the closure an escalation against press freedom. The page gave no statement or reason from Pakistani authorities, and we found no other reaction.",
+    "## What is not known",
+    "Whether any Taliban strike hit North Waziristan, the identities of those killed in Paktika, and why the bureau was closed."
+   ],
+   "sources": [
+    {
+     "name": "Dawn: Pakistan shrugs off Afghan Taliban’s ‘hilarious’ claims of strikes in North Waziristan (24 Dec)",
+     "url": "https://www.dawn.com/news/2053453/pakistan-shrugs-off-afghan-talibans-hilarious-claims-of-airstrikes-in-north-waziristan"
+    },
+    {
+     "name": "Al Jazeera: Pakistan shuts Al Jazeera bureau in Islamabad (video report, 25 Dec)",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad"
+    },
+    {
+     "name": "AP (via KSAT): Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site; Islamabad rejects (24 Dec)",
+     "url": "https://www.ksat.com/news/world/2026/12/24/afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site/"
+    },
+    {
+     "name": "Al Jazeera: Afghanistan claims attacks on Pakistan after deadly air raids in Paktika (23 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    }
+   ]
+  },
+  {
+   "id": "gaza-force",
+   "section": "world",
+   "front": true,
+   "rank": 4,
+   "at": "2026-12-25",
+   "art": "olive",
+   "geo": {
+    "place": "Gaza",
+    "lat": 31.5,
+    "lon": 34.47
+   },
+   "alt": "Illustration of an olive branch.",
+   "kicker": "World · Gaza",
+   "headline": "Gaza’s toll since the October 2025 ceasefire stands near 1,830 as Israeli attacks continue and the Board of Peace ties rebuilding to Hamas disarming",
+   "dek": "The Health Ministry puts the overall toll at 74,968 dead since October 2023; Hamas says the board has adopted Israel’s position, and an international force is expected from mid-January.",
+   "body": "Gaza’s Health Ministry says 74,968 Palestinians have been killed and 176,750 wounded since 7 October 2023, including 1,829 killed and 6,601 wounded since the ceasefire took effect on 11 October 2025, Middle East Eye reported on Thursday. It counted six deaths and 18 injuries in the previous 24 hours. Al Jazeera, on Friday, said near-daily Israeli attacks continue to kill and wound people despite the US-brokered truce.\n\nThe US-backed Board of Peace says reconstruction and Israeli withdrawal are “contingent upon verified demilitarization.” Hamas spokesman Hazem Qasem accused the board of adopting Israel’s position “in its entirety.” A board adviser has said an international force should begin deploying from mid-January into February.",
+   "when": "Wed 23 – Fri 25 Dec, Gaza",
+   "why": "Whether a stabilisation force deploys and Hamas disarms will decide if the truce becomes a lasting settlement or keeps eroding.",
+   "keyPoints": [
+    "The ministry counts 74,968 killed since October 2023 and 1,829 since the 11 October 2025 ceasefire (Middle East Eye, 24 December); Al Jazeera gave 1,833 that day.",
+    "Six people were killed and 18 wounded in 24 hours, per the ministry as quoted by Middle East Eye.",
+    "The Board of Peace says reconstruction and Israeli withdrawal are contingent on verified demilitarisation; Hamas says it has adopted Israel’s position.",
+    "A board adviser says an international force should begin deploying from mid-January into February.",
+    "Al Jazeera says near-daily Israeli attacks continue despite the ceasefire, which it says has held for over a year."
+   ],
+   "numbers": [
+    {
+     "v": "74,968",
+     "l": "Palestinians killed since 7 Oct 2023, per the Health Ministry (24 Dec)"
+    },
+    {
+     "v": "1,829",
+     "l": "killed since the 11 Oct 2025 ceasefire, per the ministry via Middle East Eye"
+    },
+    {
+     "v": "6,601",
+     "l": "wounded since the ceasefire, per the same report"
+    },
+    {
+     "v": "6",
+     "l": "killed in the 24 hours to 24 Dec, per the ministry"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "Palestinians killed since the October 2025 ceasefire, by report",
+     "max": 2000,
+     "items": [
+      {
+       "l": "AFP tally on health-ministry data (19 Dec)",
+       "v": 1756,
+       "t": "1,756"
+      },
+      {
+       "l": "Al Jazeera, Gaza report (23 Dec)",
+       "v": 1817,
+       "t": "1,817"
+      },
+      {
+       "l": "Middle East Eye, ministry figure (24 Dec)",
+       "v": 1829,
+       "t": "1,829"
+      },
+      {
+       "l": "Al Jazeera, ministry figure (24 Dec)",
+       "v": 1833,
+       "t": "1,833"
+      }
+     ]
+    }
+   ],
+   "developing": true,
+   "short": "Toll near 1,830; disarmament dispute",
+   "know": [
+    "The ministry counts 1,829 killed since the ceasefire (Middle East Eye) or 1,833 (Al Jazeera), both as of 24 December.",
+    "The Board of Peace says reconstruction and Israeli withdrawal depend on verified demilitarisation.",
+    "A board adviser expects an international force to begin deploying from mid-January into February."
+   ],
+   "unknown": [
+    "Why the two outlets’ ceasefire-toll figures differ by four; both attribute them to the Health Ministry.",
+    "How Hamas will be disarmed and by whom; Hamas rejects the board’s approach and Israeli officials give rival timelines.",
+    "Whether the international force will deploy on the schedule the adviser gave."
+   ],
+   "next": [
+    {
+     "d": "Mid-Jan to Feb",
+     "t": "International force expected to begin deploying, per a Board of Peace adviser"
+    }
+   ],
+   "tags": [
+    "Gaza",
+    "Board of Peace",
+    "Hamas",
+    "Israel"
+   ],
+   "related": [
+    "christmas-day",
+    "gulf-hormuz"
+   ],
+   "full": [
+    "Israeli attacks on Gaza continued this week under the ceasefire that took effect on 11 October 2025, while the body meant to oversee Gaza’s future set out conditions that Hamas rejects.",
+    "## The toll",
+    "- Gaza’s Health Ministry says at least 74,968 Palestinians have been killed and 176,750 wounded since 7 October 2023, Middle East Eye reported at 12:25 GMT on 24 December. Of those, 1,829 were killed and 6,601 wounded after the ceasefire took effect.",
+    "- The ministry counted six killed and 18 wounded in the previous 24 hours. Al Jazeera’s figure for deaths since the ceasefire the same day was 1,833; we cannot say why they differ.",
+    "- Al Jazeera’s Gaza correspondent said on Friday that near-daily Israeli attacks continue to kill and wound Palestinians even though the ceasefire has been in place for more than a year.",
+    "## The Board of Peace",
+    "- The US-backed board says reconstruction and Israeli withdrawal are “contingent upon verified demilitarization,” and that Israel could act if Hamas does not give up its weapons, Al Jazeera reported on 23 December.",
+    "- Hamas spokesman Hazem Qasem accused the board of adopting Israel’s position “in its entirety.”",
+    "- A board adviser said an international force should begin deploying from mid-January into February.",
+    "## Hospitals and Christmas",
+    "- On Thursday, Al Jazeera reported that al-Rantisi children’s hospital lost its second main generator for lack of fuel and filters. Gaza’s small Christian community marked Christmas in the shadow of the war; our Christmas story has more.",
+    "## What is not known",
+    "How the ceasefire toll will be reconciled across outlets, how disarmament would be verified, and when a force would arrive."
+   ],
+   "sources": [
+    {
+     "name": "Middle East Eye: Israel kills six more Palestinians in Gaza as death toll reaches 74,968 (24 Dec)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-more-palestinians-gaza-death-toll-reaches-74968"
+    },
+    {
+     "name": "Al Jazeera: ‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty (25 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty"
+    },
+    {
+     "name": "Al Jazeera: ‘Board of Peace’ accused of adopting Israeli position by Hamas (23 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas"
+    },
+    {
+     "name": "Al Jazeera: Israeli strikes kill three in Gaza as children’s hospital generator fails (24 Dec)",
+     "url": "https://aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+    },
+    {
+     "name": "Al Jazeera: International force to deploy to Gaza by February, Board of Peace official says (23 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+    }
+   ]
+  },
+  {
+   "id": "malaysia-anwar",
+   "section": "world",
+   "front": true,
+   "rank": 5,
+   "at": "2026-12-24",
+   "art": "dome",
+   "geo": {
+    "place": "Kuala Lumpur",
+    "lat": 3.139,
+    "lon": 101.687
+   },
+   "alt": "Illustration of a domed parliament building.",
+   "kicker": "World · Malaysia",
+   "headline": "Malaysia’s king urges resigning UMNO ministers to stay on; UMNO says it is now in opposition and will hold a special assembly on 9 January",
+   "dek": "Anwar says 126 of 218 MPs back him, 16 more than the 110 needed for a simple majority; he has held off naming new ministers until formal resignations arrive.",
+   "body": "King Sultan Ibrahim Iskandar on Thursday urged ministers who were resigning to stay in their posts for stability, according to a palace statement quoted by Al Jazeera. UMNO secretary-general Asyraf Wajdi Dusuki said the party’s seven ministers and deputy ministers had already resigned, that UMNO is now in opposition, and that it will hold a special general assembly on 9 January. UMNO vice-president Johari Abdul Ghani told Bernama he would obey the king and stay as trade minister.\n\nPrime Minister Anwar Ibrahim says 126 of the 218 sitting MPs back him, 16 more than the 110 needed for a simple majority, down from 156 before Barisan Nasional left on Monday. He said the king approved keeping all other BN ministers.",
+   "when": "Mon 21 – Thu 24 Dec, Kuala Lumpur",
+   "why": "Anwar’s majority is narrower and depends on smaller allies, and the standoff with UMNO will shape Malaysia’s politics until the next election, due in February 2028.",
+   "keyPoints": [
+    "The king urged resigning ministers to stay in office; UMNO says its seven ministers and deputy ministers have resigned and the party is now in opposition.",
+    "UMNO will hold a special general assembly on 9 January; Johari Abdul Ghani says he will obey the king and remain trade minister.",
+    "Anwar says 126 of 218 MPs back him; 110 are needed for a simple majority, and his coalition had 156 before BN’s exit.",
+    "Anwar says the king approved Defence Minister Mohamed Khaled Nordin as deputy prime minister after Zahid Hamidi resigned; Khaled earlier said he refused the post without UMNO’s approval.",
+    "Anwar is holding off on appointing new ministers until he receives formal resignations from BN ministers."
+   ],
+   "numbers": [
+    {
+     "v": "126",
+     "l": "of 218 MPs who Anwar says back him"
+    },
+    {
+     "v": "110",
+     "l": "MPs needed for a simple majority, per Al Jazeera"
+    },
+    {
+     "v": "156",
+     "l": "seats his coalition held before Barisan Nasional’s exit"
+    },
+    {
+     "v": "9 Jan",
+     "l": "date of UMNO’s special general assembly"
+    }
+   ],
+   "developing": true,
+   "short": "King asks ministers to stay; UMNO in opposition",
+   "know": [
+    "UMNO says its seven ministers and deputy ministers have resigned and the party is now in opposition.",
+    "The king asked resigning ministers to stay on; trade minister Johari Abdul Ghani says he will.",
+    "Anwar says 126 of 218 MPs support him; the next election is scheduled for February 2028."
+   ],
+   "unknown": [
+    "Whether UMNO ministers will defy their party and stay; a senior UMNO leader reportedly said defiers would be expelled.",
+    "Whether Khaled Nordin has accepted the deputy prime minister post; the Al Jazeera report we read does not say.",
+    "Whether the 126 pledged MPs will hold; Anwar’s own count is the only one in the reports read."
+   ],
+   "next": [
+    {
+     "d": "9 Jan",
+     "t": "UMNO’s special general assembly"
+    },
+    {
+     "d": "Feb 2028",
+     "t": "Next general election due; BN has renewed calls for an earlier vote"
+    }
+   ],
+   "tags": [
+    "Malaysia",
+    "Anwar Ibrahim",
+    "UMNO",
+    "Coalition politics"
+   ],
+   "related": [
+    "explain-malaysia"
+   ],
+   "full": [
+    "Malaysia’s political crisis moved to the palace on Thursday, three days after Barisan Nasional (BN), led by UMNO, withdrew support from Prime Minister Anwar Ibrahim’s government.",
+    "## The king’s call",
+    "- According to a palace statement on Facebook, King Sultan Ibrahim Iskandar urged administration members who were resigning to stay in their posts for stability, and to keep putting the people’s welfare first, Al Jazeera reported.",
+    "- Anwar said the king approved keeping all other BN ministers and deputy ministers in office, and approved Defence Minister Mohamed Khaled Nordin, a senior UMNO official, to replace Ahmad Zahid Hamidi as deputy prime minister. Zahid, the BN chairman, resigned. Khaled had said on 23 December, per Malay Mail, that he turned down the post without UMNO’s approval; the Al Jazeera report does not say whether that has changed.",
+    "## What UMNO says",
+    "- Secretary-general Asyraf Wajdi Dusuki said UMNO’s seven ministers and deputy ministers had tendered their resignations and were “no longer in a position to remain in the federal government.” He said UMNO is now in opposition and will hold a special general assembly on 9 January. Earlier, a senior party leader reportedly said members who defied the order to leave would be expelled.",
+    "- UMNO vice-president Johari Abdul Ghani told Bernama he would follow the king’s directive and remain trade minister.",
+    "## The numbers",
+    "- There are 218 sitting MPs. Anwar says 126 have pledged support, 16 more than the 110 needed for a simple majority. Before BN’s exit his coalition had 156. His Pakatan Harapan holds 75 seats, and smaller allies from states seeking autonomy have promised support.",
+    "- Anwar will wait for formal resignations from BN ministers before appointing new cabinet members. The next election is scheduled for February 2028; BN has renewed calls for an earlier vote.",
+    "## What is not known",
+    "Which UMNO ministers will stay, whether Khaled will take the deputy post, and how firm the 126 pledges are."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Malaysia’s UMNO defies king’s order to keep ministers in office (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row"
+    },
+    {
+     "name": "Al Jazeera: Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead"
+    },
+    {
+     "name": "Malay Mail: Khaled: Anwar offered me DPM post several times, but I refused without Umno’s nod (23 Dec)",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/23/khaled-anwar-offered-me-dpm-post-several-times-but-i-refused-without-umnos-nod/248237"
+    }
+   ]
+  },
+  {
+   "id": "india-mine",
+   "section": "india",
+   "front": true,
+   "rank": 6,
+   "at": "2026-12-24",
+   "art": "skyline",
+   "geo": {
+    "place": "Chinakuri, near Asansol, West Bengal",
+    "lat": 23.68,
+    "lon": 86.86
+   },
+   "alt": "Illustration of a skyline with a mine headframe.",
+   "kicker": "India · Chinakuri coal mine",
+   "headline": "Chinakuri mine: pumping to take 48–50 hours as 36 bodies are recovered and 20 miners remain feared trapped; all 10 accused are arrested",
+   "dek": "The 13 December explosion at a privately operated colliery near Asansol has a statutory safety inquiry under way; Rahul Gandhi, stopped short of the site on Wednesday, called it “criminal negligence.”",
+   "body": "The rescue at Chinakuri No. 3 colliery in West Bengal entered its 12th day on Thursday with 36 bodies recovered and about 20 miners still feared trapped, PTI reported through Deccan Herald. No bodies were found in the overnight operation. Three pumps were connected and dewatering was expected to start Thursday and take 48 to 50 hours; water in parts of the mine reached about 68 feet, and divers had to withdraw. DNA matching is complete for 32 of the 36 recovered bodies, and 25 have been handed to families.\n\nWest Bengal Police say all 10 accused are arrested, including the general manager and a director of Innovative Mining Projects Private Limited. The Directorate General of Mines Safety has begun a statutory inquiry. The Centre and state have promised ₹99 lakh and a job per family, per Union minister G Kishan Reddy.",
+   "when": "Sun 13 – Thu 24 Dec, Asansol, West Bengal",
+   "why": "Families still do not know the fate of about 20 workers, and the dispute over contractors and safety at a closed mine now reaches Parliament and the courts.",
+   "keyPoints": [
+    "36 bodies recovered; DNA matched for 32 and 25 handed to families. About 20 miners are still feared trapped, though one report says six located bodies remain underground.",
+    "Three pumps were connected on Thursday; officials said dewatering would take 48 to 50 hours, with water reaching about 68 feet in places.",
+    "All 10 accused are in custody, including Innovative Mining Projects’ general manager Soumen Chatterjee and director Alok Agarwal, arrested on 23 December.",
+    "Rahul Gandhi, stopped at Niyamatpur on Wednesday, met families at a youth hostel and alleged “criminal negligence” and excess blasting; those are his claims.",
+    "The Centre and state have promised ₹99 lakh compensation and a permanent job per family, per Union Coal Minister G Kishan Reddy; ECL agreed to the jobs earlier."
+   ],
+   "numbers": [
+    {
+     "v": "36",
+     "l": "bodies recovered by Thursday 24 Dec (32 matched by DNA)"
+    },
+    {
+     "v": "≈20",
+     "l": "miners still feared trapped"
+    },
+    {
+     "v": "48–50 h",
+     "l": "pumping time expected once dewatering starts"
+    },
+    {
+     "v": "10 of 10",
+     "l": "accused arrested, per West Bengal Police"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "bars",
+     "title": "What the counts said (to 24 Dec, PTI)",
+     "max": 45,
+     "items": [
+      {
+       "l": "Bodies recovered",
+       "v": 36,
+       "t": "36"
+      },
+      {
+       "l": "Identified by DNA",
+       "v": 32,
+       "t": "32"
+      },
+      {
+       "l": "Handed to families",
+       "v": 25,
+       "t": "25"
+      },
+      {
+       "l": "Feared still trapped",
+       "v": 20,
+       "t": "≈20"
+      }
+     ]
+    }
+   ],
+   "developing": true,
+   "short": "Pumping under way; 20 feared trapped",
+   "know": [
+    "36 bodies have been recovered and DNA matching is complete for 32; 25 are with families.",
+    "All 10 accused are arrested; the Directorate General of Mines Safety has begun a statutory inquiry.",
+    "Eastern Coalfields agreed to permanent jobs for one dependant per victim; the Centre and state promised ₹99 lakh per family."
+   ],
+   "unknown": [
+    "The cause of the explosion; the reports read describe the damage and the flooding but not an origin.",
+    "How many are still underground: reports give about 20 feared trapped and also six located bodies not yet retrieved, and do not reconcile them.",
+    "Whether the pumping that was due to start Thursday has finished; we found no update after Thursday morning."
+   ],
+   "next": [
+    {
+     "d": "Fri 25 – Sat 26 Dec",
+     "t": "Pumping, if started Thursday as planned, would take 48 to 50 hours before searchers can reach flooded sections"
+    }
+   ],
+   "tags": [
+    "Chinakuri mine",
+    "Coal safety",
+    "West Bengal"
+   ],
+   "related": [
+    "india-crew-oman"
+   ],
+   "full": [
+    "Rescuers at the Chinakuri No. 3 colliery near Asansol spent a 12th day on Thursday trying to reach flooded sections, 11 days after the 13 December explosion. The latest reports we could read are from Thursday morning; we found nothing newer.",
+    "## Rescue and recovery",
+    "- 36 bodies have been recovered and DNA matching is complete for 32 of them, West Bengal Chief Minister Suvendu Adhikari said on Wednesday; 25 have been handed to families. No bodies were found in the overnight operation, PTI reported.",
+    "- Minister Ajay Poddar said all three pumps had been connected and dewatering should start on Thursday and take about 48 to 50 hours. Water in parts of the mine reached about 68 feet and touched the roof, and divers had to retreat after the blast damaged walls and let water in.",
+    "- The reports differ on who is underground: one gives about 20 workers still feared trapped, another says six more located bodies have not yet been retrieved.",
+    "## Compensation and jobs",
+    "- Union Coal and Mines Minister G Kishan Reddy said the Centre and the state have agreed to ₹99 lakh compensation and a permanent job for families of victims. Eastern Coalfields agreed earlier in the week to employ an eligible dependant of each of six victims whose families had refused the bodies.",
+    "## Arrests and inquiry",
+    "- West Bengal Police say all 10 accused are arrested. The latest two, arrested on Wednesday, are Soumen Chatterjee, general manager, and Alok Agarwal, a director, of Innovative Mining Projects Private Limited, which operates the privately run mine. A labour supplier, Wazid Ali, earlier surrendered in court and was remanded to 14 days’ judicial custody. Charges were not listed in the reports we read.",
+    "- The Directorate General of Mines Safety has begun a statutory inquiry.",
+    "## Politics",
+    "- Rahul Gandhi, the Leader of the Opposition, flew to Andal on Wednesday. Police stopped his convoy at Niyamatpur and he met victims’ families at the Asansol Youth Hostel instead. He called the blast a result of “criminal negligence,” alleged blasting was done 15 to 17 times when it should have been four, and said the workers were “murdered.” These are his allegations; we found no official response to them.",
+    "- Chief Minister Adhikari had said Gandhi could visit Asansol but not enter the colliery while rescue work continues. The state BJP president, Samik Bhattacharya, questioned the timing of the visit.",
+    "## What is not known",
+    "The cause of the explosion, the true number still underground and when the flooded sections will be reached."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald (PTI): Chinakuri mine blast: dewatering likely to start today, no bodies recovered in overnight ops (24 Dec)",
+     "url": "https://www.deccanherald.com/india/west-bengal/chinakuri-mine-blast-dewatering-likely-to-start-today-no-bodies-recovered-in-overnight-ops-4265961"
+    },
+    {
+     "name": "Deccan Herald (PTI): Chinakuri mine blast: DNA matching completed for 32 bodies, 25 handed over; 20 still feared trapped (23 Dec)",
+     "url": "https://www.deccanherald.com/india/west-bengal/chinakuri-mine-blast-dna-matching-completed-for-32-bodies-25-handed-over-20-still-feared-trapped-4265608"
+    },
+    {
+     "name": "Siasat Daily: Bengal mine blast: All 10 accused held, as firm’s top 2 nabbed (24 Dec)",
+     "url": "https://siasat.com/bengal-mine-blast-all-10-accused-held-as-firms-top-2-nabbed-3606983"
+    },
+    {
+     "name": "Deccan Herald (PTI): Chinakuri mine blast result of ‘criminal negligence’, workers were ‘murdered’: Rahul Gandhi (23 Dec)",
+     "url": "https://www.deccanherald.com/india/west-bengal/chinakuri-mine-blast-result-of-criminal-negligence-workers-were-murdered-rahul-gandhi-4264992"
+    },
+    {
+     "name": "Deccan Herald (PTI): Heavy police deployment ahead of Rahul Gandhi’s visit to blast-hit Chinakuri mine (23 Dec)",
+     "url": "https://deccanherald.com/india/west-bengal/heavy-police-deployment-ahead-of-rahul-gandhis-visit-to-blast-hit-chinakuri-mine-4264698"
+    },
+    {
+     "name": "Business Today (PTI): Chinakuri mine blast: ECL agrees to give permanent jobs to kin of deceased after they refused to accept remains (22 Dec)",
+     "url": "https://www.businesstoday.in/india/story/chinakuri-mine-blast-ecl-agrees-to-give-permanent-jobs-to-kin-of-deceased-after-they-refused-to-accept-remains-574900-2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "india-crew-oman",
+   "section": "india",
+   "front": true,
+   "rank": 7,
+   "at": "2026-12-24",
+   "art": "strait",
+   "geo": {
+    "place": "Off Sohar, Oman",
+    "lat": 24.35,
+    "lon": 56.71
+   },
+   "alt": "Illustration of a narrow sea strait with a tanker.",
+   "kicker": "India · Seafarers in the Gulf",
+   "headline": "Two Indian crew missing after tanker attack off Oman; New Delhi says “these attacks must end”",
+   "dek": "India’s foreign ministry says at least eight of 13 Indian crew on the MT Al Tarf were rescued and three were injured; Oman’s coast guard is searching for the two missing.",
+   "body": "India’s foreign ministry condemned the attack on the Nicaragua-flagged tanker MT Al Tarf off Oman, which carried 13 Indian crew, Al Jazeera reported on Thursday. The ministry said at least eight crew were rescued, three were injured and taken to hospitals in Oman, and two remain missing. It said “these attacks must end” and that safe navigation “must be restored at the earliest.”\n\nShipping Minister Sarbananda Sonowal said India was “continuously monitoring the situation” and that Oman’s coast guard was conducting search and rescue. The UK maritime agency UKMTO reported two attacks on or near tankers off Oman that day, one with “multiple casualties” about 22 nautical miles north of Sohar; Al Jazeera did not say whether that was the Al Tarf.",
+   "when": "Thu 24 Dec, off Oman",
+   "why": "Indian seafarers crew ships on the Gulf routes now under attack, and the incident tests New Delhi’s call for safe navigation.",
+   "keyPoints": [
+    "India says the MT Al Tarf, flagged in Nicaragua, carried 13 Indian crew when it was attacked off Oman on Thursday.",
+    "At least eight crew were rescued, three were injured and taken to Omani hospitals, and two are missing, per India’s foreign ministry.",
+    "The ministry said “these attacks must end”; Shipping Minister Sarbananda Sonowal said search and rescue by Oman’s coast guard was under way.",
+    "UKMTO logged two attacks near tankers off Oman, one with “multiple casualties” 22 nautical miles north of Sohar; the reports do not link it to the Al Tarf."
+   ],
+   "numbers": [
+    {
+     "v": "13",
+     "l": "Indian crew aboard the MT Al Tarf"
+    },
+    {
+     "v": "2",
+     "l": "Indian crew missing"
+    },
+    {
+     "v": "8+",
+     "l": "crew rescued, per India’s foreign ministry"
+    },
+    {
+     "v": "3",
+     "l": "crew injured and taken to hospitals in Oman"
+    }
+   ],
+   "developing": true,
+   "short": "Two Indian crew missing off Oman",
+   "know": [
+    "India’s foreign ministry condemned the attack on the MT Al Tarf and said at least eight crew were rescued.",
+    "Three crew were injured and taken to Omani hospitals; two are missing.",
+    "India’s shipping minister said Oman’s coast guard is leading the search."
+   ],
+   "unknown": [
+    "Who attacked the ship and with what; the reports read give no attacker and Iran’s mine claims are unverified.",
+    "The names of the missing crew; Al Jazeera’s report does not give them.",
+    "Whether the tanker hit north of Sohar with “multiple casualties” is the Al Tarf."
+   ],
+   "tags": [
+    "Strait of Hormuz",
+    "India",
+    "Indian seafarers"
+   ],
+   "related": [
+    "gulf-hormuz"
+   ],
+   "full": [
+    "Indian seafarers were among the casualties of Thursday’s attacks on tankers off Oman, according to India’s foreign ministry as reported by Al Jazeera.",
+    "## What India says",
+    "- The foreign ministry condemned the attack on the Nicaragua-flagged tanker MT Al Tarf, which carried 13 Indian crew. At least eight were rescued, three were injured and taken to Omani hospitals, and two remain missing. The reports do not say how the 13 add up across those groups, and the three injured may be among those rescued.",
+    "- The ministry said the attacks “must end” and that safe navigation “must be restored at the earliest.”",
+    "- Shipping Minister Sarbananda Sonowal said India was “continuously monitoring the situation” and that Oman’s coast guard was carrying out search and rescue.",
+    "## What agencies report",
+    "- The UK Maritime Trade Operations agency (UKMTO) reported two attacks on or near tankers off Oman. In one, a tanker about 22 nautical miles north of Sohar was hit by an “unknown projectile” with “multiple casualties.” Al Jazeera’s article does not say whether that is the Al Tarf.",
+    "## The wider picture",
+    "- Iran has stepped up attacks on ships it says are not using its authorised routes while the US blockades Iranian ports, Al Jazeera reports, and says normal shipping will not resume until the US meets its conditions. Iran says mines caused earlier tanker explosions; the US disputes that. See our Hormuz story for the competing claims.",
+    "## What is not known",
+    "Who attacked the Al Tarf, the names and fate of the two missing crew, and whether the Sohar casualty attack is the same incident."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Two Indian crew missing after tankers struck off Oman coast (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    }
+   ]
+  },
+  {
+   "id": "india-markets",
+   "section": "markets",
+   "front": true,
+   "rank": 8,
+   "at": "2026-12-24",
+   "art": "bell",
+   "type": "data",
+   "geo": {
+    "place": "Dalal Street, Mumbai",
+    "lat": 18.929,
+    "lon": 72.833
+   },
+   "alt": "Illustration of a stock exchange bell.",
+   "kicker": "Markets · India",
+   "headline": "Indian markets stay shut until Monday after Thursday’s 1% fall; the Nifty ended at 25,280 and foreign investors sold on all three sessions this week with posted figures",
+   "dek": "Thursday’s sell-off was led by IT shares; foreign investors sold a net ₹13,819 crore across 21, 22 and 24 December, while domestic institutions bought. NSE and BSE reopen on Monday 28 December.",
+   "body": "The Nifty 50 closed Thursday at 25,280.40, down 0.96%, and the Sensex at 82,179.20, down 0.95%, while Bank Nifty ended nearly flat at 62,977.10. Twenty-seven of the 30 Sensex stocks fell, and the BSE Focused IT index lost 2.40%. NSE and BSE were closed on Friday for Christmas and are shut for the weekend; no new trading has taken place since Thursday.\n\nForeign investors sold a net ₹1,855.15 crore on Thursday and domestic institutions bought ₹2,211.20 crore, the InvestSights feed shows. On the three sessions this week with a foreign figure posted (21, 22 and 24 December), foreign investors sold a net ₹13,819 crore in total; no figure was posted for 23 December. Markets reopen on Monday 28 December at 9:15 am IST.",
+   "when": "Thu 24 Dec close; markets shut until Mon 28 Dec",
+   "why": "The year’s last full trading week ended on a weak, IT-led note, and Monday’s open will be the first test of whether the selling by foreign investors continues.",
+   "keyPoints": [
+    "Nifty 50 closed at 25,280.40 (−0.96%), Sensex at 82,179.20 (−0.95%) and Bank Nifty at 62,977.10 (−0.02%) on Thursday; 27 of 30 Sensex stocks fell.",
+    "Foreign investors sold a net ₹1,855.15 crore on Thursday and ₹13,819 crore across the three sessions this week with posted figures; domestic institutions bought on all three.",
+    "The BSE Focused IT index fell 2.40% on Thursday; analysts cited US Treasury yields above 5% and thin year-end foreign participation.",
+    "The Nifty is about 4% below its 2026 high of 26,373.20 and well above its low of 22,179.90, per the feed.",
+    "NSE and BSE reopen on Monday 28 December; trades due to settle on 25 December move to the next working day."
+   ],
+   "numbers": [
+    {
+     "v": "25,280.40",
+     "l": "Nifty 50 close, Thursday (down 0.96%)"
+    },
+    {
+     "v": "82,179.20",
+     "l": "Sensex close, Thursday (down 0.95%)"
+    },
+    {
+     "v": "−₹13,819 cr",
+     "l": "net foreign selling on 21, 22 and 24 Dec, from InvestSights figures"
+    },
+    {
+     "v": "2.40%",
+     "l": "fall in the BSE Focused IT index on Thursday"
+    }
+   ],
+   "visuals": [
+    {
+     "type": "ranges"
+    },
+    {
+     "type": "movers"
+    }
+   ],
+   "know": [
+    "The feed shows foreign investors net sold ₹9,429.67 crore on 21 Dec, ₹2,534.31 crore on 22 Dec and ₹1,855.15 crore on 24 Dec.",
+    "Domestic institutions bought a net ₹7,654.64 crore, ₹3,331.44 crore and ₹2,211.20 crore on those days.",
+    "The feed’s sentiment score for Thursday was 49.9, labelled neutral, with 43.5% of stocks rising."
+   ],
+   "unknown": [
+    "Foreign investors’ net position for Wednesday 23 December; the feed carries no figure for it.",
+    "The cause of Thursday’s fall: reports cite US yields, inflation worries and holiday positioning, and none is confirmed by one official source.",
+    "How markets will open on Monday after the break."
+   ],
+   "next": [
+    {
+     "d": "Mon 28 Dec",
+     "t": "Indian markets reopen at 9:15 am IST"
+    },
+    {
+     "d": "Tue 12 Jan",
+     "t": "TCS third-quarter results and board meeting"
+    }
+   ],
+   "tags": [
+    "Markets",
+    "IT stocks",
+    "Rupee",
+    "Crude oil"
+   ],
+   "related": [
+    "us-china-chips"
+   ],
+   "full": [
+    "Indian benchmarks fell about 1% on Christmas Eve, the last session before the holiday, and have not traded since. Index figures are the exchanges’ closing levels as reported by PTI-based outlets; other figures come from the InvestSights data feed read on Saturday morning.",
+    "## Indices",
+    "- Nifty 50: 25,280.40, down 245.60 points or 0.96%; it opened at 25,490.45 and its day range was 25,253.00 to 25,496.25. Its 2026 high is 26,373.20 and its low 22,179.90.",
+    "- Sensex: 82,179.20, down 786.13 points or 0.95%. The feed showed 82,141.19; we use the figure reported by two outlets.",
+    "- Bank Nifty: 62,977.10, down 13.40 points or 0.02%.",
+    "- Sentiment: the feed’s composite score was 49.9, labelled neutral, with 43.5% of stocks rising and 56.5% falling.",
+    "## Sectors and movers",
+    "- The BSE Focused IT index fell 2.40% to 37,839.28, its second straight decline. Tech Mahindra lost 3.44%, Wipro 2.64%, HCLTech 2.18%, Infosys 2.04% and TCS 1%. Among the sectors the feed listed, banking was best at +0.25% and capital goods weakest at −0.94%.",
+    "- Nifty 500 gainers: Jubilant Ingrevia +14.49% (₹660.10), YES Bank +6.61% (₹19.69), Home First Finance +6.58% (₹965.00). Losers: Bosch −11.31% (₹2,900.00), SJVN −8.47% (₹61.90), Olectra Greentech −6.26% (₹965.00).",
+    "## Why, per analysts",
+    "- Vinod Nair of Geojit Investments pointed to US Treasury yields above 5% and subdued year-end foreign participation, as The Daily Jagran reported. NewsDrum cited persistent US inflation concerns and the rate outlook.",
+    "- The feed’s news list this week carries IT-sector headlines on AI pressure on client budgets and a US review of offshoring. We did not read those articles and do not treat them as causes.",
+    "## Flows",
+    "- Foreign institutions sold a net ₹9,429.67 crore on 21 December, ₹2,534.31 crore on 22 December and ₹1,855.15 crore on 24 December; the feed had no foreign figure for 23 December. Adding the three gives about ₹13,819 crore. Domestic institutions bought ₹7,654.64 crore, ₹3,331.44 crore and ₹2,211.20 crore on the same days, and ₹160.50 crore on 23 December.",
+    "## Commodities and the rupee",
+    "- In the feed: gold $3,646.70 an ounce (+0.14%), silver $42.75 (+1.06%), crude oil $80.93 a barrel (−0.31%), natural gas $3.12 (−1.76%), copper $5.51 a pound (unchanged) and the rupee at 92.93 per dollar (+0.11%). The feed flags the gold, silver, crude and gas readings as two days old.",
+    "## What is not known",
+    "Wednesday’s foreign-investor flow, and how markets will open on Monday."
+   ],
+   "sources": [
+    {
+     "name": "InvestSights: Indian market overview, daily digest and FII/DII activity, Thursday 24 December close (read Saturday morning)",
+     "url": ""
+    },
+    {
+     "name": "NewsDrum: Christmas Eve sell-off erases Wednesday’s gains; Sensex tumbles 786 points (24 Dec)",
+     "url": "https://www.newsdrum.in/business/stock-market-closing-december-24-2026-christmas-eve-selloff-sensex-nifty-it-stocks-12944614"
+    },
+    {
+     "name": "The Daily Jagran: Sensex tumbles 786 points, Nifty settles below 25,300 (24 Dec)",
+     "url": "https://www.thedailyjagran.com/business/news/sensex-tumbles-786-points-nifty-settles-below-25300-3-triggers-behind-downturn-10341172"
+    },
+    {
+     "name": "Kotak Neo: Stock market holiday 2026, NSE and BSE closed on 25 December for Christmas",
+     "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+    }
+   ]
+  },
+  {
+   "id": "india-cricket",
+   "section": "sports",
+   "front": true,
+   "rank": 9,
+   "at": "2026-12-26",
+   "art": "cricket",
+   "geo": {
+    "place": "Melbourne Cricket Ground",
+    "lat": -37.82,
+    "lon": 144.98
+   },
+   "alt": "Illustration of a cricket bat and ball.",
+   "kicker": "Sports · Cricket",
+   "headline": "Boxing Day Test starts at the MCG at 5:00 am IST with New Zealand 1–0 up; India face Sri Lanka in Pune on Sunday with the T20I series already won",
+   "dek": "Australia are without Mitchell Starc and Matthew Renshaw and bring back Pat Cummins and Josh Hazlewood; India lead Sri Lanka 2–0 before the final T20I at 7:00 pm IST on 27 December.",
+   "body": "The third Test between Australia and New Zealand was due to start at the Melbourne Cricket Ground at 10:30 am local time on Saturday, 5:00 am IST. New Zealand lead the three-match series 1–0 after the first Test was drawn and they won the second at Adelaide by 77 runs. cricket.com.au’s preview says Mitchell Starc and Matthew Renshaw are out with hamstring injuries, Pat Cummins and Josh Hazlewood return, and Jake Weatherald is expected to open with Travis Head. The toss and day-one score were not available when this edition was compiled.\n\nIn India, the hosts lead Sri Lanka 2–0 after winning at Rajkot by five wickets and at Cuttack by 30 runs. The third and final T20I is in Pune on Sunday 27 December at 7:00 pm IST.",
+   "when": "Sat 26 Dec, Melbourne; Sun 27 Dec, Pune",
+   "why": "New Zealand can take the three-Test series by avoiding defeat at the MCG, while an Australian win would level it at 1–1.",
+   "keyPoints": [
+    "Third Test, Australia v New Zealand, MCG, 26–30 December: first ball 10:30 am local, 5:00 am IST on Saturday. New Zealand lead 1–0.",
+    "cricket.com.au says Starc and Renshaw are out injured; Cummins and Hazlewood return, Todd Murphy is recalled and Weatherald is expected to open with Head.",
+    "For New Zealand, Mitchell Santner is back from a broken hand and Matt Henry’s back is being monitored, per the same preview.",
+    "India lead Sri Lanka 2–0 in the T20I series, winning at Rajkot by five wickets and at Cuttack by 30 runs.",
+    "The third T20I is on Sunday 27 December in Pune at 7:00 pm IST; India’s squad is captained by Shreyas Iyer, Sri Lanka’s by Kusal Mendis."
+   ],
+   "numbers": [
+    {
+     "v": "5:00 am",
+     "l": "IST start of the Boxing Day Test on Saturday (10:30 am in Melbourne)"
+    },
+    {
+     "v": "1–0",
+     "l": "New Zealand’s lead in the three-Test series"
+    },
+    {
+     "v": "77 runs",
+     "l": "New Zealand’s winning margin in the second Test at Adelaide"
+    },
+    {
+     "v": "2–0",
+     "l": "India’s lead over Sri Lanka in the T20I series"
+    }
+   ],
+   "know": [
+    "The first Test was drawn and New Zealand won the second at Adelaide by 77 runs.",
+    "The Test runs 26–30 December; sessions start 10:30 am local.",
+    "India won the first T20I at Rajkot by five wickets and the second at Cuttack by 30 runs."
+   ],
+   "unknown": [
+    "The toss, the teams chosen and the day-one score; they were not available when this edition was compiled.",
+    "Whether Alex Carey, who has a broken finger, keeps wicket; the preview says he is expected to, with Josh Inglis as cover.",
+    "Whether India will rest players for the dead-rubber third T20I."
+   ],
+   "next": [
+    {
+     "d": "Sat 26 Dec, 5:00 am IST",
+     "t": "Third Test, Australia v New Zealand, first ball at the MCG"
+    },
+    {
+     "d": "Sun 27 Dec, 7:00 pm IST",
+     "t": "Third T20I, India v Sri Lanka, in Pune"
+    }
+   ],
+   "tags": [
+    "Cricket",
+    "Boxing Day Test",
+    "India v Sri Lanka"
+   ],
+   "related": [
+    "sports-christmas"
+   ],
+   "full": [
+    "Cricket has two fixtures worth watching this weekend: the Boxing Day Test in Melbourne, due to start at 5:00 am IST on Saturday, and India’s final T20I against Sri Lanka in Pune on Sunday evening.",
+    "## Australia v New Zealand, third Test, MCG",
+    "- The Test runs from 26 to 30 December, with the first ball at 10:30 am Melbourne time, which is 5:00 am IST on Saturday. The first Test was drawn and New Zealand won the second at Adelaide by 77 runs, so they lead the three-match series 1–0.",
+    "- Australia: cricket.com.au’s preview, dated 24 December, says Mitchell Starc and Matthew Renshaw are out with hamstring injuries. Alex Carey, who has a broken finger, looked comfortable in the nets and is expected to keep wicket, with Josh Inglis as cover. Pat Cummins and Josh Hazlewood are back from shoulder and back issues, Todd Murphy is recalled for his hometown Test, and Jake Weatherald is expected to open with Travis Head.",
+    "- New Zealand: Ajaz Patel has left the squad and Mitchell Santner is back after recovering from a broken hand. Matt Henry’s back is being monitored and Kyle Jamieson could return. Tom Latham captains.",
+    "- The preview lists possible XIs only; the toss and the final teams were not available to us.",
+    "## India v Sri Lanka, third T20I, Pune",
+    "- India lead the three-match series 2–0. They won the first T20I at Rajkot on 22 December by five wickets and the second at Cuttack on 24 December by 30 runs, with Ishan Kishan making 82.",
+    "- The final T20I is in Pune on Sunday 27 December, with a 7:00 pm IST start, per Al Jazeera’s schedule. India’s squad is led by Shreyas Iyer and Sri Lanka’s by Kusal Mendis.",
+    "## What is not known",
+    "How the first day at the MCG went, and the teams for Pune."
+   ],
+   "sources": [
+    {
+     "name": "cricket.com.au: Australia v New Zealand, third Test: match preview, Boxing Day at the MCG (24 Dec)",
+     "url": "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026"
+    },
+    {
+     "name": "Al Jazeera: India vs Sri Lanka cricket T20 series: schedule, time, teams, livestreaming (21 Dec)",
+     "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming"
+    },
+    {
+     "name": "Deccan Herald: Kishan’s fiery 82 seals T20I series for India against Sri Lanka (25 Dec)",
+     "url": "https://www.deccanherald.com/sports/cricket/kishans-fiery-82-seals-t20i-series-for-india-against-sri-lanka-4266941"
+    }
+   ]
+  },
+  {
+   "id": "christmas-day",
+   "section": "world",
+   "front": true,
+   "rank": 10,
+   "at": "2026-12-25",
+   "art": "bell",
+   "geo": {
+    "place": "St Peter’s Square, Vatican City",
+    "lat": 41.902,
+    "lon": 12.453
+   },
+   "alt": "Illustration of a church bell.",
+   "kicker": "World · Christmas",
+   "headline": "Pope Leo prays for children in Gaza, Ukraine and Sudan in his Christmas blessing as Bethlehem and Gaza’s small Christian community mark a subdued Christmas",
+   "dek": "About 25,000 people filled St Peter’s Square; in Gaza City at least 300 Christians are sheltering at the Holy Family church, and Bethlehem’s hotels report guests down to about 12,000 from 221,000 in the first half of 2023.",
+   "body": "Pope Leo XIV gave his Christmas Urbi et Orbi blessing from the balcony of St Peter’s Basilica on Friday, to an estimated 25,000 people, Al Jazeera reported with AFP and Reuters. He lamented the suffering of children in Gaza, Ukraine and Sudan and warned of “grave violations of international humanitarian law.” In an earlier sermon he warned about artificial intelligence and economic interests that seek to control humanity.\n\nIn Bethlehem, Cardinal Pierbattista Pizzaballa led Midnight Mass on Thursday after checkpoints and a tourism collapse thinned the crowds; the municipality says hotel guests fell from 221,000 to about 12,000 in the first half of the year compared with 2023. In Gaza City, dozens of Christians gathered at the Holy Family church, where at least 300 are sheltering.",
+   "when": "Thu 24 – Fri 25 Dec, Vatican City, Bethlehem and Gaza",
+   "why": "Christmas in the Holy Land has been muted for a fourth year, and the pope’s message put the war’s effect on children at the centre.",
+   "keyPoints": [
+    "Pope Leo XIV’s Urbi et Orbi blessing drew about 25,000 people to St Peter’s Square; he named suffering in Gaza, Ukraine and Sudan.",
+    "He said children in Gaza face worsening conditions with too little aid and recent rain, and in Ukraine endure cold and darkness as civilians are killed.",
+    "In Bethlehem, Cardinal Pizzaballa led Midnight Mass; hotel guests there fell from 221,000 in the first half of 2023 to about 12,000 this year, the municipality says.",
+    "In Gaza City, at least 300 Christians are sheltering at the Holy Family church, and at least 23 Christians have been killed in the war, per Al Jazeera’s correspondent."
+   ],
+   "numbers": [
+    {
+     "v": "25,000",
+     "l": "people the report estimates filled St Peter’s Square on Friday"
+    },
+    {
+     "v": "300+",
+     "l": "Christians sheltering at Holy Family church in Gaza City"
+    },
+    {
+     "v": "23+",
+     "l": "Christians killed in Gaza during the war, per Al Jazeera’s correspondent"
+    },
+    {
+     "v": "≈12,000",
+     "l": "hotel guests in Bethlehem in the first half of 2026, from 221,000 in 2023 (municipality)"
+    }
+   ],
+   "know": [
+    "The pope named Gaza, Ukraine and Sudan in the Urbi et Orbi blessing.",
+    "Cardinal Pizzaballa led Midnight Mass in Bethlehem on Thursday.",
+    "About half of Bethlehem’s more than 87 hotels are closed, the municipality says."
+   ],
+   "unknown": [
+    "The pope’s full text; we read Al Jazeera’s report of it, and France 24 and Vatican News headlines, not the full text.",
+    "Attendance at Bethlehem’s Midnight Mass; reports we read gave only early-afternoon crowd figures."
+   ],
+   "tags": [
+    "Christmas",
+    "Pope Leo XIV",
+    "Bethlehem",
+    "Gaza"
+   ],
+   "related": [
+    "gaza-force",
+    "ukraine-truce"
+   ],
+   "full": [
+    "Christmas was marked on Thursday night and Friday with prayers for peace in Rome, Bethlehem and Gaza.",
+    "## Rome",
+    "- Pope Leo XIV gave the Urbi et Orbi message from the balcony of St Peter’s Basilica on Friday 25 December, with an estimated 25,000 people in the square, Al Jazeera reported, citing AFP and Reuters.",
+    "- He lamented the suffering of children in Ukraine, who endure cold and darkness as more civilians are killed; in Gaza, where he said children’s conditions are worsening because of insufficient aid and recent rain; and in Sudan, where he described a never-ending war and a humanitarian crisis leaving millions without food or medicine. He warned that “grave violations of international humanitarian law” are taking place.",
+    "- In an earlier sermon inside the basilica, he warned of the dangers of artificial intelligence and criticised economic interests that seek to control humanity, saying darkness exists in societies driven by the thirst for profit and success.",
+    "## Bethlehem",
+    "- Cardinal Pierbattista Pizzaballa, the Latin Patriarch of Jerusalem, led Midnight Mass in Bethlehem on Thursday. Al Jazeera quoted him on Gaza, which he visited days earlier: “There is no water, no electricity, no schools, no food.”",
+    "- On Christmas Eve, Al Jazeera reported only hundreds in Manger Square, with checkpoints tightened in recent days. The municipality says hotel guests fell from 221,000 in the first half of 2023 to about 12,000 in the same period this year, and puts losses at nearly $1.5 million a day. About half of the city’s more than 87 hotels are closed.",
+    "## Gaza City",
+    "- Dozens of Christians gathered on Christmas Eve at the Holy Family Church in Zeitoun, the city’s only Catholic parish, for prayers and the lighting of a tree. Father Gabriel Romanelli, an Argentinian priest who stayed in Gaza during the war, led prayers.",
+    "- Al Jazeera’s correspondent, Hind Khoudary, said at least 300 Christians are sheltering at the church because they cannot return to their homes despite the ceasefire, and at least 23 Christians have been killed in the war. It is the community’s fourth Christmas under Israeli attacks.",
+    "## What is not known",
+    "The full text of the pope’s message, and how many attended Midnight Mass in Bethlehem."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing (25 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
+    },
+    {
+     "name": "Al Jazeera: ‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty (25 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty"
+    },
+    {
+     "name": "Al Jazeera: Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations"
+    }
+   ]
+  },
+  {
+   "id": "yemen-ras-isa",
+   "section": "world",
+   "front": false,
+   "rank": 11,
+   "at": "2026-12-25",
+   "art": "radar",
+   "geo": {
+    "place": "Ras Isa port, Hodeidah, Yemen",
+    "lat": 15.2,
+    "lon": 42.6
+   },
+   "alt": "Illustration of a radar screen with sweeping lines.",
+   "kicker": "World · Yemen",
+   "headline": "Air strike on a vessel at Yemen’s Ras Isa fuel port kills two, Houthi-linked media say, as fighting around Taiz displaces thousands more families",
+   "dek": "Houthi-linked media blame Saudi Arabia; Saudi authorities had not commented on the port strike, and the Saudi-led coalition says it destroyed a Houthi drone headed for the Riyadh region.",
+   "body": "An air strike hit a vessel at the Ras Isa fuel terminal on Yemen’s Red Sea coast on Friday, Al Jazeera reported, citing Reuters. Houthi-affiliated Al Masirah TV said two people were killed and 10 wounded and blamed Saudi Arabia; Yemeni military sources told Reuters the ship was trying to unload a fuel shipment. Saudi authorities did not immediately comment. Yemeni media said repeated strikes forced the port to suspend operations, but the damage is unclear.\n\nSeparately, the Saudi-led coalition’s spokesperson said forces destroyed a Houthi drone heading toward the Riyadh region, and UKMTO said a projectile hit a tanker off Jubail, Saudi Arabia, with all crew safe. In Taiz, an official said more than 4,000 families fled in 24 hours.",
+   "when": "Fri 25 Dec, Yemen and Saudi Arabia",
+   "why": "Ras Isa is a main fuel gateway to Houthi-held Yemen, so strikes there threaten supplies for millions as fighting that resumed in July grinds on.",
+   "keyPoints": [
+    "Houthi-affiliated Al Masirah TV says two people were killed and 10 wounded when an air strike hit a vessel at Ras Isa; it blames Saudi Arabia, which had not commented.",
+    "Yemeni military sources told Reuters the ship was trying to unload fuel; Yemeni media say repeated strikes forced the port to suspend operations.",
+    "The Saudi-led coalition says it destroyed a Houthi drone headed toward the Riyadh region; UKMTO says a projectile hit a tanker off Jubail with all crew safe.",
+    "In Taiz, an official says more than 4,000 families fled in 24 hours, bringing the total displaced to about 65,000 families; the UN warns 900,000 face severe water shortages."
+   ],
+   "numbers": [
+    {
+     "v": "2",
+     "l": "people killed at Ras Isa, per Houthi-affiliated Al Masirah TV (unverified)"
+    },
+    {
+     "v": "10",
+     "l": "wounded, per the same report"
+    },
+    {
+     "v": "4,000+",
+     "l": "families who fled Taiz in 24 hours, per a local official"
+    },
+    {
+     "v": "900,000",
+     "l": "people in Taiz facing severe drinking-water shortages, per the UN humanitarian office"
+    }
+   ],
+   "know": [
+    "The strike hit a vessel at a fuel terminal that serves Houthi-held areas including Sanaa.",
+    "Fighting resumed in July after years of relative calm following the UN-mediated April 2022 truce; Saudi-backed forces launched a new offensive in October."
+   ],
+   "unknown": [
+    "Who carried out the strike; Houthi media blame Saudi Arabia and Saudi authorities had not commented.",
+    "How much damage the port suffered and whether it has reopened."
+   ],
+   "tags": [
+    "Yemen",
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "related": [
+    "gulf-hormuz"
+   ],
+   "full": [
+    "An air strike on a vessel at Yemen’s Ras Isa terminal on Friday added to weeks of fighting between Saudi-backed government forces and the Houthis, Al Jazeera reported.",
+    "## The strike",
+    "- Ras Isa is a fuel terminal on Yemen’s Red Sea coast and a main gateway for fuel into Houthi-held territory, including Sanaa. An air strike hit a vessel there on Friday.",
+    "- Houthi-affiliated Al Masirah TV said two people were killed and 10 wounded, and blamed Saudi Arabia. Yemeni military sources told Reuters the ship was trying to unload a fuel shipment. Saudi authorities did not immediately comment, and Yemeni media said repeated strikes forced the port to suspend operations. The extent of damage is unclear.",
+    "## Elsewhere",
+    "- The Saudi-led coalition’s spokesperson, Turki al-Maliki, said forces destroyed a Houthi drone headed toward the Riyadh region.",
+    "- UKMTO said an unidentified projectile struck a tanker off Jubail on Saudi Arabia’s Gulf coast. All crew were safe and a fire was extinguished.",
+    "- In Taiz, government forces said they repelled Houthi attacks. The city’s social affairs director, Fouad al-Faqih, said more than 4,000 families fled in 24 hours, bringing the total displaced to about 65,000 families. The UN humanitarian office warned about 900,000 people there face severe drinking-water shortages unless supplies arrive.",
+    "## Background",
+    "- Fighting resumed in July after several years of relative calm following a UN-mediated truce in April 2022. Saudi-backed government forces launched a new offensive in October, and Al Jazeera’s Yemen bureau chief, Saeed Thabet, said the city’s last major road to southern Yemen was closed on 9 December.",
+    "## What is not known",
+    "Who struck the vessel, the damage at the port, and whether fuel deliveries have resumed."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Air attack kills two at Yemen fuel port (25 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+    }
+   ]
+  },
+  {
+   "id": "iran-ai-threat",
+   "section": "world",
+   "front": false,
+   "rank": 12,
+   "at": "2026-12-25",
+   "art": "chip",
+   "geo": {
+    "place": "Tehran",
+    "lat": 35.69,
+    "lon": 51.39
+   },
+   "alt": "Illustration of a computer chip.",
+   "kicker": "World · Iran and AI",
+   "headline": "Iran’s Guards threaten US AI investments in the Gulf if US strikes resume in the new year",
+   "dek": "An IRGC spokesman, addressing the US public, warned of “disastrous consequences” without naming sites; Al Jazeera notes Iranian drones hit data centres in the UAE and Bahrain on 1 March.",
+   "body": "Hossein Mohebbi, spokesman for Iran’s Revolutionary Guards, warned in an address to the US public on Friday that renewed US air strikes in the new year could have “disastrous consequences” for US AI investments in the region, and said Tehran would turn them “into ashes,” Al Jazeera reported. He named no specific assets.\n\nAl Jazeera recalls that Iranian drones struck two Amazon Web Services data centres in the UAE and damaged a third in Bahrain on 1 March, which the Guards claimed. It lists planned AI projects in the Gulf, including Stargate UAE, a planned one-gigawatt cluster in Abu Dhabi. Al Jazeera’s article reports no US government response.",
+   "when": "Fri 25 Dec, Tehran and the Gulf",
+   "why": "The threat ties the war’s next phase to the data centres and chip supply that US and Gulf firms are building across the region.",
+   "keyPoints": [
+    "IRGC spokesman Hossein Mohebbi warned US AI investments in the region face “disastrous consequences” if US strikes resume; he named no sites.",
+    "Al Jazeera recalls that on 1 March Iranian drones struck two AWS data centres in the UAE and damaged a third in Bahrain, which the Guards claimed.",
+    "Kearney counts 283 data centres in 17 countries across the Middle East, per Al Jazeera.",
+    "Al Jazeera’s article reports no US government response to the threat."
+   ],
+   "numbers": [
+    {
+     "v": "283",
+     "l": "data centres in 17 Middle East countries, per Kearney as cited by Al Jazeera"
+    },
+    {
+     "v": "3",
+     "l": "AWS data centres struck or damaged on 1 March (two in the UAE, one in Bahrain), which the Guards claimed"
+    },
+    {
+     "v": "1 GW",
+     "l": "planned Stargate UAE cluster in Abu Dhabi with G42, OpenAI and Nvidia"
+    },
+    {
+     "v": "$15bn",
+     "l": "reported Microsoft investment plan in the UAE by 2029, per Reuters as cited"
+    }
+   ],
+   "know": [
+    "The warning came in an address to the US public by the Guards’ spokesman on 25 December.",
+    "Iran’s earlier target lists, per Tasnim and a Telegram statement, named Google, Microsoft, Oracle, Meta, Apple and Emirati firm G42."
+   ],
+   "unknown": [
+    "Which assets the Guards mean; Mohebbi named none.",
+    "Whether US strikes will resume in the new year; the article does not describe the war’s current ceasefire status in detail.",
+    "How the US government will respond."
+   ],
+   "tags": [
+    "Iran war",
+    "Artificial intelligence",
+    "Data centres"
+   ],
+   "related": [
+    "gulf-hormuz"
+   ],
+   "full": [
+    "A spokesman for Iran’s Revolutionary Guards used a Christmas Day address to the US public to threaten American AI investments in the Gulf, Al Jazeera reported.",
+    "## The warning",
+    "- Hossein Mohebbi said renewed US air strikes in the new year could have “disastrous consequences” for US AI investments in the region. He did not name specific assets but said Tehran would turn them “into ashes.”",
+    "## What Al Jazeera says is at stake",
+    "- In March, Iran’s Tasnim agency listed cloud infrastructure of Google, Microsoft and Oracle in Israel and Gulf states; a later Telegram statement named Google, Meta, Apple and Emirati firm G42.",
+    "- On 1 March, Iranian drones struck two Amazon Web Services data centres in the UAE and damaged a third in Bahrain; the Guards claimed responsibility. In mid-September, AWS said it could not restore some resources in those regions.",
+    "- Projects named include Stargate UAE, a planned one-gigawatt cluster in Abu Dhabi with G42, OpenAI and Nvidia; a reported Microsoft plan to invest $15bn in the UAE by 2029, per Reuters; and in Saudi Arabia the Humain AI model, a proposed six-gigawatt campus in Riyadh and Amazon capacity of up to 50 megawatts by 2028.",
+    "- Consultancy Kearney counts 283 data centres in 17 Middle East countries.",
+    "## What is not known",
+    "Which assets the Guards mean, whether strikes will resume, and how Washington will respond; the report carries no official US comment."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Iran threatens US AI infrastructure if war resumes. What is at stake? (25 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+    }
+   ]
+  },
+  {
+   "id": "serbia-soskic",
+   "section": "world",
+   "front": false,
+   "rank": 13,
+   "at": "2026-12-24",
+   "art": "ballot",
+   "geo": {
+    "place": "Belgrade",
+    "lat": 44.79,
+    "lon": 20.45
+   },
+   "alt": "Illustration of a ballot box.",
+   "kicker": "World · Serbia",
+   "headline": "Serbia’s parliament speaker asks ex-central bank chief Dejan Soskic to form the next government after the student movement’s election win",
+   "dek": "The Student List holds 140 of 250 seats after its October landslide that ended more than a decade of Aleksandar Vucic’s dominance; parliament must still approve Soskic’s cabinet, with no date given.",
+   "body": "Serbia’s parliament speaker and interim president, Aleksandar Cupic, has asked Dejan Soskic to form a government, Al Jazeera reported on Thursday. The student movement that won the 25 October election, ending more than a decade of dominance by Aleksandar Vucic, nominated Soskic as its prime minister candidate early on Wednesday. Soskic, 59, is an economics professor and was governor of the National Bank of Serbia in 2010–2012; he resigned over legislative changes he said compromised the bank’s independence.\n\nThe Student List holds 140 of 250 seats and parliament must approve the cabinet, which is widely expected; no vote date was given. Urgent challenges include an explosion at an explosives factory outside Belgrade this month that killed 20 people, with sabotage not ruled out.",
+   "when": "Wed 23 – Thu 24 Dec, Belgrade",
+   "why": "A new government would be the first not led by Vucic’s camp in over a decade, and it inherits a factory-blast investigation involving Eurojust and a Russian request to take part.",
+   "keyPoints": [
+    "Speaker Aleksandar Cupic has asked Dejan Soskic to form a government; the Student List nominated him early on Wednesday.",
+    "The Student List holds 140 of 250 seats after winning the 25 October election following nearly two years of anticorruption protests.",
+    "Parliament must approve Soskic’s cabinet, which is widely expected; no date for the vote was reported.",
+    "An explosion at an explosives factory outside Belgrade this month killed 20 people; the cause is unclear and sabotage has not been ruled out."
+   ],
+   "numbers": [
+    {
+     "v": "140 of 250",
+     "l": "parliamentary seats held by the Student List"
+    },
+    {
+     "v": "59",
+     "l": "Dejan Soskic’s age; ex-governor of the National Bank of Serbia, 2010–2012"
+    },
+    {
+     "v": "20",
+     "l": "people killed in this month’s explosives-factory blast near Belgrade, per Al Jazeera"
+    },
+    {
+     "v": "25 Oct",
+     "l": "date of the election the Student List won"
+    }
+   ],
+   "know": [
+    "Vucic resigned as president to run for prime minister and conceded defeat, per Al Jazeera.",
+    "The movement took nearly two months to name its candidate.",
+    "Police detained former prime minister Milos Vucevic and Belgrade mayor Aleksandar Sapic this week; Vucic called it politically motivated."
+   ],
+   "unknown": [
+    "The date of the parliamentary vote on Soskic’s cabinet.",
+    "Soskic’s programme; he had not yet presented it when Al Jazeera reported.",
+    "The cause of the factory explosion; Russia denies involvement and has asked to join the investigation."
+   ],
+   "tags": [
+    "Serbia",
+    "Elections",
+    "Student movement"
+   ],
+   "related": [],
+   "full": [
+    "Serbia moved a step towards a new government on Thursday when parliament’s speaker asked an economist chosen by the student movement to form one, Al Jazeera, AP and Reuters reported.",
+    "## The nomination",
+    "- Aleksandar Cupic, the parliament speaker and interim president, asked Dejan Soskic to form a government. The student movement’s Student List had nominated Soskic early on Wednesday, nearly two months after its landslide win on 25 October.",
+    "- Soskic, 59, is an economics professor at the University of Belgrade and governed the National Bank of Serbia from 2010 to 2012. He resigned over legislative changes he said compromised the bank’s independence. Pro-Vucic media blame him for a fall in the dinar during his tenure; he says it reflected the monetary policy required at the time.",
+    "## The politics",
+    "- The Student List won after nearly two years of anticorruption protests, ending more than a decade of dominance by Aleksandar Vucic, who resigned as president to run for prime minister and conceded defeat. It holds 140 of 250 seats.",
+    "- Parliament must approve Soskic’s cabinet, which is widely expected. Cupic said parliament would hold the government to account and “won’t offer blank applause.” Soskic had not yet presented a programme; the movement says the focus will be corruption and restoring the rule of law.",
+    "- Earlier this week, police detained former prime minister Milos Vucevic and Belgrade mayor Aleksandar Sapic; Vucic called the arrests politically motivated.",
+    "## The factory blast",
+    "- An explosion at an explosives factory outside Belgrade this month killed 20 people, damaged hundreds of homes and forced thousands to evacuate. The cause is unclear and sabotage has not been ruled out. Serbia has invited Eurojust experts; Russia denies involvement and has asked to be included in the investigation.",
+    "## What is not known",
+    "When parliament will vote, what Soskic’s programme will be, and what caused the blast."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Serbia’s ex-central bank chief Dejan Soskic asked to form next government (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government"
+    }
+   ]
+  },
+  {
+   "id": "meta-glasses-nl",
+   "section": "business",
+   "front": false,
+   "rank": 14,
+   "at": "2026-12-24",
+   "art": "chip",
+   "geo": {
+    "place": "Amsterdam",
+    "lat": 52.37,
+    "lon": 4.9
+   },
+   "alt": "Illustration of a computer chip.",
+   "kicker": "Business · Technology and privacy",
+   "headline": "Dutch court orders Meta to halt sales of its camera smart glasses in the Netherlands over privacy fears; Meta will appeal",
+   "dek": "The Amsterdam District Court’s interim ruling also bars Meta from training AI on recordings of people in the Netherlands, with fines of €100,000 a day from 18 January, capped at €10 million.",
+   "body": "The Amsterdam District Court ruled on Thursday that Meta must immediately stop selling its camera-equipped smart glasses in the Netherlands, Al Jazeera reported. In the interim ruling it also barred Meta from using recordings of people living in the Netherlands to train AI models. The court focused on privacy risks, noting the glasses resemble ordinary glasses and have inadequate recording-indicator lights.\n\nIf Meta does not comply, it faces fines of €100,000 a day from 18 January, capped at €10 million. The case was brought by the consumer association Consumentenbond and the digital-rights groups Offlimits and The Firewall. Meta said it will appeal, calling the ruling based on “an incorrect assessment of how our products and privacy protections work,” and said its glasses offer stronger privacy safeguards than smartphones.",
+   "when": "Thu 24 Dec, Amsterdam",
+   "why": "It is a test of whether consumer-privacy rules can restrict wearable cameras in Europe, and Meta’s planned appeal will decide whether the sales stop sticks.",
+   "keyPoints": [
+    "The Amsterdam District Court, in an interim ruling, ordered Meta to stop selling its camera smart glasses in the Netherlands immediately.",
+    "It also barred Meta from using recordings of people in the Netherlands to train AI models.",
+    "Fines of €100,000 a day start on 18 January if Meta does not comply, capped at €10 million.",
+    "Meta says it will appeal and that its glasses offer stronger privacy safeguards than smartphones."
+   ],
+   "numbers": [
+    {
+     "v": "€100,000",
+     "l": "daily fine from 18 January if Meta does not comply"
+    },
+    {
+     "v": "€10 million",
+     "l": "cap on the fines"
+    },
+    {
+     "v": "3",
+     "l": "claimants: Consumentenbond, Offlimits and The Firewall"
+    },
+    {
+     "v": "18 Jan",
+     "l": "date the daily penalties begin"
+    }
+   ],
+   "know": [
+    "The ruling is interim, from the Amsterdam District Court on Thursday 24 December.",
+    "The glasses are sold with Ray-Ban and also made with Oakley."
+   ],
+   "unknown": [
+    "Which law the court relied on; Al Jazeera’s report does not name one.",
+    "Whether sales have stopped in practice and how an appeal would affect the order."
+   ],
+   "next": [
+    {
+     "d": "18 Jan",
+     "t": "Daily fines of €100,000 start if Meta has not complied"
+    }
+   ],
+   "tags": [
+    "Meta",
+    "Privacy",
+    "Netherlands",
+    "AI"
+   ],
+   "related": [],
+   "full": [
+    "A Dutch court has ordered Meta to stop selling its smart glasses with built-in cameras in the Netherlands.",
+    "## The ruling",
+    "- The Amsterdam District Court issued an interim ruling on Thursday. Meta must stop selling the camera glasses in the Netherlands immediately and may not use recordings of people living there to train AI models.",
+    "- The court focused on privacy risks, noting that the glasses look like ordinary glasses and have inadequate recording-indicator lights, Al Jazeera reported. The report does not name the law the court applied.",
+    "- If Meta does not comply it faces fines of €100,000 a day from 18 January, capped at €10 million.",
+    "## Who brought the case",
+    "- The claimants are the Consumentenbond, a consumer association, and the digital-rights organisations Offlimits and The Firewall. The products are Meta’s AI-powered glasses sold with Ray-Ban and also produced with Oakley.",
+    "## Meta’s response",
+    "- Meta said it will appeal and called the ruling based on “an incorrect assessment of how our products and privacy protections work.” It argues the glasses offer stronger privacy safeguards than smartphones and says they comply with EU data-protection rules.",
+    "## What is not known",
+    "The legal basis, whether sales have stopped and how an appeal would affect the order."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Dutch court orders Meta to halt sales of smart glasses over privacy fears (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    }
+   ]
+  },
+  {
+   "id": "us-china-chips",
+   "section": "business",
+   "front": false,
+   "rank": 15,
+   "at": "2026-12-24",
+   "art": "chip",
+   "geo": {
+    "place": "Washington, D.C.",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "alt": "Illustration of a computer chip.",
+   "kicker": "Business · Chips and trade",
+   "headline": "Congress passes AI-chip export controls, reports do not say if Trump has signed, and Nvidia’s Jensen Huang tells staff he is “all in” on tighter oversight",
+   "dek": "The measures passed unanimously as one of the last acts of the 119th Congress; a White House task-force memo told agencies to consider updating the rules, and Democrats are expected to push more in 2027.",
+   "body": "Congress has passed stricter export controls on advanced chips, aimed at stopping China from buying, smuggling or remotely accessing top chips, including through companies such as Megaspeed, KEYE (CBS Austin) reported on 22 December. The measures passed unanimously; the report gives no tallies and does not say whether President Trump has signed them. A White House task-force memo on Tuesday told federal agencies to consider modernising existing rules or adding new ones.\n\nNvidia chief Jensen Huang wrote an end-of-year memo saying he is “all in” on stronger oversight and compliance and that he let staff down. Democrats are expected to take House majorities in January and push further AI and chip rules. As we reported on 24 December, the US said it agreed with China to extend its trade truce to 10 July 2027; reports read show no Chinese confirmation of that date.",
+   "when": "Tue 22 – Thu 24 Dec, Washington",
+   "why": "How far the White House backs new rules will decide whether chip exports to China tighten further, with Nvidia’s China business and a trade truce both in play.",
+   "keyPoints": [
+    "Congress passed chip export controls unanimously as one of the last acts of the 119th Congress; reports read do not say whether Trump has signed.",
+    "The measures aim to stop China buying, smuggling or remotely accessing top chips, including through companies such as Megaspeed.",
+    "Jensen Huang’s memo to Nvidia staff says he is “all in” on stronger oversight and that he let staff down; executives expect more scrutiny.",
+    "Democrats are expected to take House majorities in January; incoming House Foreign Affairs chair Gregory Meeks wants broader AI rules, and White House backing may be the main obstacle.",
+    "As reported 24 December, the US says the US–China trade truce is extended to 10 July 2027; China had not confirmed that date."
+   ],
+   "numbers": [
+    {
+     "v": "10 Jul 2027",
+     "l": "date to which the US says the trade truce is extended (not confirmed by China)"
+    },
+    {
+     "v": "10 Jan",
+     "l": "date the previous truce was due to expire"
+    },
+    {
+     "v": "29 Jan",
+     "l": "deadline senators set for Nvidia board members to appear, as reported earlier"
+    }
+   ],
+   "know": [
+    "The White House task-force memo of Tuesday 22 December asked agencies to consider modernising or adding export rules.",
+    "A 24 December headline in The Korea Times said Trump must sign, veto or ignore the restrictions."
+   ],
+   "unknown": [
+    "Whether Trump has signed the package; the reports read do not say.",
+    "The vote tallies; the report gives none beyond “unanimous.”",
+    "Whether China will confirm the 10 July 2027 truce date."
+   ],
+   "next": [
+    {
+     "d": "29 Jan",
+     "t": "Deadline senators set for Nvidia board members to appear"
+    },
+    {
+     "d": "10 Jul 2027",
+     "t": "Extended expiry of the US–China trade truce, per the US"
+    }
+   ],
+   "tags": [
+    "US–China trade",
+    "Export controls",
+    "Nvidia",
+    "Chips"
+   ],
+   "related": [
+    "india-markets"
+   ],
+   "full": [
+    "The US Congress has finished a package of chip export controls just as the White House and the industry brace for a tougher year on AI hardware, according to a CBS affiliate report on 22 December.",
+    "## What Congress did",
+    "- Lawmakers passed a set of export controls and standards for advanced chips as one of the last acts of the 119th Congress. The aim is to stop China from buying, smuggling or remotely accessing top chips, including through companies such as Megaspeed.",
+    "- The measures passed unanimously. The report gives no vote tallies and does not say whether Trump has signed them or any deadline; a 24 December headline in The Korea Times said Trump must sign, veto or ignore the restrictions.",
+    "- A White House task-force memo on Tuesday told federal agencies to consider modernising existing rules or adding new ones.",
+    "## Nvidia",
+    "- Chief executive Jensen Huang wrote an end-of-year memo to employees saying he is “all in” on stronger oversight and compliance and that he let staff down. Nvidia executives are bracing for more scrutiny in the new year.",
+    "## 2027",
+    "- Democrats are expected to take House majorities in January and push further AI and chip regulation, which could set up a clash with the White House. Rep. Gregory Meeks, the incoming House Foreign Affairs chair, urged broader AI safety and national-security rules. The report says White House endorsement could be the biggest obstacle.",
+    "## Trade truce",
+    "- As we reported on 24 December, the US said it had agreed with China to extend their trade truce by six months, to 10 July 2027; the previous truce was due to expire on 10 January. The reports we read show no Chinese confirmation of the date.",
+    "## What is not known",
+    "Whether Trump has signed, the vote counts, and whether Beijing will confirm the extension date."
+   ],
+   "sources": [
+    {
+     "name": "CBS Austin (KEYE): Congress follows through on stricter chips export rules, more possible in 2027 (22 Dec)",
+     "url": "https://cbsaustin.com/news/nation-world/congress-follows-through-on-stricter-chips-export-rules-more-possible-in-2027-nvidia-jensen-huang-smuggling"
+    },
+    {
+     "name": "Al Jazeera: US and China extend trade truce by 6 months, Trump administration says (24 Dec)",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+     "name": "Korea Times: After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (24 Dec; headline only)",
+     "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
+    }
+   ]
+  },
+  {
+   "id": "iss-spacewalk",
+   "section": "science",
+   "front": false,
+   "rank": 16,
+   "at": "2026-12-24",
+   "art": "spacecraft",
+   "alt": "Illustration of a spacecraft.",
+   "kicker": "Science · Space station",
+   "headline": "Two astronauts spend more than five hours on a spacewalk to start replacing a failed space station cooling pump",
+   "dek": "NASA’s Anil Menon and Canada’s Joshua Kutryk began swapping the Loop B ammonia pump that shut down on 21 December; NASA says the crew is not in immediate danger and the job needs at least three spacewalks.",
+   "body": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk spent more than five hours outside the International Space Station on Thursday, 24 December, starting to replace a pump in the station’s external ammonia cooling system, Al Jazeera reported. The Loop B pump unexpectedly shut down on 21 December. The station has seven astronauts aboard.\n\nThe pair disconnected four fluid connectors, one of which was stuck; about three hours in, Menon used a crowbar-like tool to pry it. The replacement will take at least three spacewalks over several days. NASA said restoring both loops “provides critical redundancy,” that Loop A is working normally and that the crew is not in immediate danger from temperature swings.",
+   "when": "Thu 24 Dec, International Space Station",
+   "why": "Both cooling loops are needed for redundancy on a station that is expected to retire around 2030 and has been continuously inhabited for more than 25 years.",
+   "keyPoints": [
+    "Anil Menon and Joshua Kutryk spent more than five hours on a spacewalk on Thursday 24 December.",
+    "A pump in the external ammonia cooling system’s Loop B shut down unexpectedly on 21 December; Loop A works normally.",
+    "They disconnected four fluid connectors, one stuck until Menon pried it with a crowbar-like tool.",
+    "At least three spacewalks over several days are needed; the spare pump is about the size of a large household refrigerator."
+   ],
+   "numbers": [
+    {
+     "v": "5+ h",
+     "l": "length of Thursday’s spacewalk"
+    },
+    {
+     "v": "3+",
+     "l": "spacewalks needed in total to replace the pump"
+    },
+    {
+     "v": "4",
+     "l": "fluid connectors disconnected, one of them stuck"
+    },
+    {
+     "v": "7",
+     "l": "astronauts aboard the station"
+    }
+   ],
+   "know": [
+    "Loop B’s pump shut down on 21 December; NASA says Loop A is working normally.",
+    "NASA says the crew is not in immediate danger from temperature swings."
+   ],
+   "unknown": [
+    "Dates of the next spacewalks; the report says only “over several days.”",
+    "What caused the pump to shut down."
+   ],
+   "tags": [
+    "NASA",
+    "Space station",
+    "Spaceflight"
+   ],
+   "related": [],
+   "full": [
+    "Two astronauts began the repair of the International Space Station’s failed cooling pump on Christmas Eve, Al Jazeera reported.",
+    "## The spacewalk",
+    "- NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk worked outside for more than five hours on Thursday 24 December.",
+    "- The problem is a pump in the external ammonia cooling system’s Loop B, which unexpectedly shut down on 21 December. The station has seven astronauts aboard.",
+    "- The pair began replacing the failed pump and disconnected four fluid connectors, one of which was stuck. Kutryk went back inside for tools, and about three hours in Menon used a crowbar-like tool to pry at the connector.",
+    "## What comes next",
+    "- The replacement will take at least three spacewalks over several days, including removing electrical cables, installing jumper cables and preparing the spare pump, which is about the size of a large household refrigerator.",
+    "- NASA said: “Restoring both loops to full operations provides critical redundancy for safe operations.” Loop A is working normally and the crew is not in immediate danger from temperature swings.",
+    "## Background",
+    "- The station is expected to be retired around 2030 and has been continuously inhabited for more than 25 years.",
+    "## What is not known",
+    "The dates of the further spacewalks and the cause of the pump’s shutdown."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Astronauts spacewalk to fix International Space Station cooling equipment (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"
+    }
+   ]
+  },
+  {
+   "id": "sports-christmas",
+   "section": "sports",
+   "front": false,
+   "rank": 17,
+   "at": "2026-12-25",
+   "art": "hoop",
+   "type": "results",
+   "alt": "Illustration of a basketball hoop.",
+   "kicker": "Sports · Christmas Day results",
+   "headline": "Wembanyama scores 41 as the Spurs edge the Knicks 93–91, the Celtics beat the Heat 131–85, and the Bears beat the Packers 21–19 to clinch a playoff place",
+   "dek": "Three of five NBA games were final when read; the Boxing Day Test and a seven-match Premier League programme follow today, with Newcastle v Manchester City the late kick-off.",
+   "body": "In the NBA’s Christmas Day games, the Spurs beat the Knicks 93–91, with Victor Wembanyama scoring 41 points and taking 13 rebounds and Jalen Brunson scoring 32 for New York, per NBA.com. The Celtics beat the Heat 131–85, with Jayson Tatum scoring 30, for Boston’s 11th straight win. The 76ers beat the Lakers 126–104, with Tyrese Maxey scoring 29. Thunder v Timberwolves and Nuggets at Warriors were not final when the page was read.\n\nIn the NFL, the Bears beat the Packers 21–19 and clinched a playoff berth, with D’Andre Swift scoring two rushing touchdowns, CBS Sports reported. CBS’s headline says Buffalo stayed in control of the AFC’s top seed against Denver; we did not read the score. The Premier League’s Boxing Day card starts at 12:30 pm UK time.",
+   "when": "Fri 25 Dec, NBA and NFL; Sat 26 Dec, Premier League",
+   "why": "Christmas Day results shift playoff races in the NFL, where Chicago have clinched and Green Bay’s season is in peril.",
+   "keyPoints": [
+    "NBA: Spurs 93, Knicks 91 (Wembanyama 41 points, 13 rebounds; Brunson 32); Celtics 131, Heat 85; 76ers 126, Lakers 104.",
+    "NFL: Bears 21, Packers 19; Chicago (12–3) clinched a playoff berth and Green Bay (8–7) is all but eliminated, per CBS Sports.",
+    "Thunder v Timberwolves and Nuggets at Warriors had not finished when the NBA.com page was read; Bills–Broncos and Rams–Seahawks scores were not confirmed.",
+    "Premier League, Saturday UK time: Aston Villa v Leeds 12:30, five matches at 15:00 or 17:30, and Newcastle v Manchester City at 20:00."
+   ],
+   "numbers": [
+    {
+     "v": "41",
+     "l": "points for Victor Wembanyama in the Spurs’ 93–91 win over the Knicks"
+    },
+    {
+     "v": "131–85",
+     "l": "Celtics’ win over the Heat, their 11th straight"
+    },
+    {
+     "v": "21–19",
+     "l": "Bears’ win over the Packers on Christmas Day"
+    },
+    {
+     "v": "37",
+     "l": "points for Arsenal, Premier League leaders after 16 games (to 21 Dec)"
+    }
+   ],
+   "know": [
+    "Boston’s win was Miami’s second-largest loss of Erik Spoelstra’s time as coach, per NBA.com.",
+    "Arsenal lead the Premier League on 37 points, with Manchester City on 31, Brighton 30, Liverpool 29 and Leeds 27, after 16 games each (to 21 December)."
+   ],
+   "unknown": [
+    "Final scores of Thunder v Timberwolves, Nuggets at Warriors and Rams at Seahawks, and the Bills–Broncos score.",
+    "Boxing Day Premier League results; the matches kick off from 6:00 pm IST today."
+   ],
+   "next": [
+    {
+     "d": "Sat 26 Dec, 6:00 pm IST",
+     "t": "Premier League Boxing Day: Aston Villa v Leeds (12:30 UK), then six more matches"
+    },
+    {
+     "d": "Sun 27 Dec",
+     "t": "Coventry v Chelsea, Manchester United v Nottingham Forest, Crystal Palace v Arsenal"
+    }
+   ],
+   "tags": [
+    "NBA",
+    "NFL",
+    "Premier League",
+    "Christmas"
+   ],
+   "related": [
+    "india-cricket"
+   ],
+   "full": [
+    "Christmas Day brought five NBA games and three NFL games; results below are those on pages read before the later games finished.",
+    "## NBA",
+    "- Spurs 93, Knicks 91 (final): Victor Wembanyama scored 41 points with 13 rebounds, hitting a four-point play late; Jalen Brunson scored 32 for New York, and Karl-Anthony Towns fouled out. NBA.com says Wembanyama became the youngest player with multiple 30-plus-point Christmas games.",
+    "- Celtics 131, Heat 85 (final): Jayson Tatum scored 30 with 10 assists; Derrick White added 20, and Boston made 21 three-pointers. Giannis Antetokounmpo scored 21 for Miami. It was Boston’s 11th straight win.",
+    "- 76ers 126, Lakers 104 (final): Tyrese Maxey scored 29; LeBron James had 24 points, 12 rebounds and six assists. Luka Dončić sat out with a quad contusion.",
+    "- Thunder v Timberwolves was in its first quarter when the page was read, and Nuggets at Warriors had not started.",
+    "## NFL",
+    "- Bears 21, Packers 19 (final): D’Andre Swift ran for two touchdowns, tying the Bears’ single-season franchise record for rushing touchdowns, and Chicago (12–3) clinched a playoff berth. Green Bay (8–7) are all but eliminated, per CBS Sports; Jordan Love threw two interceptions.",
+    "- Bills v Broncos: CBS Sports’ headline says Buffalo stays in control of the AFC’s No. 1 seed in a Christmas Day thriller. We did not read the score. Rams at Seahawks kicked off at 8:15 pm ET (6:45 am IST Saturday); no result was confirmed.",
+    "## Premier League",
+    "- Boxing Day, Saturday 26 December (UK time): Aston Villa v Leeds 12:30; Everton v Sunderland, Fulham v Brighton, Ipswich v Brentford and Tottenham v Bournemouth at 15:00; Hull v Liverpool 17:30; Newcastle v Manchester City 20:00. Sunday: Coventry v Chelsea 14:00, Manchester United v Nottingham Forest 16:30, Crystal Palace v Arsenal 19:00.",
+    "- After 16 games each, to 21 December, Football Web Pages had Arsenal on 37 points, Manchester City 31, Brighton 30, Liverpool 29 and Leeds 27; Crystal Palace and Ipswich had 12 each and Manchester United 11.",
+    "## What is not known",
+    "The unfinished NBA and NFL results above and anything from today’s Premier League matches."
+   ],
+   "sources": [
+    {
+     "name": "NBA.com: NBA Christmas Day 2026: live updates, scores and highlights",
+     "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+    },
+    {
+     "name": "CBS Sports: Bears vs. Packers takeaways: Chicago clinches playoff berth with late defensive stand (25 Dec)",
+     "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-live-updates-score-highlights-christmas/live/"
+    },
+    {
+     "name": "NFL.com: Christmas tripleheader: what we learned from Packers–Bears, Bills–Broncos, Rams–Seahawks",
+     "url": "https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks"
+    },
+    {
+     "name": "Football Web Pages: Premier League table and fixtures, 26 Dec 2026 (updated 21 Dec)",
+     "url": "https://www.footballwebpages.co.uk/premier-league/20261226"
+    },
+    {
+     "name": "101 Great Goals: Full list of Boxing Day Premier League fixtures, where to watch and start times",
+     "url": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"
+    }
+   ]
+  },
+  {
+   "id": "explain-ukraine-truce",
+   "section": "world",
+   "front": false,
+   "rank": 20,
+   "at": "2026-12-26",
+   "art": "skyline",
+   "type": "explainer",
+   "alt": "Illustration of a city skyline at dusk.",
+   "kicker": "World · Explained",
+   "headline": "Explained: Ukraine’s holiday truces, what happened in the first one and what happens next",
+   "dek": "The first of three US-brokered pauses has ended; this guide sets out what each side claims, how the counts differ and why the dates of the next two pauses are reported differently.",
+   "body": "This explainer answers five questions about the three holiday truces in the Russia–Ukraine war, using reports from Al Jazeera and The Kyiv Independent of 25 and 26 December.\n\nThe first pause ran for 48 hours from 11:01 pm on Wednesday to 11:01 pm on Friday. Both sides reported thousands of violations, and The Kyiv Independent reported explosions in Kyiv just after midnight.",
+   "when": "Sat 26 Dec, Ukraine and Russia",
+   "why": "Whether a truce that mostly held in the cities can be extended is the first practical test of the US-led push for talks.",
+   "keyPoints": [
+    "Three US-brokered holiday pauses of 48 hours each; the first ran from 11:01 pm on 23 December to 11:01 pm on 25 December.",
+    "Russia says Ukraine broke it 3,210 times in 24 hours; Ukraine reports 4,033 Russian kamikaze drones. None is verified.",
+    "The next two pauses fall around New Year and Orthodox Christmas, with dates reported differently by source."
+   ],
+   "numbers": [
+    {
+     "v": "3",
+     "l": "US-brokered holiday truces of 48 hours each"
+    },
+    {
+     "v": "11:01 pm",
+     "l": "Kyiv time when the first truce began on Wednesday and ended on Friday"
+    },
+    {
+     "v": "3,210",
+     "l": "Ukrainian violations Russia claims in 24 hours (unverified)"
+    }
+   ],
+   "tags": [
+    "Ukraine war",
+    "Ceasefire"
+   ],
+   "related": [
+    "ukraine-truce"
+   ],
+   "full": [
+    "This explainer answers five questions about the three holiday truces. Every answer comes from Al Jazeera’s report of 25 December and The Kyiv Independent’s reports of 25 and 26 December.",
+    "## What has been agreed?",
+    "Three short holiday pauses of 48 hours each, brokered by the United States. The first began at 11:01 pm Kyiv time on Wednesday 23 December and ended at 11:01 pm on Friday 25 December. A US-led monitoring mechanism overseen by US European Command, with Ukrainian and Russian military-intelligence representatives, has begun work, The Kyiv Independent reports.",
+    "## How did the first truce go?",
+    "Russia’s Defence Ministry said Ukraine broke it 3,210 times in 24 hours, mostly with drones. Ukraine’s General Staff reported 101 combat clashes, 655 shelling attacks and 4,033 kamikaze drones in 24 hours. Kremlin spokesman Dmitry Peskov said Moscow was observing the truce “for now.” The Kyiv Independent says the ceasefire held in most Ukrainian cities but Russia kept striking front-line communities, and strikes in Zaporizhzhia and Kherson regions on Christmas Day killed at least one person and injured five, per military officials.",
+    "## Are the counts reliable?",
+    "No. The Kyiv Independent could not verify Russia’s claims, and its own account of the General Staff update gives different attack totals from Al Jazeera’s. The two sides measure different things: Russia counts alleged Ukrainian violations, Ukraine counts Russian attacks and drones.",
+    "## What happens next?",
+    "Two pauses remain, around New Year and Orthodox Christmas. The Kyiv Independent lists them as 31 December–2 January and 6–8 January; Russia’s earlier announcement, as we reported, gave 30 December–1 January and 5–7 January. Leaders of five European countries and the EU said the ceasefire “could be further extended,” but no extension has been reported. Just after midnight on Saturday, The Kyiv Independent reported explosions in Kyiv; damage and casualties were not yet known.",
+    "## Does this mean the war is ending?",
+    "Nothing in the reports says so. The pauses are short, the sides disagree on whether they held, and Putin insisted at a Defence Ministry meeting that Russia will fulfil all its military objectives, Al Jazeera reported."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera (with AP and Reuters): Russia says ceasefire holding as both sides report thousands of violations (25 Dec)",
+     "url": "https://aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    },
+    {
+     "name": "The Kyiv Independent: Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says (25 Dec)",
+     "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
+    },
+    {
+     "name": "The Kyiv Independent: Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends (26 Dec)",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    }
+   ]
+  },
+  {
+   "id": "explain-malaysia",
+   "section": "world",
+   "front": false,
+   "rank": 21,
+   "at": "2026-12-24",
+   "art": "dome",
+   "type": "explainer",
+   "alt": "Illustration of a domed parliament building.",
+   "kicker": "World · Explained",
+   "headline": "Explained: how many MPs Anwar needs, who has left his coalition and what the king’s call means",
+   "dek": "Malaysia’s prime minister says 126 of 218 MPs back him after Barisan Nasional’s exit; this guide sets out the arithmetic, the king’s request and UMNO’s response.",
+   "body": "This explainer answers five questions about Malaysia’s coalition crisis, using Al Jazeera’s reports of 24 December.\n\nBarisan Nasional withdrew support on Monday. Prime Minister Anwar Ibrahim says 126 of the 218 sitting MPs still back him, 16 more than the 110 needed for a simple majority.",
+   "when": "Thu 24 Dec, Kuala Lumpur",
+   "why": "The arithmetic shows how narrow Anwar’s majority has become and why small regional allies now matter.",
+   "keyPoints": [
+    "Simple majority: 110 of 218 sitting MPs; Anwar says 126 support him.",
+    "Before BN left on Monday his coalition had 156; his Pakatan Harapan holds 75 seats.",
+    "The king asked resigning ministers to stay; UMNO says it is now in opposition and will meet on 9 January."
+   ],
+   "numbers": [
+    {
+     "v": "110",
+     "l": "MPs needed for a simple majority, per Al Jazeera"
+    },
+    {
+     "v": "126",
+     "l": "MPs Anwar says support him"
+    },
+    {
+     "v": "156",
+     "l": "seats his coalition held before BN’s exit"
+    }
+   ],
+   "tags": [
+    "Malaysia",
+    "Anwar Ibrahim",
+    "UMNO"
+   ],
+   "related": [
+    "malaysia-anwar"
+   ],
+   "full": [
+    "This explainer answers five questions about the political crisis, using Al Jazeera’s reports of 24 December.",
+    "## What happened?",
+    "Barisan Nasional (BN), the coalition led by UMNO, withdrew its support from Prime Minister Anwar Ibrahim’s government on Monday 21 December. UMNO says its seven ministers and deputy ministers have resigned and that the party is now in opposition.",
+    "## How many MPs does Anwar need?",
+    "There are 218 sitting members of parliament, and a simple majority is 110. Anwar says 126 have pledged support, which is 16 above the majority line. Before BN left, his coalition had 156. His own Pakatan Harapan holds 75 seats, and smaller allies from states seeking autonomy have promised support. The 126 is Anwar’s own count; we found no independent tally.",
+    "## What did the king say?",
+    "According to a palace statement on Facebook, King Sultan Ibrahim Iskandar urged ministers who were resigning to stay in their posts for stability. Anwar said the king approved keeping all other BN ministers and deputy ministers. UMNO vice-president Johari Abdul Ghani said he would obey and stay as trade minister, while UMNO’s secretary-general said the party’s seven had already resigned.",
+    "## What does UMNO plan?",
+    "UMNO will hold a special general assembly on 9 January. A senior party leader reportedly said that members who defied the order to leave would be expelled. Anwar says he will wait for formal resignations from BN ministers before naming replacements.",
+    "## When is the next election?",
+    "It is scheduled for February 2028. BN has renewed calls for an earlier vote, but the reports we read show no steps to hold one."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Malaysia’s UMNO defies king’s order to keep ministers in office (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row"
+    },
+    {
+     "name": "Al Jazeera: Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead (24 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  "explain-malaysia",
+  "christmas-day",
+  "india-mine",
+  "iss-spacewalk",
+  "explain-ukraine-truce"
+ ],
+ "quiz": [
+  {
+   "q": "At what time did the first of Ukraine’s three holiday truces expire?",
+   "o": [
+    "11:01 pm Kyiv time on Friday 25 December",
+    "Midnight on Thursday 24 December",
+    "6:00 am on Saturday 26 December"
+   ],
+   "a": 0,
+   "why": "It ran 48 hours from 11:01 pm on Wednesday; The Kyiv Independent reported explosions in Kyiv soon after midnight.",
+   "id": "ukraine-truce"
+  },
+  {
+   "q": "How many MPs make a simple majority in Malaysia’s 218-seat parliament, per Al Jazeera?",
+   "o": [
+    "99",
+    "110",
+    "126"
+   ],
+   "a": 1,
+   "why": "Anwar says 126 MPs back him, 16 above the majority line, down from 156 before Barisan Nasional’s exit.",
+   "id": "malaysia-anwar"
+  },
+  {
+   "q": "Which court ordered Meta to halt sales of its camera smart glasses?",
+   "o": [
+    "The Amsterdam District Court",
+    "The Court of Justice of the EU",
+    "Germany’s Federal Court"
+   ],
+   "a": 0,
+   "why": "The interim ruling carries fines of €100,000 a day from 18 January, capped at €10 million; Meta will appeal.",
+   "id": "meta-glasses-nl"
+  },
+  {
+   "q": "How many Indian crew were aboard the MT Al Tarf when it was attacked off Oman?",
+   "o": [
+    "13",
+    "8",
+    "22"
+   ],
+   "a": 0,
+   "why": "India says at least eight were rescued, three injured and two are missing.",
+   "id": "india-crew-oman"
+  },
+  {
+   "q": "What failed on the International Space Station, prompting Thursday’s spacewalk?",
+   "o": [
+    "A water recycler",
+    "A pump in the Loop B cooling system",
+    "A solar array motor"
+   ],
+   "a": 1,
+   "why": "The pump shut down on 21 December; the replacement needs at least three spacewalks.",
+   "id": "iss-spacewalk"
+  },
+  {
+   "q": "Whom did Serbia’s parliament speaker ask to form the next government?",
+   "o": [
+    "Dejan Soskic",
+    "Milos Vucevic",
+    "Aleksandar Sapic"
+   ],
+   "a": 0,
+   "why": "The Student List, which holds 140 of 250 seats, nominated the former central bank governor.",
+   "id": "serbia-soskic"
+  }
+ ]
+}

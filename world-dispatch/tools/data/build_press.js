@@ -152,7 +152,7 @@ const RULES = [
   [/^TRT World/, 'TRT World', 'Türkiye', 'state-run broadcaster'], [/^CBC News/, 'CBC News', 'Canada'], [/^Global News/, 'Global News', 'Canada'], [/^Daily Star/, 'The Daily Star', 'Bangladesh'],
   [/^News On AIR/, 'News On AIR', 'India', 'public broadcaster'], [/^NationPress/, 'NationPress', 'India'], [/^Kashmir Reader/, 'Kashmir Reader', 'India'],
   [/^ABC News/, 'ABC News', 'Australia'], [/^Japan Times/, 'The Japan Times', 'Japan'], [/^Taipei Times/, 'Taipei Times', 'Taiwan'],
-  [/^Trefis/, 'Trefis', 'United States'], [/^Scripps News/, 'Scripps News', 'United States'], [/^NBA\.com/, 'NBA.com', 'United States'], [/^CBS Sports/, 'CBS Sports', 'United States'],
+  [/^Trefis/, 'Trefis', 'United States'], [/^Scripps News/, 'Scripps News', 'United States'], [/^NBA\.com/, 'NBA.com', 'United States'], [/^CBS Sports/, 'CBS Sports', 'United States'], [/^NFL\.com/, 'NFL.com', 'United States'], [/^CBS Austin/, 'KEYE (CBS Austin)', 'United States'],
   [/^Sports data feed/, 'Sports data feed', 'Data feeds'], [/^InvestSights/, 'InvestSights market data', 'Data feeds'], [/^The Associated Press/, 'AP election results feed', 'Data feeds']
 ];
 const seen = {};
